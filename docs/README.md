@@ -1,6 +1,6 @@
 # docs · GitHub Pages 在线站点
 
-本目录是 GitHub Pages 的发布源，从 `main` 分支的 `/docs` 发布到 https://yudaoshan05-maker.github.io/wenxian/ 。
+本目录是 GitHub Pages 的发布源，从 `main` 分支的 `/docs` 发布到 https://yudaoshan05-maker.github.io/world-design-history/ 。
 
 **整个目录由 `build_site.py` 自动生成，不要手工编辑**；要改页面内容，先改 `系统源码/` 源数据或生成脚本，再重建。
 

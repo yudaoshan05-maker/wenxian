@@ -51,4 +51,4 @@
 | 家族（`family`） | 3 |
 | 档案（`archive`） | 1 |
 
-> 在线可筛选索引：https://yudaoshan05-maker.github.io/wenxian/knowledge/
+> 在线可筛选索引：https://yudaoshan05-maker.github.io/world-design-history/knowledge/

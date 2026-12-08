@@ -24,7 +24,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 SRC = ROOT / 'docs' / 'data' / 'graph-data.js'
-SITE = 'https://yudaoshan05-maker.github.io/wenxian/'
+SITE = 'https://yudaoshan05-maker.github.io/world-design-history/'
 
 raw = SRC.read_text(encoding='utf-8')
 assert raw.startswith('window.GRAPH=')

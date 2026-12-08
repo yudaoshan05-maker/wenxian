@@ -1,8 +1,8 @@
 # 《设计史论》专题知识库 · 建设报告
 
-**仓库**：https://github.com/yudaoshan05-maker/wenxian
-**在线站点**：https://yudaoshan05-maker.github.io/wenxian/
-**交互知识图谱**：https://yudaoshan05-maker.github.io/wenxian/knowledge-graph.html
+**仓库**：https://github.com/yudaoshan05-maker/world-design-history
+**在线站点**：https://yudaoshan05-maker.github.io/world-design-history/
+**交互知识图谱**：https://yudaoshan05-maker.github.io/world-design-history/knowledge-graph.html
 **数据快照 Commit**：`90d3375`　|　**数据日期**：2026-12-08　|　**课程**：研究生《设计史论》· 任务一（40 分）
 
 > 范围：马格林《世界设计史》中译本 ch01—ch23 的知识元化。ch24—ch37 语料已入库但未精读，不计入任何成果数字。
@@ -47,21 +47,21 @@
 
 ## 三、在线入口（GitHub Pages）
 
-站点地址 **https://yudaoshan05-maker.github.io/wenxian/** ，由 `docs/` 发布，纯静态、无外部依赖。
+站点地址 **https://yudaoshan05-maker.github.io/world-design-history/** ，由 `docs/` 发布，纯静态、无外部依赖。
 
 | 入口 | 地址 | 内容 |
 |---|---|---|
-| 知识库首页 | https://yudaoshan05-maker.github.io/wenxian/ | 规模看板、在线入口、3 张统计图 |
-| **知识图谱** | https://yudaoshan05-maker.github.io/wenxian/knowledge-graph.html | **可交互**：4018 节点 / 262 边不规则星图云，无边界、悬停预览、拖拽回弹、缩放、点击看关联 |
-| 统计图表 | https://yudaoshan05-maker.github.io/wenxian/charts.html | 3 张 300 dpi 图 + 类型分布 / 章节密度 |
-| 知识元索引 | https://yudaoshan05-maker.github.io/wenxian/knowledge/ | 4018 条，按类型 / 章节 / 子类型筛选 |
-| 概念表 | https://yudaoshan05-maker.github.io/wenxian/concept-table.html | concept 类 773 条 |
-| 层级总览 | https://yudaoshan05-maker.github.io/wenxian/knowledge/hierarchy/ | 15 类 → 受控子类型 → 数量 |
-| 人物索引 | https://yudaoshan05-maker.github.io/wenxian/person-index.html | person 类 1157 条 |
-| 建设报告 | https://yudaoshan05-maker.github.io/wenxian/report/ | 报告在线版 + Word 下载 |
+| 知识库首页 | https://yudaoshan05-maker.github.io/world-design-history/ | 规模看板、在线入口、3 张统计图 |
+| **知识图谱** | https://yudaoshan05-maker.github.io/world-design-history/knowledge-graph.html | **可交互**：4018 节点 / 262 边不规则星图云，无边界、悬停预览、拖拽回弹、缩放、点击看关联 |
+| 统计图表 | https://yudaoshan05-maker.github.io/world-design-history/charts.html | 3 张 300 dpi 图 + 类型分布 / 章节密度 |
+| 知识元索引 | https://yudaoshan05-maker.github.io/world-design-history/knowledge/ | 4018 条，按类型 / 章节 / 子类型筛选 |
+| 概念表 | https://yudaoshan05-maker.github.io/world-design-history/concept-table.html | concept 类 773 条 |
+| 层级总览 | https://yudaoshan05-maker.github.io/world-design-history/knowledge/hierarchy/ | 15 类 → 受控子类型 → 数量 |
+| 人物索引 | https://yudaoshan05-maker.github.io/world-design-history/person-index.html | person 类 1157 条 |
+| 建设报告 | https://yudaoshan05-maker.github.io/world-design-history/report/ | 报告在线版 + Word 下载 |
 
 单元页格式：`units/<类型目录>/<slug>.html`，例如
-https://yudaoshan05-maker.github.io/wenxian/units/concepts/art-deco-style.html
+https://yudaoshan05-maker.github.io/world-design-history/units/concepts/art-deco-style.html
 
 ---
 

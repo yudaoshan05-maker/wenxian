@@ -11,7 +11,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 SRC_BOOK = Path(r'C:\Users\xue\Desktop\知识库\my-agent\02-sources\margolin-world-design-history')
 REPORTS = ROOT / '系统源码' / '04-processing' / 'reports'
-SITE = 'https://yudaoshan05-maker.github.io/wenxian/'
+SITE = 'https://yudaoshan05-maker.github.io/world-design-history/'
 
 # ---------- 1. 章名（从本机原文前 40 行逐字提取，取不到就不编造） ----------
 def chapter_title(n):

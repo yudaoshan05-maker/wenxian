@@ -11,7 +11,7 @@
 | `生成报告图表.py` | 由全库数据重算 3 张统计图的脚本 |
 | `figures/` | 图1 类型分布 / 图2 章节密度 / 图3 核心关联子图（300 dpi） |
 
-在线版见 https://yudaoshan05-maker.github.io/wenxian/report/ ，Word 也可在该页下载（`docs/report/` 内的副本与本目录正式稿一致）。
+在线版见 https://yudaoshan05-maker.github.io/world-design-history/report/ ，Word 也可在该页下载（`docs/report/` 内的副本与本目录正式稿一致）。
 
 ## 数据口径
 

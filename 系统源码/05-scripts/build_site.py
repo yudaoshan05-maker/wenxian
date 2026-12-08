@@ -12,7 +12,7 @@ K = ROOT / '系统源码' / '03-knowledge'
 DOCS = ROOT / 'docs'
 DATA = DOCS / 'data'
 REPORT = ROOT / '建设报告'
-SITE = 'https://yudaoshan05-maker.github.io/wenxian/'
+SITE = 'https://yudaoshan05-maker.github.io/world-design-history/'
 SNAPSHOT = '90d3375'
 # 固定站点模板时间戳：重复重建不会刷出 4000 个只有时间戳不同的 diff
 NOW = '2026-12-08 17:49'

@@ -187,7 +187,7 @@ sysd.mkdir(exist_ok=True)
 | `02-sources/` | 来源登记 `registry.yml`；37 章语料目录占位与 `SOURCE-MANIFEST.md` 行数清单（正文不公开） |
 | `03-knowledge/` | 4018 张卡片 `units/`、4019 份证据表 `evidence/`、`relations.json`、`graph.json`、262 行关系表 `graph.html` |
 | `04-processing/` | 分类账 `catalog/`、池 `pools/`、79 份精读与核验报告 `reports/` |
-| `05-scripts/` | 全链路脚本：`verify_quotes` / `dupcheck` / `relocate` / `render_batch` / `graph` / `validate` / `build_site` / `build_graph_standalone` |
+| `05-scripts/` | 全链路脚本：`verify_quotes` / `dupcheck` / `relocate` / `render_batch` / `graph` / `validate` / `build_site` / `build_graph_net` |
 | `06-ui-preview/` | 静态原型 |
 | `AGENTS.md` | 项目代理约定 |
 
@@ -200,7 +200,7 @@ grep -rh "^| evd-" 03-knowledge/evidence/ | wc -l            # 10269
 PYTHONPATH=05-scripts python 05-scripts/graph.py             # 重建关系与图数据
 PYTHONPATH=05-scripts python 05-scripts/validate.py          # 全库校验
 python 05-scripts/build_site.py                              # 重建 ../docs/ 在线站点
-python 05-scripts/build_graph_standalone.py                  # 重建根目录 ../知识图谱.html
+python 05-scripts/build_graph_net.py                         # 重建根目录 ../知识图谱.html（不规则星图云）
 ```
 
 > `verify_quotes.py` 等逐字门禁需要本地 `chNN/original.md`，放置方式见 `02-sources/README.md`。

@@ -7,7 +7,8 @@
 
 设计要点（对齐用户给的参考图）：
   1) 打开即是一整张大网：默认显示 384 个有边节点 + 262 条真实关系；节点按 15 类着色，
-     连线取关联簇中心节点的类型色淡化显示；≥4 节点连通分量加极淡凸包底色，视觉上按簇聚拢。
+     连线取关联簇中心节点的类型色淡化显示；≥4 节点连通分量加极淡凸包底色，视觉上按簇聚拢；
+     布局为纯力导向的不规则星图云，无矩形、椭圆或圆环边界。
   2) 降噪：边细而淡，只有度数≥3 的枢纽节点常驻中文标签，其余名称靠悬停浮层显示。
   3) 交互：悬停临时高亮邻居、点击锁定高亮并在右侧看详情；按住节点拖动（连线实时跟随），
      松手后按弹簧物理经 5—6 次余振回到原位，甩动带初速度；空白处拖动画布、滚轮缩放、
@@ -43,8 +44,9 @@ connected = [i for i in deg]
 # 原 graph-data.js 的 layout 把小分量排成了近似网格，视觉像棋盘；这里对有边节点
 # 重新做力导向：相连节点吸引、全体互斥，自然散布铺满画布。孤立节点沿用原坐标。
 import random, math
-CACHE = ROOT / '系统源码' / '05-scripts' / '_graph_layout_fr.json'
+CACHE = ROOT / '系统源码' / '05-scripts' / '_graph_layout_organic.json'
 W, H = 1000, 760
+CX, CY = W / 2, H / 2
 if CACHE.exists():
     FR = json.loads(CACHE.read_text(encoding='utf-8'))
 else:
@@ -52,11 +54,11 @@ else:
     n = len(ids)
     idx = {v: i for i, v in enumerate(ids)}
     ed = [(idx[e['s']], idx[e['t']]) for e in E if e['s'] in idx and e['t'] in idx]
-    random.seed(7)
-    pos = [[random.uniform(40, W - 40), random.uniform(40, H - 40)] for _ in range(n)]
+    random.seed(11)
+    pos = [[random.uniform(60, W - 60), random.uniform(60, H - 60)] for _ in range(n)]
     k = 0.62 * math.sqrt(W * H / n)
     temp = k * 0.6
-    for _it in range(160):
+    for _it in range(260):
         disp = [[0.0, 0.0] for _ in range(n)]
         for i in range(n):
             xi, yi = pos[i]; di = disp[i]
@@ -75,12 +77,21 @@ else:
             dx, dy = disp[i]; d = math.sqrt(dx * dx + dy * dy)
             if d > 1e-6:
                 m = min(d, temp) / d
-                pos[i][0] = max(15, min(W - 15, pos[i][0] + dx * m))
-                pos[i][1] = max(15, min(H - 15, pos[i][1] + dy * m))
+                pos[i][0] += dx * m; pos[i][1] += dy * m
+            # 只给极弱的中心引力防止飞散，不设任何矩形/椭圆边界
+            pos[i][0] += (CX - pos[i][0]) * 0.006
+            pos[i][1] += (CY - pos[i][1]) * 0.006
         temp *= 0.94
+    # 最后整体缩放平移铺满画布；形状完全由力导向决定，不规则、无固定方向
+    xs = [p[0] for p in pos]; ys = [p[1] for p in pos]
+    sw, sh = (max(xs) - min(xs)) or 1, (max(ys) - min(ys)) or 1
+    scale = min((W - 90) / sw, (H - 70) / sh)
+    ox = CX - (min(xs) + max(xs)) / 2 * scale
+    oy = CY - (min(ys) + max(ys)) / 2 * scale
+    pos = [[x * scale + ox, y * scale + oy] for x, y in pos]
     FR = {ids[i]: [round(pos[i][0], 1), round(pos[i][1], 1)] for i in range(n)}
     CACHE.write_text(json.dumps(FR, ensure_ascii=False), encoding='utf-8')
-    print('computed FR layout for', n, 'nodes')
+    print('computed organic FR layout for', n, 'nodes')
 
 def place(i):
     if i in FR:
@@ -262,7 +273,7 @@ input{font:inherit;font-size:12.5px;padding:5px 10px;border:1px solid #c2d2e2;bo
 .lg.off{opacity:.35;text-decoration:line-through}
 .spacer{flex:1}
 .wrap{display:flex;gap:10px;padding:10px;height:calc(100vh - 150px);min-height:520px}
-.canvas{flex:1;min-width:0;background:radial-gradient(circle at 48% 42%,#ffffff 0%,#f5f9fd 55%,#e8f0f8 100%);border:1px solid #dbe4ee;border-radius:12px;overflow:hidden;position:relative;box-shadow:inset 0 1px 24px rgba(30,80,130,.05)}
+.canvas{flex:1;min-width:0;background:radial-gradient(circle at 50% 45%,rgba(255,255,255,.95) 0%,rgba(238,243,248,.76) 52%,rgba(238,243,248,0) 72%);border:0;border-radius:14px;overflow:hidden;position:relative}
 #g{width:100%;height:100%;display:block;background:transparent;cursor:grab;touch-action:none}
 #g.drag{cursor:grabbing}
 .hull{stroke:none;opacity:.30}

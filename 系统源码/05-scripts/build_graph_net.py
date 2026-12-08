@@ -1,0 +1,333 @@
+# -*- coding: utf-8 -*-
+"""力导向大网式知识图谱：铺满画布的节点 + 中文标签 + 灰色连线，可拖节点 / 拖画布 / 缩放 / 点击邻居。
+
+产物：
+  知识图谱.html              （仓库根目录）
+  docs/knowledge-graph.html  （GitHub Pages 在线入口，内容相同）
+
+设计要点（对齐用户给的参考图）：
+  1) 打开即是一整张大网：默认显示 384 个有边节点 + 262 条真实关系；节点深色带中文标签，
+     边灰色细线，力导向散布铺满画布——不是空白骨架、不是小圆点、不是分章环形图。
+  2) 交互：按住节点拖动该节点（连线实时跟随）、按住空白处拖动画布、滚轮以鼠标为中心缩放、
+     点击节点右侧显示详情并高亮全部关系邻居、可切「全部 4018 节点」。
+  3) 第 1 屏的节点 / 边 / 标签全部预渲染进 HTML，脚本被预览面板拦截时也可见完整大网。
+  4) 零外部依赖；所有数据来自 docs/data/graph-data.js，不编造。
+
+复现：cd 系统源码 && python 05-scripts/build_graph_net.py
+"""
+import json
+import math
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+SRC = ROOT / 'docs' / 'data' / 'graph-data.js'
+SITE = 'https://yudaoshan05-maker.github.io/wenxian/'
+
+raw = SRC.read_text(encoding='utf-8')
+assert raw.startswith('window.GRAPH=')
+G = json.loads(raw[len('window.GRAPH='):].rstrip().rstrip(';'))
+E = G['edges']
+NODES = {n['id']: n for n in G['nodes']}
+TY = G['types']
+
+# 度数
+deg = {}
+for e in E:
+    deg[e['s']] = deg.get(e['s'], 0) + 1
+    deg[e['t']] = deg.get(e['t'], 0) + 1
+connected = [i for i in deg]
+
+# ---- 力导向布局（Fruchterman-Reingold，纯 Python，缓存复用）----
+# 原 graph-data.js 的 layout 把小分量排成了近似网格，视觉像棋盘；这里对有边节点
+# 重新做力导向：相连节点吸引、全体互斥，自然散布铺满画布。孤立节点沿用原坐标。
+import random, math
+CACHE = ROOT / '系统源码' / '05-scripts' / '_graph_layout_fr.json'
+W, H = 1000, 760
+if CACHE.exists():
+    FR = json.loads(CACHE.read_text(encoding='utf-8'))
+else:
+    ids = connected
+    n = len(ids)
+    idx = {v: i for i, v in enumerate(ids)}
+    ed = [(idx[e['s']], idx[e['t']]) for e in E if e['s'] in idx and e['t'] in idx]
+    random.seed(7)
+    pos = [[random.uniform(40, W - 40), random.uniform(40, H - 40)] for _ in range(n)]
+    k = 0.62 * math.sqrt(W * H / n)
+    temp = k * 0.6
+    for _it in range(160):
+        disp = [[0.0, 0.0] for _ in range(n)]
+        for i in range(n):
+            xi, yi = pos[i]; di = disp[i]
+            for j in range(i + 1, n):
+                xj, yj = pos[j]; dx = xi - xj; dy = yi - yj; d2 = dx * dx + dy * dy
+                if d2 < 1e-6:
+                    dx = random.uniform(-1, 1); dy = random.uniform(-1, 1); d2 = dx * dx + dy * dy
+                d = math.sqrt(d2); f = k * k / d; fx = f * dx / d; fy = f * dy / d
+                di[0] += fx; di[1] += fy; disp[j][0] -= fx; disp[j][1] -= fy
+        for u, v in ed:
+            dx = pos[u][0] - pos[v][0]; dy = pos[u][1] - pos[v][1]
+            d = math.sqrt(dx * dx + dy * dy) or 1e-6
+            f = d * d / k; fx = f * dx / d; fy = f * dy / d
+            disp[u][0] -= fx; disp[u][1] -= fy; disp[v][0] += fx; disp[v][1] += fy
+        for i in range(n):
+            dx, dy = disp[i]; d = math.sqrt(dx * dx + dy * dy)
+            if d > 1e-6:
+                m = min(d, temp) / d
+                pos[i][0] = max(15, min(W - 15, pos[i][0] + dx * m))
+                pos[i][1] = max(15, min(H - 15, pos[i][1] + dy * m))
+        temp *= 0.94
+    FR = {ids[i]: [round(pos[i][0], 1), round(pos[i][1], 1)] for i in range(n)}
+    CACHE.write_text(json.dumps(FR, ensure_ascii=False), encoding='utf-8')
+    print('computed FR layout for', n, 'nodes')
+
+def place(i):
+    if i in FR:
+        return FR[i][0], FR[i][1]
+    # 孤立节点：若切到「全部节点」，放到画布外围淡淡铺开
+    x0, y0 = G['layout'][i]
+    return 15 + (x0 - G['meta'].get('_xmin', -3.4)) % 1 * (W - 30), 15 + (y0 % 1) * (H - 30)
+
+
+def px(i):
+    return place(i)[0]
+
+
+def py(i):
+    return place(i)[1]
+
+
+def radius(i):
+    return 3.2 + min(deg.get(i, 0), 10) * 0.9
+
+
+def color(i):
+    ty = NODES[i]['ty'] if i in NODES else ''
+    return TY.get(ty, {}).get('color', '#37474f')
+
+
+def label(i):
+    t = NODES[i]['t'] if i in NODES else i
+    return t if len(t) <= 11 else t[:10] + '…'
+
+
+def esc(v):
+    return (str(v).replace('&', '&amp;').replace('<', '&lt;')
+            .replace('>', '&gt;').replace('"', '&quot;'))
+
+
+# ---- 预渲染：边 + 节点 + 中文标签（脚本禁用时仍是一张完整大网）----
+edge_svg = []
+for e in E:
+    if e['s'] in deg and e['t'] in deg:
+        edge_svg.append('<line class="lnk" data-s="%s" data-t="%s" x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f"/>'
+                        % (esc(e['s']), esc(e['t']), px(e['s']), py(e['s']), px(e['t']), py(e['t'])))
+node_svg = []
+for i in connected:
+    r = radius(i)
+    x, y = px(i), py(i)
+    show = deg.get(i, 0) >= 2  # 高连接度节点才显示标签，避免一片糊
+    node_svg.append(
+        '<g class="nd" data-id="%s" transform="translate(%.1f,%.1f)">'
+        '<circle r="%.1f" fill="%s"/>'
+        '%s</g>' % (esc(i), x, y, r, color(i),
+                    ('<text class="lab" x="%.1f" y="%.1f">%s</text>' % (r + 2.5, 3.2, esc(label(i)))) if show else ''))
+STATIC_EDGES = '\n'.join(edge_svg)
+STATIC_NODES = '\n'.join(node_svg)
+
+# 供脚本交互的精简数据：全部节点的坐标/标题/度数/类型 + 边
+payload = {
+    'nodes': [{'id': i, 'x': px(i), 'y': py(i), 'r': round(radius(i), 1),
+               't': NODES[i]['t'], 'ty': NODES[i]['ty'], 'd': deg.get(i, 0),
+               'c': color(i), 'ev': NODES[i].get('ev', 0), 'ch': NODES[i].get('ch') or []}
+              for i in G['layout'] if i in NODES],
+    'edges': [{'s': e['s'], 't': e['t'], 'p': e.get('l') or e.get('p', '')}
+              for e in E if e['s'] in deg and e['t'] in deg],
+    'types': {k: v['zh'] for k, v in TY.items()},
+    'meta': G['meta'], 'site': SITE,
+}
+data_js = json.dumps(payload, ensure_ascii=False, separators=(',', ':'))
+data_js = data_js.replace('<', '\\u003c').replace('>', '\\u003e').replace('&', '\\u0026')
+
+TPL = r'''<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>知识图谱 · 世界设计史（力导向大网 · 可拖拽）</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.6 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif;color:#1d2b3a;background:#eef3f8}
+header{background:linear-gradient(110deg,#16456e,#2e86ab);color:#fff;padding:12px 22px}
+header h1{margin:0;font-size:19px;font-weight:650}
+header p{margin:3px 0 0;font-size:12.5px;opacity:.9}
+.tip{background:#fff8e6;border-bottom:1px solid #f0dfae;padding:7px 22px;font-size:12.5px;color:#7a5a12}
+.tip b{color:#a8640a}
+.bar{background:#fff;border-bottom:1px solid #dbe4ee;padding:8px 22px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+button{font:inherit;font-size:12.5px;padding:5px 11px;border:1px solid #c2d2e2;border-radius:6px;background:#fff;color:#294159;cursor:pointer}
+button:hover{background:#eaf3fb}button.on{background:#1f6fb2;border-color:#1f6fb2;color:#fff}
+input{font:inherit;font-size:12.5px;padding:5px 10px;border:1px solid #c2d2e2;border-radius:6px;min-width:200px}
+#legend{display:flex;gap:5px;flex-wrap:wrap}
+.lg{font-size:11px;padding:2px 7px;border:1px solid #d5e0ec;border-radius:11px;cursor:pointer;user-select:none;background:#fff}
+.lg i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:4px;vertical-align:-1px}
+.lg.off{opacity:.35;text-decoration:line-through}
+.spacer{flex:1}
+.wrap{display:flex;gap:10px;padding:10px;height:calc(100vh - 150px);min-height:520px}
+.canvas{flex:1;min-width:0;background:#fff;border:1px solid #dbe4ee;border-radius:9px;overflow:hidden}
+#g{width:100%;height:100%;display:block;background:#fcfdff;cursor:grab;touch-action:none}
+#g.drag{cursor:grabbing}
+.lnk{stroke:#b9c6d3;stroke-width:.5;stroke-opacity:.55}
+.lnk.hot{stroke:#e2603f;stroke-width:1.6;stroke-opacity:1}
+.nd{cursor:pointer}.nd circle{stroke:#fff;stroke-width:1}
+.nd:hover circle{stroke:#16456e;stroke-width:2}
+.nd.dim{opacity:.12}.nd.nb circle{stroke:#e2603f;stroke-width:2.2}
+.nd.sel circle{stroke:#c0392b;stroke-width:2.6}
+.lab{font-size:8.5px;fill:#31465c;pointer-events:none;user-select:none;paint-order:stroke;stroke:#fff;stroke-width:2px}
+.lab.dim{opacity:.08}
+aside{width:320px;flex:none;background:#fff;border:1px solid #dbe4ee;border-radius:9px;padding:12px;overflow:auto}
+aside h3{margin:0 0 7px;font-size:15px;color:#16456e}
+.kv{font-size:12.5px;color:#5b6e84;margin:3px 0}
+.badge{display:inline-block;font-size:11px;padding:2px 7px;border-radius:10px;color:#fff;margin:2px 4px 2px 0}
+.nb{list-style:none;padding:0;margin:6px 0 0}
+.nb li{font-size:12.5px;padding:7px 8px;border:1px solid #e2ebf3;border-radius:6px;margin-bottom:5px;cursor:pointer;background:#fbfdff}
+.nb li:hover{border-color:#1f6fb2;background:#eef6fd}
+.nb small{display:block;color:#8494a6;font-size:11px}
+.hint{font-size:12px;color:#8494a6}
+@media(max-width:900px){.wrap{flex-direction:column;height:auto}.canvas{height:66vh}aside{width:100%;max-height:40vh}}
+</style>
+</head>
+<body>
+<header>
+  <h1>知识图谱与关联可视化 · 世界设计史（力导向大网）</h1>
+  <p>__NODES__ 条知识元 · __EDGES__ 条知识关系 · __TYPES__ 类 · __CH__ 章　默认铺开 __CN__ 个有关系节点（全部节点可一键切换）</p>
+</header>
+<div class="tip"><b>操作：</b>按住<b>节点</b>拖动它（连线跟随）· 按住<b>空白处</b>拖动画布 · <b>滚轮</b>缩放 · <b>点击节点</b>高亮关系邻居并在右侧看详情 · 点类型标签可筛选。预览面板点不动时，用浏览器打开或点在线版。</div>
+<div class="bar">
+  <button id="m-net" class="on">关系网络（__CN__）</button>
+  <button id="m-all">全部节点（__NODES__）</button>
+  <button id="reset">复位视图</button>
+  <input id="q" placeholder="搜索知识元，回车定位">
+  <span class="spacer"></span>
+  <span id="legend"></span>
+</div>
+<div class="wrap">
+  <div class="canvas"><svg id="g" viewBox="0 0 1000 760" preserveAspectRatio="xMidYMid meet">
+    <g id="viewport">
+      <g id="edges">__STATIC_EDGES__</g>
+      <g id="nodes">__STATIC_NODES__</g>
+    </g>
+  </svg></div>
+  <aside id="detail">
+    <h3>节点详情</h3>
+    <p class="hint" id="hint">点击任意节点：中心高亮、关系邻居标红、右侧显示该知识元的标题／类型／章节／证据行数与全部关系谓词。邻居可继续点击。</p>
+    <div id="hits"></div>
+  </aside>
+</div>
+<script>window.DATA=__DATA__;</script>
+<script>
+(function(){
+'use strict';
+var D=window.DATA, ND={}, BY={}, TYPE=D.types, svg=document.getElementById('g'),
+    vp=document.getElementById('viewport'), ge=document.getElementById('edges'),
+    gn=document.getElementById('nodes'), detail=document.getElementById('detail'),
+    q=document.getElementById('q'), legend=document.getElementById('legend');
+D.nodes.forEach(function(n){ND[n.id]=n;});
+D.edges.forEach(function(e){(BY[e.s]=BY[e.s]||[]).push(e);(BY[e.t]=BY[e.t]||[]).push(e);});
+var view={x:0,y:0,w:1000,h:760}, mode='net', hidden={}, sel=null;
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+function zh(ty){return TYPE[ty]||ty;}
+function apply(){svg.setAttribute('viewBox',[view.x,view.y,view.w,view.h].join(' '));
+  var fs=Math.max(4,view.w*0.0085).toFixed(2);gn.setAttribute('font-size',fs);}
+function reset(){view={x:0,y:0,w:1000,h:760};apply();}
+function visible(n){return !hidden[n.ty] && (mode==='all'||n.d>0);}
+function draw(){
+  var ns=D.nodes.filter(visible);
+  var es=D.edges.filter(function(e){return ND[e.s]&&ND[e.t]&&visible(ND[e.s])&&visible(ND[e.t]);});
+  ge.innerHTML=es.map(function(e){return '<line class="lnk" data-s="'+esc(e.s)+'" data-t="'+esc(e.t)+'" x1="'+ND[e.s].x+'" y1="'+ND[e.s].y+'" x2="'+ND[e.t].x+'" y2="'+ND[e.t].y+'"/>';}).join('');
+  gn.innerHTML=ns.map(function(n){var show=n.d>=2&&(mode==='net'||n.d>=3);
+    return '<g class="nd" data-id="'+esc(n.id)+'" transform="translate('+n.x+','+n.y+')">'+
+      '<circle r="'+n.r+'" fill="'+n.c+'"/>'+(show?'<text class="lab" x="'+(n.r+2.5)+'" y="3.2">'+esc(n.t.length>11?n.t.slice(0,10)+'…':n.t)+'</text>':'')+'</g>';}).join('');
+  bind();
+}
+function bind(){
+  Array.prototype.forEach.call(gn.querySelectorAll('.nd'),function(el){
+    el.onmousedown=function(e){e.stopPropagation();var n=ND[el.getAttribute('data-id')];
+      var p=toSvg(e);dragNode={el:el,n:n,dx:p.x-n.x,dy:p.y-n.y};svg.classList.add('drag');};
+    el.onclick=function(e){e.stopPropagation();if(moved>4)return;clickNode(el.getAttribute('data-id'));};
+  });
+}
+function toSvg(e){var t=svg.getBoundingClientRect();return{x:view.x+(e.clientX-t.left)/t.width*view.w,y:view.y+(e.clientY-t.top)/t.height*view.h};}
+function clickNode(id){
+  sel=id;var n=ND[id];if(!n)return;
+  var links=(BY[id]||[]);
+  Array.prototype.forEach.call(gn.querySelectorAll('.nd'),function(el){el.classList.remove('sel','nb','dim');});
+  Array.prototype.forEach.call(ge.querySelectorAll('.lnk'),function(el){el.classList.remove('hot','dim');});
+  var others={};links.forEach(function(e){var o=e.s===id?e.t:e.s;others[o]=1;});
+  var sEl=gn.querySelector('.nd[data-id="'+css(id)+'"]');if(sEl)sEl.classList.add('sel');
+  Object.keys(others).forEach(function(o){var el=gn.querySelector('.nd[data-id="'+css(o)+'"]');if(el)el.classList.add('nb');});
+  links.forEach(function(e){var el=ge.querySelector('.lnk[data-s="'+css(e.s)+'"][data-t="'+css(e.t)+'"]');if(el)el.classList.add('hot');});
+  var chs=(n.ch||[]).map(function(c){return c.replace('ch','第')+'章';}).join('、')||'—';
+  detail.innerHTML='<h3>'+esc(n.t)+'</h3>'+
+   '<div class="kv">类型：<span class="badge" style="background:'+n.c+'">'+esc(zh(n.ty))+'</span></div>'+
+   '<div class="kv">章节：'+esc(chs)+'　证据行：'+n.ev+' 条</div>'+
+   '<div class="kv">关系：'+links.length+' 条</div>'+
+   '<h3 style="margin-top:12px;font-size:13px">关系邻居（可点）</h3><ul class="nb">'+
+   links.map(function(e){var o=e.s===id?e.t:e.s;return '<li data-id="'+esc(o)+'"><b>'+esc((ND[o]||{}).t||o)+'</b><small>'+esc(e.p)+'</small></li>';}).join('')+'</ul>';
+  Array.prototype.forEach.call(detail.querySelectorAll('.nb li'),function(el){el.onclick=function(){clickNode(el.getAttribute('data-id'));};});
+}
+function css(s){return s.replace(/[^\w\-:]/g,function(c){return '\\'+c;});}
+// 图例
+Object.keys(TYPE).forEach(function(ty){var b=document.createElement('span');b.className='lg';
+  var col=(D.nodes.find(function(n){return n.ty===ty;})||{}).c||'#888';
+  b.innerHTML='<i style="background:'+col+'"></i>'+esc(TYPE[ty]);
+  b.onclick=function(){hidden[ty]=!hidden[ty];b.classList.toggle('off');draw();};legend.appendChild(b);});
+// 视图切换
+var bn=document.getElementById('m-net'),ba=document.getElementById('m-all');
+bn.onclick=function(){mode='net';bn.classList.add('on');ba.classList.remove('on');draw();};
+ba.onclick=function(){mode='all';ba.classList.add('on');bn.classList.remove('on');draw();};
+document.getElementById('reset').onclick=function(){reset();};
+q.addEventListener('keydown',function(e){if(e.keyCode!==13)return;var v=q.value.trim().toLowerCase();if(!v)return;
+  var f=null;D.nodes.forEach(function(n){if(!f&&n.t.toLowerCase().indexOf(v)>=0)f=n;});
+  if(f){mode='all';ba.classList.add('on');bn.classList.remove('on');draw();view.w=160;view.h=160*760/1000;view.x=f.x-80;view.y=f.y-60;apply();clickNode(f.id);}else alert('未找到：'+q.value);});
+// 画布拖拽 / 节点拖拽 / 缩放
+var drag=null,dragNode=null,moved=0;
+svg.addEventListener('mousedown',function(e){if(e.button!==0||dragNode)return;drag={x:e.clientX,y:e.clientY,v:{x:view.x,y:view.y}};moved=0;svg.classList.add('drag');});
+window.addEventListener('mousemove',function(e){
+  if(dragNode){var p=toSvg(e),n=dragNode.n;n.x=Math.round((p.x-dragNode.dx)*10)/10;n.y=Math.round((p.y-dragNode.dy)*10)/10;
+    dragNode.el.setAttribute('transform','translate('+n.x+','+n.y+')');
+    Array.prototype.forEach.call(ge.querySelectorAll('.lnk'),function(el){var s=ND[el.getAttribute('data-s')],t=ND[el.getAttribute('data-t')];
+      if(s===n||t===n){if(s===n){el.setAttribute('x1',n.x);el.setAttribute('y1',n.y);}if(t===n){el.setAttribute('x2',n.x);el.setAttribute('y2',n.y);}}});
+    return;}
+  if(!drag)return;var t=svg.getBoundingClientRect();
+  var dx=(e.clientX-drag.x)/t.width*view.w,dy=(e.clientY-drag.y)/t.height*view.h;
+  if(Math.abs(e.clientX-drag.x)+Math.abs(e.clientY-drag.y)>4)moved=1;
+  view.x=drag.v.x-dx;view.y=drag.v.y-dy;apply();});
+window.addEventListener('mouseup',function(){svg.classList.remove('drag');drag=null;dragNode=null;setTimeout(function(){moved=0;},60);});
+svg.addEventListener('wheel',function(e){e.preventDefault();var f=e.deltaY<0?0.88:1.14,nw=Math.min(3000,Math.max(6,view.w*f)),nh=nw*view.h/view.w;
+  var kx=(view.w-nw)/view.w,ky=(view.h-nh)/view.h,t=svg.getBoundingClientRect(),px=(e.clientX-t.left)/t.width,py=(e.clientY-t.top)/t.height;
+  view.x+=kx*view.w*px;view.y+=ky*view.h*py;view.w=nw;view.h=nh;apply();},{passive:false});
+// 触摸：单指拖画布
+svg.addEventListener('touchstart',function(e){if(e.touches.length!==1)return;drag={x:e.touches[0].clientX,y:e.touches[0].clientY,v:{x:view.x,y:view.y}};},{passive:true});
+svg.addEventListener('touchmove',function(e){if(!drag)return;var t=svg.getBoundingClientRect(),p=e.touches[0];
+  view.x=drag.v.x-(p.clientX-drag.x)/t.width*view.w;view.y=drag.v.y-(p.clientY-drag.y)/t.height*view.h;apply();},{passive:true});
+svg.addEventListener('touchend',function(){drag=null;});
+// 初始化：重绘一次以绑定全部事件（预渲染内容保证脚本被禁时仍可见完整大网）
+draw();
+})();
+</script>
+</body>
+</html>
+'''
+
+html = (TPL.replace('__DATA__', data_js)
+        .replace('__STATIC_EDGES__', STATIC_EDGES)
+        .replace('__STATIC_NODES__', STATIC_NODES)
+        .replace('__NODES__', str(G['meta']['nodes']))
+        .replace('__EDGES__', str(G['meta']['edges']))
+        .replace('__TYPES__', str(len(TY)))
+        .replace('__CH__', '23')
+        .replace('__CN__', str(len(connected))))
+
+for out in (ROOT / '知识图谱.html', ROOT / 'docs' / 'knowledge-graph.html'):
+    out.write_text(html, encoding='utf-8')
+    print('written', out.relative_to(ROOT), len(html.encode('utf-8')), 'bytes')
+print('OK connected=%d edges=%d all=%d' % (len(connected), len(E), len(G['nodes'])))

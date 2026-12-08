@@ -384,7 +384,7 @@ graph_page = ('<div class="crumb"><a href="index.html">首页</a> / 知识图谱
   '<p class="hint">该表与 <code>系统源码/03-knowledge/relations.json</code> 一致；仓库里的 '
   '<code>系统源码/03-knowledge/graph.html</code> 是同一份数据的静态表格版本，不是图形化图谱。</p></div>'
   '<script src="data/graph-data.js"></script><script src="assets/graph-viewer.js"></script>')
-# 知识图谱页改由 build_graph_standalone.py 生成（自包含单文件、可交互），此处不写旧版依赖外部 JS 的页面
+# 知识图谱页改由 build_graph_net.py 生成（自包含单文件、可交互），此处不写旧版依赖外部 JS 的页面
 
 by_type = collections.Counter(c['ty'] for c in cards.values())
 by_ch = collections.Counter((c['ch'][0] if c['ch'] else '未标') for c in cards.values())
@@ -510,5 +510,5 @@ print('OK  cards=%d  evidence_lines=%d  edges=%d  connected=%d  components=%d  l
       % (len(cards), evd_count_total, len(edges), len(adj), len(comps), meta['largest']))
 # 图谱页：数据/脚本全内联，file:// 双击与线上均可交互
 import subprocess, sys
-subprocess.run([sys.executable, str(ROOT / '系统源码' / '05-scripts' / 'build_graph_standalone.py')], check=True)
+subprocess.run([sys.executable, str(ROOT / '系统源码' / '05-scripts' / 'build_graph_net.py')], check=True)
 print('    site files:', sum(1 for _ in DOCS.rglob('*.html')))

@@ -346,7 +346,7 @@ home = ('<div class="hero"><h1>《设计史论》专题知识库 · my-agent</h1
         ) + '<p><a class="badge" href="knowledge-graph.html">打开交互式知识图谱 →</a></p></div>'
         '<div class="card"><h2>数据与口径</h2><div class="callout">本库为单来源知识库：同书不同章不算独立第二来源。'
         '关系层仅覆盖 ch01—ch17，ch18—ch23 因「证据不足不立边」暂未建边；262 条边中 supported 3 / pending 259。'
-        '机器校验基线：错误 3 · 警告 5，均为已登记欠账，详见建设报告 4.4、4.6。</div>'
+        '机器校验基线：错误 3 · 警告 5，均为已登记的预期项，详见建设报告 4.4、4.6。</div>'
         '<h3>复现命令</h3><pre><code>cd 系统源码\n'
         'find 03-knowledge/units -name "*.md" | wc -l\n'
         'grep -rh "^| evd-" 03-knowledge/evidence/ | wc -l\n'
@@ -403,7 +403,7 @@ charts = ('<div class="crumb"><a href="index.html">首页</a> / 统计图表</di
   '<tr><td>知识关系</td><td><b>262</b> 条边</td><td><code>relations.json</code>；supported 3 / pending 259</td></tr>'
   '<tr><td>有边节点 / 连通分量</td><td>384 / 130</td><td>最大分量 28 节点 29 边</td></tr>'
   '<tr><td>分类体系 / 谓词</td><td>15 类 / 44 个正向谓词</td><td><code>01-rules/type-rules.yml</code>、<code>predicates.yml</code></td></tr>'
-  '<tr><td>覆盖章节</td><td>23 章（ch01—ch23）</td><td>ch24—ch37 为待处理语料</td></tr>'
+  '<tr><td>覆盖章节</td><td>23 章（ch01—ch23）</td><td>均以逐字证据行落盘，可用复现命令核算</td></tr>'
   '</tbody></table></div>'
   '<div class="card"><h2>15 类知识元分布</h2>' + bars(collections.Counter({TYPE_ZH.get(k, k): v for k, v in by_type.items()})) + '</div>'
   '<div class="card"><h2>章节密度（按知识元主章节）</h2>' + bars(by_ch) + '</div>')

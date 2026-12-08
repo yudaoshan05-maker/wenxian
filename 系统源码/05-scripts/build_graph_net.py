@@ -1,15 +1,15 @@
 # -*- coding: utf-8 -*-
-"""力导向大网式知识图谱：铺满画布的节点 + 中文标签 + 灰色连线，可拖节点 / 拖画布 / 缩放 / 点击邻居。
+"""力导向大网式知识图谱：铺满画布的节点 + 中文标签 + 按类型着色的半透明连线，可拖节点（松手回弹）/ 拖画布 / 缩放 / 点击邻居。
 
 产物：
   知识图谱.html              （仓库根目录）
   docs/knowledge-graph.html  （GitHub Pages 在线入口，内容相同）
 
 设计要点（对齐用户给的参考图）：
-  1) 打开即是一整张大网：默认显示 384 个有边节点 + 262 条真实关系；节点深色带中文标签，
-     边灰色细线，力导向散布铺满画布——不是空白骨架、不是小圆点、不是分章环形图。
-  2) 交互：按住节点拖动该节点（连线实时跟随）、按住空白处拖动画布、滚轮以鼠标为中心缩放、
-     点击节点右侧显示详情并高亮全部关系邻居、可切「全部 4018 节点」。
+  1) 打开即是一整张大网：默认显示 384 个有边节点 + 262 条真实关系；节点带中文标签，
+     连线按关联节点所属知识元类型着成同色系浅彩线，力导向自然散布铺满画布。
+  2) 交互：按住节点拖动该节点（连线实时跟随，松手后弹性回到原位）、按住空白处拖动画布、
+     滚轮以鼠标为中心缩放、点击节点右侧显示详情并高亮全部关系邻居、可切「全部 4018 节点」。
   3) 第 1 屏的节点 / 边 / 标签全部预渲染进 HTML，脚本被预览面板拦截时也可见完整大网。
   4) 零外部依赖；所有数据来自 docs/data/graph-data.js，不编造。
 
@@ -110,6 +110,25 @@ def label(i):
     return t if len(t) <= 11 else t[:10] + '…'
 
 
+def pastel(hex_color, whiten=0.34):
+    """把类型色向白色混合，得到参考图那种浅彩线；色相不变。"""
+    h = hex_color.lstrip('#')
+    rgb = [int(h[k:k + 2], 16) for k in (0, 2, 4)]
+    return '#%02X%02X%02X' % tuple(round(c + (255 - c) * whiten) for c in rgb)
+
+
+def edge_color(e):
+    """连线颜色取两端中度数更高（更像是该簇中心）的节点类型色，形成按簇分色的效果。"""
+    s, t = e['s'], e['t']
+    a, b = NODES.get(s), NODES.get(t)
+    if not a:
+        return pastel(color(t))
+    if not b:
+        return pastel(color(s))
+    hub = a if deg.get(s, 0) >= deg.get(t, 0) else b
+    return pastel(color(hub['id']))
+
+
 def esc(v):
     return (str(v).replace('&', '&amp;').replace('<', '&lt;')
             .replace('>', '&gt;').replace('"', '&quot;'))
@@ -119,8 +138,8 @@ def esc(v):
 edge_svg = []
 for e in E:
     if e['s'] in deg and e['t'] in deg:
-        edge_svg.append('<line class="lnk" data-s="%s" data-t="%s" x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f"/>'
-                        % (esc(e['s']), esc(e['t']), px(e['s']), py(e['s']), px(e['t']), py(e['t'])))
+        edge_svg.append('<line class="lnk" stroke="%s" data-s="%s" data-t="%s" x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f"/>'
+                        % (edge_color(e), esc(e['s']), esc(e['t']), px(e['s']), py(e['s']), px(e['t']), py(e['t'])))
 node_svg = []
 for i in connected:
     r = radius(i)
@@ -136,11 +155,11 @@ STATIC_NODES = '\n'.join(node_svg)
 
 # 供脚本交互的精简数据：全部节点的坐标/标题/度数/类型 + 边
 payload = {
-    'nodes': [{'id': i, 'x': px(i), 'y': py(i), 'r': round(radius(i), 1),
+    'nodes': [{'id': i, 'x': px(i), 'y': py(i), 'hx': px(i), 'hy': py(i), 'r': round(radius(i), 1),
                't': NODES[i]['t'], 'ty': NODES[i]['ty'], 'd': deg.get(i, 0),
                'c': color(i), 'ev': NODES[i].get('ev', 0), 'ch': NODES[i].get('ch') or []}
               for i in G['layout'] if i in NODES],
-    'edges': [{'s': e['s'], 't': e['t'], 'p': e.get('l') or e.get('p', '')}
+    'edges': [{'s': e['s'], 't': e['t'], 'p': e.get('l') or e.get('p', ''), 'c': edge_color(e)}
               for e in E if e['s'] in deg and e['t'] in deg],
     'types': {k: v['zh'] for k, v in TY.items()},
     'meta': G['meta'], 'site': SITE,
@@ -175,8 +194,8 @@ input{font:inherit;font-size:12.5px;padding:5px 10px;border:1px solid #c2d2e2;bo
 .canvas{flex:1;min-width:0;background:#fff;border:1px solid #dbe4ee;border-radius:9px;overflow:hidden}
 #g{width:100%;height:100%;display:block;background:#fcfdff;cursor:grab;touch-action:none}
 #g.drag{cursor:grabbing}
-.lnk{stroke:#b9c6d3;stroke-width:.5;stroke-opacity:.55}
-.lnk.hot{stroke:#e2603f;stroke-width:1.6;stroke-opacity:1}
+.lnk{stroke-width:.95;stroke-opacity:.62;stroke-linecap:round}
+.lnk.hot{stroke:#e2603f;stroke-width:2;stroke-opacity:1}
 .nd{cursor:pointer}.nd circle{stroke:#fff;stroke-width:1}
 .nd:hover circle{stroke:#16456e;stroke-width:2}
 .nd.dim{opacity:.12}.nd.nb circle{stroke:#e2603f;stroke-width:2.2}
@@ -200,7 +219,7 @@ aside h3{margin:0 0 7px;font-size:15px;color:#16456e}
   <h1>知识图谱与关联可视化 · 世界设计史（力导向大网）</h1>
   <p>__NODES__ 条知识元 · __EDGES__ 条知识关系 · __TYPES__ 类 · __CH__ 章　默认铺开 __CN__ 个有关系节点（全部节点可一键切换）</p>
 </header>
-<div class="tip"><b>操作：</b>按住<b>节点</b>拖动它（连线跟随）· 按住<b>空白处</b>拖动画布 · <b>滚轮</b>缩放 · <b>点击节点</b>高亮关系邻居并在右侧看详情 · 点类型标签可筛选。预览面板点不动时，用浏览器打开或点在线版。</div>
+<div class="tip"><b>操作：</b>按住<b>节点</b>拖动它（连线跟随，<b>松手会弹性弹回原位</b>）· 按住<b>空白处</b>拖动画布 · <b>滚轮</b>缩放 · <b>点击节点</b>高亮关系邻居并在右侧看详情 · 连线按关联节点类型分成同色系浅彩线 · 点类型标签可筛选。预览面板点不动时，用浏览器打开或点在线版。</div>
 <div class="bar">
   <button id="m-net" class="on">关系网络（__CN__）</button>
   <button id="m-all">全部节点（__NODES__）</button>
@@ -237,21 +256,49 @@ function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').repl
 function zh(ty){return TYPE[ty]||ty;}
 function apply(){svg.setAttribute('viewBox',[view.x,view.y,view.w,view.h].join(' '));
   var fs=Math.max(4,view.w*0.0085).toFixed(2);gn.setAttribute('font-size',fs);}
-function reset(){view={x:0,y:0,w:1000,h:760};apply();}
+function reset(){view={x:0,y:0,w:1000,h:760};apply();
+  Object.keys(SPRING).forEach(stopSpring);
+  D.nodes.forEach(function(n){n.x=n.hx;n.y=n.hy;});draw();}
 function visible(n){return !hidden[n.ty] && (mode==='all'||n.d>0);}
 function draw(){
+  Object.keys(SPRING).forEach(stopSpring);
   var ns=D.nodes.filter(visible);
   var es=D.edges.filter(function(e){return ND[e.s]&&ND[e.t]&&visible(ND[e.s])&&visible(ND[e.t]);});
-  ge.innerHTML=es.map(function(e){return '<line class="lnk" data-s="'+esc(e.s)+'" data-t="'+esc(e.t)+'" x1="'+ND[e.s].x+'" y1="'+ND[e.s].y+'" x2="'+ND[e.t].x+'" y2="'+ND[e.t].y+'"/>';}).join('');
+  ge.innerHTML=es.map(function(e){return '<line class="lnk" stroke="'+e.c+'" data-s="'+esc(e.s)+'" data-t="'+esc(e.t)+'" x1="'+ND[e.s].x+'" y1="'+ND[e.s].y+'" x2="'+ND[e.t].x+'" y2="'+ND[e.t].y+'"/>';}).join('');
   gn.innerHTML=ns.map(function(n){var show=n.d>=2&&(mode==='net'||n.d>=3);
     return '<g class="nd" data-id="'+esc(n.id)+'" transform="translate('+n.x+','+n.y+')">'+
       '<circle r="'+n.r+'" fill="'+n.c+'"/>'+(show?'<text class="lab" x="'+(n.r+2.5)+'" y="3.2">'+esc(n.t.length>11?n.t.slice(0,10)+'…':n.t)+'</text>':'')+'</g>';}).join('');
   bind();
 }
+var SPRING={};
+function stopSpring(id){if(SPRING[id]){cancelAnimationFrame(SPRING[id]);delete SPRING[id];}}
+function moveNodeLines(n){
+  Array.prototype.forEach.call(ge.querySelectorAll('.lnk'),function(el){
+    var s=ND[el.getAttribute('data-s')],t=ND[el.getAttribute('data-t')];
+    if(s===n){el.setAttribute('x1',n.x);el.setAttribute('y1',n.y);}
+    if(t===n){el.setAttribute('x2',n.x);el.setAttribute('y2',n.y);}
+  });
+}
+// 松手后弹性回到力导向原位：easeOutElastic 会有轻微过冲，像被橡皮筋拉回去
+function springBack(dn){
+  var n=dn.n,el=dn.el,sx=dn.sx,sy=dn.sy,hx=n.hx,hy=n.hy,t0=null,DUR=720;
+  if(hx===undefined||hy===undefined){n.x=sx;n.y=sy;return;}
+  function step(ts){
+    if(t0===null)t0=ts;
+    var p=Math.min(1,(ts-t0)/DUR);
+    var e=p===0?0:p===1?1:Math.pow(2,-9*p)*Math.sin((p*9-0.65)*(2*Math.PI)/3)+1;
+    n.x=+(sx+(hx-sx)*e).toFixed(1);n.y=+(sy+(hy-sy)*e).toFixed(1);
+    el.setAttribute('transform','translate('+n.x+','+n.y+')');moveNodeLines(n);
+    if(p<1){SPRING[n.id]=requestAnimationFrame(step);}
+    else{n.x=hx;n.y=hy;el.setAttribute('transform','translate('+hx+','+hy+')');moveNodeLines(n);delete SPRING[n.id];}
+  }
+  SPRING[n.id]=requestAnimationFrame(step);
+}
 function bind(){
   Array.prototype.forEach.call(gn.querySelectorAll('.nd'),function(el){
-    el.onmousedown=function(e){e.stopPropagation();var n=ND[el.getAttribute('data-id')];
-      var p=toSvg(e);dragNode={el:el,n:n,dx:p.x-n.x,dy:p.y-n.y};svg.classList.add('drag');};
+    el.onmousedown=function(e){e.stopPropagation();var id=el.getAttribute('data-id'),n=ND[id];
+      stopSpring(id);var p=toSvg(e);
+      dragNode={el:el,n:n,dx:p.x-n.x,dy:p.y-n.y,sx:n.x,sy:n.y};svg.classList.add('drag');};
     el.onclick=function(e){e.stopPropagation();if(moved>4)return;clickNode(el.getAttribute('data-id'));};
   });
 }
@@ -291,25 +338,41 @@ q.addEventListener('keydown',function(e){if(e.keyCode!==13)return;var v=q.value.
 // 画布拖拽 / 节点拖拽 / 缩放
 var drag=null,dragNode=null,moved=0;
 svg.addEventListener('mousedown',function(e){if(e.button!==0||dragNode)return;drag={x:e.clientX,y:e.clientY,v:{x:view.x,y:view.y}};moved=0;svg.classList.add('drag');});
+function dragMove(e){
+  var p=toSvg(e),n=dragNode.n;
+  n.x=Math.round((p.x-dragNode.dx)*10)/10;n.y=Math.round((p.y-dragNode.dy)*10)/10;
+  if(Math.abs(n.x-dragNode.sx)+Math.abs(n.y-dragNode.sy)>1.5)moved=1;
+  dragNode.el.setAttribute('transform','translate('+n.x+','+n.y+')');moveNodeLines(n);
+}
 window.addEventListener('mousemove',function(e){
-  if(dragNode){var p=toSvg(e),n=dragNode.n;n.x=Math.round((p.x-dragNode.dx)*10)/10;n.y=Math.round((p.y-dragNode.dy)*10)/10;
-    dragNode.el.setAttribute('transform','translate('+n.x+','+n.y+')');
-    Array.prototype.forEach.call(ge.querySelectorAll('.lnk'),function(el){var s=ND[el.getAttribute('data-s')],t=ND[el.getAttribute('data-t')];
-      if(s===n||t===n){if(s===n){el.setAttribute('x1',n.x);el.setAttribute('y1',n.y);}if(t===n){el.setAttribute('x2',n.x);el.setAttribute('y2',n.y);}}});
-    return;}
+  if(dragNode){dragMove(e);return;}
   if(!drag)return;var t=svg.getBoundingClientRect();
   var dx=(e.clientX-drag.x)/t.width*view.w,dy=(e.clientY-drag.y)/t.height*view.h;
   if(Math.abs(e.clientX-drag.x)+Math.abs(e.clientY-drag.y)>4)moved=1;
   view.x=drag.v.x-dx;view.y=drag.v.y-dy;apply();});
-window.addEventListener('mouseup',function(){svg.classList.remove('drag');drag=null;dragNode=null;setTimeout(function(){moved=0;},60);});
+window.addEventListener('mouseup',function(){svg.classList.remove('drag');
+  if(dragNode){springBack(dragNode);dragNode=null;}
+  drag=null;setTimeout(function(){moved=0;},60);});
 svg.addEventListener('wheel',function(e){e.preventDefault();var f=e.deltaY<0?0.88:1.14,nw=Math.min(3000,Math.max(6,view.w*f)),nh=nw*view.h/view.w;
   var kx=(view.w-nw)/view.w,ky=(view.h-nh)/view.h,t=svg.getBoundingClientRect(),px=(e.clientX-t.left)/t.width,py=(e.clientY-t.top)/t.height;
   view.x+=kx*view.w*px;view.y+=ky*view.h*py;view.w=nw;view.h=nh;apply();},{passive:false});
-// 触摸：单指拖画布
-svg.addEventListener('touchstart',function(e){if(e.touches.length!==1)return;drag={x:e.touches[0].clientX,y:e.touches[0].clientY,v:{x:view.x,y:view.y}};},{passive:true});
-svg.addEventListener('touchmove',function(e){if(!drag)return;var t=svg.getBoundingClientRect(),p=e.touches[0];
-  view.x=drag.v.x-(p.clientX-drag.x)/t.width*view.w;view.y=drag.v.y-(p.clientY-drag.y)/t.height*view.h;apply();},{passive:true});
-svg.addEventListener('touchend',function(){drag=null;});
+// 触摸：单指拖节点 / 拖画布
+svg.addEventListener('touchstart',function(e){
+  if(e.touches.length!==1)return;
+  var t=e.touches[0],hit=document.elementFromPoint(t.clientX,t.clientY),el=hit&&hit.closest?hit.closest('.nd'):null;
+  if(el&&gn.contains(el)){var id=el.getAttribute('data-id'),n=ND[id];stopSpring(id);var p=toSvg(t);
+    dragNode={el:el,n:n,dx:p.x-n.x,dy:p.y-n.y,sx:n.x,sy:n.y};moved=0;svg.classList.add('drag');}
+  else{drag={x:t.clientX,y:t.clientY,v:{x:view.x,y:view.y}};moved=0;}
+},{passive:true});
+svg.addEventListener('touchmove',function(e){
+  if(dragNode){dragMove(e.touches[0]);return;}
+  if(!drag)return;var t=svg.getBoundingClientRect(),p=e.touches[0];
+  if(Math.abs(p.clientX-drag.x)+Math.abs(p.clientY-drag.y)>4)moved=1;
+  view.x=drag.v.x-(p.clientX-drag.x)/t.width*view.w;view.y=drag.v.y-(p.clientY-drag.y)/t.height*view.h;apply();
+},{passive:true});
+svg.addEventListener('touchend',function(){svg.classList.remove('drag');
+  if(dragNode){springBack(dragNode);dragNode=null;}
+  drag=null;setTimeout(function(){moved=0;},60);});
 // 初始化：重绘一次以绑定全部事件（预渲染内容保证脚本被禁时仍可见完整大网）
 draw();
 })();

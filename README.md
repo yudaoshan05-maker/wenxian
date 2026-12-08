@@ -1,6 +1,7 @@
 # wenxian · 《设计史论》专题知识库与建设报告
 
 **仓库地址**：https://github.com/yudaoshan05-maker/wenxian
+**在线站点（GitHub Pages）**：https://yudaoshan05-maker.github.io/wenxian/
 **数据快照 Commit**：`90d3375`（`90d337502ebebeecbacfedaf5a5323e54d5eb6d1`）
 **数据日期**：2026-12-08　|　**课程**：研究生《设计史论》· 任务一（40 分）
 
@@ -25,7 +26,7 @@
 | 1 文献来源与数量 | `report/知识库建设报告.md` 第一节 | `02-sources/registry.yml`、`02-sources/margolin-world-design-history/SOURCE-MANIFEST.md`、`01-rules/01-boundary.md` |
 | 2 制作流程 | 第二节 | `01-rules/07-pipeline.md`、`05-scripts/`（verify_quotes / dupcheck / relocate / render_batch / graph / validate）、`04-processing/reports/`（各章精读、复核、跳过台账） |
 | 3 知识标准与分类体系 | 第三节 | `01-rules/`（15 类判定树、字段与证据规范、消歧与状态派生）、`01-rules/predicates.yml` |
-| 4 成果描述与有效性评估 | 第四节 | `03-knowledge/graph.html`（交互图谱）、`report/figures/`（3 张 300 dpi 局部高清图）、`04-processing/reports/_skip-log.md`、`05-scripts/validate.py` |
+| 4 成果描述与有效性评估 | 第四节 | `docs/knowledge-graph.html`（4018 节点 / 262 边交互图谱）、`docs/charts.html` + `report/figures/`（3 张 300 dpi 局部高清图）、`docs/knowledge/`（4018 个知识元索引）、`04-processing/reports/_skip-log.md`、`05-scripts/validate.py` |
 
 **报告主文件**：`report/《设计史论》任务一_知识库建设报告.docx`（Word 正式稿，含 3 张插图）；`report/知识库建设报告.md` 为同源纯文本备份，便于检索与复核。插图源文件与绘图脚本在 `report/figures/` 与 `report/生成报告图表.py`。
 
@@ -34,11 +35,11 @@
 ```
 01-rules/         规则、受控类型/字段/谓词表、边界与流程（26 份文档 + 3 份 yml）
 02-sources/       来源登记 registry.yml；37 章语料目录占位与行数清单（正文不公开）
-03-knowledge/     units/ 卡片 · evidence/ 证据表 · relations.json · graph.json · graph.html
+03-knowledge/     units/ 卡片 · evidence/ 证据表 · relations.json · graph.json · graph.html（262 行关系表）
 04-processing/    catalog/ 分类账 · pools/ · reports/ 各章精读、核验与跳过台账
-05-scripts/       全链路脚本与单元测试
+05-scripts/       全链路脚本与单元测试（含 build_site.py 站点生成）
 06-ui-preview/    静态原型
-docs/             2026-12-07 早期状态存档（42 卡阶段，仅作过程留痕）
+docs/             GitHub Pages 站点：交互知识图谱 / 统计图表 / 索引 / 4018 个单元页；另存早期状态存档
 report/           任务一建设报告 md/docx + 3 张高清图 + 绘图脚本
 course-paper/     配套课程论文（论题二·装饰艺术运动）md/docx
 AGENTS.md         项目代理约定
@@ -54,9 +55,27 @@ grep -rh "^| evd-" 03-knowledge/evidence/ | wc -l              # 10269
 PYTHONPATH=05-scripts python 05-scripts/graph.py               # 重建关系与图谱
 PYTHONPATH=05-scripts python 05-scripts/validate.py            # 全库校验
 grep -rh "^| evd-" 03-knowledge/evidence/ | grep "装饰艺术" | wc -l   # 87
+python 05-scripts/build_site.py                                  # 重建在线站点（docs/）
 ```
 
-浏览器打开 `03-knowledge/graph.html` 可查看 4018 节点 / 262 边的交互图谱；报告中的图 3 是其中最大连通分量（28 节点 / 29 边）的局部高清截图。
+`03-knowledge/graph.html` 是 `graph.py` 生成的 **262 行关系表**（表格视图，不是图形化图谱）；真正的交互式知识图谱是 `docs/knowledge-graph.html`，可通过下方在线站点访问，或本地双击打开。报告图 3 是其中最大连通分量（28 节点 / 29 边）的局部高清截图。
+
+## 在线站点（GitHub Pages）
+
+**https://yudaoshan05-maker.github.io/wenxian/** （由 `docs/` 发布，静态 HTML、无外部依赖）
+
+| 入口 | 地址 | 内容 |
+|---|---|---|
+| 知识库首页 | https://yudaoshan05-maker.github.io/wenxian/ | 4018 / 10269 / 262 规模看板、在线入口、3 张统计图 |
+| 知识图谱 | https://yudaoshan05-maker.github.io/wenxian/knowledge-graph.html | 4018 节点 / 262 边交互力导向图：15 类着色、130 个分量边框、缩放、搜索、点击查关系 |
+| 统计图表 | https://yudaoshan05-maker.github.io/wenxian/charts.html | 3 张 300 dpi 图 + 类型分布、章节密度条形图 |
+| 知识元索引 | https://yudaoshan05-maker.github.io/wenxian/knowledge/ | 4018 个知识元，按类型 / 章节 / 子类型筛选 |
+| 概念表 | https://yudaoshan05-maker.github.io/wenxian/concept-table.html | concept 类 773 条 |
+| 层级总览 | https://yudaoshan05-maker.github.io/wenxian/knowledge/hierarchy/ | 15 类 → 受控子类型 → 数量 |
+| 人物索引 | https://yudaoshan05-maker.github.io/wenxian/person-index.html | person 类 1157 条 |
+| 建设报告 | https://yudaoshan05-maker.github.io/wenxian/report/ | 报告在线版 + Word 下载 |
+
+单元页格式 `units/<type>/<id>.html`，共 4018 页，每页含描述、逐字证据表与关联关系。
 
 ## 关于原书语料未随仓库公开
 
@@ -65,7 +84,8 @@ grep -rh "^| evd-" 03-knowledge/evidence/ | grep "装饰艺术" | wc -l   # 87
 ## 提交与版本口径
 
 - `90d3375` — 数据快照：知识库系统全量落盘（本报告第 4.1 节全部数字以此为复核基准）；
-- 其后提交 — 加入 `report/`、`course-paper/` 与本 README，并在报告中写入上述快照哈希（提交无法包含自身哈希，故报告引用的是数据快照 commit）。
+- 其后提交 — 加入 `report/`、`course-paper/` 与本 README，并在报告中写入上述快照哈希（提交无法包含自身哈希，故报告引用的是数据快照 commit）；
+- 站点提交 — 新增 `docs/`（交互知识图谱、统计图表、索引与 4018 个单元页）、`05-scripts/build_site.py`，并在报告 4.2 / 4.3.1 与 README 中补入在线入口，同时更正 `graph.html` 为「262 行关系表」的准确表述。
 
 ## 已知欠账（报告如实登记，未包装为成果）
 

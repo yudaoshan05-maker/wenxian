@@ -216,6 +216,8 @@ meta = {
     'largest_comp': 0, 'isolated': len(isolated), 'generated': rj.get('generated', ''),
 }
 DATA.mkdir(parents=True, exist_ok=True)
+# GitHub Pages 默认走 Jekyll，会跳过下划线目录且拖慢 4000+ 静态页；.nojekyll 强制纯静态发布
+(DOCS / '.nojekyll').write_text('', encoding='utf-8')
 write(DATA / 'graph-data.js', 'window.GRAPH=' + json.dumps(
     {'meta': meta, 'types': types, 'nodes': gnodes, 'edges': edges,
      'layout': layout, 'components': comp_meta}, ensure_ascii=False, separators=(',', ':')) + ';\n')

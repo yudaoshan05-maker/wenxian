@@ -1,0 +1,60 @@
+# 断言登记表
+# claim 不是知识元：它是可被支持或质疑的判断。KU 回答"这是什么"，claim 回答"这成立吗"。
+# 证据逐条见 evidence/<id>.jsonl。
+
+claims:
+  - id: CLM-0001
+    statement: 许多阿舍利手斧因技巧、设计与对称性超出实用需求，且部分尺寸不适合实际使用，可能具有象征目的（乃至作为求偶展示）。
+    scope: 以本章所述阿舍利手斧为限；不涵盖其他时期或地区的对称石器
+    status: contested
+    created: 2026-12-07
+    updated: 2026-12-07
+    ku_refs: [acheulean, acheulean-handaxe]
+    source_doc: margolin-world-design-history
+    competing_view: 主流观点认为手斧为多用途实用工具（伐木、切肉、刮兽皮）
+    notes: >-
+      本章以"推测"转述科恩（Marek Kohn）与米森（Steven Mithen）的主张，同时给出主流的多用途解释。
+      本库不裁断孰是，只登记两方证据；任何一方要升级为 supported，需补充独立研究文献。
+
+  - id: CLM-0002
+    statement: 现代人类起源于非洲，约 10 万至 5 万年前迁出并扩散至各大陆，且未与当地早期物种发生基因混合。
+    scope: 以本章转述的"走出非洲"理论与所引 DNA 研究为限
+    status: tentative
+    created: 2026-12-07
+    updated: 2026-12-07
+    ku_refs: []
+    source_doc: margolin-world-design-history
+    competing_view: 米尔福德·沃尔波夫（Milford Wolpoff）主张各地人类由当地早期物种独立进化
+    notes: >-
+      本章称该理论"得到最广泛的支持"，并转述一项以澳大利亚与美拉尼西亚土著 DNA 为依据的研究结论。
+      但支持与结论同出一章、同一叙述链，不构成两条独立证据，故不升为 supported。
+      本章亦未给该 DNA 研究的作者、刊物与年份，无法定位原始文献（待证）。
+
+  - id: CLM-0003
+    statement: 埃及人未把象形文字发展为与口语对应的抽象音标系统，原因在于其对来世的重视，使文字偏向铭刻与通神而非实用记录。
+    scope: 以本章对埃及文字与宗教观念的关联解释为限；不涵盖世俗体与祭祀体的实际使用范围
+    status: tentative
+    created: 2026-12-07
+    updated: 2026-12-07
+    ku_refs: [egypt-dynastic-state, papyrus-making]
+    source_doc: margolin-world-design-history
+    competing_view: 文字系统的抽象化程度可能取决于语言结构、书写材料与行政需求，而非宗教取向；本章未讨论这些替代解释
+    notes: >-
+      本章原文以"可能也有助于解释"引出该因果，属推测语气，且同一段又承认埃及人"发展了一种与苏美尔人相比更实用的记录书写方式"（纸莎草纸）。
+      两句在同一节内互相削弱：若埃及文字不实用，为何又有"更实用"的书写材料？
+      本库据语气登记为 tentative，不采信为结论。要升级需补充埃及文字学与行政史的独立研究。
+
+  - id: CLM-0004
+    statement: 撒哈拉以南非洲的冶铁技术是本地独立发展，而非由外部（如腓尼基经迦太基）传入。
+    scope: 以本章所述尼日尔出土铜铁器（约前 1500）与熔炉（约前 800）的年代关系为限
+    status: contested
+    created: 2026-12-07
+    updated: 2026-12-07
+    ku_refs: []
+    source_doc: margolin-world-design-history
+    competing_view: 另一些考古学家认为冶铁技术自外部传入，可能由腓尼基人先传至北非迦太基，再经海路达沿海地区
+    notes: >-
+      本章明确写"还没有形成一致的意见"，并并列两说，本库照录不裁。
+      本章另给一组互相拉扯的年代：尼日尔发现约前 1500 年的铜铁制手工艺品，而熔炉仅可追溯至约前 800 年——器物早于熔炉，这一缺口是两说都无法回避的核心难点。
+      本章未给冶铁遗址名称、炉型与测年方法。本库尚未建非洲冶铁相关 KU，故 ku_refs 为空。
+

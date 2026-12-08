@@ -1,0 +1,822 @@
+
+########## medieval-global-framing (中世纪全球格局：欧洲非中心) ##########
+  [字段 thesis] 这一时期，欧洲并不是世界上科学或技术最为先进的地区，亦非武力最为强大的地区。[S1 L7]
+  [字段 constitutive_terms] - 全球视野：从全球范围来看，世界各地出现了技术发明、高水准工艺、文学与艺术教化以及军事力量的进步。[S1 L7]
+- 差异化：与此同时，一些文明更加稳定，科学技术更为保守。[S1 L7]
+  [字段 context] 新的史学研究认为，欧洲与同期发展的世界其他地方存在较为密切的关系；公元前800年之前很久，远途贸易已经开始把不同地区联系在一起。[S1 L7]
+  [字段 evolution] 该时期之后的一段时间内，随着科技水平、经济和军事抱负的差距不断加大，不同地区之间的差异也愈发显著；权力开始有选择地集中于某些地区。[S1 L7]
+  --- evd-medieval-global-framing-001 [thesis @ L7] 引文: 这一时期，欧洲并不是世界上科学或技术最为先进的地区，亦非武力最为强大的地区
+  --- evd-medieval-global-framing-002 [constitutive_terms @ L7] 引文: 从全球范围来看，世界各地出现了技术发明、高水准工艺、文学与艺术教化以及军事力量的进步
+  --- evd-medieval-global-framing-003 [constitutive_terms @ L7] 引文: 一些文明更加稳定，科学技术更为保守
+  --- evd-medieval-global-framing-004 [context @ L7] 引文: 新的史学研究认为，欧洲与同期发展的世界其他地方存在较为密切的关系
+  --- evd-medieval-global-framing-005 [evolution @ L7] 引文: 权力开始有选择地集中于某些地区
+
+########## viking-longship (维京长船) ##########
+  [字段 medium] 船身精心雕刻着复杂的抽象装饰图案。[S1 L15]
+  [字段 structure] 战船带有桅杆及方形帆，这类似于罗马三排桨座战船，也是由桨手驱动；船首处弯曲度极大。[S1 L15]
+  [字段 function] 维京人寻求的是征服而非贸易；造船业而非农业成为维京经济的中心。[S1 L15]
+  [字段 design_significance] 帆船的设计、建造及装饰可能是维京手工艺人的首要任务。[S1 L15]
+  [字段 context] 这些北欧族群成功创建了拥有2,000艘舰船的船队，并于10世纪早期驶入君士坦丁堡。[S1 L15]
+  --- evd-viking-longship-001 [medium @ L15] 引文: 船身则精心雕刻着复杂的抽象装饰图案
+  --- evd-viking-longship-002 [structure @ L15] 引文: 他们的战船带有桅杆及方形帆，这类似于罗马三排桨座战船，也是由桨手驱动
+  --- evd-viking-longship-003 [structure @ L15] 引文: 船首处弯曲度极大
+  --- evd-viking-longship-004 [function @ L15] 引文: 维京人寻求的是征服而非贸易
+  --- evd-viking-longship-005 [function @ L15] 引文: 造船业而非农业成为维京经济的中心
+  --- evd-viking-longship-006 [context @ L15] 引文: 成功创建了拥有2,000艘舰船的船队，并于10世纪早期驶入君士坦丁堡
+
+########## monastic-workshop (修道院工坊（缮写室）) ##########
+  [字段 nature] 由教会支持的修道院，在这里修道士创造属于他们自己的工作环境。[S1 L17]
+  [字段 function] 他们不仅擅长各种手工艺，还精通创作装饰精美的手稿，所有这些作品均来自被称为缮写室（scriptoria）的特殊工坊。[S1 L17]
+  [字段 membership] 修道院工坊中常见铁匠、锁匠及手工具制造者，某些情况下修道院也是土地所有者，生活在修道院所辖地区的手工艺人用金属器具或编织品来支付租金。[S1 L17]
+  [字段 evolution] 虽然本笃会（Benedictine order）强调人类劳作同冥想及礼拜仪式诵读之间的兼容性，但是12世纪具有远见卓识的西多会（Cistercian order）却因采用机械装置组合而声名远播。[S1 L19]
+  [字段 context] 教会也不断扩展，并填补了罗马世俗权力结构消失留下的空白。[S1 L17]
+  --- evd-monastic-workshop-001 [nature @ L17] 引文: 另一种则是由教会支持的修道院，在这里修道士创造属于他们自己的工作环境
+  --- evd-monastic-workshop-002 [function @ L17] 引文: 他们不仅擅长各种手工艺，还精通创作装饰精美的手稿，所有这些作品均来自被称为缮写室（scriptoria）的特殊工坊
+  --- evd-monastic-workshop-003 [membership @ L17] 引文: 修道院工坊中常见铁匠、锁匠及手工具制造者，某些情况下修道院也是土地所有者，生活在修道院所辖地区的手工艺人用金属器具或编织品来支付租金
+  --- evd-monastic-workshop-004 [evolution @ L19] 引文: 虽然本笃会（Benedictine order）强调人类劳作同冥想及礼拜仪式诵读之间的兼容性，但是12世纪具有远见卓识的西多会（Cistercian order）却因采用机械装置组合而声名远播
+  --- evd-monastic-workshop-005 [context @ L17] 引文: 教会也不断扩展，并填补了罗马世俗权力结构消失留下的空白
+
+########## mechanical-timekeeping (机械计时与劳动商品化) ##########
+  [字段 thesis] 时间的可量化，因此有利于非连续时段内体力劳动的商品化，这一计算形式成为资本主义发展的必要条件。[S1 L21]
+  [字段 constitutive_terms] - 机械钟表：13世纪晚期就有了机械钟表的记录，而现代时钟则于1370年在巴黎制作完成。[S1 L21]
+- 劳动商品化：通过可量化的体力劳动换取金钱和物品。[S1 L21]
+  [字段 context] 刘易斯·芒福德认为时钟是中世纪后期的重大发明，他在《技术与文明》一书中提出这一论断。[S1 L21]
+  --- evd-mechanical-timekeeping-001 [thesis @ L21] 引文: 时间的可量化，因此有利于非连续时段内体力劳动的商品化，这一计算形式成为资本主义发展的必要条件
+  --- evd-mechanical-timekeeping-002 [constitutive_terms @ L21] 引文: 13世纪晚期就有了机械钟表的记录，而现代时钟则于1370年在巴黎制作完成
+  --- evd-mechanical-timekeeping-003 [constitutive_terms @ L21] 引文: 通过可量化的体力劳动换取金钱和物品
+  --- evd-mechanical-timekeeping-004 [context @ L21] 引文: 刘易斯·芒福德认为时钟是中世纪后期的重大发明
+
+########## medieval-urban-merchants (城市复兴与商人阶级) ##########
+  [字段 thesis] 为了反抗土地所有者，商人阶级伴随着9世纪初城镇的发展崛起；在贸易过程中，这一阶层的多数成员逐渐成为企业家。[S1 L23]
+  [字段 constitutive_terms] - 皮雷纳的判断：相比土地所有权的保障，这一阶层的存在具有很大的不确定性。[S1 L23]
+- 成功者特质：在实现独立且寻求工作的人中，只有一小部分成功了，原因在于这些成功的人善于抓住眼前的机会。[S1 L23]
+- 城市居民来源：新型城市居民中的大部分人是为了追寻自由而离开雇主的农奴。[S1 L23]
+  [字段 context] 到了11世纪，城市开始复兴。首先在意大利，其港口城市同拜占庭帝国和迅速发展的伊斯兰文明相互联系，随后南部低地国家的城市也开始发展。[S1 L37]
+  [字段 critique] 在城镇工商业发展和农村农业的活动之间，城镇的扩张也使得劳动分工问题更加尖锐。[S1 L23]
+  --- evd-medieval-urban-merchants-001 [thesis @ L23] 引文: 为了反抗土地所有者，商人阶级伴随着9世纪初城镇的发展崛起
+  --- evd-medieval-urban-merchants-002 [thesis @ L23] 引文: 在贸易过程中，这一阶层的多数成员逐渐成为企业家
+  --- evd-medieval-urban-merchants-003 [constitutive_terms @ L23] 引文: 亨利·皮雷纳（Henri Pirenne）认为，相比土地所有权的保障，这一阶层的存在具有很大的不确定性
+  --- evd-medieval-urban-merchants-004 [constitutive_terms @ L23] 引文: 新型城市居民中的大部分人是为了追寻自由而离开雇主的农奴
+  --- evd-medieval-urban-merchants-005 [context @ L37] 引文: 到了11世纪，城市开始复兴。首先在意大利，其港口城市同拜占庭帝国和迅速发展的伊斯兰文明相互联系
+
+########## medieval-horse-gear (中世纪重轮犁与马具革新) ##########
+  [字段 steps] 农民充分利用了新型农具，特别是重轮犁；它与地中海的轻型农具不同，能够开垦欧洲厚实的土壤。新型犁具仍需畜力拉动，它们最初由八头公牛拖动，后来因马匹更为强壮且速度更快而成为更理想的选择。[S1 L25]
+  [字段 tools] 公牛需要通过木质牛轭同二轮车或犁具结合在一起，而马匹使用的是颈圈，不会像之前的挽具一样因被扼住喉咙而影响呼吸。[S1 L25]
+  [字段 materials] 中世纪时期，铁的可用性提高在很大程度上也推动了新型农用工具的出现；重型轮铧犁的铁制刀刃取代了地中海耕犁的木齿。[S1 L33]
+  [字段 parameters] 马匹颈圈最早起源于中国，第一款胸部颈圈马具于8世纪被引入欧洲；这一设计使得役畜的拖力增长到此前公牛拖力的三到四倍。[S1 L25]
+  [字段 context] 另一项改善马匹作为役畜效率的发明便是马蹄铁，这一发明在中世纪之前并未获得重视，但在10世纪左右得到广泛应用。[S1 L27]
+  [字段 critique] 马镫和马具可能也是从中国传入欧洲的；历史学家小林恩·怀特（Lynn White Jr.）认为，中世纪时的马镫有助于马匹和骑手在作战中达到最完美的状态。[S1 L27]
+  --- evd-medieval-horse-gear-001 [steps @ L25] 引文: 农民充分利用了新型农具，特别是重轮犁。它与地中海的轻型农具不同，能够开垦欧洲厚实的土壤
+  --- evd-medieval-horse-gear-002 [tools @ L25] 引文: 公牛需要通过木质牛轭同二轮车或犁具结合在一起，而马匹使用的是颈圈，不会像之前的挽具一样因被扼住喉咙而影响呼吸
+  --- evd-medieval-horse-gear-003 [materials @ L33] 引文: 重型轮铧犁的铁制刀刃取代了地中海耕犁的木齿
+  --- evd-medieval-horse-gear-004 [parameters @ L25] 引文: 这一设计使得役畜的拖力增长到此前公牛拖力的三到四倍
+  --- evd-medieval-horse-gear-005 [context @ L27] 引文: 另一项改善马匹作为役畜效率的发明便是马蹄铁，这一发明在中世纪之前并未获得重视，但在10世纪左右得到广泛应用
+
+########## chainmail-to-plate-armor (锁子甲与板甲) ##########
+  [字段 medium] 这是一种由小铁环相连形成网格曲面所组成的盔甲。[S1 L29]
+  [字段 structure] 在13世纪晚期或14世纪早期，锁子甲被胸部、腿部的板甲及头盔所取代。一整套盔甲由链接在一起的各式各样的金属板组成。[S1 L29]
+  [字段 function] 盔甲由技艺精湛的铁匠制成，他们擅长制作适合装备骑士以及战马的特殊装甲板。[S1 L29]
+  [字段 evolution] 锁子甲的发明归功于巴比伦人，随后被传至世界各地。[S1 L29]
+  [字段 critique] 15世纪中，枪支取代刀剑成为主要作战武器，装甲板便失去效力，此后主要被用于仪式。[S1 L29]
+  --- evd-chainmail-to-plate-armor-001 [medium @ L29] 引文: 这是一种由小铁环相连形成网格曲面所组成的盔甲
+  --- evd-chainmail-to-plate-armor-002 [structure @ L29] 引文: 在13世纪晚期或14世纪早期，锁子甲被胸部、腿部的板甲及头盔所取代
+  --- evd-chainmail-to-plate-armor-003 [structure @ L29] 引文: 一整套盔甲由链接在一起的各式各样的金属板组成
+  --- evd-chainmail-to-plate-armor-004 [function @ L29] 引文: 盔甲由技艺精湛的铁匠制成，他们擅长制作适合装备骑士以及战马的特殊装甲板
+  --- evd-chainmail-to-plate-armor-005 [evolution @ L29] 引文: 锁子甲的发明归功于巴比伦人，随后被传至世界各地
+  --- evd-chainmail-to-plate-armor-006 [critique @ L29] 引文: 15世纪中，枪支取代刀剑成为主要作战武器，装甲板便失去效力，此后主要被用于仪式
+
+########## bellifortis-standardization (《战争防御工事》与枪支标准化) ##########
+  [字段 title] 康拉德·凯泽（Konrad Keyser）的《战争防御工事》（Bellifortis）。[S1 L31]
+  [字段 content] 它涵盖了广阔的军事技术内容，其中叙述了枪支制造的问题；这一论著讨论了新旧技术，并详细描述了战争武器，包括攻城锤、大炮、战车、火箭、战舰及刑具。[S1 L31]
+  [字段 significance] 此外，它还强调了枪支生产的标准方法。[S1 L31]
+  [字段 influence] 1540年设计的一套系统补充完善了《战争防御工事》中提出的标准化概念；随着战争的机械化发展，标准化在战争其他领域被应用开来，如组织演习、制服及批量生产可替换的机器部件。[S1 L31]
+  --- evd-bellifortis-standardization-001 [title @ L31] 引文: 康拉德·凯泽（Konrad Keyser）的《战争防御工事》（Bellifortis）
+  --- evd-bellifortis-standardization-002 [content @ L31] 引文: 它涵盖了广阔的军事技术内容，其中叙述了枪支制造的问题
+  --- evd-bellifortis-standardization-003 [content @ L31] 引文: 这一论著讨论了新旧技术，并详细描述了战争武器，包括攻城锤、大炮、战车、火箭、战舰及刑具
+  --- evd-bellifortis-standardization-004 [significance @ L31] 引文: 此外，它还强调了枪支生产的标准方法
+  --- evd-bellifortis-standardization-005 [influence @ L31] 引文: 随着战争的机械化发展，标准化在战争其他领域被应用开来，如组织演习、制服及批量生产可替换的机器部件
+
+########## guild-system (中世纪手工业行会) ##########
+  [字段 nature] 手工业行会严格管控着中世纪商品生产；城镇内手工业行会成为工业生产的中心，它们也是中世纪的基础经营单元。[S1 L35, L37]
+  [字段 membership] 行会大师在这些机构中起着举足轻重的作用，作为独立的生产商，他们在自己的住宅和工坊内工作；接下来是雇佣工，他们按日取酬；然后是10到12岁的学徒，他们依附于雇佣工并受其合法监护。[S1 L39]
+  [字段 function] 包括手工业行会在内的各种行会都制订了相应行业活动的具体规则；行会条例甚至会精确到一英寸布条上纺织线的数量。[S1 L37, L41]
+  [字段 evolution] 行会体系直到13世纪才被完全建立，到了1422年，伦敦已经设立了111种不同的职业群体，任何群体都不能越界承担其他群体的工作。[S1 L41]
+  [字段 critique] 这些规则限制了创新空间，也可以认为行会是导致中世纪经济停滞不前的原因；行会更愿意把所有手工艺技术整理成章法并保存起来，而不愿在生产技术或产品发明方面寻求创新。[S1 L37, L43]
+  [字段 context] 希腊人和罗马人缺少对手艺人的尊重，而基督教教义则认为手工艺品值得尊重。[S1 L35]
+  --- evd-guild-system-001 [nature @ L35] 引文: 手工业行会严格管控着中世纪商品生产
+  --- evd-guild-system-002 [nature @ L37] 引文: 城镇内手工业行会成为工业生产的中心，它们也是中世纪的基础经营单元
+  --- evd-guild-system-003 [membership @ L39] 引文: 然后是10到12岁的学徒，他们依附于雇佣工并受其合法监护
+  --- evd-guild-system-004 [function @ L41] 引文: 行会条例甚至会精确到一英寸布条上纺织线的数量
+  --- evd-guild-system-005 [evolution @ L41] 引文: 到了1422年，伦敦已经设立了111种不同的职业群体，任何群体都不能越界承担其他群体的工作
+  --- evd-guild-system-006 [critique @ L43] 引文: 行会更愿意把所有手工艺技术整理成章法并保存起来，而不愿在生产技术或产品发明方面寻求创新
+  --- evd-guild-system-007 [context @ L35] 引文: 希腊人和罗马人缺少对手艺人的尊重，而基督教教义则认为手工艺品值得尊重
+
+########## medieval-folding-chair (墨洛温折叠椅) ##########
+  [字段 medium] 由动物造型作为椅腿，这表现了中世纪早期金属匠人高超的技艺。[S1 L53]
+  [字段 structure] 椅背和扶手上设计了复杂的纹饰，由动物造型作为椅腿。[S1 L53]
+  [字段 function] 从外形和用途来看，这是一种过渡性物品，容易让人回想起罗马的克尔利斯椅，以及用动物形象装饰象征权利的埃及王座。[S1 L53]
+  [字段 typological_role] 其中包括X形凳子，它还启发了法国墨洛温王朝（Merovingian）国王达戈贝特（Dagobert）的铁质折叠椅（图4.01）的产生。[S1 L53]
+  [字段 context] 这种物件可追溯至7世纪。[S1 L53]
+  --- evd-medieval-folding-chair-001 [medium @ L53] 引文: 由动物造型作为椅腿，这表现了中世纪早期金属匠人高超的技艺
+  --- evd-medieval-folding-chair-002 [structure @ L53] 引文: 椅背和扶手上设计了复杂的纹饰，由动物造型作为椅腿
+  --- evd-medieval-folding-chair-003 [function @ L53] 引文: 从外形和用途来看，这是一种过渡性物品，容易让人回想起罗马的克尔利斯椅，以及用动物形象装饰象征权利的埃及王座
+  --- evd-medieval-folding-chair-004 [typological_role @ L53] 引文: 其中包括X形凳子，它还启发了法国墨洛温王朝（Merovingian）国王达戈贝特（Dagobert）的铁质折叠椅（图4.01）的产生
+  --- evd-medieval-folding-chair-005 [context @ L53] 引文: 这种物件可追溯至7世纪
+
+########## oak-chest (橡木床头柜) ##########
+  [字段 medium] 大部分床头柜由橡木制成，这种材料特别耐用（图4.02）。[S1 L61]
+  [字段 structure] 普通的床头柜有雕刻而成的柜脚和平坦的盖，而那些以移动为目的的床头柜则没有柜脚，盖设计成曲面用来防水。[S1 L61]
+  [字段 function] 床头柜是可移动家具的经典之作，能够用于运输和储存物品。[S1 L59]
+  [字段 design_significance] 与之形成对比的是内嵌式的橱柜、坐具及桌子，这些被认为是特殊建筑的一部分。[S1 L59]
+  [字段 context] 床头柜通常带锁，这由行会里的金属匠制作；大多数床头柜不加装饰，而有些则拥有精巧的雕刻图案，特别是圆形或复杂的环形纹饰。[S1 L61]
+  --- evd-oak-chest-001 [medium @ L61] 引文: 大部分床头柜由橡木制成，这种材料特别耐用（图4.02）
+  --- evd-oak-chest-002 [structure @ L61] 引文: 普通的床头柜有雕刻而成的柜脚和平坦的盖，而那些以移动为目的的床头柜则没有柜脚，盖设计成曲面用来防水
+  --- evd-oak-chest-003 [function @ L59] 引文: 床头柜是可移动家具的经典之作，能够用于运输和储存物品
+  --- evd-oak-chest-004 [design_significance @ L59] 引文: 与之形成对比的是内嵌式的橱柜、坐具及桌子，这些被认为是特殊建筑的一部分
+  --- evd-oak-chest-005 [context @ L61] 引文: 床头柜通常带锁，这由行会里的金属匠制作
+
+########## trebuchet (抛石机) ##########
+  [字段 structure] 它类似于弹射弹弓，通过投掷重石来摧毁城堡或城墙(图4.03)；之前负责拉动绳索的战士被固定的大型重物所取代。[S1 L70]
+  [字段 function] 抛石机也是最初的抛射物发射器，在石头供给减少时则投掷尖锐的木杆或飞镖。[S1 L70]
+  [字段 typological_role] 重型投石机是抛石机的一个变种，在低轨道上投掷高速弹丸，旨在摧毁城墙而非越过城墙；与投石机不同，弩炮将弹丸置于一个碗形容器内，可以一次投掷许多小弹丸。[S1 L70]
+  [字段 context] 抛石机的概念最早可追溯至中国周朝时期。法国早在公元500年就开始使用抛石机。[S1 L70]
+  [字段 critique] W. H. G. 阿米蒂奇（W. H. G. Armytage）认为，工程师可能就是手工匠人，例如接受过一些技术培训的木匠；在使用火药之前，这些匠人建造了大型围攻机器，如抛石机、投石机和弩炮。[S1 L68]
+  --- evd-trebuchet-001 [structure @ L70] 引文: 它类似于弹射弹弓，通过投掷重石来摧毁城堡或城墙(图4.03)
+  --- evd-trebuchet-002 [structure @ L70] 引文: 之前负责拉动绳索的战士被固定的大型重物所取代
+  --- evd-trebuchet-003 [function @ L70] 引文: 抛石机也是最初的抛射物发射器，在石头供给减少时则投掷尖锐的木杆或飞镖
+  --- evd-trebuchet-004 [typological_role @ L70] 引文: 重型投石机是抛石机的一个变种，在低轨道上投掷高速弹丸，旨在摧毁城墙而非越过城墙
+  --- evd-trebuchet-005 [context @ L70] 引文: 抛石机的概念最早可追溯至中国周朝时期。法国早在公元500年就开始使用抛石机
+
+########## medieval-water-mill-debate (中世纪水磨与工业革命之争) ##########
+  [字段 thesis] 亚当·卢卡斯（Adam Lucas）等学者曾质疑一些科技史学家提出的观点，即中世纪水磨的使用被视为工业革命的一种早期形式。[S1 L72]
+  [字段 constitutive_terms] - 质疑依据：卢卡斯指出这些水磨的数量不仅比此前宣称的少，而且这一工具已经在希腊人、罗马人、中国人以及伊斯兰社会的民众中得到广泛应用。[S1 L72]
+- 中世纪特性：中世纪把水磨应用到日用消费品生产中，这促进了交换经济的产生，而在古典时期，这一经济结构尚未成形。[S1 L72]
+  [字段 context] 中世纪工程师进一步开发了罗马水磨的潜力，通过在水磨操作过程中加入凸轮、曲柄及杵锤等新的机械发明得以实现。[S1 L76]
+  [字段 critique] 卢卡斯提到，西欧将水磨用于生产17种不同产品的生产，包括麦芽、呢绒、皮革、大麻、铁、木材、丝绸、橄榄油、矿石、电线及颜料等；卢卡斯认为，水磨在这些行业的使用解放了一批工人，使他们可以从事其他工作，恰似蒸汽机在工业革命中所起的作用。[S1 L76]
+  --- evd-medieval-water-mill-debate-001 [thesis @ L72] 引文: 亚当·卢卡斯（Adam Lucas）等学者曾质疑一些科技史学家提出的观点，即中世纪水磨的使用被视为工业革命的一种早期形式
+  --- evd-medieval-water-mill-debate-002 [constitutive_terms @ L72] 引文: 卢卡斯指出这些水磨的数量不仅比此前宣称的少，而且这一工具已经在希腊人、罗马人、中国人以及伊斯兰社会的民众中得到广泛应用
+  --- evd-medieval-water-mill-debate-003 [constitutive_terms @ L72] 引文: 中世纪把水磨应用到日用消费品生产中，这促进了交换经济的产生，而在古典时期，这一经济结构尚未成形
+  --- evd-medieval-water-mill-debate-004 [context @ L76] 引文: 中世纪工程师进一步开发了罗马水磨的潜力，通过在水磨操作过程中加入凸轮、曲柄及杵锤等新的机械发明得以实现
+  --- evd-medieval-water-mill-debate-005 [critique @ L76] 引文: 卢卡斯认为，水磨在这些行业的使用解放了一批工人，使他们可以从事其他工作，恰似蒸汽机在工业革命中所起的作用
+
+########## gothic-cathedral (哥特式大教堂) ##########
+  [字段 type] 哥特式（Gothic）教堂。[S1 L90]
+  [字段 structure] 高耸入云的尖塔，雕刻着精美圣徒肖像的外墙，以及令人惊叹的内部空间。[S1 L90]
+  [字段 context] 教堂建筑黄金时代，有时亦称为「教堂的十字军东征」（cathedral crusade），最早始于12世纪，持续时间超过150年。[S1 L90]
+  [字段 evolution] 这一时期建造的大教堂包括巴黎圣母院（Notre-Dame de Paris）、沙特尔大教堂（Chartres）及鲁昂大教堂（Rouen）。[S1 L90]
+  --- evd-gothic-cathedral-001 [type @ L90] 引文: 哥特式（Gothic）教堂
+  --- evd-gothic-cathedral-002 [structure @ L90] 引文: 高耸入云的尖塔，雕刻着精美圣徒肖像的外墙，以及令人惊叹的内部空间，无一不展现了真正的中世纪美学
+  --- evd-gothic-cathedral-003 [context @ L90] 引文: 教堂建筑黄金时代，有时亦称为“教堂的十字军东征”（cathedral crusade），最早始于12世纪，持续时间超过150年
+  --- evd-gothic-cathedral-004 [evolution @ L90] 引文: 这一时期建造的大教堂包括巴黎圣母院（Notre-Dame de Paris）、沙特尔大教堂（Chartres）及鲁昂大教堂（Rouen）
+
+########## cathedral-design-team (大教堂设计团队) ##########
+  [字段 thesis] 教堂的设计团队按等级高低进行组织，建筑师位于最高等级，接下来是雕刻家、泥瓦匠和石匠、设计师和彩色玻璃匠、木匠和制作室内家具的木工、建筑工及凿石匠、粉刷匠及在建筑工地搬运材料的普通工人。[S1 L92]
+  [字段 constitutive_terms] - 绘图：建筑师在绘图室绘制建筑方案，屋内地板由石灰覆盖，建筑师可在此之上绘制拱顶的某一部分或其他的建筑部件。[S1 L92]
+- 模板：随后木匠按照原绘画尺寸制作木质模板，用于石刻部件。[S1 L92]
+  [字段 influence] 教堂建筑团队的管理包括各种技艺在建筑过程中的运用，同时该管理技巧对未来大型项目设计团队的管理具有重要贡献。[S1 L96]
+  [字段 context] 作为德国包豪斯的第一位代表人物，格罗皮乌斯在学院宣言中把教堂视作匠人间为了崇高的目标合作的典范。[S1 L96]
+  [字段 critique] 在教堂的建筑过程中，匠人会感到强烈的使命感，这一点在为民间客户雕刻、制作家具或其他装饰物件的过程中无法感受到。[S1 L96]
+  --- evd-cathedral-design-team-001 [thesis @ L92] 引文: 教堂的设计团队按等级高低进行组织，建筑师位于最高等级，接下来是雕刻家、泥瓦匠和石匠、设计师和彩色玻璃匠、木匠和制作室内家具的木工、建筑工及凿石匠、粉刷匠及在建筑工地搬运材料的普通工人
+  --- evd-cathedral-design-team-002 [constitutive_terms @ L92] 引文: 建筑师在绘图室绘制建筑方案，屋内地板由石灰覆盖，建筑师可在此之上绘制拱顶的某一部分或其他的建筑部件
+  --- evd-cathedral-design-team-003 [constitutive_terms @ L92] 引文: 随后木匠按照原绘画尺寸制作木质模板，用于石刻部件
+  --- evd-cathedral-design-team-004 [influence @ L96] 引文: 教堂建筑团队的管理包括各种技艺在建筑过程中的运用，同时该管理技巧对未来大型项目设计团队的管理具有重要贡献
+  --- evd-cathedral-design-team-005 [context @ L96] 引文: 格罗皮乌斯在学院宣言中把教堂视作匠人间为了崇高的目标合作的典范
+
+########## carolingian-minuscule (卡洛林小草书体) ##########
+  [字段 definition] 现今小写字母的鼻祖便是卡洛林王朝（Carolingian）的小草书体（miniscule），这一字体是在法兰克国王查理曼大帝（Charlemagne）的支持下创造的。[S1 L125]
+  [字段 historical_usage] 约3世纪左右出现了两种新样式：一是希腊人发明的安色尔字体开始复兴，它是一种随性绘制的大写字母，比罗马方正字体（roman square）和粗糙的大写体更适合书写；二是半安色尔字体（half-uncial），这种字体在基准线上下有上升和下降的笔触。[S1 L125]
+  [字段 distinction] 字母分离开来而不是合在一起，连写字母的数量也有所减少，同时罗马大写体被用于重要的文本章节的开头。[S1 L125]
+  [字段 context] 查理曼大帝推动了一种易读新型字体的发展，旨在取代从罗马时代开始使用的、容易混淆且不易书写的字体。[S1 L125]
+  [字段 evolution] 卡洛林王朝的小草书体一度成为欧洲的书写规范，但和查理曼大帝改革之前的情况一样，最终书写还是受到了区域特点的影响。[S1 L125]
+  --- evd-carolingian-minuscule-001 [definition @ L125] 引文: 现今小写字母的鼻祖便是卡洛林王朝（Carolingian）的小草书体（miniscule），这一字体是在法兰克国王查理曼大帝（Charlemagne）的支持下创造的
+  --- evd-carolingian-minuscule-002 [historical_usage @ L125] 引文: 约3世纪左右出现了两种新样式：一是希腊人发明的安色尔字体开始复兴
+  --- evd-carolingian-minuscule-003 [distinction @ L125] 引文: 字母分离开来而不是合在一起，连写字母的数量也有所减少，同时罗马大写体被用于重要的文本章节的开头
+  --- evd-carolingian-minuscule-004 [context @ L125] 引文: 查理曼大帝推动了一种易读新型字体的发展，旨在取代从罗马时代开始使用的、容易混淆且不易书写的字体
+  --- evd-carolingian-minuscule-005 [evolution @ L125] 引文: 卡洛林王朝的小草书体一度成为欧洲的书写规范，但和查理曼大帝改革之前的情况一样，最终书写还是受到了区域特点的影响
+
+########## heraldry-public-signs (纹章与公共标志) ##########
+  [字段 thesis] 中世纪时期，人们用纹章和徽章来代表封建等级制度中地位较高的家族。[S1 L133]
+  [字段 constitutive_terms] - 身份标志：从一开始，徽章就同上流社会联系在一起，佩戴徽章是绅士或淑女的标志。[S1 L133]
+- 使用方式：徽章就像早期的印章一样被印在盔甲或其他所有物上。[S1 L133]
+  [字段 context] 中世纪城镇延续了罗马时代的做法，用公共标志来辨别旅馆或手工艺人工坊，实际上这种做法在该时期得到了进一步的发展。[S1 L133]
+  [字段 evolution] 其使用范围也从私人或家族扩大到了机构和协会，例如行会、辖区、教堂及学院；对徽章的新应用促进了公司公章和其他认证方式的发展。[S1 L133]
+  [字段 critique] 有些客栈取名为红色狮子（the Red Lion）、绿色的龙（the Green Dragon）或国王的力量（the King's Arms）；而数量不多的标志绘制者需要承接和创作整个城镇中的所有标志。[S1 L135]
+  --- evd-heraldry-public-signs-001 [thesis @ L133] 引文: 中世纪时期，人们用纹章和徽章来代表封建等级制度中地位较高的家族
+  --- evd-heraldry-public-signs-002 [constitutive_terms @ L133] 引文: 从一开始，徽章就同上流社会联系在一起，佩戴徽章是绅士或淑女的标志
+  --- evd-heraldry-public-signs-003 [constitutive_terms @ L133] 引文: 徽章就像早期的印章一样被印在盔甲或其他所有物上
+  --- evd-heraldry-public-signs-004 [context @ L133] 引文: 中世纪城镇延续了罗马时代的做法，用公共标志来辨别旅馆或手工艺人工坊，实际上这种做法在该时期得到了进一步的发展
+  --- evd-heraldry-public-signs-005 [evolution @ L133] 引文: 其使用范围也从私人或家族扩大到了机构和协会，例如行会、辖区、教堂及学院
+  --- evd-heraldry-public-signs-006 [critique @ L135] 引文: 而数量不多的标志绘制者需要承接和创作整个城镇中的所有标志
+
+########## islamic-aniconic-decoration (伊斯兰非具象装饰) ##########
+  [字段 thesis] 伊斯兰教义并不鼓励通过肖像图片来具象化宗教主题；相反，伊斯兰艺术家开发了一套丰富的象征性的语汇系统，或以非具象形象装饰书稿、建筑、瓷砖、金属器皿及玻璃制品。[S1 L143]
+  [字段 constitutive_terms] - 书法双功能：而书法则兼有装饰和文字记录的功能。[S1 L143]
+- 书写体系：阿拉伯语有着视觉丰富的书写体系，其中包含由粗硬直线和曲线组成的字母；阿拉伯语的书写源自阿拉姆语字母表。[S1 L141]
+- 书法家地位：书法家对穆斯林来说是一种神圣的职业，包括部分女性在内的书法家群体在伊斯兰社会中享有崇高的社会地位。[S1 L145]
+  [字段 context] 不同于欧洲基督教文化将宗教人物和事件的图像作为教会教义强有力的传播媒介。[S1 L143]
+  [字段 critique] 7世纪末期，哈里发阿卜杜勒·麦利克（Abd-al-Malik）颁布法令用阿拉伯语书写统治者的名字替换硬币上统治者的肖像；这个法令同罗马帝国对君主的膜拜形成强烈对比，后者的硬币上都印有君主的肖像。[S1 L143]
+  [字段 evolution] 学徒书写员会被传授关于墨和颜料的神秘配比，他们还需要学习如何端坐及呼吸，以便更好地掌握书写工具。[S1 L147]
+  --- evd-islamic-aniconic-decoration-001 [thesis @ L143] 引文: 伊斯兰教义并不鼓励通过肖像图片来具象化宗教主题
+  --- evd-islamic-aniconic-decoration-002 [thesis @ L143] 引文: 伊斯兰艺术家开发了一套丰富的象征性的语汇系统，或以非具象形象装饰书稿、建筑、瓷砖、金属器皿及玻璃制品
+  --- evd-islamic-aniconic-decoration-003 [constitutive_terms @ L143] 引文: 而书法则兼有装饰和文字记录的功能
+  --- evd-islamic-aniconic-decoration-004 [constitutive_terms @ L141] 引文: 阿拉伯语有着视觉丰富的书写体系，其中包含由粗硬直线和曲线组成的字母
+  --- evd-islamic-aniconic-decoration-005 [context @ L143] 引文: 不同于欧洲基督教文化将宗教人物和事件的图像作为教会教义强有力的传播媒介
+  --- evd-islamic-aniconic-decoration-006 [critique @ L143] 引文: 哈里发（caliph，译者注：伊斯兰领袖的称号）阿卜杜勒·麦利克（Abd-al-Malik）宣布阿拉伯语为伊斯兰教的官方语言，同时颁布法令用阿拉伯语书写统治者的名字替换硬币上统治者的肖像
+  --- evd-islamic-aniconic-decoration-007 [evolution @ L147] 引文: 学徒书写员会被传授关于墨和颜料的神秘配比，他们还需要学习如何端坐及呼吸，以便更好地掌握书写工具
+
+########## arabic-calligraphy-standardization (阿拉伯书法标准化) ##########
+  [字段 thesis] 10世纪早期，作为阿拉伯三大书法家之首的伊本·穆格莱（Ibn Muqlah，约885—940年）编撰了六种行草风格书写字体，史称「六种笔法」（al aqlam al-sitta）。[S1 L151]
+  [字段 constitutive_terms] - 库法体：最初的字体被称为库法体（Kufic，因库法城得名，位于现今伊拉克地区），其行笔刚劲有力、棱角突出，并作为建筑碑文字体被广泛使用。[S1 L151]
+- 标准化机制：他并没有发明新字体，而是创造了抄写现存手稿的方法；其比例书写格式（al-Khatt-al-Mansub）基于一套几何原理，奠定了阿拉伯语的书写标准。[S1 L151]
+  [字段 evolution] 伊本·巴瓦卜将高贵和典雅的笔触融入阿拉伯书法中，这要归功于学者体（muhaqqaq）和雷哈尼体（rayhan）的发明；雅古特·穆斯泰阿绥米对书写工具进行了改良，如缩短了盖兰的笔尖，从而可以写出更为精细且多变的线条。[S1 L153]
+  [字段 critique] 他的六种基本书写风格都受制于同一标准，而这一标准一直延续到现在。[S1 L151]
+  [字段 context] 许多书法家也精通建筑物铭文设计，这时他们需要考虑工匠在硬质材料，如石头、砖块、陶瓷或泥灰上做工的需要；书法铭文还出现在各种物件上。[S1 L162]
+  --- evd-arabic-calligraphy-standardization-001 [thesis @ L151] 引文: 10世纪早期，作为阿拉伯三大书法家之首的伊本·穆格莱（Ibn Muqlah，约885—940年）编撰了六种行草风格书写字体，史称“六种笔法”（al aqlam al-sitta）
+  --- evd-arabic-calligraphy-standardization-002 [constitutive_terms @ L151] 引文: 最初的字体被称为库法体（Kufic，因库法城得名，位于现今伊拉克地区），其行笔刚劲有力、棱角突出，并作为建筑碑文字体被广泛使用
+  --- evd-arabic-calligraphy-standardization-003 [constitutive_terms @ L151] 引文: 他并没有发明新字体，而是创造了抄写现存手稿的方法
+  --- evd-arabic-calligraphy-standardization-004 [constitutive_terms @ L151] 引文: 其比例书写格式（al-Khatt-al-Mansub）基于一套几何原理，奠定了阿拉伯语的书写标准
+  --- evd-arabic-calligraphy-standardization-005 [evolution @ L153] 引文: 伊本·巴瓦卜将高贵和典雅的笔触融入阿拉伯书法中，这要归功于学者体（muhaqqaq）和雷哈尼体（rayhan）的发明
+  --- evd-arabic-calligraphy-standardization-006 [evolution @ L153] 引文: 在创建阿拉伯书法现代风格的过程中，第三个重要人物便是雅古特·穆斯泰阿绥米（Yaqut al-Mustasimi，13世纪早期—1298年）
+  --- evd-arabic-calligraphy-standardization-007 [critique @ L151] 引文: 他的六种基本书写风格都受制于同一标准，而这一标准一直延续到现在
+
+########## paper-making-westward (造纸术西传) ##########
+  [字段 steps] 8世纪中期，阿拉伯人开始进口中国发明的纸张，但随后他们学会了如何制造纸张并建立了造纸厂。[S1 L149]
+  [字段 materials] 抄写员最初将《古兰经》抄在用动物毛皮制成的皮纸上。[S1 L149]
+  [字段 parameters] 纸张表面比羊皮纸更为光滑，有助于精致草写体的传播扩散。[S1 L149]
+  --- evd-paper-making-westward-001 [steps @ L149] 引文: 8世纪中期，阿拉伯人开始进口中国发明的纸张，但随后他们学会了如何制造纸张并建立了造纸厂
+  --- evd-paper-making-westward-002 [materials @ L149] 引文: 抄写员最初将《古兰经》抄在用动物毛皮制成的皮纸上
+  --- evd-paper-making-westward-003 [parameters @ L149] 引文: 纸张表面比羊皮纸更为光滑，有助于精致草写体的传播扩散
+
+########## islamic-metal-inlay (伊斯兰金属镶嵌工艺) ##########
+  [字段 steps] 金属器物铸造在配有熔炉和工具的作坊中进行；镶嵌匠人为不同的庇护人工作，而庇护人会为其提供镶嵌所需的贵重金属。[S1 L168]
+  [字段 materials] 金属器物，主要材质是青铜或黄铜，在伊斯兰社会得到广泛使用；大多数的容器都镶嵌着由铜、银或金制成的复杂装饰线。[S1 L166]
+  [字段 tools] 例如13世纪出自波斯或阿富汗的金属笔盒，其内部绘有用库法体书写的、装饰形式统一的赞颂所有者的短句。[S1 L166]
+  [字段 context] 从11世纪到13世纪的塞尔柱（Seljuk）统治时期，也被称为伊斯兰艺术的黄金时代，金属工匠有时把人或动物图案同铭文结合起来。[S1 L166]
+  [字段 critique] 艺术家沙兹（Shazi，生卒年不详）也在盒子上签名并注有日期，从而成为伊斯兰装饰艺术署名的第一人。[S1 L166]
+  [字段 evolution] 正如诺曼·鲁宾（Norman A. Rubin）提到的，金属器制造通常有一种家族传统；一些匠人在庇护人的手下工作，而其他人则是自由匠人。[S1 L168]
+  --- evd-islamic-metal-inlay-001 [steps @ L168] 引文: 金属器皿铸造在配有熔炉和工具的作坊中进行
+  --- evd-islamic-metal-inlay-002 [materials @ L166] 引文: 金属器物，主要材质是青铜或黄铜，在伊斯兰社会得到广泛使用
+  --- evd-islamic-metal-inlay-003 [materials @ L166] 引文: 大多数的容器都镶嵌着由铜、银或金制成的复杂装饰线
+  --- evd-islamic-metal-inlay-004 [tools @ L166] 引文: 例如13世纪出自波斯或阿富汗的金属笔盒，其内部绘有用库法体书写的、装饰形式统一的赞颂所有者的短句
+  --- evd-islamic-metal-inlay-005 [context @ L166] 引文: 从11世纪到13世纪的塞尔柱（Seljuk）统治时期，也被称为伊斯兰艺术的黄金时代，金属工匠有时把人或动物图案同铭文结合起来
+  --- evd-islamic-metal-inlay-006 [critique @ L166] 引文: 艺术家沙兹（Shazi，生卒年不详）也在盒子上签名并注有日期，从而成为伊斯兰装饰艺术署名的第一人
+  --- evd-islamic-metal-inlay-007 [evolution @ L168] 引文: 正如诺曼·鲁宾（Norman A. Rubin）提到的，金属器制造通常有一种家族传统
+
+########## islamic-glazed-ceramics (伊斯兰釉陶) ##########
+  [字段 steps] 8世纪，釉彩开始盛行，并延续了几个世纪；他们继续生产光瓷，并引入一种被称为「彩釉」的新型釉料。[S1 L172, L174]
+  [字段 materials] 彩釉由一种覆盖碱釉的硬白膏体制成，容易与其亮色相互协调。[S1 L174]
+  [字段 parameters] 表面有金属光泽的釉瓷可以产生虹彩效果，称作「光瓷」，它在9世纪后十分流行；在9世纪到11世纪，用阿拉伯铭文进行装饰的陶器风格特征鲜明，史称「铭文器」（epigraphic ware）。[S1 L172]
+  [字段 products] 这也促使不同形状及大小的器物出现，包括水壶、香炉、灯具、蜡烛台、盘子和瓷砖。[S1 L174]
+  [字段 evolution] 塞尔柱王朝之后的一段时间，摩尔陶器在摩尔人统治下的西班牙（Moorish Spain）出现；其典型作品是药罐（albarello），从15世纪上半叶开始，这种陶罐逐渐在佛罗伦萨（Florence）、法恩扎（Faenza）及其他地区生产制造。[S1 L176]
+  [字段 context] 750至1258年，包括塞尔柱帝国（1040—1157年）的阿拔斯王朝（the Abassid dynasty）同中国进行了大量贸易，这毫无疑问使其在一定程度上受到中国陶瓷的影响。[S1 L172]
+  --- evd-islamic-glazed-ceramics-001 [steps @ L172] 引文: 8世纪，釉彩开始盛行，并延续了几个世纪
+  --- evd-islamic-glazed-ceramics-002 [steps @ L174] 引文: 他们继续生产光瓷，并引入一种被称为“彩釉”的新型釉料
+  --- evd-islamic-glazed-ceramics-003 [materials @ L174] 引文: 彩釉由一种覆盖碱釉的硬白膏体制成，容易与其亮色相互协调
+  --- evd-islamic-glazed-ceramics-004 [parameters @ L172] 引文: 表面有金属光泽的釉瓷可以产生虹彩效果，称作“光瓷”，它在9世纪后十分流行
+  --- evd-islamic-glazed-ceramics-005 [products @ L174] 引文: 这也促使不同形状及大小的器物出现，包括水壶、香炉、灯具、蜡烛台、盘子和瓷砖
+  --- evd-islamic-glazed-ceramics-006 [evolution @ L176] 引文: 其典型作品是药罐（albarello，译者注：阿尔巴雷洛罐），这最初是一种药店用来装药膏和草药的马略卡陶罐（majolica）
+  --- evd-islamic-glazed-ceramics-007 [context @ L172] 引文: 750至1258年，包括塞尔柱帝国（1040—1157年）的阿拔斯王朝（the Abassid dynasty）同中国进行了大量贸易，这毫无疑问使其在一定程度上受到中国陶瓷的影响
+
+########## book-of-ingenious-devices (《精巧装置之书》) ##########
+  [字段 title] 850年，巴格达哈里发委任他们编著了包含大量插图的《精巧装置之书》（Book of Ingenious Devices）。[S1 L182]
+  [字段 content] 他们收集了希腊、中国、印度及波斯早期数学家、科学家和工程师创作的文本，从中挑选优质作品予以改进，同时他们自己也发明了许多设备。[S1 L182]
+  [字段 context] 大约在750—1250年，期间被称作伊斯兰的黄金时代，这一时期阿拉伯数学家、科学家及发明家设想并制作了一些特别的机械设备，远早于欧洲类似设备设计或出现的时间。[S1 L180]
+  [字段 critique] 尽管他们将拜占庭菲隆和亚历山大希罗视作楷模，但是其成就已远远超越了这些前辈。[S1 L182]
+  --- evd-book-of-ingenious-devices-001 [title @ L182] 引文: 850年，巴格达哈里发委任他们编著了包含大量插图的《精巧装置之书》（Book of Ingenious Devices）
+  --- evd-book-of-ingenious-devices-002 [content @ L182] 引文: 他们收集了希腊、中国、印度及波斯早期数学家、科学家和工程师创作的文本，从中挑选优质作品予以改进，同时他们自己也发明了许多设备
+  --- evd-book-of-ingenious-devices-003 [context @ L180] 引文: 大约在750—1250年，期间被称作伊斯兰的黄金时代，这一时期阿拉伯数学家、科学家及发明家设想并制作了一些特别的机械设备，远早于欧洲类似设备设计或出现的时间
+  --- evd-book-of-ingenious-devices-004 [critique @ L182] 引文: 尽管他们将拜占庭菲隆和亚历山大希罗视作楷模，但是其成就已远远超越了这些前辈
+
+########## islamic-automatic-control (伊斯兰自动控制装置) ##########
+  [字段 thesis] 不同于希腊前辈，他们对自动控制尤其感兴趣、其设计和发明的设备是后世控制工程领域的先驱。[S1 L184]
+  [字段 constitutive_terms] - 锥形阀：为了实现这一效果，他们需要精通空气静力学和液体静力压，以及应用人类历史上首次有记载的锥形阀作为控制装置。[S1 L184]
+- 故障保险：正如历史学家唐纳德·劳特利奇·希尔（Donald Routledge Hill）所写的那样，他们还设计了现今被称为故障保险系统的装置，如果有过多液体流出管道，设备即会自动停止运转。[S1 L184]
+  [字段 products] 《精巧装置之书》描述了许多自动喷水器；其中一个喷水器可以交替喷出盾形或百合花形的水流；兄弟几人还预想了首个风力驱动的喷泉。[S1 L186]
+  [字段 context] 巴努·穆萨兄弟还构思了一些乐器：一种是水力驱动的风琴，通过升起的针脚在不同气缸间进行转换来演奏，直到19世纪晚期，这还是最基本的机械奏乐方式。[S1 L188]
+  [字段 critique] 像巴努·穆萨兄弟和艾尔·加扎利这样的阿拉伯发明家，比希腊人更注重实践性；他们对自动装置的理解十分超前，但由于生活在工业化之前的社会，他们没有足够的动力去思考这些发明的社会应用。[S1 L202]
+  --- evd-islamic-automatic-control-001 [thesis @ L184] 引文: 不同于希腊前辈，他们对自动控制尤其感兴趣、其设计和发明的设备是后世控制工程领域的先驱
+  --- evd-islamic-automatic-control-002 [constitutive_terms @ L184] 引文: 为了实现这一效果，他们需要精通空气静力学和液体静力压，以及应用人类历史上首次有记载的锥形阀作为控制装置
+  --- evd-islamic-automatic-control-003 [constitutive_terms @ L184] 引文: 正如历史学家唐纳德·劳特利奇·希尔（Donald Routledge Hill）所写的那样，他们还设计了现今被称为故障保险系统的装置，如果有过多液体流出管道，设备即会自动停止运转
+  --- evd-islamic-automatic-control-004 [products @ L186] 引文: 其中一个喷水器可以交替喷出盾形或百合花形的水流，而其拥有两个喷头的改良喷水器可以调节水从单一喷口喷出或者以盾牌的形状喷出
+  --- evd-islamic-automatic-control-005 [context @ L188] 引文: 一种是水力驱动的风琴，通过升起的针脚在不同气缸间进行转换来演奏，直到19世纪晚期，这还是最基本的机械奏乐方式
+  --- evd-islamic-automatic-control-006 [critique @ L202] 引文: 他们对自动装置的理解十分超前，但由于生活在工业化之前的社会，他们没有足够的动力去思考这些发明的社会应用
+
+########## al-jazari (艾尔·加扎利) ##########
+  [字段 identity] 作者艾尔·加扎利（al-Jazari, 1136—1206年）是一位多才多艺的工程师和发明家。[S1 L198]
+  [字段 career] 服务于阿尔图格王朝的三名统治者，这些统治者在11世纪—12世纪间统治了安纳托利亚东部、叙利亚北部和伊拉克北部地区。[S1 L198]
+  [字段 major_work] 艾尔·加扎利于1198年开始撰写此书，历时28年；其对后世的影响堪比阿基米德和巴努·穆萨兄弟。[S1 L200]
+  [字段 contribution] 他因用纸张做出装置的模型和发明机械零件而出名，这些机械零件同他的机械设计不可分离。[S1 L202]
+  [字段 critique] 与其说艾尔·加扎利是工程师，不如说他是手工艺人，他的装置考虑到了实验和错误的可能，并没有严格遵循力学定理。[S1 L202]
+  --- evd-al-jazari-001 [identity @ L198] 引文: 作者艾尔·加扎利（al-Jazari, 1136—1206年）是一位多才多艺的工程师和发明家
+  --- evd-al-jazari-002 [career @ L198] 引文: 服务于阿尔图格王朝的三名统治者，这些统治者在11世纪—12世纪间统治了安纳托利亚东部、叙利亚北部和伊拉克北部地区
+  --- evd-al-jazari-003 [major_work @ L200] 引文: 艾尔·加扎利于1198年开始撰写此书，历时28年。其对后世的影响堪比阿基米德和巴努·穆萨兄弟
+  --- evd-al-jazari-004 [contribution @ L202] 引文: 他因用纸张做出装置的模型和发明机械零件而出名，这些机械零件同他的机械设计不可分离
+  --- evd-al-jazari-005 [critique @ L202] 引文: 与其说艾尔·加扎利是工程师，不如说他是手工艺人，他的装置考虑到了实验和错误的可能，并没有严格遵循力学定理
+
+########## book-of-knowledge-mechanical-devices (《精巧机械装置知识》) ##########
+  [字段 title] 《精巧机械装置知识》（Book of Knowledge of Ingenious Mechanical Devices）于1206年出版。[S1 L198]
+  [字段 content] 这本书详细介绍了各式装置，主要分为六大类水钟和蜡烛钟、饮水器和类似物品、采血和受洗所用的水罐和水盆、可喷射不同形状水柱的喷泉和永久性出屑槽设备、提水机器以及其他各种设备。[S1 L202]
+  [字段 significance] 学者们认为这本书的价值在于它是唯一一本对装置结构进行详细介绍的书籍，技艺精湛的匠人能够通过书的说明制造出这些装置。[S1 L202]
+  [字段 structure] 水钟显示了十二宫、太阳及月亮的运行轨道，并且还有一个新月状尖头指针，它可以穿过顶部的闸门，使得包含人像的暗门每个小时自动开关一次；当凸轮轴移动杠杆时，五个乐师自动会演奏音乐（图4.08）。[S1 L202]
+  [字段 context] 相较同类型的另一本较晚出的书《精巧机械装置知识》于1206年出版。[S1 L198]
+  --- evd-book-of-knowledge-mechanical-devices-001 [title @ L198] 引文: 《精巧机械装置知识》（Book of Knowledge of Ingenious Mechanical Devices）于1206年出版
+  --- evd-book-of-knowledge-mechanical-devices-002 [content @ L202] 引文: 这本书详细介绍了各式装置，主要分为六大类水钟和蜡烛钟、饮水器和类似物品、采血和受洗所用的水罐和水盆、可喷射不同形状水柱的喷泉和永久性出屑槽设备、提水机器以及其他各种设备
+  --- evd-book-of-knowledge-mechanical-devices-003 [significance @ L202] 引文: 学者们认为这本书的价值在于它是唯一一本对装置结构进行详细介绍的书籍，技艺精湛的匠人能够通过书的说明制造出这些装置
+  --- evd-book-of-knowledge-mechanical-devices-004 [structure @ L202] 引文: 它显示了十二宫、太阳及月亮的运行轨道，并且还有一个新月状尖头指针，它可以穿过顶部的闸门，使得包含人像的暗门每个小时自动开关一次
+  --- evd-book-of-knowledge-mechanical-devices-005 [structure @ L202] 引文: 当凸轮轴移动杠杆时，五个乐师自动会演奏音乐（图4.08）
+
+########## white-medieval-technology (《中世纪科技和社会变革》) ##########
+  [字段 title] 小林恩·怀特（Lynn White Jr.）的《中世纪科技和社会变革》（Medieval Technology and Social Change）。[S1 L208]
+  [字段 significance] 小林恩·怀特（Lynn White Jr.）的《中世纪科技和社会变革》（Medieval Technology and Social Change）是一篇标准文本。[S1 L208]
+  [字段 usage] 历史学家小林恩·怀特（Lynn White Jr.）认为，中世纪时的马镫有助于马匹和骑手在作战中达到最完美的状态。[S1 L27]
+  --- evd-white-medieval-technology-001 [title @ L208] 引文: 小林恩·怀特（Lynn White Jr.）的《中世纪科技和社会变革》（Medieval Technology and Social Change）
+  --- evd-white-medieval-technology-002 [significance @ L208] 引文: 小林恩·怀特（Lynn White Jr.）的《中世纪科技和社会变革》（Medieval Technology and Social Change）是一篇标准文本
+  --- evd-white-medieval-technology-003 [usage @ L27] 引文: 历史学家小林恩·怀特（Lynn White Jr.）认为，中世纪时的马镫有助于马匹和骑手在作战中达到最完美的状态
+
+########## gimpel-medieval-machine (《中世纪机器：中世纪工业革命》) ##########
+  [字段 title] 珍·吉姆佩尔（Jean Gimpel）的《中世纪机器：中世纪工业革命》（The Medieval Machine: The Industrial Revolution of the Middle Ages）与《大教堂建设者》（The Cathedral Builders）。[S1 L208]
+  [字段 usage] 我还参考了珍·吉姆佩尔（Jean Gimpel）的《中世纪机器：中世纪工业革命》一书，以获取欧洲这一时期的环境状况，并从其《大教堂建设者》（The Cathedral Builders）一书中了解大教堂设计与施工是如何进行组织的。[S1 L208]
+  [字段 significance] 吉姆·佩尔（Jean Gimpel）曾明确指出，工业化的出现对西欧自然环境造成了破坏性的影响。[S1 L78]
+  --- evd-gimpel-medieval-machine-001 [title @ L208] 引文: 珍·吉姆佩尔（Jean Gimpel）的《中世纪机器：中世纪工业革命》（The Medieval Machine: The Industrial Revolution of the Middle Ages）一书
+  --- evd-gimpel-medieval-machine-002 [usage @ L208] 引文: 并从其《大教堂建设者》（The Cathedral Builders）一书中了解大教堂设计与施工是如何进行组织的
+  --- evd-gimpel-medieval-machine-003 [significance @ L78] 引文: 吉姆·佩尔（Jean Gimpel）曾明确指出，工业化的出现对西欧自然环境造成了破坏性的影响
+
+########## lucas-industrial-milling (《工业轧机：中世纪欧洲工业革命调查》) ##########
+  [字段 title] 亚当·罗伯特·卢卡斯（Adam Robert Lucas）在他的文章《古代和中世纪世界的工业轧机：中世纪欧洲工业革命调查》（Industrial Milling in the Ancient and Medieval Worlds: A Survey of the Evidence for an Industrial Revolution in Medieval Europe）。[S1 L208]
+  [字段 publication] 出自《科技和文化》（2005年1月刊）。[S1 L208]
+  [字段 usage] 卢卡斯指出这些水磨的数量不仅比此前宣称的少，而且这一工具已经在希腊人、罗马人、中国人以及伊斯兰社会的民众中得到广泛应用。[S1 L72]
+  [字段 significance] 中世纪欧洲工业革命调查。[S1 L208]
+  --- evd-lucas-industrial-milling-001 [title @ L208] 引文: 《古代和中世纪世界的工业轧机：中世纪欧洲工业革命调查》（Industrial Milling in the Ancient and Medieval Worlds: A Survey of the Evidence for an Industrial Revolution in Medieval E
+  --- evd-lucas-industrial-milling-002 [publication @ L208] 引文: 出自《科技和文化》（2005年1月刊）
+  --- evd-lucas-industrial-milling-003 [usage @ L72] 引文: 卢卡斯指出这些水磨的数量不仅比此前宣称的少，而且这一工具已经在希腊人、罗马人、中国人以及伊斯兰社会的民众中得到广泛应用
+  --- evd-lucas-industrial-milling-004 [significance @ L208] 引文: 并将其同工业革命何时兴起的问题联系起来
+
+########## pirenne-medieval-cities (《中世纪城市》) ##########
+  [字段 title] 亨利·皮雷纳（Henri Pirenne）撰写的两本书《中世纪城市》（Medieval Cities）和《中世纪欧洲经济社会史》（Economic and Social History of Medieval Europe）。[S1 L208]
+  [字段 usage] 提供了中世纪日常生活方方面面的有用描述。[S1 L208]
+  [字段 significance] 亨利·皮雷纳（Henri Pirenne）认为，相比土地所有权的保障，这一阶层的存在具有很大的不确定性。[S1 L23]
+  --- evd-pirenne-medieval-cities-001 [title @ L208] 引文: 亨利·皮雷纳（Henri Pirenne）撰写的两本书《中世纪城市》（Medieval Cities）和《中世纪欧洲经济社会史》（Economic and Social History of Medieval Europe）
+  --- evd-pirenne-medieval-cities-002 [usage @ L208] 引文: 提供了中世纪日常生活方方面面的有用描述
+  --- evd-pirenne-medieval-cities-003 [significance @ L23] 引文: 亨利·皮雷纳（Henri Pirenne）认为，相比土地所有权的保障，这一阶层的存在具有很大的不确定性
+
+########## rubin-islamic-metalwork (《伊斯兰金工》) ##########
+  [字段 title] 诺曼·鲁宾（Norman Rubin）在网上发表的文章《伊斯兰金工》（“Islamic Metalwork”）。[S1 L208]
+  [字段 usage] 诺曼·鲁宾（Norman Rubin）在网上发表的文章《伊斯兰金工》（“Islamic Metalwork”）对该主题进行了简明扼要的叙述。[S1 L208]
+  [字段 significance] 正如诺曼·鲁宾（Norman A. Rubin）提到的，金属器制造通常有一种家族传统。[S1 L168]
+  --- evd-rubin-islamic-metalwork-001 [title @ L208] 引文: 诺曼·鲁宾（Norman Rubin）在网上发表的文章《伊斯兰金工》（“Islamic Metalwork”）
+  --- evd-rubin-islamic-metalwork-002 [usage @ L208] 引文: 对该主题进行了简明扼要的叙述
+  --- evd-rubin-islamic-metalwork-003 [significance @ L168] 引文: 正如诺曼·鲁宾（Norman A. Rubin）提到的，金属器制造通常有一种家族传统
+
+########## welch-muslim-calligraphy (《穆斯林世界的书法艺术》) ##########
+  [字段 title] 安德鲁·韦尔奇（Andrew Welch）的《穆斯林世界的书法艺术》（Calligraphy in the Arts of the Muslim World）。[S1 L208]
+  [字段 usage] 同时从安德鲁·韦尔奇（Andrew Welch）的《穆斯林世界的书法艺术》（Calligraphy in the Arts of the Muslim World）中也了解到阿拉伯书法的相关信息。[S1 L208]
+  --- evd-welch-muslim-calligraphy-001 [title @ L208] 引文: 安德鲁·韦尔奇（Andrew Welch）的《穆斯林世界的书法艺术》（Calligraphy in the Arts of the Muslim World）
+  --- evd-welch-muslim-calligraphy-002 [usage @ L208] 引文: 同时从安德鲁·韦尔奇（Andrew Welch）的《穆斯林世界的书法艺术》（Calligraphy in the Arts of the Muslim World）中也了解到阿拉伯书法的相关信息
+
+########## terracotta-army-modular (兵马俑模块化生产) ##########
+  [字段 medium] 一些印刻在人俑上的名字显示，他们的生产者不是希腊和罗马雕像的创造者那样的雕塑家，而是掌握了如何制造陶瓷模块并将其组合在一起制作陶俑的陶工。[S1 L19]
+  [字段 structure] 每个陶俑一般由七大部分组成，需要分别塑造然后用湿黏土粘接；一旦模块的基本形状完成，陶工即用手工添加细节。[S1 L19]
+  [字段 tools] 生产过程不采用装配线，而是小队工人在监工的管理下使用相同的、数量有限的基本部件进行制作。[S1 L19]
+  [字段 design_significance] 陶俑呈现的各种不同的姿势和状态源于工人的创造性组合方式；例如，两种类型的脚和腿与八种不同的躯干和头部的组合。[S1 L19]
+  [字段 context] 陶瓷模块的使用和陶俑组装工人的团队组织标志着中国对批量生产技术的思考和探索；有证据表明，早在公元前3000年就有模块化生产的陶罐。[S1 L25]
+  [字段 critique] 在秦朝，组织大量的生产工人在较短的时期内制造皇帝的「军队」，这种管理技术更像是出自一家工厂，而非出自古代地中海世界或中国之前的朝代占据主导地位的小作坊。[S1 L25]
+  --- evd-terracotta-army-modular-001 [medium @ L19] 引文: 一些印刻在人俑上的名字显示，他们的生产者不是希腊和罗马雕像的创造者那样的雕塑家，而是掌握了如何制造陶瓷模块并将其组合在一起制作陶俑的陶工
+  --- evd-terracotta-army-modular-002 [structure @ L19] 引文: 每个陶俑一般由七大部分组成，需要分别塑造然后用湿黏土粘接
+  --- evd-terracotta-army-modular-003 [tools @ L19] 引文: 生产过程不采用装配线，而是小队工人在监工的管理下使用相同的、数量有限的基本部件进行制作
+  --- evd-terracotta-army-modular-004 [design_significance @ L19] 引文: 陶俑呈现的各种不同的姿势和状态源于工人的创造性组合方式
+  --- evd-terracotta-army-modular-005 [context @ L25] 引文: 有证据表明，早在公元前3000年就有模块化生产的陶罐
+  --- evd-terracotta-army-modular-006 [critique @ L25] 引文: 这种管理技术更像是出自一家工厂，而非出自古代地中海世界或中国之前的朝代占据主导地位的小作坊
+
+########## han-lacquer-workshop (汉代漆器工厂分工) ##########
+  [字段 steps] 在漆器生产中，劳动分工明确，工匠工种包括漆匠、轮金工、画家和抛光工。[S1 L27]
+  [字段 role_division] 他们皆由监工监管，在使用组合模具的青铜器铸造中也存在类似的小型分工，而这一过程中也包含了几种不同技术专长的工匠。[S1 L27]
+  [字段 products] 漆器作为奢侈品，主要由朝廷控制的工厂生产并供给皇室和各种朝廷机构的官员使用。[S1 L27]
+  [字段 context] 早期工厂式的生产制度从公元前206年秦朝时期获得成功并存续至公元220年，它在汉代漆器的生产中同样发挥着显著作用。[S1 L27]
+  --- evd-han-lacquer-workshop-001 [steps @ L27] 引文: 在漆器生产中，劳动分工明确，工匠工种包括漆匠、轮金工、画家和抛光工
+  --- evd-han-lacquer-workshop-002 [role_division @ L27] 引文: 他们皆由监工监管，在使用组合模具的青铜器铸造中也存在类似的小型分工
+  --- evd-han-lacquer-workshop-003 [products @ L27] 引文: 漆器作为奢侈品，主要由朝廷控制的工厂生产并供给皇室和各种朝廷机构的官员使用
+  --- evd-han-lacquer-workshop-004 [context @ L27] 引文: 早期工厂式的生产制度从公元前206年秦朝时期获得成功并存续至公元220年
+
+########## chinese-ceramic-sequence (中国瓷器技术序列) ##########
+  [字段 thesis] 早在商朝，中国就能生产白陶；到7世纪的唐朝时期，在陶瓷行业已经能够生产出一种称之为白瓷的瓷器。[S1 L29]
+  [字段 constitutive_terms] - 青花：在14世纪，一种在瓷器上用蓝色氧化钴料绘制纹饰图像，然后上釉和烧窑的技术首先出现在景德镇，这就是欧洲人梦寐以求的著名「青花」（blue-and-white）制品。[S1 L29]
+- 定窑：龙泉窑专门生产青瓷，而定窑则以生产纯净的白瓷闻名；定窑的代表是有浅刻莲花和缠枝纹的牙白釉瓷盘。[S1 L53]
+  [字段 evolution] 到了10世纪，他们能把陶瓷器制作得如同现今的餐具一样薄。[S1 L29]
+  [字段 products] 其他的窑炉有：生产青瓷的越窑、建窑、耀州窑；生产有乳浊釉和窑变釉瓷的钧窑；擅长生产黑白花瓷器的磁州窑以及将有色釉料添加到白瓷中的青白窑。[S1 L57]
+  [字段 critique] 定窑的一个重要的发明是使用了呈阶梯式叠置的筒形窑具，以此增加一次性烧制的数量。[S1 L55]
+  --- evd-chinese-ceramic-sequence-001 [thesis @ L29] 引文: 早在商朝，中国就能生产白陶
+  --- evd-chinese-ceramic-sequence-002 [thesis @ L29] 引文: 到7世纪的唐朝时期，在陶瓷行业已经能够生产出一种称之为白瓷的瓷器
+  --- evd-chinese-ceramic-sequence-003 [constitutive_terms @ L29] 引文: 在14世纪，一种在瓷器上用蓝色氧化钴料绘制纹饰图像，然后上釉和烧窑的技术首先出现在景德镇
+  --- evd-chinese-ceramic-sequence-004 [constitutive_terms @ L53] 引文: 龙泉窑专门生产青瓷，而定窑则以生产纯净的白瓷闻名
+  --- evd-chinese-ceramic-sequence-005 [evolution @ L29] 引文: 到了10世纪，他们能把陶瓷器制作得如同现今的餐具一样薄
+  --- evd-chinese-ceramic-sequence-006 [products @ L57] 引文: 其他的窑炉有：生产青瓷的越窑、建窑、耀州窑；生产有乳浊釉和窑变釉瓷的钧窑
+  --- evd-chinese-ceramic-sequence-007 [critique @ L55] 引文: 定窑的一个重要的发明是使用了呈阶梯式叠置的筒形窑具，以此增加一次性烧制的数量
+
+########## chinese-junk (中式帆船（舢板）) ##########
+  [字段 structure] 它在许多方面不同于腓尼基人的船舶设计，其中之一是其方形船尾和平底船体（图5.02）。[S1 L31]
+  [字段 design_significance] 与腓尼基战船的横帆不同，中式帆船的帆可以向内转向以适应顶风航行。[S1 L31]
+  [字段 function] 汉代之后的朝代继续为贸易尤其是战争等特殊目的改良帆船。[S1 L31]
+  [字段 context] 历史学家H.沃灵顿·史密斯（H.Warrington Smyth）认为，中式帆船是一种高效的设计，特别适合航行于狂风暴雨的海区。[S1 L31]
+  [字段 evolution] 到明朝（15至17世纪期间），军事指挥官曾指挥着多达400艘船的舰队投入战斗。[S1 L31]
+  --- evd-chinese-junk-001 [structure @ L31] 引文: 它在许多方面不同于腓尼基人的船舶设计，其中之一是其方形船尾和平底船体（图5.02）
+  --- evd-chinese-junk-002 [design_significance @ L31] 引文: 与腓尼基战船的横帆不同，中式帆船的帆可以向内转向以适应顶风航行
+  --- evd-chinese-junk-003 [function @ L31] 引文: 汉代之后的朝代继续为贸易尤其是战争等特殊目的改良帆船
+  --- evd-chinese-junk-004 [context @ L31] 引文: 历史学家H.沃灵顿·史密斯（H.Warrington Smyth）认为，中式帆船是一种高效的设计，特别适合航行于狂风暴雨的海区
+  --- evd-chinese-junk-005 [evolution @ L31] 引文: 到明朝（15至17世纪期间），军事指挥官曾指挥着多达400艘船的舰队投入战斗
+
+########## song-commerce (宋代商业与市场体系) ##########
+  [字段 thesis] 他们建立伙伴关系和股份公司，将股东和管理者分开，在大城市他们组织了根据所售商品分类的行会。[S1 L43]
+  [字段 constitutive_terms] - 定价与分销：这使得商人们可以设定价格，并在批发商和店主之间分配销售。[S1 L43]
+- 小企业家：虽然政府和私营企业主导了市场，但也有相当多的小企业家从蓬勃发展的经济中获利。[S1 L45]
+  [字段 context] 宋朝支持商业扩张，与世界许多地区发展了贸易关系；商人从事对外贸易，通过对贸易船舶投资进行商业往来。[S1 L43]
+  [字段 evolution] 一个全国性的市场体系发展了起来，造福了许多人的财富走向繁荣进步。[S1 L45]
+  [字段 critique] 为了促进国内贸易和弥补铸币出现的铜缺口，宋朝廷推出了世界上最早的纸币，这最初在特定的区域有限使用，但在金银储备的支撑下，纸币开始在全国范围内使用。[S1 L51]
+  --- evd-song-commerce-001 [thesis @ L43] 引文: 他们建立伙伴关系和股份公司，将股东和管理者分开，在大城市他们组织了根据所售商品分类的行会
+  --- evd-song-commerce-002 [constitutive_terms @ L43] 引文: 这使得商人们可以设定价格，并在批发商和店主之间分配销售
+  --- evd-song-commerce-003 [constitutive_terms @ L45] 引文: 虽然政府和私营企业主导了市场，但也有相当多的小企业家从蓬勃发展的经济中获利
+  --- evd-song-commerce-004 [context @ L43] 引文: 宋朝支持商业扩张，与世界许多地区发展了贸易关系
+  --- evd-song-commerce-005 [evolution @ L45] 引文: 一个全国性的市场体系发展了起来，造福了许多人的财富走向繁荣进步
+  --- evd-song-commerce-006 [critique @ L51] 引文: 为了促进国内贸易和弥补铸币出现的铜缺口，宋朝廷推出了世界上最早的纸币，这最初在特定的区域有限使用，但在金银储备的支撑下，纸币开始在全国范围内使用
+
+########## song-agriculture-steel (宋代农业与钢铁：未转化的工业革命) ##########
+  [字段 thesis] 在此期间，中国生产了大量的钢铁，这让一些历史学家将其视作早期工业革命，而它并没有像欧洲成熟的工业革命一样激发经济发展和帝国的野心。[S1 L61]
+  [字段 constitutive_terms] - 曲辕犁：如改良了唐朝的曲辕犁，铁犁被设计出来专门用于开垦荒地，上面还附加了短厚的刀片，用于切断芦苇和根茎。[S1 L59]
+- 秧马与翻水车：另一个被称作「秧马」的工具方便了种植活动，而木制翻水车则被用来提水灌溉农田。[S1 L59]
+  [字段 products] 除了犁刀，中国还将钢铁用于大规模生产多种物品，包括锤子、针、船钉、悬索桥的链条和其他日益增长的国内和对外贸易中所需要的物品。[S1 L61]
+  [字段 context] 宋朝除高质量的装饰艺术和瓷器外，还产生了大量的发明；虽然大多数发明用在军事领域，但农业方面也有巨大进步。[S1 L59]
+  --- evd-song-agriculture-steel-001 [thesis @ L61] 引文: 在此期间，中国生产了大量的钢铁，这让一些历史学家将其视作早期工业革命，而它并没有像欧洲成熟的工业革命一样激发经济发展和帝国的野心
+  --- evd-song-agriculture-steel-002 [constitutive_terms @ L59] 引文: 铁犁被设计出来专门用于开垦荒地，上面还附加了短厚的刀片，用于切断芦苇和根茎
+  --- evd-song-agriculture-steel-003 [constitutive_terms @ L59] 引文: 另一个被称作“秧马”的工具方便了种植活动，而木制翻水车则被用来提水灌溉农田
+  --- evd-song-agriculture-steel-004 [products @ L61] 引文: 除了犁刀，中国还将钢铁用于大规模生产多种物品，包括锤子、针、船钉、悬索桥的链条
+  --- evd-song-agriculture-steel-005 [context @ L59] 引文: 虽然大多数发明用在军事领域，但农业方面也有巨大进步
+
+########## wujing-zongyao (《武经总要》) ##########
+  [字段 title] 火药的配方最早被记录于1044年出版的《武经总要》（最重要军事技术的集合）中。[S1 L63]
+  [字段 content] 这本插图丰富的中文专著涵盖了从海军战舰、火攻船到喷火器、发射机等许多类型的武器。[S1 L63]
+  [字段 significance] 早早领先于1250年罗吉尔·培根的《论艺术和自然界的秘密以及论魔法的荒诞的信》中提到的火药成分。[S1 L63]
+  [字段 structure] 同时也是令人印象深刻的雕版印刷代表作。[S1 L63]
+  --- evd-wujing-zongyao-001 [title @ L63] 引文: 火药的配方最早被记录于1044年出版的《武经总要》（最重要军事技术的集合）中
+  --- evd-wujing-zongyao-002 [content @ L63] 引文: 这本插图丰富的中文专著涵盖了从海军战舰、火攻船到喷火器、发射机等许多类型的武器
+  --- evd-wujing-zongyao-003 [significance @ L63] 引文: 早早领先于1250年罗吉尔·培根的《论艺术和自然界的秘密以及论魔法的荒诞的信》中提到的火药成分
+  --- evd-wujing-zongyao-004 [structure @ L63] 引文: 同时也是令人印象深刻的雕版印刷代表作
+
+########## song-gunpowder-weapons (宋代火药兵器) ##########
+  [字段 thesis] 火药战争的开始远早于黑火药配方的出版。[S1 L65]
+  [字段 constitutive_terms] - 先例：在宋朝之前的五代十国时期，活塞泵喷火器就已在战斗中使用。[S1 L65]
+- 火器工厂：在宋代，有生产使用火药的「火器」大型制造厂，其中包括火长矛、火箭、火焰喷射器和火攻船。[S1 L65]
+  [字段 products] 其他火药驱动的装备包括装满炸药和铸铁外壳的炸弹、在空中爆炸的信号弹、扔向敌人的装满火药的陶瓷或金属容器的早期手榴弹和发射小型炮弹的青铜大炮。[S1 L65]
+  [字段 context] 在宋朝时期，最具突破性的发明是武器，而各种武器的发明则建立于火药的发明之上。[S1 L63]
+  --- evd-song-gunpowder-weapons-001 [thesis @ L65] 引文: 火药战争的开始远早于黑火药配方的出版
+  --- evd-song-gunpowder-weapons-002 [constitutive_terms @ L65] 引文: 在宋朝之前的五代十国时期，活塞泵喷火器就已在战斗中使用
+  --- evd-song-gunpowder-weapons-003 [constitutive_terms @ L65] 引文: 在宋代，有生产使用火药的“火器”大型制造厂，其中包括火长矛、火箭、火焰喷射器和火攻船
+  --- evd-song-gunpowder-weapons-004 [products @ L65] 引文: 其他火药驱动的装备包括装满炸药和铸铁外壳的炸弹、在空中爆炸的信号弹、扔向敌人的装满火药的陶瓷或金属容器的早期手榴弹和发射小型炮弹的青铜大炮
+  --- evd-song-gunpowder-weapons-005 [context @ L63] 引文: 在宋朝时期，最具突破性的发明是武器，而各种武器的发明则建立于火药的发明之上
+
+########## song-paddle-warships (宋代明轮战船) ##########
+  [字段 structure] 宋朝海军建造了由明轮驱动的快船；这些船只都装备了用来发射火药炸弹的弹射器。[S1 L67]
+  [字段 function] 海上活动的兴起是建立常设海军的一个原因，保护商船的同时也保卫着繁荣的宋朝免受外部攻击。[S1 L67]
+  [字段 parameters] 乔瑟芬·李约瑟（Joseph Needham）认为，在1162至1183年之间，海军建造了大量不同大小的明轮船只，一些船只仅一边就有十一个桨轮。[S1 L67]
+  [字段 context] 中国国内对外国奢侈品和香料的高需求孕育了海上贸易，因此获得政府支持的造船产业成为主要产业，进而雇用了许多熟练的工匠。[S1 L67]
+  [字段 evolution] 随之，这也促成了海港建设和改进，如灯塔和港口仓库的建设，泉州、广州和厦门等海港也逐渐兴起。[S1 L67]
+  --- evd-song-paddle-warships-001 [structure @ L67] 引文: 宋朝海军建造了由明轮驱动的快船
+  --- evd-song-paddle-warships-002 [structure @ L67] 引文: 这些船只都装备了用来发射火药炸弹的弹射器
+  --- evd-song-paddle-warships-003 [function @ L67] 引文: 海上活动的兴起是建立常设海军的一个原因，保护商船的同时也保卫着繁荣的宋朝免受外部攻击
+  --- evd-song-paddle-warships-004 [parameters @ L67] 引文: 乔瑟芬·李约瑟（Joseph Needham）认为，在1162至1183年之间，海军建造了大量不同大小的明轮船只，一些船只仅一边就有十一个桨轮
+  --- evd-song-paddle-warships-005 [context @ L67] 引文: 中国国内对外国奢侈品和香料的高需求孕育了海上贸易，因此获得政府支持的造船产业成为主要产业
+
+########## cai-lun-papermaking (蔡伦) ##########
+  [字段 identity] 中国在汉朝的一项主要创新发明是纸，这要归功于汉和帝时期的一位官员蔡伦（50-121年）。[S1 L71]
+  [字段 major_work] 在105年的发明。[S1 L71]
+  [字段 contribution] 将不同种类的天然纤维浸泡在大水桶里，然后捣碎成浆稀释，之后用筛子浸入纸浆溶液中提取一定量的纸浆淋去水份，然后提取直到晾干。[S1 L71]
+  [字段 context] 书写的卷轴是由纸张黏合而成，类似于埃及人之前制作的纸莎草卷轴。[S1 L71]
+  --- evd-cai-lun-papermaking-001 [identity @ L71] 引文: 中国在汉朝的一项主要创新发明是纸，这要归功于汉和帝时期的一位官员蔡伦（50-121年）
+  --- evd-cai-lun-papermaking-002 [major_work @ L71] 引文: 在105年的发明
+  --- evd-cai-lun-papermaking-003 [contribution @ L71] 引文: 将不同种类的天然纤维浸泡在大水桶里，然后捣碎成浆稀释，之后用筛子浸入纸浆溶液中提取一定量的纸浆淋去水份
+  --- evd-cai-lun-papermaking-004 [context @ L71] 引文: 书写的卷轴是由纸张黏合而成，类似于埃及人之前制作的纸莎草卷轴
+
+########## woodblock-printing-china (中国雕版印刷) ##########
+  [字段 steps] 书画家或工匠先在宣纸上用毛笔和墨绘画作品和书法，然后将其雕镌在木板上，上墨后就可以印刷。[S1 L73]
+  [字段 products] 雕版印刷被用于印刷最古老的书籍——中国版的《金刚经》（Diamond Sutra）；这是一本早期手卷形式的佛教文本。[S1 L73]
+  [字段 parameters] 据说大约在公元770年，凸版印刷已经非常发达。[S1 L73]
+  [字段 context] 这类似于欧洲几个世纪后产生的木版印刷方式。[S1 L73]
+  --- evd-woodblock-printing-china-001 [steps @ L73] 引文: 书画家或工匠先在宣纸上用毛笔和墨绘画作品和书法，然后将其雕镌在木板上，上墨后就可以印刷
+  --- evd-woodblock-printing-china-002 [products @ L73] 引文: 雕版印刷被用于印刷最古老的书籍——中国版的《金刚经》（Diamond Sutra）
+  --- evd-woodblock-printing-china-003 [products @ L73] 引文: 这是一本早期手卷形式的佛教文本，在868年的唐朝（图5.04）时期出版
+  --- evd-woodblock-printing-china-004 [parameters @ L73] 引文: 据说大约在公元770年，凸版印刷已经非常发达
+  --- evd-woodblock-printing-china-005 [context @ L73] 引文: 这类似于欧洲几个世纪后产生的木版印刷方式
+
+########## tang-cursive-calligraphy (唐代草书) ##########
+  [字段 thesis] 然而，雕版印刷并没有取代书法，书法仍然是一种受人尊敬的艺术。[S1 L81]
+  [字段 constitutive_terms] - 张旭：张旭是唐玄宗统治时期的一名官员，被誉为饮中八仙之一；他是楷书大师，但其最出名的是草书。[S1 L81]
+- 怀素：怀素是一个和尚，在进入首都长安后得到杰出诗人们的关注，其草书书法举世闻名。[S1 L81]
+  [字段 evolution] 其草书风格据说是受一位舞者的启发；这在其据传是他的书法作品《古诗四帖》中表现得十分明显；在书帖中可以看到他笔法之韵律。[S1 L81]
+  --- evd-tang-cursive-calligraphy-001 [thesis @ L81] 引文: 然而，雕版印刷并没有取代书法，书法仍然是一种受人尊敬的艺术
+  --- evd-tang-cursive-calligraphy-002 [constitutive_terms @ L81] 引文: 张旭是唐玄宗统治时期的一名官员，被誉为饮中八仙之一
+  --- evd-tang-cursive-calligraphy-003 [constitutive_terms @ L81] 引文: 他是楷书大师，但其最出名的是草书
+  --- evd-tang-cursive-calligraphy-004 [constitutive_terms @ L81] 引文: 怀素是一个和尚，在进入首都长安后得到杰出诗人们的关注，其草书书法举世闻名
+  --- evd-tang-cursive-calligraphy-005 [evolution @ L81] 引文: 其草书风格据说是受一位舞者的启发
+
+########## bi-sheng-movable-type (毕昇) ##########
+  [字段 identity] 毕昇（990—1051年）。[S1 L83]
+  [字段 major_work] 毕昇（990—1051年）在1045年左右发明的活字印刷术，这项技术早早领先于欧洲的古腾堡。[S1 L83]
+  [字段 contribution] 毕昇使用胶泥片刻字，然后烧制成陶一字一印，使用时根据需要的文字编排，字模可以重复使用。[S1 L85]
+  [字段 career] 毕昇原为印刷的雕版工，他发现雕版费时费力，仅能使用一次，新书就需要雕新版，从而启发了他发明了活字版印刷的方法。[S1 L85]
+  [字段 context] 宋代的科学家和官员沈括（1031—1095年）在其1088年出版的《梦溪笔谈》手稿中记载了这一发明。[S1 L83]
+  --- evd-bi-sheng-movable-type-001 [identity @ L83] 引文: 毕昇（990—1051年）
+  --- evd-bi-sheng-movable-type-002 [major_work @ L83] 引文: 在1045年左右发明的活字印刷术，这项技术早早领先于欧洲的古腾堡
+  --- evd-bi-sheng-movable-type-003 [contribution @ L85] 引文: 毕昇使用胶泥片刻字，然后烧制成陶一字一印，使用时根据需要的文字编排，字模可以重复使用
+  --- evd-bi-sheng-movable-type-004 [career @ L85] 引文: 毕昇原为印刷的雕版工，他发现雕版费时费力，仅能使用一次，新书就需要雕新版，从而启发了他发明了活字版印刷的方法
+  --- evd-bi-sheng-movable-type-005 [context @ L83] 引文: 宋代的科学家和官员沈括（1031—1095年）在其1088年出版的《梦溪笔谈》手稿中记载了毕昇
+
+########## wang-zhen-type-disc (王祯与转轮排字盘) ##########
+  [字段 identity] 元代的一位官员王祯（1290—1333年）。[S1 L87]
+  [字段 major_work] 在1298年左右开发了一个替代毕昇使用胶泥制字的方法，他把文字刻在木块上，并设计了一种用以固定排列文字的框架。[S1 L87]
+  [字段 contribution] 他对中国印刷术最重要的贡献也许是旋转台上的字盘，这可以更有效地储存字符（图5.05）。[S1 L87]
+  [字段 career] 根据中国官方韵律书中的音调，王祯创建了一个整合汉字的系统；他的系统涉及两张表，一张是从书中得来的押韵类型表，另一张是最常用的字符表。[S1 L87]
+  [字段 critique] 王祯也尝试过用锡制成字符，但锡字块吸墨性差，实验就因此终止了。[S1 L90]
+  --- evd-wang-zhen-type-disc-001 [identity @ L87] 引文: 元代的一位官员王祯（1290—1333年）
+  --- evd-wang-zhen-type-disc-002 [major_work @ L87] 引文: 在1298年左右开发了一个替代毕昇使用胶泥制字的方法，他把文字刻在木块上，并设计了一种用以固定排列文字的框架
+  --- evd-wang-zhen-type-disc-003 [contribution @ L87] 引文: 他对中国印刷术最重要的贡献也许是旋转台上的字盘，这可以更有效地储存字符（图5.05）
+  --- evd-wang-zhen-type-disc-004 [career @ L87] 引文: 根据中国官方韵律书中的音调，王祯创建了一个整合汉字的系统
+  --- evd-wang-zhen-type-disc-005 [critique @ L90] 引文: 王祯也尝试过用锡制成字符，但锡字块吸墨性差，实验就因此终止了
+
+########## huang-tingjian-calligraphy (黄庭坚) ##########
+  [字段 identity] 黄庭坚（1045—1105年）是宋代杰出的书法家，他不仅在书法方面有卓越之处，也是一位著名的画家和诗人。[S1 L92]
+  [字段 major_work] 他的主要作品是《廉颇蔺相如列传》（1095年），卷轴近60英尺长，有近1,200个文字。[S1 L92]
+  [字段 contribution] 像前辈一样，他相信书法应该是一个自我表达的媒介。[S1 L92]
+  [字段 critique] 它描述了公元前3世纪赵国两名官员的竞争，然而其中的文字却被解读为北宋政治的党派相争，诠释了北宋的政治背景；由此导致黄庭坚被贬谪到了南方的一个城市。[S1 L92]
+  --- evd-huang-tingjian-calligraphy-001 [identity @ L92] 引文: 黄庭坚（1045—1105年）是宋代杰出的书法家，他不仅在书法方面有卓越之处，也是一位著名的画家和诗人
+  --- evd-huang-tingjian-calligraphy-002 [major_work @ L92] 引文: 他的主要作品是《廉颇蔺相如列传》（1095年），卷轴近60英尺长，有近1,200个文字
+  --- evd-huang-tingjian-calligraphy-003 [contribution @ L92] 引文: 像前辈一样，他相信书法应该是一个自我表达的媒介
+  --- evd-huang-tingjian-calligraphy-004 [critique @ L92] 引文: 然而其中的文字却被解读为北宋政治的党派相争，诠释了北宋的政治背景
+
+########## japan-chinese-technology-adoption (日本吸收中国技术) ##########
+  [字段 thesis] 7世纪初，日本已经吸收了大量来自中国的科技和文化影响。[S1 L96]
+  [字段 constitutive_terms] - 传播路径：更早以前，汉武帝已占领满洲里和朝鲜北部，其军队在那里建立了几个郡，成为中国文化进入日本的一个强大基地。[S1 L96]
+- 象征性输入：一些学者注意到，中国的武器是作为稀有物品或财富的象征，并非因具备实用功能进入日本。[S1 L96]
+- 移民与思想：随后，中国的织布工和铁匠等工匠移民到日本；在4世纪，中国的表意文字和周代哲学家孔子的思想也随之传入日本。[S1 L96]
+  [字段 context] 直到平安时代，中国文化依旧影响着日本和其他东亚地区的艺术与生活；在710年到784年的奈良时代，随着私人财产的增加，日本从中国学习的中央集权的模式逐渐地改变了日本。[S1 L100]
+  [字段 critique] 通过发掘出土的日本古器物发现，模仿唐朝以前的中国文化曾经是日本工匠的一个固定模式。[S1 L104]
+  [字段 evolution] 随后的794年，日本在平安京，即现今的京都建立了朝廷。[S1 L100]
+  --- evd-japan-chinese-technology-adoption-001 [thesis @ L96] 引文: 7世纪初，日本已经吸收了大量来自中国的科技和文化影响
+  --- evd-japan-chinese-technology-adoption-002 [constitutive_terms @ L96] 引文: 更早以前，汉武帝已占领满洲里和朝鲜北部，其军队在那里建立了几个郡，成为中国文化进入日本的一个强大基地
+  --- evd-japan-chinese-technology-adoption-003 [constitutive_terms @ L96] 引文: 一些学者注意到，中国的武器是作为稀有物品或财富的象征，并非因具备实用功能进入日本
+  --- evd-japan-chinese-technology-adoption-004 [constitutive_terms @ L96] 引文: 在4世纪，中国的表意文字和周代哲学家孔子的思想也随之传入日本
+  --- evd-japan-chinese-technology-adoption-005 [context @ L100] 引文: 在710年到784年的奈良时代，随着私人财产的增加，日本从中国学习的中央集权的模式逐渐地改变了日本
+  --- evd-japan-chinese-technology-adoption-006 [critique @ L104] 引文: 通过发掘出土的日本古器物发现，模仿唐朝以前的中国文化曾经是日本工匠的一个固定模式
+
+########## japanese-sword (日本刀) ##########
+  [字段 structure] 这是一种用双手握住用来削切的刀而不是用来刺的剑（图5.06）。[S1 L104]
+  [字段 function] 它的刀锋微微弯曲，使其成为一种更有效的对抗骑兵的武器，它的受欢迎程度随着骑兵发展成为主要的战斗单位而得到增强。[S1 L104]
+  [字段 context] 铸剑工匠还通过与唐朝、西伯利亚和占据日本北部领土的阿伊努（Ainu）人之间进行贸易来获得他们的技术。[S1 L104]
+  [字段 critique] 木材和金属加工、陶瓷、漆器和纺织生产等工艺技巧都与朝廷相关，这些手艺由大师级的工匠严密保守，只有少数工匠通过学徒培训能够成为继任者。[S1 L104]
+  --- evd-japanese-sword-001 [structure @ L104] 引文: 这是一种用双手握住用来削切的刀而不是用来刺的剑（图5.06）
+  --- evd-japanese-sword-002 [function @ L104] 引文: 它的刀锋微微弯曲，使其成为一种更有效的对抗骑兵的武器，它的受欢迎程度随着骑兵发展成为主要的战斗单位而得到增强
+  --- evd-japanese-sword-003 [context @ L104] 引文: 铸剑工匠还通过与唐朝、西伯利亚和占据日本北部领土的阿伊努（Ainu）人之间进行贸易来获得他们的技术
+  --- evd-japanese-sword-004 [critique @ L104] 引文: 这些手艺由大师级的工匠严密保守，只有少数工匠通过学徒培训能够成为继任者
+
+########## kamakura-shogunate (镰仓幕府) ##########
+  [字段 polity_form] 在镰仓建立了一个军事政府。[S1 L106]
+  [字段 period] 开始了一直持续到1868年明治维新时期的长期军事力量割据。[S1 L106]
+  [字段 context] 平安时代后期，精致的宫廷生活因为新武士阶层的出现而受到挑战。[S1 L106]
+  [字段 evolution] 镰仓幕府尽管没有真正废除朝廷，但成功地对抗了其权威，被认为是日本幕府时代的开始。[S1 L106]
+  [字段 critique] 这些武士最初是在地方建立武装，但后来成为国家用来抵御可能出现起义的力量；通过与贵族联合，他们在朝廷获得了立足点。[S1 L106]
+  --- evd-kamakura-shogunate-001 [polity_form @ L106] 引文: 在镰仓建立了一个军事政府
+  --- evd-kamakura-shogunate-002 [period @ L106] 引文: 开始了一直持续到1868年明治维新时期的长期军事力量割据
+  --- evd-kamakura-shogunate-003 [context @ L106] 引文: 在平安时代后期，精致的宫廷生活因为新武士阶层的出现而受到挑战
+  --- evd-kamakura-shogunate-004 [evolution @ L106] 引文: 镰仓幕府尽管没有真正废除朝廷，但成功地对抗了其权威，被认为是日本幕府时代的开始
+  --- evd-kamakura-shogunate-005 [critique @ L106] 引文: 这些武士最初是在地方建立武装，但后来成为国家用来抵御可能出现起义的力量
+
+########## kana-writing-system (假名文字) ##########
+  [字段 definition] 在9世纪，在简化汉字的基础上，他们又创建了两个音节表——平假名和片假名，用此来代表语音；这两者都是假名。[S1 L114]
+  [字段 historical_usage] 平假名文字来源于中国书法的草书。[S1 L116]
+  [字段 distinction] 在采用音节表之前，日本人用中国常规文字（楷书）书写，这被称为「男手」（otokode）或男性书写，而女性使用名为「sosho」的草书。[S1 L116]
+  [字段 context] 和中国联系紧密时期，日本用中国的文字书写自己的语言，他们称之为「汉字」（kanji）。[S1 L114]
+  [字段 evolution] 最终，一种由数千个中文汉字加假名组合而成的混合书写方式成为书面日语的标准。[S1 L116]
+  --- evd-kana-writing-system-001 [definition @ L114] 引文: 在9世纪，在简化汉字的基础上，他们又创建了两个音节表——平假名和片假名，用此来代表语音
+  --- evd-kana-writing-system-002 [definition @ L114] 引文: 这两者都是假名
+  --- evd-kana-writing-system-003 [historical_usage @ L116] 引文: 平假名文字来源于中国书法的草书
+  --- evd-kana-writing-system-004 [distinction @ L116] 引文: 在采用音节表之前，日本人用中国常规文字（楷书）书写，这被称为“男手”（otokode）或男性书写，而女性使用名为“sosho”的草书
+  --- evd-kana-writing-system-005 [context @ L114] 引文: 和中国联系紧密时期，日本用中国的文字书写自己的语言，他们称之为“汉字”（kanji）
+  --- evd-kana-writing-system-006 [evolution @ L116] 引文: 最终，一种由数千个中文汉字加假名组合而成的混合书写方式成为书面日语的标准
+
+########## tale-of-genji (《源氏物语》) ##########
+  [字段 title] 藤原紫式部的长篇小说《源氏物语》（The Tale of Genji）。[S1 L118]
+  [字段 content] 最初两本书都是手绘插图的画卷。[S1 L118]
+  [字段 context] 在平安时代，女性创作了经久不衰的文学；清少纳言（Sei Shonagon）的宫廷生活回忆录《枕草子》（The Pillow Book）都是突出的代表。[S1 L118]
+  [字段 evolution] 它们第一次作为流通的副本也由手工完成，直到17世纪的时候才用雕版批量印刷。[S1 L118]
+  --- evd-tale-of-genji-001 [title @ L118] 引文: 藤原紫式部的长篇小说《源氏物语》（The Tale of Genji）
+  --- evd-tale-of-genji-002 [content @ L118] 引文: 最初两本书都是手绘插图的画卷
+  --- evd-tale-of-genji-003 [context @ L118] 引文: 在平安时代，女性创作了经久不衰的文学
+  --- evd-tale-of-genji-004 [evolution @ L118] 引文: 它们第一次作为流通的副本也由手工完成，直到17世纪的时候才用雕版批量印刷
+
+########## japanese-calligraphy-three-traces (日本书法三迹) ##########
+  [字段 thesis] 在8世纪，日本的书法风格开始出现。[S1 L120]
+  [字段 constitutive_terms] - 小野道风：小野道风（Ono Michikaze, 894—966年）是一位政府官员，也是一个诗人和书法家，他是这种新书法风格的创始人。[S1 L120]
+- 三迹：藤原佐理（Fujiwara Sukemasa, 944—998年）和藤原行成（Fujiwara Yukinari, 972—1027年）精炼了他的创新，和小野道风一起被称作日本书法史上的「三迹」。[S1 L120]
+  [字段 context] 书法仍然是宫廷的一门艺术，贵族阶层通过抄写中国的诗词学习书法。[S1 L120]
+  [字段 evolution] 他的作品受到4世纪中国行书大家王羲之（年代不详）的一些影响；道风在原本有严格结构的中国书法基础上增添了更多的自由运动感。[S1 L120]
+  --- evd-japanese-calligraphy-three-traces-001 [thesis @ L120] 引文: 在8世纪，日本的书法风格开始出现
+  --- evd-japanese-calligraphy-three-traces-002 [constitutive_terms @ L120] 引文: 小野道风（Ono Michikaze, 894—966年）是一位政府官员，也是一个诗人和书法家，他是这种新书法风格的创始人
+  --- evd-japanese-calligraphy-three-traces-003 [constitutive_terms @ L120] 引文: 藤原佐理（Fujiwara Sukemasa, 944—998年）和藤原行成（Fujiwara Yukinari, 972—1027年）精炼了他的创新，和小野道风一起被称作日本书法史上的“三迹”
+  --- evd-japanese-calligraphy-three-traces-004 [context @ L120] 引文: 书法仍然是宫廷的一门艺术，贵族阶层通过抄写中国的诗词学习书法
+  --- evd-japanese-calligraphy-three-traces-005 [evolution @ L120] 引文: 道风在原本有严格结构的中国书法基础上增添了更多的自由运动感
+
+########## caste-and-indian-craft (种姓制度与印度工艺) ##########
+  [字段 thesis] 印度虽然在亚洲是仅次于中国的第二大地理区域，但其在生产和印刷文化方面的发展要缓慢得多；原因之一是种姓制度，它严格限制个人，只能做特定的工作。[S1 L124]
+  [字段 constitutive_terms] - 社会等级：在一个高度分层的文化中，这些物品显然是为皇室成员生产的，而工匠们的社会等级远在战士、艺术家和管理员之下。[S1 L124]
+- 薄纱：最引人注目的印度早期产品是棉花，尤其是轻飘飘的薄纱，罗马人称之为「编织的风」（woven wind）。[S1 L124]
+  [字段 context] 印度的艺术、哲学和文学在笈多王朝（Gupta）时期（320—500年）繁荣起来，但我们几乎对这段时期或之前的工艺不甚了解。[S1 L124]
+  [字段 critique] 棉布的大规模生产使其成为印度商人的重要贸易商品。[S1 L124]
+  [字段 evolution] 早在公元200年，这个国家已经发展出了生产优质钢的技术，并与古老的欧洲、中国和阿拉伯世界广泛进行贸易，这种钢被称作大马士革钢（Damascus steel）。[S1 L134]
+  --- evd-caste-and-indian-craft-001 [thesis @ L124] 引文: 原因之一是种姓制度，它严格限制个人，只能做特定的工作
+  --- evd-caste-and-indian-craft-002 [constitutive_terms @ L124] 引文: 在一个高度分层的文化中，这些物品显然是为皇室成员生产的，而工匠们的社会等级远在战士、艺术家和管理员之下
+  --- evd-caste-and-indian-craft-003 [constitutive_terms @ L124] 引文: 最引人注目的印度早期产品是棉花，尤其是轻飘飘的薄纱，罗马人称之为“编织的风”（woven wind）
+  --- evd-caste-and-indian-craft-004 [context @ L124] 引文: 印度的艺术、哲学和文学在笈多王朝（Gupta）时期（320—500年）繁荣起来，但我们几乎对这段时期或之前的工艺不甚了解
+  --- evd-caste-and-indian-craft-005 [critique @ L124] 引文: 棉布的大规模生产使其成为印度商人的重要贸易商品
+  --- evd-caste-and-indian-craft-006 [evolution @ L134] 引文: 早在公元200年，这个国家已经发展出了生产优质钢的技术，并与古老的欧洲、中国和阿拉伯世界广泛进行贸易，这种钢被称作大马士革钢（Damascus steel）
+
+########## khajuraho-temples (克久拉霍寺庙群) ##########
+  [字段 type] 在印度中部，昌德拉（Chandela）王朝在克久拉霍（Khajuraho）建立了首都。[S1 L126]
+  [字段 structure] 以建立了80多个印度教和耆那教寺庙而闻名，其特点是精心雕刻的情色雕塑。[S1 L126]
+  [字段 context] 学者们对印度中世纪开始的时期存在分歧，但据一些学者观点，7世纪或8世纪很可能是一个起点。[S1 L126]
+  --- evd-khajuraho-temples-001 [type @ L126] 引文: 在印度中部，昌德拉（Chandela）王朝在克久拉霍（Khajuraho）建立了首都
+  --- evd-khajuraho-temples-002 [structure @ L126] 引文: 以建立了80多个印度教和耆那教寺庙而闻名，其特点是精心雕刻的情色雕塑
+  --- evd-khajuraho-temples-003 [context @ L126] 引文: 学者们对印度中世纪开始的时期存在分歧，但据一些学者观点，7世纪或8世纪很可能是一个起点
+
+########## delhi-sultanate (德里苏丹国) ##########
+  [字段 polity_form] 约1206年德里苏丹国（Delhi Sultanate）成立，开创了一段印度和穆斯林文化相融合的时期。[S1 L128]
+  [字段 period] 到了12世纪和13世纪，土耳其人和阿富汗人已经入侵印度北部。[S1 L128]
+  [字段 context] 罗湿陀罗拘陀（Rashtrakutas）、瞿折罗-普腊蒂哈腊（Gurjara Pratiharas）和波罗（Palas）三个王朝争夺着北方的控制权。[S1 L128]
+  [字段 evolution] 在中世纪早期，南方的主导力量是朱罗（Chola）王朝，它将其影响扩展到南亚其他部分地区，包括今天的斯里兰卡岛；朱罗王朝正是以精心雕刻人像的寺庙而闻名。[S1 L128]
+  --- evd-delhi-sultanate-001 [polity_form @ L128] 引文: 约1206年德里苏丹国（Delhi Sultanate）成立，开创了一段印度和穆斯林文化相融合的时期
+  --- evd-delhi-sultanate-002 [period @ L128] 引文: 到了12世纪和13世纪，土耳其人和阿富汗人已经入侵印度北部
+  --- evd-delhi-sultanate-003 [context @ L128] 引文: 罗湿陀罗拘陀（Rashtrakutas）、瞿折罗-普腊蒂哈腊（Gurjara Pratiharas）和波罗（Palas）三个王朝争夺着北方的控制权
+  --- evd-delhi-sultanate-004 [evolution @ L128] 引文: 在中世纪早期，南方的主导力量是朱罗（Chola）王朝，它将其影响扩展到南亚其他部分地区，包括今天的斯里兰卡岛
+
+########## indian-spinning-wheel (印度纺车) ##########
+  [字段 function] 约13世纪时，纺车的引入刺激了生产，大大加快了纱线的生产速度。[S1 L130]
+  [字段 context] 印度各地的工匠都十分活跃；他们多数的工作都是与寺庙建筑相关，尤其是木匠、泥瓦匠、石匠，而且也有织布工、铁匠、造纸工、陶工和玻璃工人。[S1 L130]
+  [字段 evolution] 在更早的时期，玻璃工人生产的产品主要是珠子和小装饰手镯，但在中世纪，玻璃制造转向了制药瓶和容器等实用物品。[S1 L130]
+  [字段 critique] 镀锡技术也被应用到覆盖铜和黄铜容器的内部，以防止食品被酸污染。[S1 L130]
+  --- evd-indian-spinning-wheel-001 [function @ L130] 引文: 约13世纪时，纺车的引入刺激了生产，大大加快了纱线的生产速度
+  --- evd-indian-spinning-wheel-002 [context @ L130] 引文: 他们多数的工作都是与寺庙建筑相关，尤其是木匠、泥瓦匠、石匠，而且也有织布工、铁匠、造纸工、陶工和玻璃工人
+  --- evd-indian-spinning-wheel-003 [evolution @ L130] 引文: 在更早的时期，玻璃工人生产的产品主要是珠子和小装饰手镯，但在中世纪，玻璃制造转向了制药瓶和容器等实用物品
+  --- evd-indian-spinning-wheel-004 [critique @ L130] 引文: 镀锡技术也被应用到覆盖铜和黄铜容器的内部，以防止食品被酸污染
+
+########## vishwakarma-craftsmen (维什瓦卡玛工匠共同体) ##########
+  [字段 thesis] 建筑师和工匠们自称维什瓦卡玛（Vishwakarma），受印度教的神统摄，并且形成了五个工艺群体——金匠、铜匠、铁匠、木匠和石匠。[S1 L136]
+  [字段 constitutive_terms] - 工作地：这些工匠在两个地方工作即大型寺庙建筑周围形成的村庄和城镇。[S1 L136]
+- 铭文术语：维什瓦卡玛是一个在12世纪开始出现在铭文上的术语，起源于建设寺庙过程中的密切合作关系。[S1 L136]
+  [字段 context] 拉马斯瓦米认为，寺庙是工艺活动的主要中心，工匠从寺庙和当地政府那里获得大部分订单，包括为政府制作的珠宝以及为寺庙祭祀用的青铜、黄金和铁制的祭祀物品。[S1 L136]
+  [字段 critique] 有进一步的证据证明，这里是被经济实力雄厚的神职人员而不是商人和业主支撑着的专制集权式经济。[S1 L136]
+  [字段 evolution] 随着时间的推移，维什瓦卡玛工匠的凝聚力下降，原因是随着城镇商业活动的兴起，他们被吸引到不同的领域。[S1 L138]
+  --- evd-vishwakarma-craftsmen-001 [thesis @ L136] 引文: 建筑师和工匠们自称维什瓦卡玛（Vishwakarma），受印度教的神统摄，并且形成了五个工艺群体——金匠、铜匠、铁匠、木匠和石匠
+  --- evd-vishwakarma-craftsmen-002 [constitutive_terms @ L136] 引文: 维什瓦卡玛是一个在12世纪开始出现在铭文上的术语，起源于建设寺庙过程中的密切合作关系
+  --- evd-vishwakarma-craftsmen-003 [context @ L136] 引文: 拉马斯瓦米认为，寺庙是工艺活动的主要中心，工匠从寺庙和当地政府那里获得大部分订单
+  --- evd-vishwakarma-craftsmen-004 [critique @ L136] 引文: 有进一步的证据证明，这里是被经济实力雄厚的神职人员而不是商人和业主支撑着的专制集权式经济
+  --- evd-vishwakarma-craftsmen-005 [evolution @ L138] 引文: 随着时间的推移，维什瓦卡玛工匠的凝聚力下降，原因是随着城镇商业活动的兴起，他们被吸引到不同的领域
+
+########## brahmi-script (婆罗米文) ##########
+  [字段 definition] 印度的第一个文字系统婆罗米文（Brahmi）是阿拉姆语（Aramaic）派生出来的语言。[S1 L140]
+  [字段 historical_usage] 阿育（Ashoka）王是公元前269年到公元前232年之间统治印度次大陆大部分地区的摩揭陀（Maura）王朝皇帝，他使用这种文字发布一系列的法令。[S1 L140]
+  [字段 distinction] 值得注意的是，这些文字代表着统治者权力的延伸，而没有与范围更大的社会共同体的文化联系在一起。[S1 L140]
+  [字段 context] 它可以追溯到公元前7世纪或8世纪，来自闪米特文化的商人将其传授给了印度商人。[S1 L140]
+  [字段 evolution] 另一个早期的文字系统是佉卢文（Kharosthi），其最初的铭文可以追溯到公元前250年左右；它也受到过婆罗米文的一些影响，但随着婆罗米文的广泛使用而逐渐衰落下去。[S1 L140]
+  --- evd-brahmi-script-001 [definition @ L140] 引文: 印度的第一个文字系统婆罗米文（Brahmi）是阿拉姆语（Aramaic）派生出来的语言
+  --- evd-brahmi-script-002 [historical_usage @ L140] 引文: 阿育（Ashoka）王是公元前269年到公元前232年之间统治印度次大陆大部分地区的摩揭陀（Maura）王朝皇帝，他使用这种文字发布一系列的法令
+  --- evd-brahmi-script-003 [distinction @ L140] 引文: 值得注意的是，这些文字代表着统治者权力的延伸，而没有与范围更大的社会共同体的文化联系在一起
+  --- evd-brahmi-script-004 [context @ L140] 引文: 它可以追溯到公元前7世纪或8世纪，来自闪米特文化的商人将其传授给了印度商人
+  --- evd-brahmi-script-005 [evolution @ L140] 引文: 另一个早期的文字系统是佉卢文（Kharosthi），其最初的铭文可以追溯到公元前250年左右
+
+########## nok-culture (诺克文化) ##########
+  [字段 period] 最早铁制工艺品的证明来自于非洲西部的诺克文化（公元前1000—公元500年）。[S1 L149]
+  [字段 artifact_assemblage] 诺克的雕塑家也是使用陶瓦方面的专家，而且他们被认为是撒哈拉以南地区的第一批陶俑生产者。[S1 L149]
+  [字段 context] 陶瓷生产在非洲历史悠久，罐以及其他黏土制造的物品很可能是整个大陆物质文化的主要产物。[S1 L149]
+  --- evd-nok-culture-001 [period @ L149] 引文: 最早铁制工艺品的证明来自于非洲西部的诺克文化（公元前1000—公元500年）
+  --- evd-nok-culture-002 [artifact_assemblage @ L149] 引文: 诺克的雕塑家也是使用陶瓦方面的专家，而且他们被认为是撒哈拉以南地区的第一批陶俑生产者
+  --- evd-nok-culture-003 [context @ L149] 引文: 陶瓷生产在非洲历史悠久，罐以及其他黏土制造的物品很可能是整个大陆物质文化的主要产物
+
+########## igbo-ukwu-bronzes (伊博乌科渥青铜) ##########
+  [字段 period] 青铜铸造在9世纪逐渐兴盛繁荣起来。[S1 L151]
+  [字段 artifact_assemblage] 考古学家找到了不同类型的黄铜、青铜和铁制的工艺品（图5.08）。[S1 L151]
+  [字段 technology] 伊博乌科渥的铁匠率先在西非使用了铜及其合金。[S1 L151]
+  [字段 products] 他们生产的日用金属物品包括盆、碗、刀、剑以及统治者坟墓中的随葬品。[S1 L151]
+  --- evd-igbo-ukwu-bronzes-001 [period @ L151] 引文: 青铜铸造在9世纪逐渐兴盛繁荣起来
+  --- evd-igbo-ukwu-bronzes-002 [artifact_assemblage @ L151] 引文: 考古学家找到了不同类型的黄铜、青铜和铁制的工艺品（图5.08）
+  --- evd-igbo-ukwu-bronzes-003 [technology @ L151] 引文: 伊博乌科渥的铁匠率先在西非使用了铜及其合金
+  --- evd-igbo-ukwu-bronzes-004 [products @ L151] 引文: 他们生产的日用金属物品包括盆、碗、刀、剑以及统治者坟墓中的随葬品
+
+########## tifinagh-script (提非纳文) ##########
+  [字段 definition] 柏柏尔语被认为是提非纳文（Tifinagh）的起源。[S1 L157]
+  [字段 historical_usage] 提非纳文被发现于公元前3世纪，现在以一种改良后的形式在北非的图瓦雷克（Taureg）被继续使用。[S1 L157]
+  [字段 context] 除了极少数语言之外，在创立欧洲文字出版物的殖民列强到来之前，许多非洲语言都维持着口述传统。[S1 L157]
+  [字段 evolution] 其他的文字还包括最早出现在公元前2世纪纳巴塔/梅罗伊王朝（Napata/Meroitic Kingdom）南方首都麦罗埃（Meroë）的麦罗埃文，与可以追溯到公元前9世纪埃塞俄比亚和厄立特里亚地区的伊索闪米特（Ethio-Semitic）铭文上的吉兹语（Geez）。[S1 L157]
+  --- evd-tifinagh-script-001 [definition @ L157] 引文: 柏柏尔语被认为是提非纳文（Tifinagh）的起源
+  --- evd-tifinagh-script-002 [historical_usage @ L157] 引文: 提非纳文被发现于公元前3世纪，现在以一种改良后的形式在北非的图瓦雷克（Taureg）被继续使用
+  --- evd-tifinagh-script-003 [context @ L157] 引文: 除了极少数语言之外，在创立欧洲文字出版物的殖民列强到来之前，许多非洲语言都维持着口述传统
+  --- evd-tifinagh-script-004 [evolution @ L157] 引文: 其他的文字还包括最早出现在公元前2世纪纳巴塔/梅罗伊王朝（Napata/Meroitic Kingdom）南方首都麦罗埃（Meroë）的麦罗埃文
+
+########## umayyad-north-africa (倭马亚王朝与北非伊斯兰化) ##########
+  [字段 polity_form] 成立于661年的倭马亚（Umayyad）王朝的统治者是其中的第二任，它是世界上最大的帝国之一。[S1 L159]
+  [字段 period] 从7世纪初开始，伊斯兰教在非洲北部和西部迅速传播开来。[S1 L159]
+  [字段 territory] 641年，穆斯林征服埃及之后，倭马亚王朝的军队负责将伊斯兰教引进北非。[S1 L159]
+  [字段 evolution] 10世纪北非的大部分人口都接受了该教；伊斯兰教也伴随着横穿撒哈拉沙漠的贸易路线传播到西非的部分地区。[S1 L163]
+  [字段 critique] 凯鲁万（Kairouan）的大清真寺（Great Mosque）是阿拉伯建筑技术和设计的代表，它建造于670年左右的倭马亚王朝，位于如今的突尼斯。[S1 L163]
+  --- evd-umayyad-north-africa-001 [polity_form @ L159] 引文: 成立于661年的倭马亚（Umayyad）王朝的统治者是其中的第二任，它是世界上最大的帝国之一
+  --- evd-umayyad-north-africa-002 [period @ L159] 引文: 从7世纪初开始，伊斯兰教在非洲北部和西部迅速传播开来
+  --- evd-umayyad-north-africa-003 [territory @ L159] 引文: 641年，穆斯林征服埃及之后，倭马亚王朝的军队负责将伊斯兰教引进北非
+  --- evd-umayyad-north-africa-004 [evolution @ L163] 引文: 10世纪北非的大部分人口都接受了该教
+  --- evd-umayyad-north-africa-005 [critique @ L163] 引文: 凯鲁万（Kairouan）的大清真寺（Great Mosque）是阿拉伯建筑技术和设计的代表，它建造于670年左右的倭马亚王朝，位于如今的突尼斯
+
+########## ghana-empire-trade (加纳帝国（贸易立国）) ##########
+  [字段 polity_form] 加纳由索宁克（Soninke）人的先民建立，全盛时期的帝国非常富有；帝国的首都是昆比撒勒城（Kumbi Saleh）。[S1 L169]
+  [字段 period] 加纳王国在11世纪中衰落，也许部分原因是来自北方穆拉比特王朝的突袭，另外也是由于干旱和其他金矿的发现等因素。[S1 L171]
+  [字段 territory] 在撒哈拉沙漠贸易之路的南部终点，昆比撒勒城是这里的贸易中心，其重要性是无可比拟的，而所处的地理位置也令其有理由对贸易课税。[S1 L169]
+  [字段 governance] 国王依靠穆斯林学者来提供财务管理和其他治理这片疆域所必需的文职技能。[S1 L171]
+  [字段 critique] 这里需要注意的是，支撑起加纳和非洲其他经济体的是贸易而不是制造业。[S1 L169]
+  [字段 evolution] 到了1235年，台克鲁尔的权力已经被在西非传播其文化的新马里（Mali）帝国所取代。[S1 L171]
+  --- evd-ghana-empire-trade-001 [polity_form @ L169] 引文: 加纳由索宁克（Soninke）人的先民建立，全盛时期的帝国非常富有
+  --- evd-ghana-empire-trade-002 [territory @ L169] 引文: 在撒哈拉沙漠贸易之路的南部终点，昆比撒勒城是这里的贸易中心，其重要性是无可比拟的，而所处的地理位置也令其有理由对贸易课税
+  --- evd-ghana-empire-trade-003 [governance @ L171] 引文: 国王依靠穆斯林学者来提供财务管理和其他治理这片疆域所必需的文职技能
+  --- evd-ghana-empire-trade-004 [critique @ L169] 引文: 这里需要注意的是，支撑起加纳和非洲其他经济体的是贸易而不是制造业
+  --- evd-ghana-empire-trade-005 [period @ L171] 引文: 加纳王国在11世纪中衰落，也许部分原因是来自北方穆拉比特王朝的突袭
+  --- evd-ghana-empire-trade-006 [evolution @ L171] 引文: 到了1235年，台克鲁尔的权力已经被在西非传播其文化的新马里（Mali）帝国所取代
+
+########## zapotec-culture (萨巴特克文化) ##########
+  [字段 period] 其中心是阿尔班（Albán）山举行仪式的地区，公元前500到公元前200年之间是最早的繁荣时期。[S1 L179]
+  [字段 artifact_assemblage] 尽管早期的萨巴特克人也有金匠和陶工等工匠，但他们却属于农耕定居文明；陶工以制造有动物和拟人化形状的瓮棺而闻名（图5.09）。[S1 L179]
+  [字段 religion] 他们的祖先崇拜是萨巴特克人的中心信仰；一些学者认为，当时高级官员和精英们坟墓中的人形瓮棺描绘的是祖先而不是神。[S1 L179]
+  [字段 writing] 萨巴特克人的文字系统是中美洲最早的文字系统之一；考古学家在阿尔班山的石碑上发现了雕刻的文字和图形，但是它们的年代还不确定，文字亦未能被破译。[S1 L179]
+  --- evd-zapotec-culture-001 [period @ L179] 引文: 其中心是阿尔班（Albán）山举行仪式的地区，公元前500到公元前200年之间是最早的繁荣时期
+  --- evd-zapotec-culture-002 [artifact_assemblage @ L179] 引文: 陶工以制造有动物和拟人化形状的瓮棺而闻名（图5.09）
+  --- evd-zapotec-culture-003 [religion @ L179] 引文: 他们的祖先崇拜是萨巴特克人的中心信仰
+  --- evd-zapotec-culture-004 [writing @ L179] 引文: 萨巴特克人的文字系统是中美洲最早的文字系统之一
+  --- evd-zapotec-culture-005 [writing @ L179] 引文: 考古学家在阿尔班山的石碑上发现了雕刻的文字和图形，但是它们的年代还不确定，文字亦未能被破译
+
+########## teotihuacan-civilization (特奥蒂瓦坎) ##########
+  [字段 period] 它在公元600年左右发展至顶峰，是中美洲发现的第一个具有一系列陶器和其他瓷制品制造痕迹的地方。[S1 L181]
+  [字段 settlement_system] 阿尔班山地区仅有大约25,000人，而位于今天的墨西哥城不远的特奥蒂瓦坎（Teotihuacán）是一个可能有多达20万居民的大都市。[S1 L181]
+  [字段 technology] 巨大的人口创造出了巨大的家庭用品需求，陶器生产作坊超过150个并遍布城市，生产出了这些用品。[S1 L181]
+  [字段 products] 在一个作坊中，考古学家发现了15,000多个用来制造碗的基本形状的陶土模具，这些碗带有盖子和腿。[S1 L181]
+  [字段 critique] 有证据表明，作坊专门生产不同种类的产品，如家庭用的宗教仪式用品和陶器等。[S1 L181]
+  [字段 context] 特奥蒂瓦坎陶瓷曾在中美洲被广泛用于交易，用以换取绿咬鹃（quetzal）的羽毛等奢侈品。[S1 L187]
+  --- evd-teotihuacan-civilization-001 [period @ L181] 引文: 它在公元600年左右发展至顶峰，是中美洲发现的第一个具有一系列陶器和其他瓷制品制造痕迹的地方
+  --- evd-teotihuacan-civilization-002 [settlement_system @ L181] 引文: 阿尔班山地区仅有大约25,000人，而位于今天的墨西哥城不远的特奥蒂瓦坎（Teotihuacán）是一个可能有多达20万居民的大都市
+  --- evd-teotihuacan-civilization-003 [technology @ L181] 引文: 巨大的人口创造出了巨大的家庭用品需求，陶器生产作坊超过150个并遍布城市
+  --- evd-teotihuacan-civilization-004 [products @ L181] 引文: 在一个作坊中，考古学家发现了15,000多个用来制造碗的基本形状的陶土模具，这些碗带有盖子和腿
+  --- evd-teotihuacan-civilization-005 [critique @ L181] 引文: 有证据表明，作坊专门生产不同种类的产品，如家庭用的宗教仪式用品和陶器等
+  --- evd-teotihuacan-civilization-006 [context @ L187] 引文: 特奥蒂瓦坎陶瓷曾在中美洲被广泛用于交易，用以换取绿咬鹃（quetzal）的羽毛等奢侈品
+
+########## moche-culture (莫希文化) ##########
+  [字段 period] 大约在公元200到700年之间，莫希（Moche）文化主导着秘鲁北海岸。[S1 L189]
+  [字段 artifact_assemblage] 它同样使用陶瓷模具进行批量生产。[S1 L189]
+  [字段 technology] 莫希陶工改善了马镫壶嘴，使之呈现为一种圆弧和直线管的结合形态，他们将其附着在模仿人类、动物、建筑形状的容器之上。[S1 L189]
+  [字段 products] 他们还创造了人类头部形状的器皿（图5.10）。[S1 L189]
+  [字段 context] 在其他拉丁美洲古代文化中，只有玛雅文化比莫希文化的故事性更强，玛雅人在陶器上描绘了许多日常生活的不同场景。[S1 L189]
+  --- evd-moche-culture-001 [period @ L189] 引文: 大约在公元200到700年之间，莫希（Moche）文化主导着秘鲁北海岸
+  --- evd-moche-culture-002 [artifact_assemblage @ L189] 引文: 它同样使用陶瓷模具进行批量生产
+  --- evd-moche-culture-003 [technology @ L189] 引文: 莫希陶工改善了马镫壶嘴，使之呈现为一种圆弧和直线管的结合形态，他们将其附着在模仿人类、动物、建筑形状的容器之上
+  --- evd-moche-culture-004 [products @ L189] 引文: 他们还创造了人类头部形状的器皿（图5.10）
+  --- evd-moche-culture-005 [context @ L189] 引文: 在其他拉丁美洲古代文化中，只有玛雅文化比莫希文化的故事性更强
+
+########## maya-civilization (玛雅文明) ##########
+  [字段 period] 玛雅中心早在公元前600年就已形成，同时在公元前250年到公元900年之间达到鼎盛时期。[S1 L191]
+  [字段 context] 在特奥蒂瓦坎文明和早期奥尔梅克文明（Olmec culture）的强烈影响下，墨西哥南部和中美洲部分地区的玛雅文化获得了极大的发展。[S1 L191]
+  [字段 technology] 玛雅人独特的成就中有复杂的日历系统和中美洲最先进的文字系统；后者是一个由代表玛雅语言符号组成的象形文字书写系统。[S1 L191]
+  [字段 writing] 在彩绘花瓶、插图书籍或文本、大量的石碑和壁画中最常出现这些字符。[S1 L191]
+  [字段 critique] 玛雅的记录员和花瓶画家往往是统治阶层的成员，其中甚至包括非嫡系的皇室成员；多色花瓶上的复杂场景描绘的是当时的历史事件，或者超自然，或神话故事（图5.11）。[S1 L191]
+  --- evd-maya-civilization-001 [period @ L191] 引文: 玛雅中心早在公元前600年就已形成，同时在公元前250年到公元900年之间达到鼎盛时期
+  --- evd-maya-civilization-002 [context @ L191] 引文: 在特奥蒂瓦坎文明和早期奥尔梅克文明（Olmec culture）的强烈影响下，墨西哥南部和中美洲部分地区的玛雅文化获得了极大的发展
+  --- evd-maya-civilization-003 [technology @ L191] 引文: 玛雅人独特的成就中有复杂的日历系统和中美洲最先进的文字系统
+  --- evd-maya-civilization-004 [writing @ L191] 引文: 在彩绘花瓶、插图书籍或文本、大量的石碑和壁画中最常出现这些字符
+  --- evd-maya-civilization-005 [critique @ L191] 引文: 玛雅的记录员和花瓶画家往往是统治阶层的成员，其中甚至包括非嫡系的皇室成员
+
+########## woodland-culture (北美林地文化) ##########
+  [字段 period] “林地”（Woodland）一词指的是北美在公元前1000年到公元1000年的时期。[S1 L203]
+  [字段 settlement] 在此期间出现过一些农业定居点；尽管在这个时期广泛的贸易网络已经发展起来，但许多小部落继续半游牧式的狩猎和采集。[S1 L203]
+  [字段 artifact_assemblage] 林地时期，人们制作陶器，并继续用长矛打猎，仅在后期才以弓和箭替代长矛。[S1 L203]
+  [字段 critique] 这一时期内的工具生产发展缓慢。[S1 L203]
+  --- evd-woodland-culture-001 [period @ L203] 引文: “林地”（Woodland）一词指的是北美在公元前1000年到公元1000年的时期
+  --- evd-woodland-culture-002 [settlement @ L203] 引文: 在此期间出现过一些农业定居点
+  --- evd-woodland-culture-003 [settlement @ L203] 引文: 尽管在这个时期广泛的贸易网络已经发展起来，但许多小部落继续半游牧式的狩猎和采集
+  --- evd-woodland-culture-004 [artifact_assemblage @ L203] 引文: 林地时期，人们制作陶器，并继续用长矛打猎，仅在后期才以弓和箭替代长矛
+  --- evd-woodland-culture-005 [critique @ L203] 引文: 这一时期内的工具生产发展缓慢
+
+########## thule-culture (图勒文化) ##########
+  [字段 period] 在公元前 500 年至公元 1500 年期间，生活在加拿大北部和格陵兰岛北极苔原的人们取得了巨大的技术进步，被称为多塞特（Dorset）文化。[S1 L205]
+  [字段 artifact_assemblage] 早期北极曾有过用骨头、鹿角、象牙或木头雕刻的物品；图勒人制作的鱼叉顶端刀刃很小，他们使用大型的鱼叉捕捉海豹和其他海洋哺乳动物，而用较小的鱼叉狩猎小型陆地动物和鸟类。[S1 L213]
+  [字段 settlement] 他们用雪块建造的圆形房子——冰屋（igloo），尽管与整个因纽特文化都有密切联系，但已被当作图勒的象征。[S1 L213]
+  [字段 evolution] 公元1000年左右，原始因纽特人在阿拉斯加沿海发展起来，并在13世纪左右到达格陵兰岛。[S1 L213]
+  [字段 products] 图勒文化继承者因纽特人用皂石雕刻出了一种知名工艺品——海豹油灯，人们称其为「库立克」（quilliq）；他们还制造了一种由北极地区的特种犬拉动的木质雪橇。[S1 L213]
+  --- evd-thule-culture-001 [period @ L205] 引文: 在公元前 500 年至公元 1500 年期间，生活在加拿大北部和格陵兰岛北极苔原的人们取得了巨大的技术进步，被称为多塞特（Dorset）文化
+  --- evd-thule-culture-002 [evolution @ L213] 引文: 公元1000年左右，原始因纽特人在阿拉斯加沿海发展起来，并在13世纪左右到达格陵兰岛
+  --- evd-thule-culture-003 [settlement @ L213] 引文: 他们用雪块建造的圆形房子——冰屋（igloo），尽管与整个因纽特文化都有密切联系，但已被当作图勒的象征
+  --- evd-thule-culture-004 [artifact_assemblage @ L213] 引文: 图勒人制作的鱼叉顶端刀刃很小，他们使用大型的鱼叉捕捉海豹和其他海洋哺乳动物，而用较小的鱼叉狩猎小型陆地动物和鸟类
+  --- evd-thule-culture-005 [products @ L213] 引文: 图勒文化继承者因纽特人用皂石雕刻出了一种知名工艺品——海豹油灯，人们称其为“库立克”（quilliq）
+
+########## ledderose-ten-thousand (《一万件中国艺术品：模具与大批量生产》) ##########
+  [字段 title] 雷德侯教授（Lothar Ledderose）的《一万件中国艺术品：模具与大批量生产》（Ten Thousand Things: Modules and Mass Production in Chinese Art）。[S1 L211]
+  [字段 usage] 我对中国的模块化生产的阐述来源于雷德侯教授（Lothar Ledderose）的《一万件中国艺术品：模具与大批量生产》。[S1 L211]
+  --- evd-ledderose-ten-thousand-001 [title @ L211] 引文: 雷德侯教授（Lothar Ledderose）的《一万件中国艺术品：模具与大批量生产》（Ten Thousand Things: Modules and Mass Production in Chinese Art）
+  --- evd-ledderose-ten-thousand-002 [usage @ L211] 引文: 我对中国的模块化生产的阐述来源于雷德侯教授（Lothar Ledderose）的《一万件中国艺术品：模具与大批量生产》

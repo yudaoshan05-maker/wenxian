@@ -1,0 +1,3308 @@
+meta:
+  workdir: 2026-12-08-ch20-苏联
+  source: 02-sources/margolin-world-design-history/ch20/original.md
+  generated: '2026-12-08'
+  rules_version: 1.3.18
+  total: 150
+  note: 逐小节精读，人工裁定建卡，脚本只排版落盘。原始 OCR 照录，图版字样、跨页断句一律排除取证。
+items:
+- id: C3190
+  surface: 1905年革命
+  type: event
+  sub_type: reform
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 7
+  section: 1905 年革命
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L7 1905年革命
+  merged_into: ''
+  card: revolution-1905
+  admission:
+    assertion: L7 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3191
+  surface: 1905年俄国讽刺期刊潮
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 9
+  section: 1905 年革命
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L9 1905年俄国讽刺期刊潮
+  merged_into: ''
+  card: russian-satirical-journals-1905
+  admission:
+    assertion: L9 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3192
+  surface: 伊利娅·列平
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 11
+  section: 1905 年革命
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L11 伊利娅·列平
+  merged_into: ''
+  card: ilya-repin
+  admission:
+    assertion: L11 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3193
+  surface: 瓦伦汀·谢罗夫
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 11
+  section: 1905 年革命
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L11 瓦伦汀·谢罗夫
+  merged_into: ''
+  card: valentin-serov
+  admission:
+    assertion: L11 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3194
+  surface: 《傻大哥》
+  type: publication
+  sub_type: periodical
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 11
+  section: 1905 年革命
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L11 《傻大哥》
+  merged_into: ''
+  card: simplicissimus-ch20
+  admission:
+    assertion: L11 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3195
+  surface: 《黄油盘子》
+  type: publication
+  sub_type: periodical
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 11
+  section: 1905 年革命
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L11 《黄油盘子》
+  merged_into: ''
+  card: l-assiette-au-beurre
+  admission:
+    assertion: L11 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3196
+  surface: 俄国漫画的寓言与讽刺
+  type: concept
+  sub_type: style_concept
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 13
+  section: 1905 年革命
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L13 俄国漫画的寓言与讽刺
+  merged_into: ''
+  card: russian-caricature-allegory
+  admission:
+    assertion: L13 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3197
+  surface: 讽刺期刊的刊头与红色
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 13
+  section: 1905 年革命
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L13 讽刺期刊的刊头与红色
+  merged_into: ''
+  card: russian-satirical-journal-covers
+  admission:
+    assertion: L13 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3198
+  surface: 鲍里斯·安斯菲尔德
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 19
+  section: 1905 年革命
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L19 鲍里斯·安斯菲尔德
+  merged_into: ''
+  card: boris-anisfeld
+  admission:
+    assertion: L19 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3199
+  surface: 伊凡·比利平
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 19
+  section: 1905 年革命
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L19 伊凡·比利平
+  merged_into: ''
+  card: ivan-bilibin
+  admission:
+    assertion: L19 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3200
+  surface: 姆斯季斯拉夫·多布金斯基
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 19
+  section: 1905 年革命
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L19 姆斯季斯拉夫·多布金斯基
+  merged_into: ''
+  card: mstislav-dobuzhinsky
+  admission:
+    assertion: L19 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3201
+  surface: 鲍里斯·库斯妥基耶夫
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 19
+  section: 1905 年革命
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L19 鲍里斯·库斯妥基耶夫
+  merged_into: ''
+  card: boris-kustodiev
+  admission:
+    assertion: L19 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3202
+  surface: 十月革命与内战
+  type: event
+  sub_type: reform
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 23
+  section: 十月革命与内战
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L23 十月革命与内战
+  merged_into: ''
+  card: october-revolution
+  admission:
+    assertion: L23 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3203
+  surface: 弗拉基米尔·伊里奇·列宁
+  type: person
+  sub_type: ruler
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 23
+  section: 十月革命与内战
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L23 弗拉基米尔·伊里奇·列宁
+  merged_into: ''
+  card: lenin
+  admission:
+    assertion: L23 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3204
+  surface: 人民教育委员会
+  type: institution
+  sub_type: firm
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 25
+  section: 十月革命与内战
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L25 人民教育委员会
+  merged_into: ''
+  card: people-s-commissariat-of-enlightenment
+  admission:
+    assertion: L25 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3205
+  surface: 战时共产主义
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 25
+  section: 十月革命与内战
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L25 战时共产主义
+  merged_into: ''
+  card: war-communism
+  admission:
+    assertion: L25 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3206
+  surface: 锤子与镰刀图案
+  type: work
+  sub_type: model
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 27
+  section: 十月革命与内战
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L27 锤子与镰刀图案
+  merged_into: ''
+  card: hammer-and-sickle
+  admission:
+    assertion: L27 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3207
+  surface: 红军红星
+  type: work
+  sub_type: model
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 27
+  section: 十月革命与内战
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L27 红军红星
+  merged_into: ''
+  card: red-star-ch20
+  admission:
+    assertion: L27 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3208
+  surface: 纪念碑宣传计划
+  type: event
+  sub_type: reform
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 29
+  section: 十月革命与内战
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L29 纪念碑宣传计划
+  merged_into: ''
+  card: monument-propaganda-plan
+  admission:
+    assertion: L29 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3209
+  surface: 1918—1921年苏维埃海报宣传
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 35
+  section: 十月革命与内战
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L35 1918—1921年苏维埃海报宣传
+  merged_into: ''
+  card: soviet-poster-campaign
+  admission:
+    assertion: L35 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3210
+  surface: 夹板画
+  type: term
+  sub_type: style_term
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 37
+  section: 十月革命与内战
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L37 夹板画
+  merged_into: ''
+  card: lubok
+  admission:
+    assertion: L37 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3211
+  surface: 苏维埃海报的写实与戏剧化图像
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 37
+  section: 十月革命与内战
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L37 苏维埃海报的写实与戏剧化图像
+  merged_into: ''
+  card: soviet-poster-realism
+  admission:
+    assertion: L37 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3212
+  surface: 亚历山大·艾普斯特
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 41
+  section: 十月革命与内战
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L41 亚历山大·艾普斯特
+  merged_into: ''
+  card: alexander-apsit
+  admission:
+    assertion: L41 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3213
+  surface: 德米特里·莫尔
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 46
+  section: 十月革命与内战
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L46 德米特里·莫尔
+  merged_into: ''
+  card: dmitry-moor
+  admission:
+    assertion: L46 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3214
+  surface: 维克多·戴尼
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 48
+  section: 十月革命与内战
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L48 维克多·戴尼
+  merged_into: ''
+  card: viktor-deni
+  admission:
+    assertion: L48 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3215
+  surface: 罗斯塔通讯社
+  type: institution
+  sub_type: firm
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 50
+  section: 十月革命与内战
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L50 罗斯塔通讯社
+  merged_into: ''
+  card: rosta
+  admission:
+    assertion: L50 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3216
+  surface: 罗斯塔之窗
+  type: work
+  sub_type: model
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 57
+  section: 十月革命与内战
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L57 罗斯塔之窗
+  merged_into: ''
+  card: rosta-windows
+  admission:
+    assertion: L57 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3217
+  surface: 米克黑尔·切列姆内赫
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 57
+  section: 十月革命与内战
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L57 米克黑尔·切列姆内赫
+  merged_into: ''
+  card: mikhail-cheremnykh
+  admission:
+    assertion: L57 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3218
+  surface: 弗拉基米尔·马雅可夫斯基（宣传）
+  type: person
+  sub_type: scholar
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 57
+  section: 十月革命与内战
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L57 弗拉基米尔·马雅可夫斯基（宣传）
+  merged_into: ''
+  card: vladimir-mayakovsky-ch20
+  admission:
+    assertion: L57 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3219
+  surface: 伊凡·A.马尔俞汀
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 57
+  section: 十月革命与内战
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L57 伊凡·A.马尔俞汀
+  merged_into: ''
+  card: ivan-a-malyutin
+  admission:
+    assertion: L57 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3220
+  surface: 弗拉基米尔·科兹林斯基
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 57
+  section: 十月革命与内战
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L57 弗拉基米尔·科兹林斯基
+  merged_into: ''
+  card: vladimir-kozlinsky
+  admission:
+    assertion: L57 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3221
+  surface: 弗拉基米尔·勒布德夫
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 57
+  section: 十月革命与内战
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L57 弗拉基米尔·勒布德夫
+  merged_into: ''
+  card: vladimir-lebedev
+  admission:
+    assertion: L57 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3222
+  surface: 革命纪念公共仪式与装饰
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 59
+  section: 十月革命与内战
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L59 革命纪念公共仪式与装饰
+  merged_into: ''
+  card: public-revolution-rituals
+  admission:
+    assertion: L59 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3223
+  surface: 宣传列车
+  type: work
+  sub_type: machine
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 63
+  section: 十月革命与内战
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L63 宣传列车
+  merged_into: ''
+  card: agit-trains
+  admission:
+    assertion: L63 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3224
+  surface: 红星号宣传船
+  type: work
+  sub_type: machine
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 63
+  section: 十月革命与内战
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L63 红星号宣传船
+  merged_into: ''
+  card: red-star-ship
+  admission:
+    assertion: L63 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3225
+  surface: 宣传瓷器
+  type: term
+  sub_type: style_term
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 65
+  section: 十月革命与内战
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L65 宣传瓷器
+  merged_into: ''
+  card: agit-porcelain
+  admission:
+    assertion: L65 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3226
+  surface: 塞奇·切霍宁
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 65
+  section: 十月革命与内战
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L65 塞奇·切霍宁
+  merged_into: ''
+  card: sergei-chekhonin
+  admission:
+    assertion: L65 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3227
+  surface: 罗蒙诺索夫工厂
+  type: institution
+  sub_type: firm
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 65
+  section: 十月革命与内战
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L65 罗蒙诺索夫工厂
+  merged_into: ''
+  card: lomonosov-factory
+  admission:
+    assertion: L65 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3228
+  surface: 鼓动宣传
+  type: term
+  sub_type: style_term
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 75
+  section: 十月革命与内战
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L75 鼓动宣传
+  merged_into: ''
+  card: agitprop
+  admission:
+    assertion: L75 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3229
+  surface: 公众政治教育中央委员会
+  type: institution
+  sub_type: firm
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 75
+  section: 十月革命与内战
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L75 公众政治教育中央委员会
+  merged_into: ''
+  card: glavpolitprosvet
+  admission:
+    assertion: L75 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3230
+  surface: 内战后的「政治教育」任务
+  type: concept
+  sub_type: ideology
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 77
+  section: 十月革命与内战
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L77 内战后的「政治教育」任务
+  merged_into: ''
+  card: political-education-tasks
+  admission:
+    assertion: L77 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3231
+  surface: 维特伯斯克艺术学院
+  type: institution
+  sub_type: school
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 81
+  section: 维特伯斯克艺术学院
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L81 维特伯斯克艺术学院
+  merged_into: ''
+  card: vitebsk-art-institute
+  admission:
+    assertion: L81 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3232
+  surface: 至上主义
+  type: concept
+  sub_type: style_concept
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 83
+  section: 维特伯斯克艺术学院
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L83 至上主义
+  merged_into: ''
+  card: suprematism
+  admission:
+    assertion: L83 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3233
+  surface: 《黑方块》
+  type: work
+  sub_type: model
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 83
+  section: 维特伯斯克艺术学院
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L83 《黑方块》
+  merged_into: ''
+  card: black-square
+  admission:
+    assertion: L83 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3234
+  surface: 卡希米尔·马列维奇（维特伯斯克）
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 83
+  section: 维特伯斯克艺术学院
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L83 卡希米尔·马列维奇（维特伯斯克）
+  merged_into: ''
+  card: kazimir-malevich-ch20
+  admission:
+    assertion: L83 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3235
+  surface: Proun
+  type: term
+  sub_type: style_term
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 85
+  section: 维特伯斯克艺术学院
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L85 Proun
+  merged_into: ''
+  card: proun
+  admission:
+    assertion: L85 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3236
+  surface: 埃尔·利西茨基（苏联）
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 85
+  section: 维特伯斯克艺术学院
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L85 埃尔·利西茨基（苏联）
+  merged_into: ''
+  card: el-lissitzky-ch20
+  admission:
+    assertion: L85 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3237
+  surface: 《小山羊》
+  type: publication
+  sub_type: manuscript
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 85
+  section: 维特伯斯克艺术学院
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L85 《小山羊》
+  merged_into: ''
+  card: had-gadya
+  admission:
+    assertion: L85 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3238
+  surface: 新艺术拥护者
+  type: institution
+  sub_type: workshop
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 87
+  section: 维特伯斯克艺术学院
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L87 新艺术拥护者
+  merged_into: ''
+  card: unovis
+  admission:
+    assertion: L87 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3239
+  surface: 《红色的楔子打击白色》
+  type: work
+  sub_type: model
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 87
+  section: 维特伯斯克艺术学院
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L87 《红色的楔子打击白色》
+  merged_into: ''
+  card: beat-the-whites-with-the-red-wedge
+  admission:
+    assertion: L87 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3240
+  surface: 《两个正方形的故事》
+  type: publication
+  sub_type: monograph
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 92
+  section: 维特伯斯克艺术学院
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L92 《两个正方形的故事》
+  merged_into: ''
+  card: about-two-squares
+  admission:
+    assertion: L92 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3241
+  surface: 利西茨基的书籍排版方法
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 94
+  section: 维特伯斯克艺术学院
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L94 利西茨基的书籍排版方法
+  merged_into: ''
+  card: lissitzky-typographic-method
+  admission:
+    assertion: L94 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3242
+  surface: 人民教育委员会艺术部
+  type: institution
+  sub_type: firm
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 98
+  section: 艺术部、人民教育委员会
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L98 人民教育委员会艺术部
+  merged_into: ''
+  card: narkompros-izo
+  admission:
+    assertion: L98 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3243
+  surface: 艺术与生产分部
+  type: institution
+  sub_type: firm
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 98
+  section: 艺术部、人民教育委员会
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L98 艺术与生产分部
+  merged_into: ''
+  card: art-and-production-subsection
+  admission:
+    assertion: L98 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3244
+  surface: 亚历山大·罗德琴科
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 98
+  section: 艺术部、人民教育委员会
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L98 亚历山大·罗德琴科
+  merged_into: ''
+  card: alexander-rodchenko
+  admission:
+    assertion: L98 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3245
+  surface: P.S.斯特拉霍夫
+  type: person
+  sub_type: scholar
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 100
+  section: 艺术部、人民教育委员会
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L100 P.S.斯特拉霍夫
+  merged_into: ''
+  card: p-s-strakhov
+  admission:
+    assertion: L100 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3246
+  surface: 《技术的美学任务》
+  type: publication
+  sub_type: monograph
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 100
+  section: 艺术部、人民教育委员会
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L100 《技术的美学任务》
+  merged_into: ''
+  card: the-aesthetic-tasks-of-technology
+  admission:
+    assertion: L100 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3247
+  surface: 生产艺术争论
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 102
+  section: 艺术部、人民教育委员会
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L102 生产艺术争论
+  merged_into: ''
+  card: productivist-art-debate
+  admission:
+    assertion: L102 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3248
+  surface: 艺术文化学院（INKhUK）
+  type: institution
+  sub_type: school
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 104
+  section: 艺术部、人民教育委员会
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L104 艺术文化学院（INKhUK）
+  merged_into: ''
+  card: inkhuk
+  admission:
+    assertion: L104 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3249
+  surface: 构成主义第一小组
+  type: institution
+  sub_type: workshop
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 104
+  section: 艺术部、人民教育委员会
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L104 构成主义第一小组
+  merged_into: ''
+  card: constructivism-first-working-group
+  admission:
+    assertion: L104 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3250
+  surface: 瓦尔瓦拉·斯捷潘诺娃
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 104
+  section: 艺术部、人民教育委员会
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L104 瓦尔瓦拉·斯捷潘诺娃
+  merged_into: ''
+  card: varvara-stepanova
+  admission:
+    assertion: L104 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3251
+  surface: 阿列克谢·甘
+  type: person
+  sub_type: scholar
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 104
+  section: 艺术部、人民教育委员会
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L104 阿列克谢·甘
+  merged_into: ''
+  card: alexei-gan
+  admission:
+    assertion: L104 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3252
+  surface: 《构成主义》
+  type: publication
+  sub_type: manuscript
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 104
+  section: 艺术部、人民教育委员会
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L104 《构成主义》
+  merged_into: ''
+  card: constructivism-manifesto
+  admission:
+    assertion: L104 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3253
+  surface: 奥希普·布里克
+  type: person
+  sub_type: scholar
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 110
+  section: 艺术部、人民教育委员会
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L110 奥希普·布里克
+  merged_into: ''
+  card: osip-brik
+  admission:
+    assertion: L110 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3254
+  surface: 美术、雕塑与建筑的结合体
+  type: institution
+  sub_type: workshop
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 114
+  section: 艺术部、人民教育委员会
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L114 美术、雕塑与建筑的结合体
+  merged_into: ''
+  card: zhivskulptarkh
+  admission:
+    assertion: L114 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3255
+  surface: 《第三国际纪念塔》
+  type: work
+  sub_type: model
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 116
+  section: 艺术部、人民教育委员会
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L116 《第三国际纪念塔》
+  merged_into: ''
+  card: monument-to-the-third-international
+  admission:
+    assertion: L116 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3256
+  surface: 弗拉基米尔·塔特林
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 116
+  section: 艺术部、人民教育委员会
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L116 弗拉基米尔·塔特林
+  merged_into: ''
+  card: vladimir-tatlin
+  admission:
+    assertion: L116 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3257
+  surface: 新经济政策
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 128
+  section: 1921—1928年新经济政策
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L128 新经济政策
+  merged_into: ''
+  card: nep
+  admission:
+    assertion: L128 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3258
+  surface: 电气化俄国计划
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 130
+  section: 1921—1928年新经济政策
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L130 电气化俄国计划
+  merged_into: ''
+  card: goelro
+  admission:
+    assertion: L130 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3259
+  surface: 格拉奇／托拉斯
+  type: institution
+  sub_type: firm
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 132
+  section: 1921—1928年新经济政策
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L132 格拉奇／托拉斯
+  merged_into: ''
+  card: glavki-trusts
+  admission:
+    assertion: L132 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3260
+  surface: 新经济政策时期的工业探索
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 134
+  section: 1921—1928年新经济政策
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L134 新经济政策时期的工业探索
+  merged_into: ''
+  card: nep-industrial-exploration
+  admission:
+    assertion: L134 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3261
+  surface: 莫斯科高等艺术暨技术学院
+  type: institution
+  sub_type: school
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 138
+  section: 莫斯科高等艺术暨技术学院
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L138 莫斯科高等艺术暨技术学院
+  merged_into: ''
+  card: vkhutemas
+  admission:
+    assertion: L138 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3262
+  surface: Vkhutemas 的课程结构
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 140
+  section: 莫斯科高等艺术暨技术学院
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L140 Vkhutemas 的课程结构
+  merged_into: ''
+  card: vkhutemas-curriculum
+  admission:
+    assertion: L140 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3263
+  surface: 拉比费克
+  type: institution
+  sub_type: school
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 140
+  section: 莫斯科高等艺术暨技术学院
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L140 拉比费克
+  merged_into: ''
+  card: rabfak
+  admission:
+    assertion: L140 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3264
+  surface: 弗拉基米尔·法沃尔斯基
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 144
+  section: 莫斯科高等艺术暨技术学院
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L144 弗拉基米尔·法沃尔斯基
+  merged_into: ''
+  card: vladimir-favorsky
+  admission:
+    assertion: L144 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3265
+  surface: 帕维尔·诺维茨基
+  type: person
+  sub_type: scholar
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 144
+  section: 莫斯科高等艺术暨技术学院
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L144 帕维尔·诺维茨基
+  merged_into: ''
+  card: pavel-novitsky
+  admission:
+    assertion: L144 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3266
+  surface: 高等艺术工艺学院
+  type: institution
+  sub_type: school
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 144
+  section: 莫斯科高等艺术暨技术学院
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L144 高等艺术工艺学院
+  merged_into: ''
+  card: vkhutein
+  admission:
+    assertion: L144 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3267
+  surface: 金工系
+  type: institution
+  sub_type: school
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 146
+  section: 莫斯科高等艺术暨技术学院
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L146 金工系
+  merged_into: ''
+  card: metfak
+  admission:
+    assertion: L146 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3268
+  surface: 贝科夫的可拆装书架
+  type: work
+  sub_type: furniture
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 148
+  section: 莫斯科高等艺术暨技术学院
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L148 贝科夫的可拆装书架
+  merged_into: ''
+  card: zakhar-bykov-bookshelf
+  admission:
+    assertion: L148 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3269
+  surface: 工人俱乐部模型（1925）
+  type: work
+  sub_type: furniture
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 150
+  section: 莫斯科高等艺术暨技术学院
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L150 工人俱乐部模型（1925）
+  merged_into: ''
+  card: workers-club-1925
+  admission:
+    assertion: L150 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3270
+  surface: 塞利姆·卡恩·马戈梅多夫
+  type: person
+  sub_type: scholar
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 156
+  section: 莫斯科高等艺术暨技术学院
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L156 塞利姆·卡恩·马戈梅多夫
+  merged_into: ''
+  card: selim-khan-magomedov
+  admission:
+    assertion: L156 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3271
+  surface: 金木系
+  type: institution
+  sub_type: school
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 144
+  section: 莫斯科高等艺术暨技术学院
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L144 金木系
+  merged_into: ''
+  card: dermetfak
+  admission:
+    assertion: L144 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3272
+  surface: Vkhutemas 木工、陶瓷与平面艺术系
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 162
+  section: 莫斯科高等艺术暨技术学院
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L162 Vkhutemas 木工、陶瓷与平面艺术系
+  merged_into: ''
+  card: vkhutemas-wood-and-ceramics
+  admission:
+    assertion: L162 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3273
+  surface: 扎利安尼辛折叠椅
+  type: work
+  sub_type: furniture
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 160
+  section: 莫斯科高等艺术暨技术学院
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L160 扎利安尼辛折叠椅
+  merged_into: ''
+  card: b-zemlyanitsyn-folding-chair
+  admission:
+    assertion: L160 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3274
+  surface: 塔特林的弯曲木条椅
+  type: work
+  sub_type: furniture
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 160
+  section: 莫斯科高等艺术暨技术学院
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L160 塔特林的弯曲木条椅
+  merged_into: ''
+  card: tatlin-chair
+  admission:
+    assertion: L160 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3275
+  surface: 所罗门·特林格特
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 162
+  section: 莫斯科高等艺术暨技术学院
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L162 所罗门·特林格特
+  merged_into: ''
+  card: solomon-telingater
+  admission:
+    assertion: L162 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3276
+  surface: Vkhutemas 的关闭与改组
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 164
+  section: 莫斯科高等艺术暨技术学院
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L164 Vkhutemas 的关闭与改组
+  merged_into: ''
+  card: vkhutemas-closure
+  admission:
+    assertion: L164 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3277
+  surface: 新经济政策下的纺织工业
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 168
+  section: 服装、家具和陶瓷
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L168 新经济政策下的纺织工业
+  merged_into: ''
+  card: textile-industry-nep
+  admission:
+    assertion: L168 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3278
+  surface: 莫斯科国立第一纺织品印花厂设计车间
+  type: institution
+  sub_type: firm
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 168
+  section: 服装、家具和陶瓷
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L168 莫斯科国立第一纺织品印花厂设计车间
+  merged_into: ''
+  card: first-state-textile-printing-works
+  admission:
+    assertion: L168 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3279
+  surface: 柳博芙·波波娃
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 170
+  section: 服装、家具和陶瓷
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L170 柳博芙·波波娃
+  merged_into: ''
+  card: liubov-popova
+  admission:
+    assertion: L170 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3280
+  surface: 斯捷潘诺娃的几何织物与工作服理论
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 170
+  section: 服装、家具和陶瓷
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L170 斯捷潘诺娃的几何织物与工作服理论
+  merged_into: ''
+  card: stepanova-textile-patterns
+  admission:
+    assertion: L170 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3281
+  surface: 《现代服装——工作服》
+  type: publication
+  sub_type: manuscript
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 170
+  section: 服装、家具和陶瓷
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L170 《现代服装——工作服》
+  merged_into: ''
+  card: present-day-dress-production-clothing
+  admission:
+    assertion: L170 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3282
+  surface: 纳德日达·拉玛诺娃
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 174
+  section: 服装、家具和陶瓷
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L174 纳德日达·拉玛诺娃
+  merged_into: ''
+  card: nedezda-lamanova
+  admission:
+    assertion: L174 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3283
+  surface: 当代服装作坊
+  type: institution
+  sub_type: workshop
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 174
+  section: 服装、家具和陶瓷
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L174 当代服装作坊
+  merged_into: ''
+  card: workshop-on-contemporary-dress
+  admission:
+    assertion: L174 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3284
+  surface: 柳德米拉·马雅科夫斯基亚
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 176
+  section: 服装、家具和陶瓷
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L176 柳德米拉·马雅科夫斯基亚
+  merged_into: ''
+  card: ludmilla-mayakovskaya
+  admission:
+    assertion: L176 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3285
+  surface: 苏联纺织品的革命图标
+  type: concept
+  sub_type: style_concept
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 176
+  section: 服装、家具和陶瓷
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L176 苏联纺织品的革命图标
+  merged_into: ''
+  card: soviet-textile-revolution-icons
+  admission:
+    assertion: L176 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3286
+  surface: 莫斯克雷夫
+  type: institution
+  sub_type: firm
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 178
+  section: 服装、家具和陶瓷
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L178 莫斯克雷夫
+  merged_into: ''
+  card: mosdrev
+  admission:
+    assertion: L178 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3287
+  surface: 康斯坦丁·梅尔尼科夫
+  type: person
+  sub_type: architect
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 180
+  section: 服装、家具和陶瓷
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L180 康斯坦丁·梅尔尼科夫
+  merged_into: ''
+  card: konstantin-melnikov
+  admission:
+    assertion: L180 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3288
+  surface: 阿布拉姆采沃与塔拉什基诺的工艺美术家具
+  type: concept
+  sub_type: style_concept
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 180
+  section: 服装、家具和陶瓷
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L180 阿布拉姆采沃与塔拉什基诺的工艺美术家具
+  merged_into: ''
+  card: abramtsevo-furniture
+  admission:
+    assertion: L180 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3289
+  surface: 至上主义瓷器
+  type: work
+  sub_type: vessel
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 182
+  section: 服装、家具和陶瓷
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L182 至上主义瓷器
+  merged_into: ''
+  card: suprematist-porcelain
+  admission:
+    assertion: L182 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3290
+  surface: 尼古拉·苏丁
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 182
+  section: 服装、家具和陶瓷
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L182 尼古拉·苏丁
+  merged_into: ''
+  card: nikolai-suetin
+  admission:
+    assertion: L182 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3291
+  surface: 伊利亚·查什尼克
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 182
+  section: 服装、家具和陶瓷
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L182 伊利亚·查什尼克
+  merged_into: ''
+  card: ilya-chashnik
+  admission:
+    assertion: L182 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3292
+  surface: 伊娃·齐塞尔
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 188
+  section: 服装、家具和陶瓷
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L188 伊娃·齐塞尔
+  merged_into: ''
+  card: eva-zeisel
+  admission:
+    assertion: L188 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3293
+  surface: 吉加·维尔托夫
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 192
+  section: 电影、戏剧和展览
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L192 吉加·维尔托夫
+  merged_into: ''
+  card: dziga-vertov
+  admission:
+    assertion: L192 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3294
+  surface: 《电影真理》
+  type: publication
+  sub_type: periodical
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 192
+  section: 电影、戏剧和展览
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L192 《电影真理》
+  merged_into: ''
+  card: kino-pravda
+  admission:
+    assertion: L192 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3295
+  surface: 罗德琴科的电影字幕与动画
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 192
+  section: 电影、戏剧和展览
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L192 罗德琴科的电影字幕与动画
+  merged_into: ''
+  card: rodchenko-film-titles
+  admission:
+    assertion: L192 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3296
+  surface: 《电影之眼》海报
+  type: work
+  sub_type: model
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 192
+  section: 电影、戏剧和展览
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L192 《电影之眼》海报
+  merged_into: ''
+  card: kino-glaz-poster
+  admission:
+    assertion: L192 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3297
+  surface: 弗谢沃洛德·梅耶赫德
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 197
+  section: 电影、戏剧和展览
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L197 弗谢沃洛德·梅耶赫德
+  merged_into: ''
+  card: vsevolod-meyerhold
+  admission:
+    assertion: L197 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3298
+  surface: 生物力学
+  type: term
+  sub_type: technique_term
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 197
+  section: 电影、戏剧和展览
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L197 生物力学
+  merged_into: ''
+  card: biomechanics
+  admission:
+    assertion: L197 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3299
+  surface: 《慷慨的乌龟》舞台设计
+  type: work
+  sub_type: model
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 199
+  section: 电影、戏剧和展览
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L199 《慷慨的乌龟》舞台设计
+  merged_into: ''
+  card: the-magnanimous-cuckold
+  admission:
+    assertion: L199 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3300
+  surface: 《泰瑞金之死》舞台设计
+  type: work
+  sub_type: model
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 201
+  section: 电影、戏剧和展览
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L201 《泰瑞金之死》舞台设计
+  merged_into: ''
+  card: the-death-of-tarelkin
+  admission:
+    assertion: L201 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3301
+  surface: 《混乱中的地球》
+  type: work
+  sub_type: model
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 207
+  section: 电影、戏剧和展览
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L207 《混乱中的地球》
+  merged_into: ''
+  card: the-earth-in-turmoil
+  admission:
+    assertion: L207 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3302
+  surface: 卡莫尼剧院
+  type: institution
+  sub_type: academy
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 209
+  section: 电影、戏剧和展览
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L209 卡莫尼剧院
+  merged_into: ''
+  card: kamerny-theater
+  admission:
+    assertion: L209 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3303
+  surface: 《Zangezi》布景
+  type: work
+  sub_type: model
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 209
+  section: 电影、戏剧和展览
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L209 《Zangezi》布景
+  merged_into: ''
+  card: zangezi-set
+  admission:
+    assertion: L209 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3304
+  surface: 1923年全联盟农业展览会
+  type: event
+  sub_type: founding
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 211
+  section: 电影、戏剧和展览
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L211 1923年全联盟农业展览会
+  merged_into: ''
+  card: all-union-agricultural-exhibition-1923
+  admission:
+    assertion: L211 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3305
+  surface: 亚历山德拉·埃克斯特
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 211
+  section: 电影、戏剧和展览
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L211 亚历山德拉·埃克斯特
+  merged_into: ''
+  card: alexandra-ekster
+  admission:
+    assertion: L211 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3306
+  surface: 1927年全联盟印刷展览
+  type: event
+  sub_type: founding
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 213
+  section: 电影、戏剧和展览
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L213 1927年全联盟印刷展览
+  merged_into: ''
+  card: all-union-polygraphic-exhibition-1927
+  admission:
+    assertion: L213 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3307
+  surface: 普罗恩房间
+  type: work
+  sub_type: model
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 213
+  section: 电影、戏剧和展览
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L213 普罗恩房间
+  merged_into: ''
+  card: proun-room
+  admission:
+    assertion: L213 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3308
+  surface: 伊戈尔·西科斯基
+  type: person
+  sub_type: inventor
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 217
+  section: 交通运输
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L217 伊戈尔·西科斯基
+  merged_into: ''
+  card: igor-sikorsky
+  admission:
+    assertion: L217 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3309
+  surface: 伊利亚·穆罗梅茨（S-22）
+  type: work
+  sub_type: machine
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 217
+  section: 交通运输
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L217 伊利亚·穆罗梅茨（S-22）
+  merged_into: ''
+  card: ilya-muromets
+  admission:
+    assertion: L217 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3310
+  surface: 安德烈·图波列夫
+  type: person
+  sub_type: engineer
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 219
+  section: 交通运输
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L219 安德烈·图波列夫
+  merged_into: ''
+  card: andrei-tupolev
+  admission:
+    assertion: L219 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3311
+  surface: ANT-1
+  type: work
+  sub_type: machine
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 221
+  section: 交通运输
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L221 ANT-1
+  merged_into: ''
+  card: ant-1
+  admission:
+    assertion: L221 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3312
+  surface: ANT-2
+  type: work
+  sub_type: machine
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 221
+  section: 交通运输
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L221 ANT-2
+  merged_into: ''
+  card: ant-2
+  admission:
+    assertion: L221 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3313
+  surface: ANT-9
+  type: work
+  sub_type: machine
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 221
+  section: 交通运输
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L221 ANT-9
+  merged_into: ''
+  card: ant-9
+  admission:
+    assertion: L221 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3314
+  surface: AMO F-15 卡车
+  type: work
+  sub_type: machine
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 223
+  section: 交通运输
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L223 AMO F-15 卡车
+  merged_into: ''
+  card: amo-f-15
+  admission:
+    assertion: L223 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3315
+  surface: 耶尔马克号破冰船
+  type: work
+  sub_type: machine
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 225
+  section: 交通运输
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L225 耶尔马克号破冰船
+  merged_into: ''
+  card: yermak-icebreaker
+  admission:
+    assertion: L225 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3316
+  surface: 新经济政策时期的国营广告
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 231
+  section: 广告和包装
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L231 新经济政策时期的国营广告
+  merged_into: ''
+  card: soviet-advertising-nep
+  admission:
+    assertion: L231 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3317
+  surface: 《鼓动与广告》
+  type: publication
+  sub_type: manuscript
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 235
+  section: 广告和包装
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L235 《鼓动与广告》
+  merged_into: ''
+  card: agitation-and-advertising
+  admission:
+    assertion: L235 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3318
+  surface: 「广告的建造者」广告代理机构
+  type: institution
+  sub_type: firm
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 235
+  section: 广告和包装
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L235 「广告的建造者」广告代理机构
+  merged_into: ''
+  card: advertising-constructors
+  admission:
+    assertion: L235 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3319
+  surface: 戈斯达特出版社
+  type: institution
+  sub_type: publisher
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 271
+  section: 书籍和杂志
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L271 戈斯达特出版社
+  merged_into: ''
+  card: gosizdat
+  admission:
+    assertion: L271 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3320
+  surface: 莫塞普罗姆
+  type: institution
+  sub_type: firm
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 239
+  section: 广告和包装
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L239 莫塞普罗姆
+  merged_into: ''
+  card: mosselprom
+  admission:
+    assertion: L239 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3321
+  surface: 「只在莫塞普罗姆才有」广告与商标
+  type: work
+  sub_type: model
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 241
+  section: 广告和包装
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L241 「只在莫塞普罗姆才有」广告与商标
+  merged_into: ''
+  card: only-at-mosselprom
+  admission:
+    assertion: L241 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3322
+  surface: 「无产阶级」糖果包装
+  type: work
+  sub_type: model
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 248
+  section: 广告和包装
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L248 「无产阶级」糖果包装
+  merged_into: ''
+  card: proletarian-candy-wrapper
+  admission:
+    assertion: L248 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3323
+  surface: 苏联商业广告的鼓动性风格
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 250
+  section: 广告和包装
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L250 苏联商业广告的鼓动性风格
+  merged_into: ''
+  card: agitational-advertising-style
+  admission:
+    assertion: L250 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3324
+  surface: 戈斯基诺／索基诺
+  type: institution
+  sub_type: firm
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 254
+  section: 电影、戏剧和展览
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L254 戈斯基诺／索基诺
+  merged_into: ''
+  card: goskino-sovkino
+  admission:
+    assertion: L254 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3325
+  surface: 雷克拉姆电影
+  type: institution
+  sub_type: firm
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 258
+  section: 电影、戏剧和展览
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L258 雷克拉姆电影
+  merged_into: ''
+  card: reklam-film
+  admission:
+    assertion: L258 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3326
+  surface: 斯坦伯格兄弟的电影海报方法
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 260
+  section: 电影、戏剧和展览
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L260 斯坦伯格兄弟的电影海报方法
+  merged_into: ''
+  card: stenberg-brothers-posters
+  admission:
+    assertion: L260 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3327
+  surface: 俄语排版的落后与封面作为迷你海报
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 273
+  section: 书籍和杂志
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L273 俄语排版的落后与封面作为迷你海报
+  merged_into: ''
+  card: russian-typography-lag
+  admission:
+    assertion: L273 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3328
+  surface: 《电影》
+  type: publication
+  sub_type: periodical
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 277
+  section: 书籍和杂志
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L277 《电影》
+  merged_into: ''
+  card: kino-fot
+  admission:
+    assertion: L277 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3329
+  surface: 《左派艺术》
+  type: publication
+  sub_type: periodical
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 277
+  section: 书籍和杂志
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L277 《左派艺术》
+  merged_into: ''
+  card: lef
+  admission:
+    assertion: L277 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3330
+  surface: 《关于它》
+  type: publication
+  sub_type: monograph
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 288
+  section: 书籍和杂志
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L288 《关于它》
+  merged_into: ''
+  card: pro-eto
+  admission:
+    assertion: L288 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3331
+  surface: 《新左派艺术》
+  type: publication
+  sub_type: periodical
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 295
+  section: 书籍和杂志
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L295 《新左派艺术》
+  merged_into: ''
+  card: novyi-lef
+  admission:
+    assertion: L295 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3332
+  surface: 古斯塔夫·克鲁特西斯
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 297
+  section: 书籍和杂志
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L297 古斯塔夫·克鲁特西斯
+  merged_into: ''
+  card: gustav-klutsis
+  admission:
+    assertion: L297 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3333
+  surface: 《对于声音》
+  type: publication
+  sub_type: monograph
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 305
+  section: 书籍和杂志
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L305 《对于声音》
+  merged_into: ''
+  card: dlia-golosa
+  admission:
+    assertion: L305 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3334
+  surface: 《印刷生产》
+  type: publication
+  sub_type: periodical
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 311
+  section: 书籍和杂志
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L311 《印刷生产》
+  merged_into: ''
+  card: polografcheskoe-proizvodstvo
+  admission:
+    assertion: L311 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3335
+  surface: 《基尔萨诺夫拥有「话语权」》封面
+  type: work
+  sub_type: model
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 311
+  section: 书籍和杂志
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L311 《基尔萨诺夫拥有「话语权」》封面
+  merged_into: ''
+  card: kirsanov-right-of-word
+  admission:
+    assertion: L311 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3336
+  surface: 德特吉茨儿童出版部
+  type: institution
+  sub_type: publisher
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 317
+  section: 书籍和杂志
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L317 德特吉茨儿童出版部
+  merged_into: ''
+  card: detgiz
+  admission:
+    assertion: L317 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3337
+  surface: 《麻雀》
+  type: publication
+  sub_type: periodical
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 317
+  section: 书籍和杂志
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L317 《麻雀》
+  merged_into: ''
+  card: sparrow-magazine
+  admission:
+    assertion: L317 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3338
+  surface: 勒布德夫的儿童书籍插图风格
+  type: concept
+  sub_type: style_concept
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 317
+  section: 书籍和杂志
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L317 勒布德夫的儿童书籍插图风格
+  merged_into: ''
+  card: vladimir-lebedev-children-books
+  admission:
+    assertion: L317 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3339
+  surface: 面向科学技术的苏联儿童书
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 319
+  section: 书籍和杂志
+  status: build
+  reason: 人工精读补录：1.3.18 第 20 章，L319 面向科学技术的苏联儿童书
+  merged_into: ''
+  card: soviet-technical-children-books
+  admission:
+    assertion: L319 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡

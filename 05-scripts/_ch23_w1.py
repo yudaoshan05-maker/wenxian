@@ -1,0 +1,242 @@
+# -*- coding: utf-8 -*-
+"""第 23 章 · 第 1 批：营销管理局、室内设计的状况、英国现代主义设计的开端、戈雷尔报告（L5—L88）。"""
+import _chapter_util as U
+U.CHAPTER = "ch23"; U.CHAPTER_ZH = "英国"; U.VERSION = "1.3.18"
+from _chapter_util import card
+
+IN = "简介"; ID = "室内设计的状况"; BM = "英国现代主义设计的开端"; GR = "戈雷尔报告及其影响"
+ITEMS = [
+    card("C3835", "empire-marketing-board", "institution", "营销管理局", "Empire Marketing Board", "L5",
+         "持续年份 1926—1933 年，利用报纸广告、商业橱窗展示、广播、展览、电影、论坛和户外海报等媒介提升殖民地食品、原材料和商品的消费；局长史蒂芬·塔伦茨领导，海报活动统计多于 600 幅。",
+         "Active 1926–1933, it promoted empire food, raw materials and goods through press advertising, shop windows, radio, exhibitions, film and posters, producing over 600 posters.",
+         [("active_period", "L5", "的持续年份是1926年至1933年。营销管理局参加一些关于提升食品、原材料和商品的消费活动，而这些食品、原材料和商品都来自殖民地")],
+         section=IN, sub="foundation", limits="行首残片“的持续年份是”为上页断句，不拼接。"),
+
+    card("C3836", "stephen-tallents", "person", "史蒂芬·塔伦茨", "Stephen Tallents", "L5",
+         "营销管理局局长（1884—1958），很大程度上被看成英国公共关系的创始人；除监管大量广告活动外还成立影视部，由约翰·格里尔逊负责。",
+         "Director of the EMB (1884–1958), largely regarded as the founder of British public relations, who also set up its film unit under John Grierson.",
+         [("contribution_scope", "L5", "所有的媒介活动由营销管理局的局长史蒂芬·塔伦茨（Stephen Tallents, 1884—1958）来领导，史蒂芬·塔伦茨在很大程度上被看成英国公共关系的创始人。")],
+         section=IN, sub="reformer"),
+
+    card("C3837", "john-grierson", "person", "约翰·格里尔逊", "John Grierson", "L5",
+         "负责营销管理局影视部，曾发明过记录电影的某种新形式。",
+         "Head of the EMB film unit, credited with inventing a new form of documentary film.",
+         [("contribution_scope", "L5", "塔伦茨还成立了行销管理局的影视部，影视部由约翰·格里尔逊（John Grierson）负责，而约翰·格里尔逊曾发明过记录电影的某种新形式。")],
+         section=IN, sub="artist"),
+
+    card("C3838", "beggarstaff-brothers-ch23", "person", "巴格斯大夫·布拉泽斯", "Beggarstaff Brothers", "L9",
+         "招贴艺术家、插画家和平面设计大师威廉·尼科尔森与詹姆斯·普瑞德 1894—1899 年合作所用的笔名；其平淡色谱影响了营销管理局雇佣的海报艺术家。",
+         "The pseudonym under which William Nicholson and James Pryde worked together on graphic and poster design from 1894 to 1899; their flat colour ranges influenced EMB poster artists.",
+         [("contribution_scope", "L9", "尽管他们也曾经受过巴格斯大夫·布拉泽斯（Beggarstaff Brothers）的平淡色谱的影响")],
+         section=IN, sub="artist", limits="与既有 beggarstaff-brothers 卡（含 institutions 同名历史撞名）同指，另立 -ch23 后缀卡。"),
+
+    card("C3839", "emb-poster-artists", "concept", "营销管理局的海报艺术家群体", "EMB poster artists", "L9",
+         "多为传统绘画家和插图画家，包括杰拉尔德·普赖斯、胡瑞德·泰勒、弗兰克·纽伯德、查尔斯·皮尔斯、巴纳德·林托特、休史密斯、阿林森、安斯沃思、赫里克和唐纳德·吉尔；唯一有现代主义嗜好的是麦克莱特·考福尔，但他压抑了自身艺术特色以适应管理局方针。",
+         "Mostly traditional painters and illustrators — Pryse, Fred Taylor, Newbould, Pears, Lintott, Shoesmith, Allinson, Ainsworth, Herrick and MacDonald Gill; only E. McKnight Kauffer had modernist leanings, which he suppressed.",
+         [("constitutive_terms", "L9", "这些海报艺术家，主要有杰拉尔德·普赖斯（Gerald Spencer Pryse）、胡瑞德·泰勒（Fred Taylor, 1875—1963）、弗兰克·纽伯德（Frank Newbould, 1887—1951）、查尔斯·皮尔斯（Charles Pears, 1873—1958）")],
+         section=IN, sub="theory"),
+
+    card("C3840", "complementary-economy", "concept", "“互补经济”海报战略", "Complementary economy poster strategy", "L11",
+         "营销管理局海报的潜在战略：殖民地供给原材料，插图表现殖民地领土把原材料送到英国以换取工业产品和食物；负面作用是强化了老一套民族与种族区分，形成印度水稻女工、锡兰采茶女工、乌干达等地棉花采摘黑人劳工的概念。",
+         "The strategy pictured colonies sending raw materials to Britain in exchange for industrial goods and food, but it reinforced racial stereotypes such as Indian rice workers and Ceylon tea pickers.",
+         [("thesis", "L11", "营销管理局海报营销的潜在战略是“互补经济”的表现形式，“互补经济”意味着殖民地在原材料方面的供给，于是在插图中表现的是殖民地领土将自身的原材料送到英国以换取工业产品和食物。")],
+         section=IN, sub="ideology"),
+
+    card("C3841", "pevsner-industrial-design-english", "publication", "《英格兰工业设计探索》", "An Enquiry into Industrial Art in England", "L15",
+         "尼古拉·佩夫斯纳 1937 年出版的研究，结论激进地认为“90%的英国工业产业在艺术品位上是有异议的”；他发现英国大多数工厂中设计通常缺席，产品多来自销售商、管理者、店员或未经设计训练者的意愿。",
+         "Pevsner's 1937 study concluding that '90 per cent of British industrial production is artistically objectionable', finding design absent from most factories.",
+         [("contents", "L15", "在《英格兰工业设计探索》这本书的最后章节里，也就是在这本1937年出版的研究册子里，尼古拉·佩夫斯纳（1902—1983）总结了他关于英国设计与制造业两年的研究成果")],
+         section=ID, sub="monograph"),
+
+    card("C3842", "society-of-industrial-artists", "institution", "工业艺术协会（SIA）", "Society of Industrial Artists", "L17",
+         "1930 年由八位设计师组建，目标是通 过设计理念与设计的职业化来反对制造商对设计的漠不关心；发起人之一是米尔纳·格雷。",
+         "Founded in 1930 by eight designers to oppose manufacturers' indifference through design ideas and professionalisation; a founder was Milner Gray.",
+         [("active_period", "L17", "1930年，八位设计师组建成立了工业艺术协会（Society of Industrial Artists简称SIA）。他们的目标是通过设计理念与设计的职业化来反对制造商对设计的漠不关心。")],
+         section=ID, sub="guild"),
+
+    card("C3843", "milner-gray", "person", "米尔纳·格雷", "Milner Gray", "L17",
+         "设计师（1899—1997），工业艺术协会发起人之一，也是伦敦第一个多功能设计工作室“巴西特-格雷”的合伙创立人（1921 年），其业务从书籍装帧、画图和广告设计扩展到包装工程和陶瓷工业。",
+         "Designer (1899–1997), SIA founder and co-founder in 1921 of Bassett-Gray, London's first multi-purpose design studio, working in book design, graphics, advertising, packaging and ceramics.",
+         [("contribution_scope", "L17", "协会发起人之一是米尔纳·格雷（Milner Gray, 1899—1997），他是长期活跃在工业艺术协会的成员，米尔纳·格雷也是伦敦第一个多功能设计工作室“巴西特-格雷”（Bassett-Gray）的合伙创立人")],
+         section=ID, sub="artist"),
+
+    card("C3844", "industrial-design-partnership", "institution", "工业设计公司", "Industrial Design Partnership", "L19",
+         "1935 年“巴西特-格雷”在该名义下改革，米沙·布莱克加盟；业务包括包装设计、纤维和地毯、收音机盒和室内取暖器等工业设计，以及商业室内设计和展示设计；格雷强调调查研究是设计师必备的资源装备。",
+         "The 1935 successor of Bassett-Gray, joined by Misha Black, working in packaging, fibres, carpets, radio cabinets, heaters and commercial interiors; Gray stressed research as the designer's equipment.",
+         [("institution_type", "L19", "作为英国一种新型的设计工作室，工业设计公司（Industrial Design Partnership）是非常重要的")],
+         section=ID, sub="firm"),
+
+    card("C3845", "design-and-industries-association-ch23", "institution", "工业设计协会（DIA）", "Design and Industries Association", "L21",
+         "像米尔纳·格雷一样反对英国制造商对设计的漠视；通过经常性的展览和出版物提升设计水平，出版物中包括几本短暂发行的设计杂志。",
+         "Like Gray, it opposed manufacturers' indifference to design, raising standards through regular exhibitions and publications including several short-lived design journals.",
+         [("institution_type", "L21", "像米尔纳·格雷一样，工业设计协会（Design and Industries Association）也反对英国制造商们对设计的漠视。")],
+         section=ID, sub="guild"),
+
+    card("C3846", "gordon-russell", "person", "戈登·拉塞尔", "Gordon Russell", "L21",
+         "设计师（1892—1980），1923 年左右开始设计家具，1929 年成立戈登拉塞尔有限责任公司；最初灵感来自乡村工艺美术形式，崇拜科兹沃尔德和恩斯特·吉姆森，后渐渐简化产品形式以适应机器生产。",
+         "Designer (1892–1980) who began designing furniture around 1923 and founded Gordon Russell Ltd in 1929, simplifying Cotswold craft forms for machine production.",
+         [("contribution_scope", "L21", "其中，最成功的是戈登·拉塞尔（1892—1980），1923年左右，他开始设计家具，并在1929年成立了戈登拉塞尔有限责任公司（Gordon Russell Ltd.）。")],
+         section=ID, sub="artist"),
+
+    card("C3847", "murphy-radio-cabinet", "work", "墨菲收音机盒", "Murphy radio cabinet", "L29",
+         "戈登拉塞尔公司最有名的设计，1930 年戈登的哥哥 R.D.拉塞尔为墨菲收音机公司所做；表面朴素、几何形状，源于一系列桌子模型到支柱的形式设计。",
+         "The firm's best-known design: R. D. Russell's 1930 cabinet for Murphy Radio, plain and geometric, derived from a series of table models.",
+         [("visual_features", "L29", "和公司一直所设计的简单朴素的家具一样，收音机盒的表面基本上是朴素的外表和几何形状。")],
+         section=ID, sub="tool"),
+
+    card("C3848", "frank-pick-ch23", "person", "弗兰克·皮克（第 23 章）", "Frank Pick (ch23)", "L31",
+         "两次世界大战期间对英国设计最有影响力的工业设计协会成员；1909 年起供职伦敦地铁系统，20 年代成为伦敦旅客委员会常务总经理；作为招贴艺术家的赞助人，对伦敦地铁海报保持高标准。",
+         "The DIA member most influential on interwar British design; with the Underground from 1909 and managing director of the London Passenger Transport Board, he kept poster standards high.",
+         [("contribution_scope", "L31", "两次世界大战期间，对英国设计最有影响力的工业设计协会成员是弗兰克·皮克（Frank Pick）。")],
+         section=ID, sub="reformer", limits="与第 17 章既有 frank-pick 卡为同一人，另立 -ch23 后缀卡。"),
+
+    card("C3849", "london-underground-posters", "concept", "伦敦地铁的目的地意象海报", "Underground destination posters", "L37",
+         "皮克的主要策略是重视目的地意象——动物园、剧场、公园、音乐厅、周边乡村以及奥林匹亚汽车展、英国工业展等事件；场景由内文森、皮尔斯、伯勒斯、惠斯勒、佩顿、泰勒和詹姆斯等艺术家描绘。",
+         "Pick's strategy stressed destination imagery — zoos, theatres, parks, concert halls, countryside and events — painted by Nevinson, Pears, Burroughes, Whistler, Paton, Taylor and Calkin James.",
+         [("thesis", "L37", "他的主要策略是对目的地这一意象的重视，比如动物园、剧场、公园、音乐厅、周边乡村和一些特别的诸如奥林匹亚汽车展和英国工业展之类的重要事件。")],
+         section=ID, sub="theory"),
+
+    card("C3850", "power-underground-poster", "work", "《动力，伦敦地铁的神经中枢》", "Power: The Nerve Centre of London's Underground", "L37",
+         "麦克莱特·考福尔 1931 年设计，使用隐喻而非约定俗成的叙事：一个起伏有力的前臂和拳头从高速旋转的磁盘中伸出并抓住一道闪电，以工厂的形式化表达和“动力”一词强化理念。",
+         "Kauffer's 1931 poster using metaphor: a powerful forearm and fist emerging from a spinning disc grasping a lightning bolt.",
+         [("visual_features", "L37", "他描绘的画面上是一个起伏有力的前臂和一个有力的拳头，手臂和拳头从一张正在高速旋转的磁盘中伸出来，并紧紧抓住了一道闪电。")],
+         section=ID),
+
+    card("C3851", "man-ray-saturn-poster", "work", "曼·雷的土星地铁海报", "Man Ray's Saturn poster", "L43",
+         "皮克雇佣的海外艺术家之一曼·雷设计的地铁系统最实验性的海报：行星土星的照片在有地铁标志三维模型的轨道上旋转。",
+         "Man Ray's most experimental Underground poster: a photograph of Saturn circling a three-dimensional model of the Underground roundel.",
+         [("visual_features", "L43", "曼·雷曾经设计过地铁系统最实验性的海报，海报上有行星土星的照片，土星在有着地铁标志三维模型的轨道上旋转（图23.04）。")],
+         section=ID),
+
+    card("C3852", "charles-holden", "person", "查尔斯·霍顿", "Charles Holden", "L49",
+         "建筑设计师（1875—1960），受皮克雇用为地铁车站做大胆设计，与 18 世纪建筑形式的当代复兴风格针锋相对；1931 年萨德伯里镇站开放，以明洁砖瓦界面和点缀的玻璃片体现北欧风格。",
+         "Architect (1875–1960) whose bold station designs opposed the contemporary revival of eighteenth-century forms; Sudbury Town opened in 1931 with clean brick and glass.",
+         [("contribution_scope", "L49", "为了提升这些站台的层次，皮克雇用了建筑设计师查尔斯·霍顿（Charles Holden, 1875—1960），这位设计师做过一些大胆的设计，这些设计与18世纪建筑形式的当代复兴风格是针锋相对的。")],
+         section=ID, sub="architect"),
+
+    card("C3853", "pick-total-design-policy", "concept", "皮克的整体设计方针", "Pick's total design policy", "L49",
+         "皮克意识到设计的每个细节都很重要；为完善房屋设计的每一点细节，他命令车站所有其他元素——售票处、公共设施、钟表、垃圾桶和所有指引标志的排列和放置——都进行特别设计，使英国建立了前所未有的在细节方面注重设计的公共交通系统。",
+         "Pick insisted every detail be specially designed — ticket offices, fittings, clocks, bins and signage — creating an unprecedented public transport system attentive to detail.",
+         [("thesis", "L49", "为了完善房屋设计的每一点细节，皮克命令车站的所有其他元素都进行特别的设计，这些元素当然都是车站的一部分——售票处、公共设施、钟表、垃圾桶和所有指引标志的排列和放置。")],
+         section=ID, sub="theory"),
+
+    card("C3854", "underground-rolling-stock-1924", "work", "1924 年地铁车辆", "Underground rolling stock, 1924", "L51",
+         "1924 年皮克把过时车辆全部换成现代形式设计的车辆，有更多十字形座位、扶手、玻璃罩下舒适光线和减少噪音的特殊设计；早期车辆设计了可滑动的双开门。",
+         "In 1924 Pick replaced outdated stock with modern vehicles offering more cross seats, handrails, comfortable lighting under glass and noise reduction, with sliding double doors.",
+         [("visual_features", "L51", "1924年，他将原来过时的车辆全部换成了现代形式设计的车辆，这些新式车辆有着让乘客更加舒适的许多特征——更多的十字形座位、扶手、玻璃罩下舒适的光线以及为了减少噪音的特殊设计。")],
+         section=ID, sub="machine"),
+
+    card("C3855", "lptb-textiles", "concept", "伦敦客运委员会的车辆内饰纺织品", "LPTB vehicle textile interiors", "L51",
+         "30 年代伦敦客运委员会成立后，皮克下令为火车和汽车的车辆内设计新内饰，设计全部来自当时最好的纺织设计师：马里恩·多恩、伊妮德·马克思、保罗·纳什和玛丽安·斯特劳布。",
+         "After the LPTB was formed, Pick commissioned new vehicle interiors from the best textile designers: Marion Dorn, Enid Marx, Paul Nash and Marianne Straub.",
+         [("thesis", "L51", "他下令为火车和汽车的车辆内设计新的内饰，而这些车辆内饰的设计全部来自当时最好的纺织设计师，比如马里恩·多恩（Marion Dorn, 1896—1964）、伊妮德·马克思（Enid Marx, 1902—1998）、保罗·纳什（Paul Nash, 1889—1946）")],
+         section=ID, sub="theory", limits="L51／L53 跨页断行，玛丽安·斯特劳布生卒年分处两行，不拼接。"),
+
+    card("C3856", "henry-beck", "person", "亨利·贝克", "Henry Beck", "L55",
+         "地铁工程测绘人员（1903—1974），1931 年开始设计全新理念的地铁示意图；两点创新是淡化站点间距离、只让空间感相似，并用水平线、垂直线和对角线表达路线而非绘制路线本身。",
+         "An engineering draughtsman (1903–1974) who in 1931 devised the new Underground diagram, equalising distances and using horizontals, verticals and diagonals instead of geography.",
+         [("contribution_scope", "L55", "1931年，贝克开始了地铁示意图新版本的设计工作，他当时是受雇于地铁系统，不过只是一名工程测绘人员。")],
+         section=ID, sub="engineer"),
+
+    card("C3857", "beck-tube-map", "work", "贝克地铁示意图", "Beck's Tube map", "L55",
+         "1933 年成功引荐给公众，后几个版本陆续改进；1938 年贝克设计伦敦整个交通系统的综合性图表，但因信息过于庞杂未发布。",
+         "Introduced successfully in 1933 and refined in later versions; his 1938 comprehensive diagram of the whole transport system was not published as too complex.",
+         [("year", "L55", "1933年，这份新设计的地铁示意图被成功地引荐给公众，不过在后来的几个版本中贝克也陆续地做了一些改进")],
+         section=ID),
+
+    card("C3858", "pick-morris-influence", "concept", "皮克与莫里斯的公民艺术观", "Pick and Morris's civic view of art", "L57",
+         "皮克信奉艺术是公民生活的重要组成部分，就像威廉·莫里斯的早期信仰；他深受莫里斯影响，读过其著作并摘抄在日记本中；他建立了前所未有的为公众服务而进行设计的理念。",
+         "Pick believed art was an essential part of civic life, as Morris had; he read and copied Morris into his diaries and established an unprecedented idea of design as public service.",
+         [("influence", "L57", "皮克深受莫里斯的影响，他读过莫里斯的著作，还将其摘抄在自己的日记本中。")],
+         section=ID, sub="theory"),
+
+    card("C3859", "british-modernism-not-pervasive", "concept", "英国现代设计未成普遍力量", "British modern design not pervasive", "L61",
+         "与德国或斯堪的纳维亚不同，英国现代设计没有成为普遍渗透的力量；欧洲大陆的社会主义者或激进政府把现代主义看成民主社会价值，而英国传统在民族与国家意识中依然强大。",
+         "Unlike Germany or Scandinavia, modern design never became a pervasive force in Britain, where tradition remained powerful in national consciousness.",
+         [("thesis", "L61", "与德国或斯堪的纳维亚不一样的是，英国的现代设计并没有成为一种普遍渗透的力量。")],
+         section=BM, sub="theory"),
+
+    card("C3860", "ambrose-heal-ch23", "person", "安布罗斯·希尔", "Ambrose Heal", "L63",
+         "家具制造商（1872—1959），1926 年为中产阶级引进一系列黑檀乌木家具；其工厂“希尔家”继承工艺美术运动理念，专注农村硬木家具。",
+         "Furniture manufacturer (1872–1959) who introduced a line of ebonised furniture in 1926; his firm Heal & Sons carried on arts-and-crafts ideals.",
+         [("contribution_scope", "L63", "恰好就在法国博览会展会的一年之后，安布罗斯·希尔（Ambrose Heal, 1872—1959）为当时的中产阶级引进了一系列黑檀乌木家具")],
+         section=BM, sub="craftsman"),
+
+    card("C3861", "waring-gillow", "institution", "华林与吉洛公司", "Waring & Gillow", "L65",
+         "伦敦家具制造商，专为轮船、酒店、使馆和私人供应较昂贵家具；1928 年塞吉·希玛耶夫加入并成为新成立的现代艺术工作室负责人；伦敦展厅有 68 间展位。",
+         "London furniture makers supplying ships, hotels, embassies and private clients; Serge Chermayeff joined in 1928 to head its new modern art studio, and its London showroom had 68 stands.",
+         [("institution_type", "L65", "华林&吉洛公司是伦敦的一家家具制造商，这家制造商专为轮船、酒店、使馆和私人供应较为昂贵的家具。")],
+         section=BM, sub="firm"),
+
+    card("C3862", "serge-chermayeff", "person", "塞吉·希玛耶夫", "Serge Chermayeff", "L65",
+         "俄国人（1900—1996），童年到英格兰，1928 年加入华林&吉洛公司任现代艺术工作室负责人；与保罗·福洛在伦敦展厅组织大型“现代艺术展”，拓展了英国公众视野；是英国第一位为室内设计不锈钢家具的设计师。",
+         "Russian-born designer (1900–1996) who headed Waring & Gillow's modern art studio and with Paul Follot organised the 1928 'Modern Art' show; Britain's first designer of stainless-steel furniture for interiors.",
+         [("contribution_scope", "L65", "同一年，一位名叫塞吉·希玛耶夫（Serge Chermayeff, 1900—1996）的俄国人加入这家公司，成为其新成立的现代艺术工作室的负责人")],
+         section=BM, sub="architect"),
+
+    card("C3863", "waring-gillow-modern-art-exhibition", "event", "1928 年“现代艺术展”", "Modern Art exhibition, 1928", "L65",
+         "希玛耶夫与保罗·福洛在华林&吉洛伦敦展厅组织，含一组由福洛组合协调的十间房法国家具和十间房由希玛耶夫工作室设计的家具；不同于工艺美术协会的展览，它不取悦平民口味，而呈现赶上法国工作室的奢侈品风格。",
+         "Organised by Chermayeff and Paul Follot in Waring & Gillow's London showroom, with ten rooms of French furniture and ten designed by Chermayeff's studio, aimed at a luxury taste rather than the public.",
+         [("date", "L65", "1928年，与保罗·福洛（Paul Follot, 1877—1941）一起，希玛耶夫于在华林&吉洛公司的伦敦展厅里组织了一场大型的“现代艺术展”")],
+         section=BM, sub="founding"),
+
+    card("C3864", "steel-furniture-british-reception", "concept", "英国公众对钢制家具的接受", "British reception of steel furniture", "L69",
+         "英国公众最初认为钢制家具只适用于医院或办公室；1929 年一家家具设计杂志称它“对英国大众来说过于艰涩”，1930 年嘲笑它是“煤气管道之类才用的材料”；1929 年索耐特在伦敦开展厅后钢制家具才获得更广泛关注。",
+         "British public first thought steel furniture fit only for hospitals and offices; a journal called it 'too esoteric' in 1929 and mocked it in 1930, until Thonet's 1929 London showroom broadened interest.",
+         [("critique", "L69", "最初，英国公众认为钢制家具只是适用于医院或办公室。1929年，在家具设计方面的一家有名的杂志提到这一点，“对英国大众来说过于艰涩”，1930年，这本杂志还嘲笑了钢制家具，说它不过是“煤气管道之类才用的材料”。")],
+         section=BM, sub="theory"),
+
+    card("C3865", "practical-equipment-ltd", "institution", "实用家具有限责任公司（P.E.L.）", "Practical Equipment Ltd", "L71",
+         "英国最成功的金属家具生产线制造商；最初雇用剧场影院设计师奥利弗·柏西·伯纳德设计椅子，1931—1933 年间大量投产；SP4B 扶手椅采用绿色人造皮配钢管结构。",
+         "Britain's most successful metal-furniture maker, which hired Oliver Percy Bernard to design chairs in 1931–1933, including the SP4B armchair in green artificial leather on steel tube.",
+         [("institution_type", "L71", "大概在这同一时间，有几个英国制造商开始为国内消费者开发金属家具的生产线。最成功的是实用家具有限责任公司（Practical Equipment Ltd），远胜过其作为“P.E.L”的名声。")],
+         section=BM, sub="firm"),
+
+    card("C3866", "bbc-broadcasting-house", "building", "BBC 广播大厦", "BBC Broadcasting House", "L73",
+         "BBC 新总部大楼，由澳大利亚移民建筑设计师乔治·瓦尔·迈尔设计，1932 年完工；迈尔负责包括广播工作室装备的所有室内设计，并介绍希玛耶夫和威尔斯·科茨加入。",
+         "The BBC's new headquarters, designed by Australian-born George Val Myer and completed in 1932; he led all interior design and brought in Chermayeff and Wells Coates.",
+         [("built_when", "L73", "P.E.L. 早期最重要的订单来自英国广播公司的新总部大楼即广播大厦的设计。这是由乔治·瓦尔·迈尔（George Val Myer, 1883—1959）来进行设计的，完工于1932年。")],
+         section=BM, sub="workshop_building"),
+
+    card("C3867", "wells-coates", "person", "威尔斯·科茨", "Wells Coates", "L73",
+         "建筑师（1895—1958），有工程学背景；与麦格拉斯、希玛耶夫一起为 BBC 设计工作室和办公室家具、住宅电话、信号灯、麦克风架和指引标志，可为十个以内不同工作室的协作设计控制系统；其悬浮麦克风成为 BBC 标准麦克风。",
+         "Architect (1895–1958) with an engineering background who designed BBC furniture, signalling and microphone stands; his suspended microphone became the BBC standard.",
+         [("contribution_scope", "L77", "科茨原本有工程学的背景，他可以为十个以内的不同工作室的协作设计控制系统。")],
+         section=BM, sub="architect"),
+
+    card("C3868", "twentieth-century-group", "institution", "“二十世纪团体”", "Twentieth Century Group", "L73",
+         "1930 年由乔治·瓦尔·迈尔、塞吉·希玛耶夫和威尔斯·科茨成立，旨在促进英国现代建筑与设计。",
+         "Founded in 1930 by George Val Myer, Serge Chermayeff and Wells Coates to promote modern architecture and design in Britain.",
+         [("active_period", "L73", "1930年，为了促进英国现代建筑与设计，他们三个成立“二十世纪团体”（Twentieth Century Group）。")],
+         section=BM, sub="guild"),
+
+    card("C3869", "bbc-design-modern-life-talks", "event", "BBC“设计与现代生活”系列谈话", "BBC 'Design and Modern Life' talks", "L81",
+         "1933 年 BBC 在广播节目中开办，主题从家具、时尚到厨房设计、建筑和城市规划；工业设计协会在其中占传播优势，皮克在总结中反复提到“功能适用性”，成为英国政府推广优秀设计的基础。",
+         "A 1933 BBC radio series on design and modern life, from furniture and fashion to kitchens, architecture and planning, where the DIA's 'fitness for purpose' became the basis of government design promotion.",
+         [("date", "L81", "1933年，除了伦敦及其分布世界的工作室和办公室的现代家具任务之外，BBC还在其广播节目中开办了“设计与现代生活”的系列收音机谈话节目")],
+         section=GR, sub="founding"),
+
+    card("C3870", "gorrell-report", "publication", "戈雷尔报告", "Gorrell Report", "L83",
+         "英国商业部 1932 年发布的《优秀设计与日常用品的生产与展览》，由洛德·戈雷尔主持；力推优秀设计，提倡通过更多展览、重视艺术教育和激励制造商使用工业设计师来提升社会整体设计水平。",
+         "The Board of Trade's 1932 report on 'Production and Exhibition of Good Design and Everyday Things', chaired by Lord Gorrell, urging more exhibitions, art education and use of industrial designers.",
+         [("contents", "L83", "在 BBC 访谈节目的前一年，英国商业部发布了一项报告，名称为“优秀设计与日常用品的生产与展览”，这项报告是洛德·戈雷尔（Lord Gorrell）主持的，因而后来被称为“戈雷尔报告”")],
+         section=GR, sub="monograph"),
+
+    card("C3871", "council-for-art-and-industry", "institution", "艺术与工业委员会", "Council for Art and Industry", "L83",
+         "商业部 1933 年因戈雷尔报告成立，由弗兰克·皮克任主席，成员包括实业家、设计师和批评家，其中只有一位女性；无政府年度资助，需按项目申请财政支持，是第一个由政府机构任命的设计促进组织之一。",
+         "Set up by the Board of Trade in 1933 under Frank Pick, with industrialists, designers and critics (only one woman); unfunded annually, it was among the first government-appointed design promotion bodies.",
+         [("active_period", "L83", "这项报告的一个结果，就是促成商业部 1933 年成立了艺术与工业委员会。艺术与工业委员会是由弗兰克·皮克作为主席领导的，他是优秀设计的强大提倡者与推动力。")],
+         section=GR, sub="foundation"),
+
+    card("C3872", "dorland-hall-exhibition", "event", "1933 年多兰大厅英国工业艺术展", "Dorland Hall exhibition, 1933", "L85",
+         "由戈雷尔报告促成的设计推广群体在伦敦多兰大厅举办的大型展览，焦点是室内艺术，分成优秀设计对象区域和建筑师、设计师的设计集合；从奥利弗·希尔到希玛耶夫、科茨等大陆现代主义者参展。",
+         "A large 1933 exhibition at Dorland Hall, London, focused on interior art, with sections of well-designed objects and room sets by architects and designers from Oliver Hill to Chermayeff and Coates.",
+         [("date", "L85", "1933年，通过戈雷尔报告的努力，一些致力于设计推广的群体在伦敦的多兰大厅（Dorland Hall）举办了一场大型的英国工业艺术展览。")],
+         section=GR, sub="founding"),
+
+    card("C3873", "british-design-exhibitions-failure", "concept", "英国设计展览的局限", "Limitations of British design exhibitions", "L87",
+         "多兰大厅展与两年后的柏林顿宫展传播了优秀设计的概念，但吸引大众并不成功，相比 1915 年开始的年度英国工业展会和 1908 年《每日邮报》发起的“理想家居展”；民主欧洲民众喜欢的简单形式和便宜价格，在英国仍未被充分接受。",
+         "The Dorland Hall and Burlington House shows spread the idea of good design but failed to attract the public compared with the annual British Industries Fair and the Daily Mail Ideal Home Show; cheap simple modern products were still not widely accepted in Britain.",
+         [("critique", "L87", "这些展览的失败却暗示着当时的气氛，民主欧洲民众的现代主义所喜欢的有着简单形式和便宜价格的现代产品，而这在英国仍然不是被那么充分地接受。")],
+         section=GR, sub="theory"),
+]

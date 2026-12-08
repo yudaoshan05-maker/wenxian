@@ -1,0 +1,1012 @@
+meta:
+  workdir: 2026-12-07-史前时代
+  source: 02-sources/margolin-world-design-history/ch01/original.md
+  generated: '2026-12-07'
+  rules_version: 1.3.1
+  total: 48
+  note: '抽取脚本对本章只提案 9 条（散文体，判定句式稀疏）；10 张建卡对象里 8 张是人工阅读后补的。 这不是脚本故障，是「脚本不判语义」的正常表现，记下来是为了让召回率可复核。
+
+    2026-12-07：勒瓦卢瓦技术（C006）已过准入四问并完成 6 行证据判读，状态派生为 source_backed。
+
+    2026-12-07：1.3.8 逐小节精读，新增 30 条 + C011 转 build；台账 18→48。'
+items:
+- id: C011
+  surface: 《人类进化过程》
+  type: publication
+  sub_type: monograph
+  proposal: accept
+  suggested: defer
+  score: 10
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 15
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.8 第 1 章逐节精读；台账 C011 defer 转 build（原判“仅书名出现一次无内容可写”，本轮据 L15 引述观点补足）
+  merged_into: ''
+  card: mumford-transformations-of-man
+  admission:
+    assertion: L15 给出作者、书名与被引用观点，超出名字的陈述充分
+    endpoint: 本章“文明/文化”区分的来源文献端点，删去则该观点无出处
+    distinction: 与本章参考文献四书区分：本书未列入参考表，仅正文引述；与《世界设计史》区分：一为被引文献、一为来源本身
+    role_gate: source_document，可建卡
+- id: C015
+  surface: 东南亚文化
+  type: culture
+  sub_type: archaeological
+  proposal: hold
+  suggested: insufficient
+  score: 10
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 75
+  section: 最早的工具
+  status: reject
+  reason: 地域泛指，不是考古学文化名；记 mention
+  merged_into: ''
+  card: ''
+- id: C017
+  surface: 丹麦国家博物馆
+  type: institution
+  sub_type: museum
+  proposal: hold
+  suggested: insufficient
+  score: 10
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 65
+  section: 最早的工具
+  status: reject
+  reason: 仅作藏品所在机构被提及，未展开；记 mention
+  merged_into: ''
+  card: ''
+- id: C012
+  surface: 任何文化
+  type: culture
+  sub_type: archaeological
+  proposal: hold
+  suggested: insufficient
+  score: 8
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 31
+  section: 石器时代的迁徙
+  status: reject
+  reason: 通名（「任何文化」），不是可指称对象；记 mention
+  merged_into: ''
+  card: ''
+- id: C004
+  surface: 克里斯蒂安斯泰恩森·托姆森
+  type: person
+  sub_type: scholar
+  proposal: reject
+  suggested: reject
+  score: 2
+  confidence: low
+  density: 0
+  figures: []
+  lines:
+  - 65
+  section: 最早的工具
+  status: build
+  reason: 机器判 reject（13 字长名被当作左端从句）；人工确认是专名，建卡。机器失手的实例
+  merged_into: ''
+  card: jurgensen-thomsen
+- id: C013
+  surface: 各个文化
+  type: culture
+  sub_type: archaeological
+  proposal: hold
+  suggested: insufficient
+  score: 10
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 83
+  section: 最早的工具
+  status: reject
+  reason: 通名（「各个文化」），集合指称，不是单个对象；记 mention
+  merged_into: ''
+  card: ''
+- id: C001
+  surface: 奥杜韦文化
+  type: culture
+  sub_type: archaeological
+  proposal: accept
+  suggested: build
+  score: 11
+  confidence: high
+  density: 0
+  figures:
+  - 图1.01
+  lines:
+  - 37
+  - 39
+  - 49
+  section: 最早的工具
+  status: build
+  reason: 人工阅读建卡；有命名遗址（奥杜韦峡谷）与器物组合
+  merged_into: ''
+  card: oldowan
+- id: C014
+  surface: 岩石文化
+  type: culture
+  sub_type: archaeological
+  proposal: hold
+  suggested: insufficient
+  score: 8
+  confidence: high
+  density: 1
+  figures: []
+  lines:
+  - 87
+  section: 洞穴和岩石绘画
+  status: reject
+  reason: 左端从句切不干净（「洞穴和岩石／文化」），非专名；记 mention
+  merged_into: ''
+  card: ''
+- id: C016
+  surface: 绳文文化
+  type: culture
+  sub_type: archaeological
+  proposal: hold
+  suggested: insufficient
+  score: 8
+  confidence: high
+  density: 1
+  figures:
+  - 图1.05
+  lines:
+  - 80
+  section: 最早的工具
+  status: insufficient
+  reason: 本章只讲绳文炊具，未给该文化的分布与器物组合；器物本身已由 C010 承接
+  merged_into: ''
+  card: ''
+- id: C002
+  surface: 阿舍利文化
+  type: culture
+  sub_type: archaeological
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: low
+  density: 1
+  figures: []
+  lines:
+  - 41
+  - 45
+  section: 最早的工具
+  status: build
+  reason: 机器未提案（散文叙述，无「文化」后缀锚点）；人工阅读建卡
+  merged_into: ''
+  card: acheulean
+- id: C003
+  surface: 三时代体系
+  type: term
+  sub_type: classification
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: low
+  density: 1
+  figures: []
+  lines:
+  - 15
+  - 65
+  - 67
+  section: 简介
+  status: build
+  reason: 机器未提案；人工阅读建卡。是否应判 concept.periodization 待裁定，本轮不改判
+  merged_into: ''
+  card: three-age-system
+- id: C005
+  surface: 奥杜韦峡谷
+  type: place
+  sub_type: site
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: low
+  density: 1
+  figures: []
+  lines:
+  - 37
+  section: 最早的工具
+  status: build
+  reason: 机器未提案；人工阅读建卡（奥杜韦文化的命名遗址）
+  merged_into: ''
+  card: olduvai-gorge
+- id: C006
+  surface: 勒瓦卢瓦技术
+  type: procedure
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: low
+  density: 1
+  figures: []
+  lines:
+  - 59
+  section: 最早的工具
+  status: build
+  reason: 人工补录（1.3.0 前凭阅读建卡，机器未提案）；2026-12-07 补做四问：断言（L59 有实质陈述：复杂工序/系统方法/龟甲式磨光）；端点（derived_from → acheulean，删之则 Mode 2→3 断链）；区分（与 Mode 2 器型别在工序，与 Mode 1 别在预制）；角色（context，可建卡）。全文见 catalog/card-admission.yml
+  merged_into: ''
+  card: levallois-technique
+- id: C007
+  surface: 复合工具
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: low
+  density: 1
+  figures: []
+  lines:
+  - 63
+  - 75
+  - 77
+  section: 最早的工具
+  status: build
+  reason: 人工阅读建卡；term 受控表无器物类别子类，sub_type 留空并进 pools/candidate-fields
+  merged_into: ''
+  card: composite-tool
+- id: C008
+  surface: 阿舍利手斧
+  type: work
+  sub_type: tool
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: low
+  density: 1
+  figures:
+  - 1.02
+  lines:
+  - 41
+  - 53
+  section: 最早的工具
+  status: build
+  reason: 人工阅读建卡；证据以图 1.02 图注为主
+  merged_into: ''
+  card: acheulean-handaxe
+- id: C009
+  surface: 候姆皋弓
+  type: work
+  sub_type: weapon
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: low
+  density: 1
+  figures: []
+  lines:
+  - 63
+  section: 最早的工具
+  status: build
+  reason: 人工阅读建卡
+  merged_into: ''
+  card: holmgaard-bow
+- id: C010
+  surface: 绳文陶制炊具
+  type: work
+  sub_type: vessel
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: low
+  density: 1
+  figures:
+  - 1.05
+  lines:
+  - 79
+  - 83
+  section: 最早的工具
+  status: build
+  reason: 人工阅读建卡；证据以图 1.05 图注与陶器讨论为主
+  merged_into: ''
+  card: jomon-cooking-vessel
+- id: C018
+  surface: 洞穴和岩石绘画
+  type: procedure
+  sub_type: ''
+  proposal: hold
+  suggested: defer
+  score: 0
+  confidence: low
+  density: 1
+  figures: []
+  lines:
+  - 85
+  - 93
+  section: 洞穴和岩石绘画
+  status: defer
+  reason: 本章有一节描述，但未给可命名作品与年代序列；建卡缺要件，待后续材料
+  merged_into: ''
+  card: ''
+- id: C019
+  surface: 莫斯特文化
+  type: culture
+  sub_type: archaeological
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 59
+  section: 最早的工具
+  status: build
+  reason: 人工精读补录：1.3.8 第 1 章逐节精读，L59 文化对象够准入四问
+  merged_into: ''
+  card: mousterian
+  admission:
+    assertion: L59 给出它从阿舍利演变、以勒瓦卢瓦为特征、与穴居人关联三项实质陈述
+    endpoint: successor_of → 阿舍利、uses_procedure → 勒瓦卢瓦的中间文化端点，删去则 Mode 链断裂
+    distinction: 与阿舍利区分：工艺为勒瓦卢瓦预制石核而非两面加工；与奥瑞纳区分：关联人种与器物均不同
+    role_gate: subject，可建卡
+- id: C020
+  surface: 奥瑞纳文化
+  type: culture
+  sub_type: archaeological
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 61
+  section: 最早的工具
+  status: build
+  reason: 人工精读补录：1.3.8 第 1 章逐节精读，L61 文化对象够准入四问
+  merged_into: ''
+  card: aurignacian
+  admission:
+    assertion: L61 给出年代、地域、两类代表器物、命名来源与制造人群，陈述充分
+    endpoint: Mode 4 端点；承接莫斯特、下接细石器，删去则工艺序列断裂
+    distinction: 与莫斯特区分：精制岩心长石刀对预制石核、智人对穴居人；与阿舍利区分：骨角工具与装饰品
+    role_gate: subject，可建卡
+- id: C021
+  surface: 穴居人
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 59
+  section: 最早的工具
+  status: build
+  reason: 人工精读补录：1.3.8 第 1 章逐节精读，L59 人群对象够准入四问
+  merged_into: ''
+  card: neanderthal
+  admission:
+    assertion: L59 给出定义、三段年代与共存对象，超出名字的陈述充分
+    endpoint: 莫斯特关联人种与“共存”叙事的端点，删去则勒瓦卢瓦的人种关联无着落
+    distinction: 与智人区分：本章明确二者共存而非同一，且消失年代不同
+    role_gate: subject，可建卡
+- id: C022
+  surface: 细石器
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 63
+  section: 最早的工具
+  status: build
+  reason: 人工精读补录：1.3.8 第 1 章逐节精读，L63 技术对象够准入四问
+  merged_into: ''
+  card: microlith
+  admission:
+    assertion: L63 给出形制、两段用途、结合材料与复合判定，陈述充分
+    endpoint: 复合工具的典型工作部件；删去则“矛箭为复合式工具”的材料依据不完整
+    distinction: 与整料打制石器（手斧等）区分：细石器是嵌入杆体的小石片；与奥瑞纳长石刀区分：尺寸与结合方式均不同
+    role_gate: subject，可建卡
+- id: C023
+  surface: 丹尼尔·威尔逊
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 65
+  section: 最早的工具
+  status: build
+  reason: 人工精读补录：1.3.8 第 1 章逐节精读，L65 人物够准入四问
+  merged_into: ''
+  card: daniel-wilson
+  admission:
+    assertion: L65 给出其生卒、国别、效仿对象与 1851 年专著，超出名字的陈述充分
+    endpoint: 三时代体系向英语世界传播的端点，删去则“史前”一词的传入无着落
+    distinction: 与托姆森区分：托姆森是体系的系统总结者，威尔逊是效仿者与英语传播者，角色不同
+    role_gate: actor，可建卡
+- id: C024
+  surface: 石器时代内部分期
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 67
+  section: 最早的工具
+  status: build
+  reason: 人工精读补录：1.3.8 第 1 章逐节精读，L67 分期框架够准入四问
+  merged_into: ''
+  card: old-stone-age-subdivisions
+  admission:
+    assertion: L67 给出三段划分、三段年代与地区不同步的限定，陈述充分
+    endpoint: 石器时代内部分期的唯一端点；删去则本章各器物“旧石器/新石器”的归属无框架可依
+    distinction: 与三时代体系区分：后者按材料分石器/青铜/铁，本卡是石器时代内部按阶段再分
+    role_gate: context，可建卡
+- id: C025
+  surface: 绿岩斧
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 70
+  - 75
+  section: 最早的工具
+  status: build
+  reason: 人工精读补录：1.3.8 第 1 章逐节精读，L70+L75 器物够准入四问
+  merged_into: ''
+  card: greenstone-axe
+  admission:
+    assertion: 图注与正文合给年代、原料、产地、工场与磨制技术，超出名字的陈述充分
+    endpoint: 磨制/抛光技术在新石器时代的实物端点，删去则“开始打磨抛光”无具体器物可依
+    distinction: 与打制石器（奥杜韦、阿舍利）区分：磨制抛光而非打击剥片；与扁斧区分：斧与横刃扁斧器形不同
+    role_gate: subject，可建卡
+- id: C026
+  surface: 扁斧
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 75
+  section: 最早的工具
+  status: build
+  reason: 人工精读补录：1.3.8 第 1 章逐节精读，L75 工具对象够准入四问
+  merged_into: ''
+  card: adze
+  admission:
+    assertion: L75 给出定义、分布、复合结构与四类用途，超出名字的陈述充分
+    endpoint: 定居社群工具组合与复合工具的实例端点，删去则本章“定居—工具”关联少一例
+    distinction: 与手斧区分：横向刃对两面刃、磨制对打制；与绿岩斧区分：扁斧为横刃木柄复合工具
+    role_gate: subject，可建卡
+- id: C027
+  surface: 镰刀
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 77
+  section: 最早的工具
+  status: build
+  reason: 人工精读补录：1.3.8 第 1 章逐节精读，L77 工具对象够准入四问
+  merged_into: ''
+  card: sickle
+  admission:
+    assertion: L77 给出定义、年代、出土地、复合结构、操作方式与耕作含义，陈述充分
+    endpoint: 农业之前耕作工具的端点，删去则“定居前已有耕作工具”无实物依据
+    distinction: 与金属镰刀区分：锯齿火石刀片与拉锯动作对扫除式收割；与扁斧区分：割草谷物对砍伐木料
+    role_gate: subject，可建卡
+- id: C028
+  surface: 能人
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 7
+  - 15
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.8 第 1 章逐节精读，L7 物种对象够准入四问
+  merged_into: ''
+  card: habilis
+  admission:
+    assertion: L7 给出名称、年代与“第一个工具制造者”的定性，超出名字的陈述充分
+    endpoint: 全章设计谱系的起点，删去则“设计源于人类起源之前”无主体
+    distinction: 与智人区分：年代更早、工具制造角色不同；与奥杜韦文化区分：物种对文化
+    role_gate: subject，可建卡
+- id: C029
+  surface: 设计即工具制造
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 9
+  - 11
+  - 17
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.8 第 1 章逐节精读，核心论点够准入四问
+  merged_into: ''
+  card: design-as-toolmaking
+  admission:
+    assertion: L9/L11/L17 三段合给论点、理由、差异与结论，是全章论旨，陈述充分
+    endpoint: 全章论证的枢纽；删去则各史前材料不知道在论证什么
+    distinction: 与“文明”概念区分：后者论定居社会的成就，本卡论设计活动的界定；与工具定义卡区分：后者论工具本身，本卡论其作为设计
+    role_gate: subject，可建卡
+- id: C030
+  surface: 工具的定义
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 35
+  section: 最早的工具
+  status: build
+  reason: 人工精读补录：1.3.8 第 1 章逐节精读，L35 概念够准入四问
+  merged_into: ''
+  card: tool-definition
+  admission:
+    assertion: L35 给出定义、发明推测、迭代机制与理论限度，陈述充分
+    endpoint: “设计即工具制造”论点的前提端点，删去则该论点无工具概念可依
+    distinction: 与复合工具区分：本卡是工具的一般定义，复合工具是材料结合的子类
+    role_gate: subject，可建卡
+- id: C031
+  surface: 史前的界定
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 13
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.8 第 1 章逐节精读，L13 界定够准入四问
+  merged_into: ''
+  card: prehistory-definition
+  admission:
+    assertion: L13 给出旧义、新见、广狭两义与本章立场，超出名字的陈述充分
+    endpoint: 全章叙事起点的界定，删去则“为何从新石器讲起”无依据
+    distinction: 与三时代体系区分：后者是材料分期，本卡是“历史/史前”的边界定义
+    role_gate: context，可建卡
+- id: C032
+  surface: 文明的界定
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 15
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.8 第 1 章逐节精读，L15 概念够准入四问
+  merged_into: ''
+  card: civilization-concept
+  admission:
+    assertion: L15 给出歧义、成就清单、时代对应与芒福德的文化对照，陈述充分
+    endpoint: 石器时代结束的对应概念，删去则“石器时代→文明”的过渡无定义
+    distinction: 与设计论点区分：本卡论社会形态，后者论设计活动；与史前界定区分：本卡论文明，后者论史前的边界
+    role_gate: subject，可建卡
+- id: C033
+  surface: 视觉再现
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 17
+  - 23
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.8 第 1 章逐节精读，L17+L23 概念够准入四问
+  merged_into: ''
+  card: visual-representation
+  admission:
+    assertion: L17/L23 合给出现形式、记录功能、视觉描绘与书写铺垫，陈述充分
+    endpoint: 洞穴绘画与书写起源之间的符号能力端点，删去则两卡无共同前提
+    distinction: 与语言起源区分：后者是口语/音标，本卡是图像记录；与洞穴绘画区分：后者是实践，本卡是符号能力
+    role_gate: subject，可建卡
+- id: C034
+  surface: 语言起源之争
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 21
+  section: 语言的发端
+  status: build
+  reason: 人工精读补录：1.3.8 第 1 章逐节精读，L21 概念够准入四问
+  merged_into: ''
+  card: language-origin
+  admission:
+    assertion: L21 给出两说对立、声音机制、符号对等与本章定位，陈述充分
+    endpoint: 书写起源的语言学前提端点，删去则“音标先驱”无着落
+    distinction: 与书写起源区分：本卡论口语与音标，后者论三地文字系统的出现
+    role_gate: subject，可建卡
+- id: C035
+  surface: 书写系统的独立起源
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 23
+  - 25
+  section: 语言的发端
+  status: build
+  reason: 人工精读补录：1.3.8 第 1 章逐节精读，L23+L25 概念够准入四问
+  merged_into: ''
+  card: writing-origin
+  admission:
+    assertion: L23/L25 合给机制、三地年代与多源判断，超出名字的陈述充分
+    endpoint: 三地文字起源的唯一端点，删去则本章书写叙述无落点
+    distinction: 与语言起源区分：本卡论文字系统出现；与岩画文字联系区分：后者论两者关系而非起源本身
+    role_gate: subject，可建卡
+- id: C036
+  surface: 走出非洲理论
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 29
+  section: 石器时代的迁徙
+  status: build
+  reason: 人工精读补录：1.3.8 第 1 章逐节精读，L29 理论够准入四问
+  merged_into: ''
+  card: out-of-africa
+  admission:
+    assertion: L29 给出提出者、年代、迁徙路径、DNA 结论，陈述充分
+    endpoint: 本章迁徙解释的一极，删去则两派对立只剩一方
+    distinction: 与多地区独立进化区分：单一起源+迁徙对多地独立进化；二者被本章明确对立
+    role_gate: subject，可建卡
+- id: C037
+  surface: 多地区独立进化理论
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 29
+  section: 石器时代的迁徙
+  status: build
+  reason: 人工精读补录：1.3.8 第 1 章逐节精读，L29 理论够准入四问（人物并入理论卡）
+  merged_into: ''
+  card: multiregional-evolution
+  admission:
+    assertion: L29 给出提出者、核心主张与对抗定位，超出名字的陈述充分
+    endpoint: 本章迁徙解释的另一极，删去则两派对立只剩一方
+    distinction: 与走出非洲区分：多地独立进化对单一起源迁徙，本章明确二者对抗
+    role_gate: subject，可建卡
+- id: C038
+  surface: 非线性演变的方法论告诫
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 31
+  section: 石器时代的迁徙
+  status: build
+  reason: 人工精读补录：1.3.8 第 1 章逐节精读，L31 方法论够准入四问
+  merged_into: ''
+  card: nonlinear-development
+  admission:
+    assertion: L31 给出方法论主张、地方条件、进展差异与伴生机制，陈述充分
+    endpoint: 三时代与 Mode 分期的自我限定端点，删去则本章分期叙事无批判性说明
+    distinction: 与三时代体系区分：后者是分期框架，本卡是对线性叙事的警惕；与走出非洲区分：本卡论方法论
+    role_gate: context，可建卡
+- id: C039
+  surface: 新石器定居转型
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 73
+  section: 最早的工具
+  status: build
+  reason: 人工精读补录：1.3.8 第 1 章逐节精读，L73 概念够准入四问
+  merged_into: ''
+  card: neolithic-settlement
+  admission:
+    assertion: L73 给出转型定义、历史意义与自我限定，陈述充分
+    endpoint: 本章“史前→文明”过渡的实质内容端点，删去则定居与农业无着落
+    distinction: 与石器时代内部分期区分：后者是年代框架，本卡是转型事件；与文明界定区分：后者论社会成就
+    role_gate: subject，可建卡
+- id: C040
+  surface: 身体装饰与自我意识
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 61
+  section: 最早的工具
+  status: build
+  reason: 人工精读补录：1.3.8 第 1 章逐节精读，L61 概念够准入四问
+  merged_into: ''
+  card: body-decoration
+  admission:
+    assertion: L61 给出装饰新元素、自我意识与形象意识，陈述充分
+    endpoint: 本章“工具制造→符号行为”过渡的端点，删去则设计扩展到装饰无着落
+    distinction: 与奥瑞纳文化区分：后者是考古学文化，本卡是由其引出的符号能力；与视觉再现区分：后者是图像记录
+    role_gate: subject，可建卡
+- id: C041
+  surface: 洞穴和岩石绘画
+  type: procedure
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 85
+  - 87
+  - 89
+  - 91
+  section: 洞穴和岩石绘画
+  status: build
+  reason: 人工精读补录：1.3.8 第 1 章逐节精读；台账 C018 defer 转 build（原判“缺要件”，本轮据 L85-L91 四段补足）
+  merged_into: ''
+  card: rock-painting-procedure
+  admission:
+    assertion: L85/L87/L89/L91 合给定义、技法、地点、年代与解释转向，陈述充分
+    endpoint: 本章首批图像与书写前身的核心端点，删去则视觉再现无实物承载
+    distinction: 与视觉再现区分：后者是符号能力，本卡是绘画实践；与书写起源区分：后者是文字系统
+    role_gate: subject，可建卡
+- id: C042
+  surface: 图像意义之争
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 91
+  section: 洞穴和岩石绘画
+  status: build
+  reason: 人工精读补录：1.3.8 第 1 章逐节精读，L91 概念够准入四问
+  merged_into: ''
+  card: image-meaning-debate
+  admission:
+    assertion: L91 给出争论、两说否定、新解释与经验意义，超出名字的陈述充分
+    endpoint: 艺术史解释转向的端点，删去则本章洞穴绘画的“意义”无交代
+    distinction: 与洞穴绘画实践卡区分：后者记技法与年代，本卡记解释之争
+    role_gate: subject，可建卡
+- id: C043
+  surface: 岩画与文字系统的联系
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 99
+  - 101
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.8 第 1 章逐节精读，L99+L101 概念够准入四问
+  merged_into: ''
+  card: rock-art-writing-link
+  admission:
+    assertion: L99/L101 合给联系判断、可视化机制、群体价值与撒哈拉实例，陈述充分
+    endpoint: 岩画到文字的符号桥梁端点，删去则本章文字起源缺图像侧铺垫
+    distinction: 与书写起源区分：后者论三地文字系统出现，本卡论岩画与文字的可能联系；与图像意义区分：后者论解释之争
+    role_gate: subject，可建卡
+- id: C044
+  surface: 撒哈拉岩画
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 99
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.8 第 1 章逐节精读，L99 作品对象够准入四问
+  merged_into: ''
+  card: sahara-rock-art
+  admission:
+    assertion: L99 给出地点、年代、题材与畜牧判断，超出名字的陈述充分
+    endpoint: 本章岩画传统的第二例，删去则“畜牧场景”无实例
+    distinction: 与欧洲旧石器洞穴壁画区分：年代更晚、题材为畜牧而非狩猎
+    role_gate: subject，可建卡
+- id: C045
+  surface: 《世界历史：新观点》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 103
+  - 110
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.8 第 1 章逐节精读，L103+L110 文献够准入四问（sub_type 留空：受控子类无 reference，不硬套 monograph）
+  merged_into: ''
+  card: ponting-world-history
+  admission:
+    assertion: L103/L110 给出作者、书名、出版信息与被借鉴角色，陈述充分
+    endpoint: 本章分期叙事的方法论来源之一，删去则“范例”无具体所指
+    distinction: 与罗伯茨《世界历史》区分：不同作者与出版社；与艺术史三书区分：一为通史范例、一为艺术史调查
+    role_gate: source_document，可建卡
+- id: C046
+  surface: 《世界历史》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 103
+  - 112
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.8 第 1 章逐节精读，L103+L112 文献够准入四问（sub_type 留空：受控子类无 reference，不硬套 monograph）
+  merged_into: ''
+  card: roberts-world-history
+  admission:
+    assertion: L103/L112 给出作者、书名、出版信息与被借鉴角色，陈述充分
+    endpoint: 本章分期叙事的方法论来源之一，删去则“范例”少一例
+    distinction: 与庞廷书区分：不同作者、出版社与年份；与艺术史三书区分：通史范例对艺术史调查
+    role_gate: source_document，可建卡
+- id: C047
+  surface: 《视觉艺术：历史》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 103
+  - 106
+  - 108
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.8 第 1 章逐节精读，L103+L108 文献够准入四问（sub_type 留空：受控子类无 reference，不硬套 monograph）
+  merged_into: ''
+  card: honour-fleming-visual-arts
+  admission:
+    assertion: L103/L108 给出作者、书名、版次与出版信息，超出名字的陈述充分
+    endpoint: 本章艺术史材料的来源端点，删去则“艺术史调查文本”无具体所指
+    distinction: 与斯托克斯塔德《艺术史》区分：不同作者与出版社；与两部通史区分：艺术史调查对世界史叙事
+    role_gate: source_document，可建卡
+- id: C048
+  surface: 《艺术史》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 103
+  - 114
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.8 第 1 章逐节精读，L103+L114 文献够准入四问（sub_type 留空：受控子类无 reference，不硬套 monograph）
+  merged_into: ''
+  card: stokstad-art-history
+  admission:
+    assertion: L103/L114 给出作者、书名、出版信息与被列角色，超出名字的陈述充分
+    endpoint: 本章艺术史材料的来源端点之一，删去则“艺术史调查文本”少一例
+    distinction: 与 Honour & Fleming 书区分：不同作者与出版社；与两部通史区分：艺术史调查对世界史叙事
+    role_gate: source_document，可建卡

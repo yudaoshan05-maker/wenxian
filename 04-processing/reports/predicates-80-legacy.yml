@@ -1,0 +1,122 @@
+# 受控关系词表 v1（沿用 COPYS 66 谓词，重新分组）
+# 规则：relation_type 只能取本表 id；inverse 非 null 时，目标文件必须有镜像关系。
+# inverse 为 null 表示单向谓词，不做镜像检查。
+version: 1
+authority: controlled-relation-vocabulary
+
+groups:
+  - name: 创作与署名
+    note: 区分"创作""著述""绘制""编纂""委托""贡献""出版"，不得统写为 created_by。
+    types:
+      - {id: created_by, zh: 由…创作, inverse: creator_of, target_type: [person, institution]}
+      - {id: creator_of, zh: 创作了, inverse: created_by, target_type: [work, publication]}
+      - {id: authored_by, zh: 由…著述, inverse: author_of, target_type: [person, institution]}
+      - {id: author_of, zh: 著述了, inverse: authored_by, target_type: [publication]}
+      - {id: text_authored_by, zh: 正文由…撰写, inverse: text_author_of, target_type: [person]}
+      - {id: text_author_of, zh: 撰写了正文, inverse: text_authored_by, target_type: [work, publication]}
+      - {id: illustrated_by, zh: 由图…绘制, inverse: illustrator_of, target_type: [person]}
+      - {id: illustrator_of, zh: 绘制了图版, inverse: illustrated_by, target_type: [work, publication]}
+      - {id: compiled_by, zh: 由…编集, inverse: compiler_of, target_type: [person, institution]}
+      - {id: compiler_of, zh: 编集了, inverse: compiled_by, target_type: [publication]}
+      - {id: commissioned_by, zh: 由…委托, inverse: commissioner_of, target_type: [person, institution]}
+      - {id: commissioner_of, zh: 委托了, inverse: commissioned_by, target_type: [work, publication]}
+      - {id: contributed_by, zh: 有…参与贡献, inverse: contributor_to, target_type: [person]}
+      - {id: contributor_to, zh: 参与贡献于, inverse: contributed_by, target_type: [publication, work, event]}
+      - {id: published_by, zh: 由…出版, inverse: publisher_of, target_type: [institution, person]}
+      - {id: publisher_of, zh: 出版了, inverse: published_by, target_type: [publication]}
+
+  - name: 包含与构成
+    note: contains 用于整体-部分与系列-单件；part_of 是单向弱包含，不得替代 contains 做系列登记。
+    types:
+      - {id: contains, zh: 包含, inverse: member_of, target_type: [work, publication, institution, place, event, term]}
+      - {id: member_of, zh: 属于, inverse: contains, target_type: [work, publication, person]}
+      - {id: part_of, zh: 是…的一部分, inverse: contains, target_type: [work, publication, place]}
+      - {id: includes_unit, zh: 收录单元, inverse: member_of, target_type: [publication, work]}
+
+  - name: 位置与发生
+    types:
+      - {id: located_at, zh: 位于, inverse: location_of, target_type: [place]}
+      - {id: location_of, zh: 是…的所在地, inverse: located_at, target_type: [institution, work, event]}
+      - {id: occurred_at, zh: 发生于, inverse: scene_of, target_type: [place, institution, event]}
+      - {id: scene_of, zh: 是…的发生场景, inverse: occurred_at, target_type: [event]}
+      - {id: host_of, zh: 主办/收藏, inverse: hosted_by, target_type: [institution, work, event]}
+      - {id: hosted_by, zh: 由…主办/收藏, inverse: host_of, target_type: [institution, event]}
+
+  - name: 机构与身份
+    note: associated_institution / associated_person / associated_work 是弱关联谓词，单向，不得用于替代明确的任职或创作关系。
+    types:
+      - {id: member_of, zh: 隶属于, inverse: contains, target_type: [institution]}
+      - {id: operated_by, zh: 由…运营, inverse: operates, target_type: [institution, person]}
+      - {id: operates, zh: 运营, inverse: operated_by, target_type: [institution]}
+      - {id: associated_institution, zh: 与该机构相关, inverse: null, target_type: [institution]}
+      - {id: associated_person, zh: 与该人物相关, inverse: null, target_type: [person]}
+      - {id: associated_work, zh: 与该作品相关, inverse: null, target_type: [work]}
+
+  - name: 影响与谱系
+    note: influenced 表示可举证的实质影响；仅有相似性时用 variant_of 或 weak_associations，不得升级为影响。
+    types:
+      - {id: influenced, zh: 影响了, inverse: influenced_by, target_type: [person, work, term, procedure]}
+      - {id: influenced_by, zh: 受…影响, inverse: influenced, target_type: [person, work, term, procedure]}
+      - {id: derived_from, zh: 源自, inverse: source_of, target_type: [work, publication, term, procedure]}
+      - {id: source_of, zh: 是…的来源, inverse: derived_from, target_type: [work, term, procedure]}
+      - {id: predecessor_of, zh: 是…的前身, inverse: successor_of, target_type: [work, procedure, institution, publication, culture, polity]}
+      - {id: successor_of, zh: 是…的后继, inverse: predecessor_of, target_type: [work, procedure, institution, publication, culture, polity]}
+      - {id: conquered_by, zh: 被…征服, inverse: conqueror_of, target_type: [polity]}
+      - {id: conqueror_of, zh: 征服了, inverse: conquered_by, target_type: [culture, polity, place]}
+      - {id: variant_of, zh: 是…的变体, inverse: null, target_type: [work, procedure, term]}
+      - {id: same_as, zh: 与…同一对象, inverse: same_as, target_type: [all]}
+      - {id: renamed_from, zh: 由…改名而来, inverse: null, target_type: [institution, publication, place]}
+      - {id: replaces, zh: 取代, inverse: null, target_type: [work, procedure, publication]}
+      - {id: merged_into, zh: 并入, inverse: null, target_type: [institution]}
+      - {id: translation_of, zh: 是…的译本, inverse: null, target_type: [publication]}
+
+  - name: 主张与论辩
+    types:
+      - {id: supports_claim, zh: 支持主张, inverse: supported_by, target_type: [claim]}
+      - {id: supported_by, zh: 由…证据支持, inverse: supports_claim, target_type: [person, work, publication, event]}
+      - {id: challenges_claim, zh: 质疑主张, inverse: challenged_by, target_type: [claim]}
+      - {id: challenged_by, zh: 被…质疑, inverse: challenges_claim, target_type: [person, work, publication]}
+      - {id: cites, zh: 引用, inverse: cited_by, target_type: [work, publication, person]}
+      - {id: cited_by, zh: 被…引用, inverse: cites, target_type: [work, publication, person]}
+      - {id: commentary_by, zh: 由…评注, inverse: commentator_on, target_type: [person]}
+      - {id: commentator_on, zh: 评注了, inverse: commentary_by, target_type: [work, publication, term]}
+      - {id: has_subject, zh: 主题是, inverse: subject_of, target_type: [work, publication, event]}
+      - {id: subject_of, zh: 是…的主题, inverse: has_subject, target_type: [person, place, event, term]}
+
+  - name: 技术与操作
+    types:
+      - {id: uses_procedure, zh: 使用了工艺, inverse: procedure_used_by, target_type: [procedure]}
+      - {id: procedure_used_by, zh: 被…使用, inverse: uses_procedure, target_type: [work, publication, institution, culture, polity]}
+      - {id: operationalizes, zh: 将该概念操作化, inverse: operationalized_by, target_type: [procedure]}
+      - {id: operationalized_by, zh: 由…操作化, inverse: operationalizes, target_type: [term]}
+      - {id: instantiates, zh: 具体实例化了, inverse: exemplified_by, target_type: [term, procedure, culture, polity]}
+      - {id: exemplified_by, zh: 由…作为例证, inverse: instantiates, target_type: [work, event, publication, culture, polity]}
+
+  - name: 视觉与再现
+    note: visualizes / visualized_in 是本领域主干关系：图形再现了什么，什么被图形再现。
+    types:
+      - {id: visualizes, zh: 再现了, inverse: visualized_in, target_type: [work, publication, term, event, place]}
+      - {id: visualized_in, zh: 被再现于, inverse: visualizes, target_type: [work, publication]}
+      - {id: disambiguates, zh: 用于区分, inverse: null, target_type: [term, person]}
+      - {id: bears_inscription, zh: 载有铭文, inverse: inscribed_on, target_type: [term, work, publication]}
+      - {id: inscribed_on, zh: 铭刻于, inverse: bears_inscription, target_type: [work, publication]}
+
+  - name: 命名与传播
+    types:
+      - {id: introduced_by, zh: 由…引入, inverse: introducer_of, target_type: [person, institution, culture, polity]}
+      - {id: introducer_of, zh: 引入了, inverse: introduced_by, target_type: [term, procedure, work]}
+      - {id: popularized_by, zh: 由…推广, inverse: popularizer_of, target_type: [person, institution, publication]}
+      - {id: popularizer_of, zh: 推广了, inverse: popularized_by, target_type: [term, procedure, work]}
+      - {id: name_authority_for, zh: 是…的命名权威, inverse: null, target_type: [term]}
+      - {id: named_from, zh: 由…得名, inverse: name_source_for, target_type: [place, person]}
+      - {id: name_source_for, zh: 是…的命名来源, inverse: named_from, target_type: [culture, term, work, publication]}
+
+  - name: 已废弃（禁止新用）
+    note: 以下谓词仅用于读取历史卡片，新卡不得使用。validator 报 E007。
+    types:
+      - {id: related_to, zh: 相关（废弃）, inverse: null, target_type: []}
+      - {id: involves_person, zh: 涉及人物（废弃）, inverse: null, target_type: []}
+      - {id: relates_to_event, zh: 涉及事件（废弃）, inverse: null, target_type: []}
+      - {id: relates_to_publication, zh: 涉及出版物（废弃）, inverse: null, target_type: []}
+      - {id: relates_to_term, zh: 涉及术语（废弃）, inverse: null, target_type: []}
+      - {id: relates_to_work, zh: 涉及作品（废弃）, inverse: null, target_type: []}

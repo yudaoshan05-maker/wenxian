@@ -1,0 +1,562 @@
+# 人工阅读清单 · 第 2 章《早期文明》
+#
+# 用途：给"自动化适配"一个可比的基准。机器只能给出提案，要判断提案准不准，
+# 必须先有一份"人读完这一章后认为该建哪些知识元"的清单。本文件就是那份清单。
+#
+# 判定口径（写在前面，避免事后改标准）：
+#   strong = 原文给出名字 + 对该对象有实质陈述（不是只出现在图注或参考文献里）
+#   weak   = 原文提到名字，但只有一句带过，或只出现在图注/对比句里
+# 只收"对象"，不收"句子片段"、不收泛称（如"工匠""城邦"这类普通名词，除非原文
+# 把它当制度/角色在讲——城邦属政治单位，收；工匠属概括，不收）。
+#
+# 每条的 line 指 ch02/original.md 的行号。
+
+chapter: ch02
+source: margolin-world-design-history
+read_on: 2026-12-07
+reader: agent（逐段读 ch02 全文 274 行后整理）
+
+items:
+  # ── 简介 / 概念层 ──
+  - surface: 文明
+    type: concept
+    sub_type: ''
+    line: 11
+    strength: strong
+    note: 本章唯一给"文明"下定义的地方（有内部组织结构的城市社会：阶级、法律、贸易、分工）。concept 的五个受控子类无一适配"分析范畴"，须留空。
+
+  # ── 美索不达米亚 ──
+  - surface: 美索不达米亚
+    type: place
+    sub_type: region
+    line: 13
+    strength: strong
+    note: 底格里斯河与幼发拉底河之间，含今叙利亚、土耳其一部与伊拉克大部。
+  - surface: 苏美尔
+    type: civilization
+    sub_type: river_valley
+    line: 13
+    strength: strong
+    note: 首个出现文字的早期文明地；由约 12 个城邦组成（L27）。
+  - surface: 奥贝德文明
+    type: civilization
+    sub_type: river_valley
+    line: 13
+    strength: strong
+    note: 约前 5300—前 4000，早于苏美尔；L15 述其定居农业、行业与贸易网络。
+  - surface: 彩陶
+    type: term
+    sub_type: ''
+    line: 15
+    strength: strong
+    note: 奥贝德工匠创造，需制陶与上釉两道工序。受控表无"器物类别"，与 1.3.1 里 term.object_class 属同一缺口。
+  - surface: 陶轮
+    type: work
+    sub_type: machine
+    line: 23
+    strength: strong
+    note: 奥贝德人可能最早使用；一些学者视其为第一个机械装置。
+  - surface: 犁
+    type: work
+    sub_type: machine
+    line: 25
+    strength: strong
+    note: 可能是第一个由动物而非人驱动的复合工具；前 3000 年苏美尔人加青铜刀片。
+  - surface: 乌鲁克文化
+    type: culture
+    sub_type: archaeological
+    line: 27
+    strength: strong
+    note: 约前 4000—前 3100，与早期苏美尔文明重叠。
+  - surface: 城邦
+    type: polity
+    sub_type: city_state
+    line: 27
+    strength: strong
+    note: 苏美尔文明由约 12 个城邦组成，各有神庙、祭司与国王——原文当作制度在讲。
+  - surface: 快轮
+    type: work
+    sub_type: machine
+    line: 31
+    strength: strong
+    note: 应用变速轮原理的制陶快轮，是奥贝德与乌鲁克物质文化的主要区别。
+  - surface: 楔形文字
+    type: term
+    sub_type: writing_system
+    line: 35
+    strength: strong
+    note: 苏美尔最重要发明；源自象形文字系统，词源为拉丁"楔形的"。
+  - surface: 象形文字
+    type: term
+    sub_type: writing_system
+    line: 35
+    strength: strong
+    note: 楔形文字的前身，单字形似实物，后抽象化并缩减近三分之二。
+  - surface: 印章
+    type: work
+    sub_type: seal
+    line: 48
+    strength: strong
+    note: 用于证明文件真实性、确立所有权；与印度河流域所见的相似。
+  - surface: 苏美尔圆柱印章
+    type: work
+    sub_type: seal
+    line: 54
+    strength: strong
+    note: 约前 3400，神庙档案管理者以硬岩改作圆柱体，滚动压印产生相同浮雕。
+  - surface: 吕底亚钱币
+    type: work
+    sub_type: coin
+    line: 56
+    strength: strong
+    note: 前 7 世纪安纳托利亚西部吕底亚人所制标准重量硬币，承苏美尔印章外形。
+  - surface: 轮动车辆
+    type: work
+    sub_type: ''
+    line: 60
+    strength: strong
+    note: 前 3500 出现；受控 work 子类无"车/运输器"一档，须留空（本章共 4 类船 + 2 类车，已达候选池转正门槛）。
+  - surface: 二轮战车
+    type: work
+    sub_type: ''
+    line: 60
+    strength: strong
+    note: 由轮车发展为军用；车首弯曲以御投石。
+  - surface: 冶铁
+    type: procedure
+    sub_type: metalworking
+    line: 70
+    strength: strong
+    note: 赫梯人可能首个用铁作武器；亚述人最善军用。
+  - surface: 铁匠
+    type: person
+    sub_type: craftsman
+    line: 70
+    strength: strong
+    note: 铁器时代出现的新型工匠，须先加热软化再成形。
+
+  # ── 腓尼基 ──
+  - surface: 腓尼基
+    type: culture
+    sub_type: ''
+    line: 76
+    strength: strong
+    note: 船员、贸易商、殖民者；工艺专长含金属加工、象牙与木雕、黄金加工。
+  - surface: 双排桨快艇
+    type: work
+    sub_type: ''
+    line: 78
+    strength: strong
+    note: 腓尼基第一艘战船为无甲板长艇，每边 15—25 桨手；希腊人称 biremes。
+  - surface: 三排桨座战船
+    type: work
+    sub_type: ''
+    line: 80
+    strength: strong
+    note: 前 6 世纪前取代双排桨快艇；结合帆与桨的整体系统构思，单层甲板错层设计。
+  - surface: 阿希拉姆石棺
+    type: work
+    sub_type: sculpture
+    line: 93
+    strength: strong
+    note: 比布鲁斯国王阿希雷姆石棺，石灰岩，刻最早的腓尼基字母，前 10 世纪。
+  - surface: 腓尼基字母
+    type: term
+    sub_type: writing_system
+    line: 95
+    strength: strong
+    note: 被视为首个字母文字系统；希腊、罗马字母的直接源头。
+
+  # ── 埃及 ──
+  - surface: 埃及文明
+    type: civilization
+    sub_type: river_valley
+    line: 99
+    strength: strong
+    note: 约前 3100 发源于北非尼罗河流域；无苏美尔式城邦体制，凝聚为单一王朝。
+  - surface: 埃及王朝
+    type: polity
+    sub_type: dynasty_state
+    line: 99
+    strength: strong
+    note: 早期王朝（前 3100—前 2700），继以古王朝、中王朝、新王朝。
+  - surface: 埃及象形文字
+    type: term
+    sub_type: writing_system
+    line: 105
+    strength: strong
+    note: 希腊人称 hieroglyphs；最早约前 3100 第一王朝早期，最晚刻于前 394。
+  - surface: 纸莎草纸
+    type: procedure
+    sub_type: writing_material
+    line: 107
+    strength: strong
+    note: 纸莎草编成薄条带、浸湿晒干，靠植物胶质黏合；得名于同名植物。
+  - surface: 祭祀体
+    type: term
+    sub_type: script
+    line: 107
+    strength: strong
+    note: 流线型象形文字，最早用于埃及卷轴的记录字体。
+  - surface: 世俗体
+    type: term
+    sub_type: script
+    line: 107
+    strength: strong
+    note: 希腊人称 demotic，更易驾驭的书写形式。
+  - surface: 死亡之书
+    type: publication
+    sub_type: manuscript
+    line: 109
+    strength: strong
+    note: 置于陵墓助死者渡来世的咒语；有多个版本，富人委托抄本。
+  - surface: 玻璃制造
+    type: procedure
+    sub_type: glassmaking
+    line: 113
+    strength: strong
+    note: 前 1500 新王朝时埃及工匠发现生产玻璃壶的特殊方法，限皇家工坊。
+  - surface: 皇家工坊
+    type: institution
+    sub_type: workshop
+    line: 113
+    strength: strong
+    note: 雇用专业玻璃工人，制品只供上层社会委托。
+  - surface: 赫特弗瑞丝家具
+    type: work
+    sub_type: furniture
+    line: 117
+    strength: strong
+    note: 吉萨大金字塔附近出土王后家具：镀金扶手椅、轿椅、头靠、嵌踏足板的床、储物箱。
+  - surface: 图坦卡蒙王座
+    type: work
+    sub_type: furniture
+    line: 119
+    strength: strong
+    note: 木质王座，饰叙事性绘画；扶手镂空雕刻眼镜蛇神，含"上下埃及之王"铭文。
+  - surface: 木质折椅
+    type: work
+    sub_type: furniture
+    line: 121
+    strength: strong
+    note: 中王朝出现，两交叉相扣弧形框架；首个可折叠便携家具。
+  - surface: 折叠床
+    type: work
+    sub_type: furniture
+    line: 121
+    strength: strong
+    note: 图坦卡蒙墓中出土，可能首次把"零散空间"作为设计的一部分。
+
+  # ── 爱琴海 ──
+  - surface: 基克拉迪文化
+    type: culture
+    sub_type: archaeological
+    line: 136
+    strength: strong
+    note: 前 3000—前 1600。
+  - surface: 米诺斯文明
+    type: civilization
+    sub_type: ''
+    line: 136
+    strength: strong
+    note: 克里特文明，得名于弥诺斯王，宫殿在克诺索斯；前 3000—前 1400。civilization 三个受控子类（river_valley/classical/medieval）无一适配爱琴海，须留空。
+  - surface: 迈锡尼文明
+    type: civilization
+    sub_type: ''
+    line: 136
+    strength: strong
+    note: 希腊大陆，前 1400—前 1100，短命。
+  - surface: 丰收者陶罐
+    type: work
+    sub_type: vessel
+    line: 138
+    strength: strong
+    note: 约前 1500 滑石制，刻丰收游行场景。
+  - surface: 卡马瑞斯陶罐
+    type: work
+    sub_type: vessel
+    line: 138
+    strength: strong
+    note: 克里特新型陶瓷，发现于同名神圣洞穴；用色丰富、抽象大胆。
+  - surface: 克里特线形文字
+    type: term
+    sub_type: writing_system
+    line: 142
+    strength: strong
+    note: 至今未破译；线形文字 A（前 1700—前 1550）、线形文字 B（前 1450 左右）。
+
+  # ── 印度河流域 ──
+  - surface: 印度河流域文明
+    type: civilization
+    sub_type: river_valley
+    line: 146
+    strength: strong
+    note: 第三大早期文明；前 2700—前 1500，延续约 1200 年。
+  - surface: 哈拉帕文化
+    type: culture
+    sub_type: archaeological
+    line: 148
+    strength: strong
+    note: 早期文化，沿印度河下游发展出哈拉帕、摩亨佐达罗、昌胡达罗。
+  - surface: 摩亨佐达罗
+    type: place
+    sub_type: city
+    line: 148
+    strength: strong
+    note: 街道路网布局，巅峰期为南亚最发达城市。
+  - surface: 印度河流域印模
+    type: work
+    sub_type: seal
+    line: 150
+    strength: strong
+    note: 块滑石或皂石雕成；图案以动物为主；功能未定（护身符 vs 辨商品）。
+  - surface: 木轮车
+    type: work
+    sub_type: model
+    line: 156
+    strength: strong
+    note: 小型赤褐色雕像证明木轮与牛拉木轮车；有座椅车箱与运输两种。
+
+  # ── 中国 ──
+  - surface: 磁山文化
+    type: culture
+    sub_type: archaeological
+    line: 168
+    strength: weak
+    note: 与裴李岗并列最古老，约前 7000；原文仅提名。
+  - surface: 裴李岗文化
+    type: culture
+    sub_type: archaeological
+    line: 168
+    strength: strong
+    note: 最早生产陶器的文化之一，典型器为带小把手朴素红陶壶。
+  - surface: 仰韶文化
+    type: culture
+    sub_type: archaeological
+    line: 168
+    strength: strong
+    note: 前 5200—前 3000 黄河沿岸；彩陶为饰，用模制与泥条盘筑。
+  - surface: 半坡文化
+    type: culture
+    sub_type: archaeological
+    line: 170
+    strength: strong
+    note: 西安东部，有专门制陶区；碗边抽象符号是否为早期汉字存争议。
+  - surface: 大汶口文化
+    type: culture
+    sub_type: archaeological
+    line: 172
+    strength: strong
+    note: 前 4100—前 2600；三足大口陶器"Lou"，白黏土制，疑用于仪式。
+  - surface: 龙山文化
+    type: culture
+    sub_type: archaeological
+    line: 172
+    strength: strong
+    note: 前 3000—前 1900；夯土城墙与护城河，磨光薄壁黑陶，养蚕制丝。
+  - surface: 夏朝
+    type: polity
+    sub_type: dynasty_state
+    line: 174
+    strength: weak
+    note: 传统年代学称前 2070—前 1600，与龙山重叠；莎拉·艾兰质疑其存在。
+  - surface: 二里头文化
+    type: culture
+    sub_type: archaeological
+    line: 176
+    strength: strong
+    note: 前 2000—前 1500 早期青铜时代；围墙中央宫殿，道路有车辙，早期漆器。
+  - surface: 范铸法
+    type: procedure
+    sub_type: metalworking
+    line: 178
+    strength: strong
+    note: 制模→按软黏土成陶范→剥表皮→倒青铜；预铸部件插入范腔与主体结合。
+  - surface: 二里岗文化
+    type: culture
+    sub_type: archaeological
+    line: 180
+    strength: strong
+    note: 前 1600—前 1400；青铜器更统一、使用更广；工坊在城墙外。
+  - surface: 商朝
+    type: polity
+    sub_type: dynasty_state
+    line: 182
+    strength: strong
+    note: 前 1600—前 1046；青铜器制造为核心活动；宫殿与皇家陵墓。
+  - surface: 鼎
+    type: work
+    sub_type: vessel
+    line: 184
+    strength: strong
+    note: 商朝流行礼器；立鼎圆腹三足、方鼎方腹四足，饰兽面。
+  - surface: 周朝
+    type: polity
+    sub_type: dynasty_state
+    line: 186
+    strength: strong
+    note: 前 1046—前 256，统治 800 余年，中国最长朝代；沿用商技术。
+  - surface: 簋
+    type: work
+    sub_type: vessel
+    line: 192
+    strength: strong
+    note: 碗加圆盘组成盛食器，各带三足，两簋相叠成球体。
+  - surface: 考工记
+    type: publication
+    sub_type: monograph
+    line: 198
+    strength: strong
+    note: 中国手工业史上最早书籍；6 大类 30 种工作的检验评估指南。
+
+  # ── 中国汉字 ──
+  - surface: 甲骨文
+    type: term
+    sub_type: writing_system
+    line: 202
+    strength: strong
+    note: 刻于兽骨龟甲的占卜文辞，约前 1200；以青铜针刻卜辞。
+  - surface: 金文
+    type: term
+    sub_type: writing_system
+    line: 202
+    strength: strong
+    note: 雕镌于鼎等青铜器上的文字，亦见于钱币与印章。
+  - surface: 古文
+    type: term
+    sub_type: writing_system
+    line: 204
+    strength: strong
+    note: 古代图形文字，见于商晚期与周早期铭文。
+  - surface: 大篆
+    type: term
+    sub_type: script
+    line: 204
+    strength: strong
+    note: 周代主要书写文字，由曲线与直线组成，后为多种书法字体基础。
+  - surface: 小篆
+    type: term
+    sub_type: script
+    line: 212
+    strength: strong
+    note: 前 2 世纪秦始皇统一文字后的字体，比先前更抽象。
+  - surface: 楷书
+    type: term
+    sub_type: script
+    line: 212
+    strength: strong
+    note: 真书/楷书，译"规范"体，使用近 2000 年。
+  - surface: 语标文字
+    type: term
+    sub_type: writing_system
+    line: 212
+    strength: strong
+    note: 中文作为语标文字系统：每字代表一物或一语法要素；前 1400 已有 2500—3000 字。
+
+  # ── 其他早期文化 ──
+  - surface: 绳文文化
+    type: culture
+    sub_type: archaeological
+    line: 216
+    strength: strong
+    note: 约前 14000—前 300 定居日本；绳压纹陶器。
+  - surface: 奥尔梅克文化
+    type: culture
+    sub_type: archaeological
+    line: 218
+    strength: strong
+    note: 约前 1400；玉、黑曜石、磁铁矿奢侈品；可能是西半球首个发明文字者。
+  - surface: 萨巴特克文字
+    type: term
+    sub_type: writing_system
+    line: 218
+    strength: weak
+    note: 前 500，晚于奥尔梅克。
+  - surface: 长历法
+    type: term
+    sub_type: measure
+    line: 218
+    strength: weak
+    note: 奥尔梅克可能是创造者；拉美早期文化采用的历法系统之一。
+  - surface: 瓮棺文化
+    type: culture
+    sub_type: archaeological
+    line: 230
+    strength: strong
+    note: 约前 1300—前 750；金属器具分布广于陶器；含战车与丧葬马车。
+
+  # ── 补：第一遍读漏的（机器提到了、我没收，回看原文后确认该收） ──
+  - surface: 泥条盘筑法
+    type: procedure
+    sub_type: ceramic
+    line: 170
+    strength: strong
+    note: 仰韶工匠用模制法与泥条盘筑法制作黏土陶器；L23 亦见泥条盘筑制壶。
+  - surface: 模制法
+    type: procedure
+    sub_type: ceramic
+    line: 170
+    strength: strong
+    note: 与泥条盘筑法并用；大汶口/仰韶的制陶工序。
+  - surface: 音标字母系统
+    type: term
+    sub_type: writing_system
+    line: 95
+    strength: strong
+    note: 腓尼基人在北闪米特字母基础上发明的首个字母文字系统。
+  - surface: 罗马字母
+    type: term
+    sub_type: writing_system
+    line: 95
+    strength: strong
+    note: 由腓尼基字母直接促进形成。
+  - surface: 希伯来字母
+    type: term
+    sub_type: writing_system
+    line: 95
+    strength: strong
+    note: 腓尼基字母形式变化后形成；阿拉伯字母亦然。
+  - surface: 黄河流域
+    type: place
+    sub_type: region
+    line: 172
+    strength: strong
+    note: 仰韶、大汶口、龙山所在；中国新石器文化的核心地带。
+  - surface: 北非尼罗河流域
+    type: place
+    sub_type: region
+    line: 99
+    strength: strong
+    note: 埃及文明发源地。
+  - surface: 早期王朝
+    type: polity
+    sub_type: dynasty_state
+    line: 99
+    strength: strong
+    note: 前 3100—前 2700；埃及由农村公社凝聚成的单一王朝的第一段。
+  - surface: 第四王朝
+    type: polity
+    sub_type: dynasty_state
+    line: 119
+    strength: weak
+    note: 前 2686—前 2613，赫特弗瑞丝与基奥普斯（胡夫）所在；与埃及王朝是上下位关系。
+  - surface: 奥贝德碗
+    type: work
+    sub_type: vessel
+    line: 18
+    strength: weak
+    note: 仅见于图 2.01 图注（出自《Tell Abr》，叙利亚，前 4500），正文以「碗」指称。
+
+  # ── 事件层（event 类在本库零实例，这里是它的入口） ──
+  - surface: 秦始皇统一文字
+    type: event
+    sub_type: reform
+    line: 212
+    strength: strong
+    note: 前 2 世纪；统一后字体为小篆。event 类有判据、无抽取入口，是本章可补的第一批样本。
+  - surface: 波斯征服巴比伦
+    type: event
+    sub_type: conquest
+    line: 72
+    strength: strong
+    note: 前 539 居鲁士大帝发动战争，波斯人征服巴比伦。

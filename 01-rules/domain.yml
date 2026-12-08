@@ -1,0 +1,420 @@
+version: 1.3.12
+agent:
+  name: my-agent
+  owner: xue
+  created: 2026-12-07
+  baseline: COPYS v5.3.0 骨架 + 知识元分析 INFO-KU 写作标准
+enums:
+  type:
+  - person
+  - family
+  - institution
+  - polity
+  - civilization
+  - culture
+  - place
+  - building
+  - work
+  - publication
+  - archive
+  - term
+  - concept
+  - event
+  - procedure
+  confidence:
+  - low
+  - medium
+  - high
+  consensus:
+  - confirmed
+  - disputed
+  - tentative
+  evidence_status:
+  - unverified
+  - source_backed
+  - partially_verified
+  - externally_verified
+  - model_supported
+  verification_level:
+  - L1
+  - L2
+  - L3
+  - L4
+  - L5
+  - L6
+  - L7
+  chapter_confirmation:
+  - confirmed
+  - unconfirmed
+  role_in_theme:
+  - primary_material
+  - historical_context
+  - source_publication
+  - definition
+  - procedure
+  - case
+  - comparison
+  - actor
+  - institution_carrier
+  - reception
+type_dirs:
+  person: persons
+  family: families
+  institution: institutions
+  polity: polities
+  civilization: civilizations
+  culture: cultures
+  place: places
+  building: buildings
+  work: works
+  publication: publications
+  archive: archives
+  term: terms
+  concept: concepts
+  event: events
+  procedure: procedures
+required_fields:
+- title
+- name_en
+- type
+- sources
+- created
+- updated
+optional_fields:
+- aliases
+- sub_type
+- status
+- conflicts
+- evidence_status
+- confidence
+- links
+- location
+domains:
+- slug: information-visualization-history-and-theory
+  name_zh: 信息可视化的历史与理论
+  name_en: History and Theory of Information Visualization
+  status: active
+  scope: 视觉传知工具、图形方法、统计图形、主题地图、层级图、象形图等信息可视化实践， 及其认识论预设、技术条件、制度背景与批判传统。
+  exclude: 纯艺术绘画、纯装饰纹样、无信息传达意图的插图；以及仅在工程实现层面讨论 现代图表库 API 的内容（可作 procedure 的当代延伸，但不作为主干）。
+  dimensions:
+  - code: A
+    name_zh: 认识论与哲学基础
+    name_en: Epistemological and Philosophical Foundations
+    core_question: 可视化为何存在？它凭什么被当作知识？
+    status: core
+    themes:
+    - code: A.1
+      name_zh: 视觉认知与图形知觉
+      name_en: Visual Cognition and Graphical Perception
+      core_question: 人如何从图形中读出量与关系？
+    - code: A.2
+      name_zh: 数据到图形的转译正当性
+      name_en: Legitimacy of Data-to-Form Translation
+      core_question: 把数字变成形状，这一步的合法性由什么保证？
+    - code: A.3
+      name_zh: 客观性与统计的"事实语言"
+      name_en: Objectivity and the Language of Facts
+      core_question: 图形何时被当作中立事实？
+    - code: A.4
+      name_zh: 图表修辞与说服
+      name_en: Rhetoric and Persuasion of Charts
+      core_question: 图形如何参与论证与政策游说？
+    - code: A.5
+      name_zh: 功能主义与信息美学论争
+      name_en: Functionalism and Information Aesthetics
+      core_question: 好看与有用是否冲突？
+  - code: B
+    name_zh: 视觉编码技术体系
+    name_en: Visual Encoding Technique System
+    core_question: 信息如何被转化为视觉形式？
+    status: core
+    themes:
+    - code: B.1
+      name_zh: 图形语法与基础统计图形
+      name_en: Grammar of Graphics
+      core_question: 条形、折线、饼图如何形成并稳定？
+    - code: B.2
+      name_zh: 围合、填充与空间分区
+      name_en: Enclosure
+      Packing and Spatial Partition: null
+      core_question: 如何用边界与面积切分空间？
+    - code: B.3
+      name_zh: 主题地图与分级统计图
+      name_en: Thematic Cartography and Choropleth
+      core_question: 地理空间如何承载统计数据？
+    - code: B.4
+      name_zh: 时间序列与流量图
+      name_en: Time Series and Flow Diagrams
+      core_question: 时间与流量如何被压进平面？
+    - code: B.5
+      name_zh: 层级与树状结构
+      name_en: Hierarchy and Tree Structures
+      core_question: 分类体系如何被画成树与圆？
+    - code: B.6
+      name_zh: 网络与关系图
+      name_en: Networks and Relation Diagrams
+      core_question: 多对多关系如何可视化？
+    - code: B.7
+      name_zh: 象形图与等值编码
+      name_en: Pictograms and Isotype
+      core_question: 用重复符号计量如何成立？
+    - code: B.8
+      name_zh: 表格与矩阵式排布
+      name_en: Tables and Matrix Layouts
+      core_question: 表格何时是图形？
+  - code: C
+    name_zh: 历史实践谱系
+    name_en: Historical Practice Lineage
+    core_question: 可视化在何时、何地、由谁、在什么制度下发展？
+    status: core
+    themes:
+    - code: C.1
+      name_zh: 前印刷时代的图形知识
+      name_en: Pre-Print Graphical Knowledge
+      core_question: 手抄本中的树、轮、图式如何组织知识？
+    - code: C.2
+      name_zh: 印刷工艺与图版复制
+      name_en: Print Technology and Plate Reproduction
+      core_question: 制版工艺如何改变图形的生产与流通？
+    - code: C.3
+      name_zh: 19 世纪统计图形爆发
+      name_en: The Nineteenth-Century Statistical Graphics Boom
+      core_question: 为何统计图形在 19 世纪集中出现？
+    - code: C.4
+      name_zh: 国家统计机构与官方图集
+      name_en: State Statistical Agencies and Official Atlases
+      core_question: 官方统计出版如何塑造图形的权威？
+    - code: C.5
+      name_zh: 报刊新闻图形与插图制度
+      name_en: Newspaper Graphics and Illustration Regimes
+      core_question: 新闻业如何把图形变成周期性生产？
+    - code: C.6
+      name_zh: 现代主义、设计与视觉教育
+      name_en: Modernism
+      Design and Visual Education: null
+      core_question: 设计教育如何把图表纳入规范？
+    - code: C.7
+      name_zh: 计算与数字可视化
+      name_en: Computing and Digital Visualization
+      core_question: 计算如何改变可视化的可能性？
+    - code: C.8
+      name_zh: 博览会、展览与视觉传播
+      name_en: Expositions and Visual Communication
+      core_question: 展示空间中的图形如何面向公众？
+  - code: D
+    name_zh: 批判性传统与边界探索
+    name_en: Critical Tradition and Boundary Exploration
+    core_question: 可视化的限度、政治性与社会后果是什么？
+    status: core
+    themes:
+    - code: D.1
+      name_zh: 图表失真与误读
+      name_en: Distortion and Misreading
+      core_question: 哪些设计手法系统性误导？
+    - code: D.2
+      name_zh: 殖民统计与帝国治理
+      name_en: Colonial Statistics and Imperial Governance
+      core_question: 统计图形如何服务于殖民地管理？
+    - code: D.3
+      name_zh: 分类政治：性别、种族与人口
+      name_en: Politics of Classification
+      core_question: 分类范畴如何被图形固化？
+    - code: D.4
+      name_zh: 劳动、工厂与身体规训
+      name_en: Labor
+      Factory and Discipline: null
+      core_question: 生产与人如何被图表化？
+    - code: D.5
+      name_zh: 战争、灾害与人道主义图形
+      name_en: War
+      Disaster and Humanitarian Graphics: null
+      core_question: 苦难如何被量化并呈现？
+    - code: D.6
+      name_zh: 可视化的限度与不可见性
+      name_en: Limits of Visualization and Invisibility
+      core_question: 什么不能被画出来？
+    - code: D.7
+      name_zh: 版权、复制与图像流通
+      name_en: Copyright
+      Reproduction and Image Circulation: null
+      core_question: 谁拥有图形？
+    - code: D.8
+      name_zh: 数据伦理与隐私史
+      name_en: Data Ethics and History of Privacy
+      core_question: 个体如何被统计、被识别？
+    - code: D.9
+      name_zh: 新闻图形作为历史记录
+      name_en: News Graphics as Historical Documentation
+      core_question: 报刊图形作为史料可靠吗？
+  - code: E
+    name_zh: 身体图像与人机关系
+    name_en: Body Imagery and Human-Machine Relations
+    core_question: 人体如何被可视化？人与机器的关系如何被图形化？
+    status: core
+    themes:
+    - code: E.1
+      name_zh: 人体测量与颅相学图形
+      name_en: Anthropometry and Phrenology
+      core_question: 身体如何被测量与排序？
+    - code: E.2
+      name_zh: 解剖图谱与医学视觉
+      name_en: Anatomical Atlases and Medical Vision
+      core_question: 内部身体如何被看见？
+    - code: E.3
+      name_zh: 流行病、卫生与疾病地图
+      name_en: Epidemics
+      Sanitation and Disease Mapping: null
+      core_question: 疾病的空间分布如何被绘制？
+    - code: E.4
+      name_zh: 人机界面与仪表盘
+      name_en: Human-Machine Interfaces and Dashboards
+      core_question: 操作者如何通过图形监控系统？
+    - code: E.5
+      name_zh: 身体作为数据源
+      name_en: The Body as Data Source
+      core_question: 自追踪如何把身体变成数据流？
+- slug: world-design-history
+  name_zh: 世界设计史
+  name_en: World Design History
+  status: active
+  scope: 人类造物活动的历史：从工具制造、工艺技术、器物形态，到生产组织、交换制度与设计史的书写。 当前主干来源为马格林《世界设计史》中译本。
+  exclude: 纯艺术创作（绘画、雕塑的审美评价）、纯工程结构计算、当代设计软件操作教程。
+  dimensions:
+  - code: W1
+    name_zh: 材料与工艺
+    name_en: Materials and Techniques
+    core_question: 物品用什么材料、经什么工序被做出来？
+    status: core
+    themes:
+    - code: W1.1
+      name_zh: 石料打制技术
+      name_en: Lithic Knapping
+      core_question: 如何通过击打剥离石片成形？技术传统如何分化？
+    - code: W1.2
+      name_zh: 磨制、抛光与钻孔
+      name_en: Grinding
+      Polishing and Drilling: null
+      core_question: 从打制到磨制，工序与工具发生了什么变化？
+    - code: W1.3
+      name_zh: 复合工具与材料结合
+      name_en: Composite Tools and Material Joining
+      core_question: 不同材料如何被结合成一件工具？
+    - code: W1.4
+      name_zh: 陶土成型与烧制
+      name_en: Ceramic Forming and Firing
+      core_question: 容器如何从材料、成型与烧成中获得稳定形态？
+    - code: W1.5
+      name_zh: 木、骨、鹿角与有机材料
+      name_en: Wood
+      Bone: null
+      Antler and Organic Materials: null
+      core_question: 易腐材料如何被加工？证据为何稀少？
+    - code: W1.6
+      name_zh: 金属冶炼与铸造
+      name_en: Smelting and Casting
+      core_question: 从矿石到器物要经过哪些火与模的工序？金属改变了什么？
+  - code: W2
+    name_zh: 形态与类型
+    name_en: Form and Typology
+    core_question: 器物为何长成这样？形制如何被分类与解释？
+    status: core
+    themes:
+    - code: W2.1
+      name_zh: 器物类型学与形制分类
+      name_en: Typology and Morphological Classification
+      core_question: 按形状分类的依据是什么？类型是否真实存在？
+    - code: W2.2
+      name_zh: 功能—形式关系
+      name_en: Function-Form Relation
+      core_question: 形态由使用需求还是由传统与象征决定？
+    - code: W2.3
+      name_zh: 人体延伸与工具界面
+      name_en: Bodily Extension and Tool Interface
+      core_question: 握持、平衡与施力如何影响设计？
+  - code: W3
+    name_zh: 生产与组织
+    name_en: Production and Organization
+    core_question: 谁在做？在什么组织形态下做？规模如何变化？
+    status: core
+    themes:
+    - code: W3.1
+      name_zh: 作坊与生产组织
+      name_en: Workshops and Production Organization
+      core_question: 作坊如何组织原料、工序与人力？
+    - code: W3.2
+      name_zh: 专业化与分工
+      name_en: Specialization and Division of Labor
+      core_question: 技艺如何从通用走向专门？
+    - code: W3.3
+      name_zh: 定居、农业与技术转型
+      name_en: Sedentism
+      Agriculture and Technological Transition: null
+      core_question: 定居与农业如何重组造物体系？
+  - code: W4
+    name_zh: 象征与再现
+    name_en: Symbol and Representation
+    core_question: 物品与图像承载了什么超出实用的意义？
+    status: core
+    themes:
+    - code: W4.1
+      name_zh: 洞穴与岩画
+      name_en: Cave and Rock Art
+      core_question: 最早图像画了什么？为何画在洞穴深处？
+    - code: W4.2
+      name_zh: 装饰与纹样
+      name_en: Ornament and Pattern
+      core_question: 重复几何纹样是装饰、标记还是其他？
+    - code: W4.3
+      name_zh: 身体装饰与身份
+      name_en: Body Ornament and Identity
+      core_question: 珠饰如何标记身份与自我意识？
+    - code: W4.4
+      name_zh: 图像与早期书写
+      name_en: Image and Early Writing
+      core_question: 图画如何过渡到文字系统？过渡是否必然？
+    - code: W4.5
+      name_zh: 文字系统与书写技术
+      name_en: Writing Systems and Script Technology
+      core_question: 文字如何从象形走向抽象？书写技术与载体如何改变记录与传播？
+  - code: W5
+    name_zh: 交换、制度与史学
+    name_en: Exchange, Institutions and Historiography
+    core_question: 物品如何流动？知识如何被分类、收藏与书写？
+    status: core
+    themes:
+    - code: W5.1
+      name_zh: 迁徙、接触与技术传播
+      name_en: Migration
+      Contact and Technology Transfer: null
+      core_question: 技术是独立发明还是随人群传播？
+    - code: W5.2
+      name_zh: 交换网络与权力
+      name_en: Exchange Networks and Power
+      core_question: 交易如何促成技术进展与霸权？
+    - code: W5.3
+      name_zh: 考古学分期与三时代体系
+      name_en: Archaeological Periodization and the Three-Age System
+      core_question: 以材料分期是否成立？分期如何塑造叙事？
+    - code: W5.4
+      name_zh: 设计史书写与学科边界
+      name_en: Writing Design History and Disciplinary Boundaries
+      core_question: 设计史与考古学、艺术史如何分工？
+    - code: W5.5
+      name_zh: 博物馆、收藏与遗产
+      name_en: Museums
+      Collections and Heritage: null
+      core_question: 器物如何进入收藏并改写意义？
+    - code: W5.6
+      name_zh: 城邦、王朝与统治组织
+      name_en: City-States
+      Dynasties and Ruling Organizations: null
+      core_question: 政治体如何组织生产、分配资源并塑造造物体系？
+type_notes:
+  family: 成员资格由血缘/婚姻/收养决定
+  institution: 章程/职务/加入程序，不行使公共权力
+  polity: 可立法/征税/司法/外交/行政强制
+  civilization: 已进入国家阶段的最大社会文化单位
+  culture: 弥散共享、无固定组织边界
+  building: 被建造、不可移动、可进入
+  archive: 未刊、文献形态
+  concept: 需一个以上术语才能说清的思想整体

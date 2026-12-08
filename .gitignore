@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+.workbuddy/
+
+# 受版权保护的原书 OCR 语料：仅本地持有，不随公开仓库发布
+02-sources/**/original.md

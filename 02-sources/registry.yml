@@ -1,0 +1,219 @@
+# 来源登记（手册 3.1 · 第 1 步）
+#
+# 规则：
+#   1. source_id 全库唯一；卡片 sources[].doc_id 必须精确等于这里的 key。
+#   2. 同一著作的不同章节共用 work_id 与 independence_group —— 同书不同章不算独立第二来源。
+#   3. 未登记的来源，其卡片不受理（verify_fullmd.py 与 check_pipeline.py 都要查这一条）。
+#   4. 只追加：登记过的条目改状态，不删行。
+#   5. lines / chars 是 verify_fullmd.py 的口径：lines 不含末尾换行产生的空行；
+#      chars 是去掉空格与换行后的字符数。改口径要同步改脚本，否则检查会假报。
+#
+# kind: text / web / dataset
+# status: ingested（正文已入本机）/ bibliographic_only（只有书目，不得产出 L3 以上卡片）
+
+sources:
+  margolin-world-design-history:
+    kind: text
+    title: 世界设计史（中译本，第 I 卷）
+    creator: 马格林（Victor Margolin）
+    year: unknown
+    language: zh
+    original_language: en
+    path: 02-sources/margolin-world-design-history/
+    work_id: margolin-world-design-history
+    independence_group: book_margolin-world-design-history
+    status: ingested
+    chapters:
+    - id: ch01
+      title: 史前时代
+      file: ch01/original.md
+      lines: 114
+      chars: 9324
+      imported: 2026-12-07
+    - id: ch02
+      title: 早期文明
+      file: ch02/original.md
+      lines: 274
+      chars: 20765
+      imported: 2026-12-07
+    - id: ch03
+      title: 古典时期和早期拜占庭
+      file: ch03/original.md
+      lines: 184
+      chars: 13718
+      imported: 2026-12-07
+      note: >-
+        原始 OCR 照录，未经 optimize_md.py。正文约 L3—L140；图注 L31/L43/L69 与
+        版权行、参考文献 L142 起排除取证。1.3.16 重读：原台账 96 条只建 22 卡，
+        52 条挂起（其中约 30 条标「材料够、本轮不排期」），本轮补建 58 卡
+        C566—C625 / 146 证据行，并把 trireme、phoenician-alphabet 两处同指证据并入
+        第 2 章原卡。重读后本章 82 卡（主库 80 + 隔离 2）。
+    - id: ch04
+      title: 中世纪欧洲和伊斯兰世界
+      file: ch04/original.md
+      lines: 250
+      chars: 20841
+      imported: 2026-12-07
+      note: >-
+        原始 OCR 照录。正文 L1—L202；L204—L250 为参考文献区（文献综述、著作、
+        论文、网络资料），照录登记但不计为知识元主体。书影图片链接、图注与版权行
+        照录并排除取证。L188 末「可在水」与 L196「下抓取物体的设备」被 L190 的
+        阿拉伯文 OCR 整行乱码切断，按边界不拼接复原。1.3.16 重读：原 32 卡因实体
+        合并而密度偏低，本轮补建 75 卡至 107 卡，跨卡引文去重 16 组，扩展字段 0。
+    - id: ch05
+      title: 亚洲、非洲和美洲
+      file: ch05/original.md
+      lines: 269
+      chars: 18918
+      imported: 2026-12-07
+    - id: ch06
+      title: 欧洲文艺复兴与奥斯曼帝国
+      file: ch06/original.md
+      lines: 760
+      chars: 60841
+      imported: 2026-12-07
+      note: >-
+        未经过 ch1-5 的 optimize_md.py 处理，按「照录」原则保留原始 OCR。
+        其中约 250 行是图版页的拉丁文/法文/英文书影 OCR（L212-294、L318-358、
+        L364-411、L429-509、L519-552、L567-571、L698-704），不是本章正文，
+        精读取证时排除；字数偏大即由此而来。
+    - id: ch07
+      title: 文化的交汇
+      file: ch07/original.md
+      lines: 571
+      chars: 38708
+      imported: 2026-12-07
+      note: >-
+        与 ch06 同为原始 OCR 照录，未经 optimize_md.py。正文之外共 168 行
+        （图片链接 / 图注 / 版权行 / 书影 OCR），主要书影段为：萨哈贡
+        《新西班牙风物通志》纳瓦特尔文与拉丁文 L75-L135、弗吉尼亚独木舟
+        拉丁文书影 L161-L171、《海湾圣诗》标题页 L216-L237、《独立宣言》
+        全文 L253-L327、《伊势物语》日文假名 L458-L469。这些不是本章正文，
+        精读取证时排除。另有 5 处跨图注/跨页断句（L31→L37、L73→L137、
+        L339→L346、L362→L368、L450→L452）、1 处段首残句（L178）、
+        1 处书影与正文粘连（L470）、1 处缺字占位（L414 的 $^{2}$）、
+        1 处页码串入正文（L426「165 作的水平」），一律照录且不作拼接复原。
+    - id: ch08
+      title: 欧洲与美国的工业革命
+      file: ch08/original.md
+      lines: 796
+      chars: 54783
+      imported: 2026-12-07
+      note: >-
+        与 ch06/ch07 同为原始 OCR 照录，未经 optimize_md.py。正文之外共 469 行
+        （图片链接、图注/版权行、书影 OCR 与参考文献区），主要书影段为卡斯隆字体
+        样张 L117-L340、维吉尔扉页 L346-L360、伦敦剧院传单 L410-L458、
+        「Ho for Kansas」传单 L675-L677。这些不是本章正文，精读取证时排除。
+        跨书影/跨页断句（L105→L342、L376→L383、L391→L406、L533→L535、
+        L612→L619、L673→L682、L684→L692、L704→L706）一律照录且不拼接复原；
+        书目断行与异拼（Beringer/Beniger、McCormicj）照录不统一改写。
+    - id: ch09
+      title: 博览会时代：英国
+      file: ch09/original.md
+      lines: 333
+      chars: 33606
+      imported: 2026-12-07
+      note: >-
+        与 ch06—ch08 同为原始 OCR 照录，未经 optimize_md.py。正文之外共约 85 行
+        （图片链接、图注/版权行、《伦敦新闻画报》创刊号英文书影 OCR L183-L224、
+        参考文献与著作目录 L250-L333），这些不是本章正文，精读取证时排除。
+        跨书影断句（L45→L51「哥特/式风格」、L228→L239「弗雷/德里克·沃克」）
+        照录且不拼接复原。
+    bibliographic_status: incomplete
+    bibliographic_note: 正文与作者序可确认作者为马格林、书名为《世界设计史》；中译本的译者、出版社、 出版年未出现在已解析文本中。不据推测填写，待补版权页。
+    rights_note: 仅作研究引用与内部知识组织，不重新发布原文。
+    acquired: 2026-12-07
+    acquisition: user-provided（桌面既有 OCR 成果，非本次重新扫描）
+  rendgen-information-graphics:
+    kind: text
+    title: History of Information Graphics
+    creator: Rendgen, Sandra (ed.)
+    year: 2019
+    language: en
+    path: null
+    work_id: rendgen-information-graphics
+    independence_group: book_rendgen-information-graphics
+    status: bibliographic_only
+    note: 未入本机。引用它的 4 张卡只能承接二手转述，verification_level 不得高于 L2。
+  nightingale-notes-british-army:
+    kind: text
+    title: Notes on Matters Affecting the Health, Efficiency, and Hospital Administration of the British
+      Army
+    creator: Nightingale, Florence
+    year: 1858
+    language: en
+    path: null
+    work_id: nightingale-notes-british-army
+    independence_group: book_nightingale-notes-british-army
+    status: bibliographic_only
+    note: 图版与死亡率数值必须回到原书核对，当前无法核。
+  ministere-album-statistique-1884:
+    kind: dataset
+    title: Album de Statistique Graphique de 1884
+    creator: Ministère des Travaux Publics
+    year: 1885
+    language: fr
+    path: null
+    work_id: ministere-album-statistique-1884
+    independence_group: book_ministere-album-statistique-1884
+    status: bibliographic_only
+    note: David Rumsey 著录；图版未入机。
+  wikipedia-florence-nightingale:
+    kind: web
+    title: Florence Nightingale
+    creator: Wikipedia contributors
+    year: unknown
+    language: en
+    path: null
+    work_id: wikipedia-florence-nightingale
+    independence_group: web_wikipedia
+    status: bibliographic_only
+    note: 网页条目，未存档到本机。属第三方转述，不得充当一手证据，也不得充当独立第二来源。
+
+  wikipedia-wood-engraving:
+    kind: web
+    title: Wood engraving
+    creator: Wikipedia contributors
+    year: unknown
+    language: en
+    path: null
+    work_id: wikipedia-wood-engraving
+    independence_group: web_wikipedia
+    status: bibliographic_only
+    note: 网页条目，未存档到本机。第三方转述，不得充当一手证据。
+
+  wikipedia-statistical-atlas:
+    kind: web
+    title: Statistical atlas
+    creator: Wikipedia contributors
+    year: unknown
+    language: en
+    path: null
+    work_id: wikipedia-statistical-atlas
+    independence_group: web_wikipedia
+    status: bibliographic_only
+    note: 网页条目，未存档到本机。第三方转述，不得充当一手证据。
+
+  cheysson-les-graphiques-statistiques:
+    kind: text
+    title: Les graphiques statistiques（收入 Album de Statistique Graphique）
+    creator: Cheysson, Émile
+    year: unknown
+    language: en
+    path: null
+    work_id: cheysson-les-graphiques-statistiques
+    independence_group: book_cheysson-les-graphiques-statistiques
+    status: bibliographic_only
+    note: 书目信息来自既有示范卡，正文未入机。
+
+  gilks-art-of-wood-engraving:
+    kind: text
+    title: 'The Art of Wood Engraving: A Practical Handbook'
+    creator: Gilks, Thomas
+    year: unknown
+    language: en
+    path: null
+    work_id: gilks-art-of-wood-engraving
+    independence_group: book_gilks-art-of-wood-engraving
+    status: bibliographic_only
+    note: 1866 年伦敦版；书目来自既有示范卡，正文未入机。

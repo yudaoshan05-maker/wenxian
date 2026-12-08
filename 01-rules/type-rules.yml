@@ -1,0 +1,646 @@
+version: 1.3.12
+updated: 2026-12-07
+# 通用字段：不分类型，凡"证据基础/材料来源"一类都写在 `## 来源语境` 之前的同一字段里。
+# 登记依据见 02-content-fields.md §五：1.3.5 审查时 21 张卡、6 个类型共用 evidence_basis，
+# 却只在一类的 fields 里声明，导致另外 20 张被算成越界。
+generic_fields:
+  - evidence_basis
+scoring:
+  strong: 2
+  medium: 1
+  context_cap: 5
+  min_score: 4
+  min_margin: 2
+  name_decisive: 5
+  context_chars: 520
+order:
+- publication
+- polity
+- culture
+- person
+- place
+- procedure
+- work
+- term
+- event
+- institution
+detectors:
+  biblio_identity: (《[^》]{1,40}》).{0,120}(出版|出版社|卷|册|论著|著作|一书|抄本|手稿)|(出版|出版社|卷|册|论著|著作|抄本|手稿).{0,120}(《[^》]{1,40}》)
+  polity_structure: (王朝|帝国|王国|城邦|法老|皇帝|大帝|统治者|元老院|执政官|君主|王权|帝制|苏丹|哈里发)
+  polity_period: (公元前\s?\d+|公元\s?\d+|\d{3}\s*[—–-]\s*\d{3}|世纪)
+  culture_named_site: (文化|文明).{0,80}(遗址|命名|得名|峡谷|洞穴|分布|出土|区域|类型)|(遗址|峡谷|洞穴|遗址群).{0,80}(文化|文明)|以.{1,12}(命名|得名)
+  culture_assemblage: (器物|制品|陶器|石器|青铜器|铁器|陪葬|出土|组合|工业|传统|工艺)
+  person_identity: (生卒|生于|卒于|出生|去世|约?\s?公元前\s?\d+\s*[—–-]|\d{3,4}\s*[—–-]\s*\d{3,4})
+  person_role: (护士|统计学家|考古学家|数学家|医生|发明家|建筑师|雕刻家|画家|陶艺家|工程师|学者|作家|哲学家|理论家|抄写员|石匠|设计师|商人|国王|法老|皇帝|大帝|执政官|主教|教皇|传教士|馆长|编辑|印刷商|制图师)
+  person_action: (设计了|发明了|撰写了|著有|绘制了|创作了|提出了|命名了|划分|出生于|死于|曾在|任职于|担任|领导|主持)
+  place_identity: (位于|地处|坐落在|遗址|半岛|河谷|流域|平原|岛屿|港口|行省|地区|境内|海岸|古城|城址|废墟)
+  procedure_steps: (先|然后|之后|接着|再|最后|步骤|工序|流程|需要|须|通过|将.{0,12}(放|置|加热|浇|吹|锤|磨|切|压))
+  procedure_technique: (技术|工艺|方法|铸造|锻造|吹制|雕刻|烧制|模制|压制|编织|焊接|切割|制作)
+  object_singular: (瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|硬币|金币|银币|印章|印模|水磨|器械|装置|容器|手斧|战船)
+  object_made: (制成|制造|铸造|雕刻|烧制|出土|收藏|现存|发现于|高\s?\d|长\s?\d|直径)
+  term_defined: (称为|被称为|指的是|是指|定义为|所谓|这一?概念|术语|系统|体系|字母表|字体|名词)
+  event_bounded: (爆发|战争|陷落|改革|征服|建立|创立|发生|起义|革命|入侵|灭亡|大迁徙)
+  event_dated: (公元前\s?\d+|公元\s?\d+|\d{4}\s?年|\d{3}\s*[—–-]\s*\d{3})
+  institution_org: (工厂|工坊|作坊|学校|学院|博物馆|图书馆|档案馆|行会|公会|机构|商行|公司|教会|修道院|学院)
+  institution_persist: (设立|成立|建立|创办|运营|隶属|下辖|成员|任职|延续)
+  family_kinship: (家族|氏族|家系|世系|血缘|婚姻|联姻|子嗣|继承|王朝家族)
+  civilization_state: (文明|城邦|王国|帝国|国家|王朝|统治|行政|文字|聚落体系)
+  building_structure: (神庙|宫殿|陵墓|教堂|清真寺|浴场|城墙|塔|桥|建筑|柱式|平面|建造|落成|遗址)
+  archive_unpublished: (未刊|手稿|契约|账簿|文书|信件|铭文|特许状|登记册|档案|抄本|原件)
+  concept_terms: (观念|概念|思潮|主义|理论|范式|主张|意识形态|教义|学说)
+types:
+- id: person
+  name_zh: 人物
+  dir: persons
+  core_question: 这是可指称的自然人吗？
+  name_forms:
+  - pattern: ^[\u4e00-\u9fa5·]{2,5}（(?=[^）]*[A-Za-zÀ-ÿ])[^）]{0,40}）$
+    weight: 6
+  - pattern: ^[\u4e00-\u9fa5·]{2,12}$
+    weight: 3
+  veto:
+  - (文化|文明|王朝|帝国|城邦|国家|技术|工艺|字母|文字|字体|体系|系统|图|集|瓶|杯|碗|壶|椅|桌|床|雕像|石碑|石棺|印章|印模|钱币|金币|银币|弓|轮|炊具|工具|家具|峡谷|洲|亚|苏美尔|城|河|山|海|朝|代|河流域)$
+  requires:
+  - person_identity
+  strong:
+  - (生卒|生于|卒于|出生于|去世)
+  - （\s?约?\s?公元前\s?\d+\s*[—–-]\s*公元前\s?\d+\s?年?\s?）
+  medium:
+  - (发明家|建筑师|雕刻家|画家|陶艺家|工程师|学者|作家|国王|法老|皇帝|大帝|哲学家|抄写员|石匠|护士|统计学家|考古学家)
+  - (设计|发明|撰写|著|创作|绘制|提出)
+  sub_types:
+  - id: inventor
+    pattern: (发明)
+  - id: engineer
+    pattern: (工程师|技师)
+  - id: architect
+    pattern: (建筑师|设计者)
+  - id: artist
+    pattern: (艺术家|画家|雕刻家|雕塑家)
+  - id: ruler
+    pattern: (国王|法老|皇帝|大帝|执政官|君主|苏丹|哈里发)
+  - id: scholar
+    pattern: (学者|考古学家|数学家|医生|作家|哲学家|理论家|编辑|制图师)
+  - id: craftsman
+    pattern: (匠|工匠|石匠|陶工|抄写员|印刷商)
+  - id: merchant
+    pattern: (商人|商贾|行商)
+  - id: reformer
+    pattern: (改革者|改革家|护士|传教士)
+  fields:
+  - birth_death
+  - birthplace
+  - occupation
+  - nationality
+  - education
+  - associated_institutions
+  - contribution_scope
+  - representative_works
+- id: family
+  name_zh: 家族
+  dir: families
+  core_question: 这个亲缘群体是谁？
+  name_forms:
+  - pattern: ^[\u4e00-\u9fa5·]{1,10}(家族|氏族|家系)$
+    weight: 6
+  - pattern: ^[\u4e00-\u9fa5·]{1,10}（(?=[^）]*[A-Za-zÀ-ÿ])[^）]{0,40}）$
+    weight: 4
+  veto:
+  - (文化|文明|帝国|城邦|工艺|字母|文字|字体|体系|系统|瓶|杯|碗|壶|椅|桌|床|雕像|石碑|印章|钱币|神庙|宫殿)$
+  requires:
+  - family_kinship
+  strong:
+  - (家族|氏族|家系)
+  medium:
+  - (血缘|婚姻|联姻|子嗣|继承|世系)
+  sub_types:
+  - id: dynasty
+    pattern: (王朝|王室|皇族)
+  - id: clan
+    pattern: (氏族|宗族)
+  - id: house
+    pattern: (家族|商号)
+  fields:
+  - lineage_origin
+  - members
+  - marriage_alliances
+  - estates
+  - duration
+- id: institution
+  name_zh: 机构/组织
+  dir: institutions
+  core_question: 这是有名称、有持续存在的组织吗？
+  name_forms:
+  - pattern: (工厂|工坊|作坊|学校|学院|博物馆|图书馆|档案馆|行会|公会|公司|机构|修道院)$
+    weight: 8
+  requires:
+  - institution_org
+  - institution_persist
+  strong:
+  - (工厂|工坊|作坊|学校|学院|博物馆|图书馆|档案馆|行会|公会|修道院)
+  medium:
+  - (设立|成立|创办|运营|隶属|下辖)
+  sub_types:
+  - id: workshop
+    pattern: (工坊|作坊|工厂)
+  - id: guild
+    pattern: (行会|公会)
+  - id: monastery
+    pattern: (修道院|寺院)
+  - id: school
+    pattern: (学校|学堂)
+  - id: academy
+    pattern: (学院|学园|书院)
+  - id: museum
+    pattern: (博物馆)
+  - id: library
+    pattern: (图书馆|档案馆)
+  - id: publisher
+    pattern: (出版社|出版机构|书局)
+  - id: firm
+    pattern: (商号|公司|商行)
+  - id: foundation
+    pattern: (基金会)
+  fields:
+  - official_name
+  - institution_type
+  - location
+  - active_period
+  - parent_institution
+  - collections
+  - publishing_roles
+- id: polity
+  name_zh: 政治体
+  dir: polities
+  core_question: 它是有名称、有统治结构、有年代跨度的统治单元吗？
+  name_forms:
+  - pattern: (王朝|帝国|王国|城邦|汗国|苏丹国|王朝国家|国家|朝)$
+    weight: 8
+  - pattern: ^[夏商周秦汉唐宋元明清]$
+    weight: 8
+  requires:
+  - polity_structure
+  - polity_period
+  card_requires:
+  - polity_form
+  - period
+  strong:
+  - (王朝|帝国|王国|城邦|法老|皇帝|大帝)
+  - (统治者|君主|王权|帝制|元老院|执政官)
+  medium:
+  - (疆域|领土|首都|都城|臣民|行政|法律体系|税收|分封)
+  sub_types:
+  - id: empire
+    pattern: (帝国)
+  - id: kingdom
+    pattern: (王国)
+  - id: dynasty_state
+    pattern: (王朝国家|王朝)
+  - id: city_state
+    pattern: (城邦)
+  - id: republic
+    pattern: (共和国)
+  - id: chiefdom
+    pattern: (酋邦)
+  fields:
+  - polity_form
+  - period
+  - polity_name
+  - territory
+  - capital_or_centers
+  - ruling_structure
+  - social_stratification
+  - economic_basis
+  - craft_organization
+  - writing
+  - sign_systems
+  - technical_innovations
+  - historiographic_note
+  - evidence_basis
+- id: civilization
+  name_zh: 文明
+  dir: civilizations
+  core_question: 这个文明综合体是什么？
+  name_forms:
+  - pattern: ^[\u4e00-\u9fa5·]{2,10}(文明)$
+    weight: 6
+  veto:
+  - (文化)$
+  requires:
+  - civilization_state
+  strong:
+  - (文明)
+  medium:
+  - (城邦|王国|帝国|王朝|文字|聚落)
+  sub_types:
+  - id: river_valley
+    pattern: (河流域|河谷文明)
+  - id: classical
+    pattern: (古典文明)
+  - id: medieval
+    pattern: (中世纪文明)
+  fields:
+  - period
+  - geography
+  - state_form
+  - writing
+  - settlement_system
+  - technology_set
+  - end
+- id: culture
+  name_zh: 考古学文化
+  dir: cultures
+  core_question: 它有命名地点、年代、可辨识器物组合吗？
+  name_forms:
+  - pattern: (文化|文明)$
+    weight: 8
+  requires:
+  - culture_named_site
+  - culture_assemblage
+  card_requires:
+  - type_site
+  - dating
+  strong:
+  - (命名|得名).{0,8}(遗址|地点|峡谷|遗址群)
+  - (器物组合|石器|陶器|青铜器|铁器)
+  medium:
+  - (出土|陪葬|遗址|分布|类型|工业)
+  sub_types:
+  - id: archaeological
+    pattern: (文化|文明|遗址群)
+  - id: artistic
+    pattern: (艺术风格|风格|流派)
+  - id: technological
+    pattern: (技术传统|石器|旧石器|工业)
+  - id: religious
+    pattern: (宗教文化|信仰)
+  fields:
+  - type_site
+  - dating
+  - culture_name
+  - naming_origin
+  - geographic_range
+  - diagnostic_assemblage
+  - technology_modes
+  - raw_materials
+  - production_technique
+  - associated_species
+  - predecessor_cultures
+  - successor_cultures
+  - research_controversy
+- id: place
+  name_zh: 地点
+  dir: places
+  core_question: 这是可定位的地理/行政空间吗？
+  name_forms:
+  - pattern: (洲|亚|半岛|平原|流域|岛屿|群岛|河谷|峡谷|山脉|海|河)$
+    weight: 5
+  - pattern: (遗址|古城|废墟|城)$
+    weight: 6
+  requires:
+  - place_identity
+  strong:
+  - (遗址|半岛|河谷|流域|平原|岛屿|港口|行省)
+  medium:
+  - (位于|地处|坐落在|分布在|境内|海岸)
+  sub_types:
+  - id: site
+    pattern: (遗址|城址|废墟)
+  - id: settlement
+    pattern: (聚落|村落|定居点)
+  - id: city
+    pattern: (城市|古城)
+  - id: region
+    pattern: (地区|平原|流域|半岛|行省|境内)
+  - id: waterway
+    pattern: (水道|运河|河|海峡)
+  - id: route
+    pattern: (路线|商路|道路)
+  fields:
+  - modern_name
+  - historical_names
+  - coordinates
+  - spatial_scope
+  - administrative_context
+  - related_events
+- id: building
+  name_zh: 建筑
+  dir: buildings
+  core_question: 这栋建筑是什么？
+  name_forms:
+  - pattern: ^[\u4e00-\u9fa5·]{2,12}(神庙|宫殿|陵墓|教堂|清真寺|浴场|城墙|塔|桥|宫|殿|寺)$
+    weight: 5
+  - pattern: ^[\u4e00-\u9fa5·]{2,10}$
+    weight: 1
+  veto:
+  - (文化|文明|帝国|王朝|字母|文字|字体|体系|系统)$
+  requires:
+  - building_structure
+  strong:
+  - (神庙|宫殿|陵墓|教堂|清真寺|浴场|城墙)
+  medium:
+  - (建造|落成|柱式|平面|遗址|石构|砖)
+  sub_types:
+  - id: temple
+    pattern: (神庙|神殿)
+  - id: palace
+    pattern: (宫殿)
+  - id: tomb
+    pattern: (陵墓|墓葬|王陵)
+  - id: fortification
+    pattern: (城防|城墙|要塞)
+  - id: bath
+    pattern: (浴场)
+  - id: church
+    pattern: (教堂)
+  - id: mosque
+    pattern: (清真寺)
+  - id: house
+    pattern: (住宅|民居)
+  - id: workshop_building
+    pattern: (工场建筑|作坊建筑)
+  - id: infrastructure
+    pattern: (基础设施|桥|渠)
+  fields:
+  - building_type
+  - built_when
+  - commissioner
+  - material
+  - structure
+  - plan
+  - scale
+  - current_state
+- id: work
+  name_zh: 作品/器物
+  dir: works
+  core_question: 这是可被看的单个视觉或物质对象吗？
+  name_forms:
+  - pattern: (瓶|杯|碗|壶|罐|椅|桌|床|凳|沙发|雕像|石碑|墓碑|石棺|棺|头盔|盾|剑|匕首|弓|大锅|钱币|硬币|金币|银币|印章|印模|水磨|汽转球|战船|手斧|轮|炊具|器具|面具|图)$
+    weight: 7
+  - pattern: (彩图|图\s?\d+\.\d+)
+    weight: 4
+  requires:
+  - object_singular
+  strong:
+  - (瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)
+  - (彩图|图\s?\d+\.\d+)
+  medium:
+  - (高|长|直径|重)\s?\d
+  - (收藏|馆藏|出土|现存)
+  sub_types:
+  - id: vessel
+    pattern: (容器|瓶|杯|碗|壶|罐|炊具)
+  - id: furniture
+    pattern: (家具|椅|桌|床)
+  - id: sculpture
+    pattern: (雕塑|雕像|石棺)
+  - id: armor
+    pattern: (甲胄|头盔|盾)
+  - id: weapon
+    pattern: (武器|弓|剑|匕首)
+  - id: tool
+    pattern: (工具|手斧|石器)
+  - id: machine
+    pattern: (机械|器械|装置|水磨)
+  - id: coin
+    pattern: (钱币|硬币|金币|银币)
+  - id: seal
+    pattern: (印章|印模)
+  - id: textile
+    pattern: (织物|纺织品|布|毯)
+  - id: manuscript_object
+    pattern: (写本实物|经卷)
+  - id: model
+    pattern: (模型)
+  fields:
+  - title_original
+  - creator
+  - year
+  - medium
+  - format
+  - collection
+  - visual_features
+  - what_it_encodes
+- id: publication
+  name_zh: 出版物
+  dir: publications
+  core_question: 它有书目身份吗（题名 + 出版者/年代/卷册）？
+  name_forms:
+  - pattern: 《[^》]{1,40}》
+    weight: 7
+  - pattern: (出版系列|年鉴|期刊|丛刊)$
+    weight: 5
+  requires:
+  - biblio_identity
+  strong:
+  - 《[^》]{1,40}》
+  - (出版|出版社|初版|再版|印次|卷|册)
+  medium:
+  - (论著|著作|一书|全书|书中|手稿|抄本|文献|图集|年鉴)
+  sub_types:
+  - id: monograph
+    pattern: (专著|论著|一书)
+  - id: edited_volume
+    pattern: (文集|汇编)
+  - id: periodical
+    pattern: (期刊|杂志|报刊)
+  - id: manuscript
+    pattern: (抄本|手稿)
+  - id: atlas
+    pattern: (图集|地图集|图册)
+  - id: translation
+    pattern: (译本|译注)
+  fields:
+  - title_original
+  - author
+  - editor
+  - publisher
+  - publication_year
+  - edition
+  - contents
+  - bibliographic_boundary
+- id: archive
+  name_zh: 档案
+  dir: archives
+  core_question: 这份文献是什么？
+  name_forms:
+  - pattern: ^[\u4e00-\u9fa5·]{2,12}(契约|账簿|文书|信件|铭文|特许状|登记册|档案)$
+    weight: 5
+  veto:
+  - (文化|文明|帝国|王朝)$
+  requires:
+  - archive_unpublished
+  strong:
+  - (未刊|原件|手稿|契约|账簿|特许状)
+  medium:
+  - (档案|登记册|铭文|信件|文书)
+  sub_types:
+  - id: contract
+    pattern: (契约|合同)
+  - id: ledger
+    pattern: (账簿|账册)
+  - id: letter
+    pattern: (信件|书信)
+  - id: inscription
+    pattern: (铭文|碑文)
+  - id: charter
+    pattern: (特许状)
+  - id: register
+    pattern: (登记册|名册)
+  fields:
+  - document_type
+  - date
+  - support
+  - findspot
+  - archival_unit
+  - publication_state
+- id: term
+  name_zh: 术语/概念/系统
+  dir: terms
+  core_question: 这是稳定的概念名、方法名、分类体系名或文字系统名吗？
+  name_forms:
+  - pattern: (字母表|字母|文字|字体|文字系统|文)$
+    weight: 6
+  - pattern: (系统|体系|概念|原则|理论|主义|分类|图集|家具|工具|器物)$
+    weight: 5
+  requires:
+  - term_defined
+  strong:
+  - (字母表|字母|文字|字体|文字系统)
+  - (概念|术语|分类|体系|原则|理论)
+  medium:
+  - (称为|被称为|指的是|定义为)
+  - (风格|样式|类型|制度)
+  sub_types:
+  - id: writing_system
+    pattern: (字母表|字母|文字|文字系统)
+  - id: script
+    pattern: (字体|书体)
+  - id: classification
+    pattern: (分类|体系|分期|时代|三时代)
+  - id: style_term
+    pattern: (风格|样式|式样)
+  - id: technique_term
+    pattern: (技法|工艺|手法)
+  - id: measure
+    pattern: (尺|寸|单位|标准量)
+  fields:
+  - term_original
+  - term_zh
+  - definition
+  - scope_note
+  - broader_terms
+  - narrower_terms
+  - related_terms
+- id: concept
+  name_zh: 观念
+  dir: concepts
+  core_question: 这个观念主张什么？
+  name_forms:
+  - pattern: ^[\u4e00-\u9fa5·]{2,12}(主义|观念|思潮|理论|范式|学说)$
+    weight: 5
+  veto:
+  - (文化|文明|帝国|王朝|字体|字母)$
+  requires:
+  - concept_terms
+  strong:
+  - (主义|观念|思潮|范式|学说)
+  medium:
+  - (理论|主张|意识形态|教义|思想)
+  sub_types:
+  - id: periodization
+    pattern: (分期|时代|三时代)
+  - id: style_concept
+    pattern: (风格|样式|哥特式|古典式)
+  - id: theory
+    pattern: (理论|学说)
+  - id: ideology
+    pattern: (主义|意识形态)
+  - id: doctrine
+    pattern: (教义|信条)
+  fields:
+  - thesis
+  - constitutive_terms
+  - context
+  - evolution
+  - influence
+  - critique
+- id: event
+  name_zh: 事件
+  dir: events
+  core_question: 这是有具体时间与地点边界的发生项吗？
+  name_forms:
+  - pattern: (战争|改革|革命|起义|陷落|入侵|灭亡|大迁徙|运动)$
+    weight: 8
+  requires:
+  - event_bounded
+  - event_dated
+  strong:
+  - (战争|陷落|改革|革命|起义|入侵|灭亡|爆发)
+  medium:
+  - (公元\s?\d+\s?年|公元前\s?\d+\s?年)
+  - (随后|此后|结果|导致)
+  sub_types:
+  - id: war
+    pattern: (战争|战役)
+  - id: conquest
+    pattern: (征服)
+  - id: migration
+    pattern: (迁徙|移民)
+  - id: reform
+    pattern: (改革|改良)
+  - id: disaster
+    pattern: (灾害|瘟疫|饥荒)
+  - id: founding
+    pattern: (建立|创立|建国)
+  - id: council
+    pattern: (会议|公会议|议事会)
+  fields:
+  - date
+  - location
+  - participants
+  - cause
+  - result
+  - associated_works
+  - source_basis
+- id: procedure
+  name_zh: 工艺/操作序列
+  dir: procedures
+  core_question: 这是可传授、可重复的操作序列吗？
+  name_forms:
+  - pattern: (技术|工艺|制法|疗法|铸造|锻造|吹制|烧制|模制|压制|制作|木刻|雕版|法|术)$
+    weight: 7
+  requires:
+  - procedure_steps
+  - procedure_technique
+  strong:
+  - (技术|工艺|工序|流程|制法)
+  - (铸造|锻造|吹制|雕刻|烧制|模制|压制|编织)
+  medium:
+  - (将|把).{0,16}(放|置|加热|浇|吹|锤|磨|切|压)
+  - (材料|温度|模具|工具)
+  sub_types:
+  - id: metalworking
+    pattern: (金属|铸造|锻造|焊接)
+  - id: glassmaking
+    pattern: (玻璃|吹制)
+  - id: ceramic
+    pattern: (陶|瓷|烧制)
+  - id: woodworking
+    pattern: (木工|木作)
+  - id: textile_production
+    pattern: (纺织|编织)
+  - id: writing_material
+    pattern: (书写材料|纸|墨|笔)
+  - id: printing
+    pattern: (印刷|雕版|活字)
+  - id: construction
+    pattern: (建造|营造|建筑技术)
+  fields:
+  - action_name
+  - inputs
+  - materials_used
+  - process_steps
+  - outputs
+  - constraints
+  - quality_checks

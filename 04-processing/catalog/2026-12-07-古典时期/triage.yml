@@ -1,0 +1,3060 @@
+meta:
+  workdir: 2026-12-07-古典时期
+  source: 02-sources/margolin-world-design-history/ch03/original.md
+  generated: '2026-12-07'
+  rules_version: 1.3.0
+  total: 154
+  note: '
+
+    2026-12-07：1.3.10 第 3 章精读，9 条抽取误判（技法误标 person / 断句错误 / 通用工艺）补写不建卡判据；新建 15 卡（C082-C096），台账 81→96。'
+items:
+- id: C001
+  surface: X型折叠椅
+  type: work
+  sub_type: furniture
+  proposal: accept
+  suggested: build
+  score: 9
+  confidence: high
+  density: 1
+  figures: []
+  lines:
+  - 46
+  - 82
+  section: 希腊手工艺品及发明
+  status: merge
+  reason: 与已有卡同一现实对象
+  merged_into: folding-furniture
+  card: ''
+- id: C002
+  surface: 《力学》
+  type: publication
+  sub_type: monograph
+  proposal: accept
+  suggested: build
+  score: 10
+  confidence: high
+  density: 1
+  figures: []
+  lines:
+  - 48
+  section: 希腊手工艺品及发明
+  status: insufficient
+  reason: 仅列名，无内容；旧版「图版」证据来自同段图 3.03，属误传
+  merged_into: ''
+  card: ''
+- id: C003
+  surface: 《力学纲要》
+  type: publication
+  sub_type: monograph
+  proposal: accept
+  suggested: defer
+  score: 10
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 138
+  section: 拜占庭
+  status: build
+  reason: 人工复核：建卡
+  merged_into: ''
+  card: mechanics-syntaxis
+- id: C004
+  surface: 《弹弩》
+  type: publication
+  sub_type: monograph
+  proposal: accept
+  suggested: defer
+  score: 10
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 48
+  section: 希腊手工艺品及发明
+  status: insufficient
+  reason: 仅列名，无内容
+  merged_into: ''
+  card: ''
+- id: C005
+  surface: 《折光仪》
+  type: publication
+  sub_type: monograph
+  proposal: accept
+  suggested: defer
+  score: 10
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 48
+  section: 希腊手工艺品及发明
+  status: insufficient
+  reason: 仅列名，无内容；旧版「图版」证据来自同段图 3.03，属误传
+  merged_into: ''
+  card: ''
+- id: C006
+  surface: 《气体力学》
+  type: publication
+  sub_type: monograph
+  proposal: accept
+  suggested: build
+  score: 10
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 48
+  - 140
+  section: 希腊手工艺品及发明
+  status: insufficient
+  reason: 作者冲突：L48 归希罗、L140 归菲隆，本章未裁定
+  merged_into: ''
+  card: ''
+- id: C007
+  surface: 《理想国》
+  type: publication
+  sub_type: monograph
+  proposal: accept
+  suggested: defer
+  score: 10
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 8
+  section: 简介
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C008
+  surface: 中世纪中期
+  type: ''
+  sub_type: ''
+  proposal: reject
+  suggested: reject
+  score: 3
+  confidence: low
+  density: 0
+  figures: []
+  lines:
+  - 128
+  section: 欧洲铁器时代及大迁徙时期
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C009
+  surface: 中世纪后期
+  type: ''
+  sub_type: ''
+  proposal: reject
+  suggested: reject
+  score: 3
+  confidence: low
+  density: 0
+  figures: []
+  lines:
+  - 128
+  section: 欧洲铁器时代及大迁徙时期
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C010
+  surface: 丹麦希默兰半岛
+  type: place
+  sub_type: region
+  proposal: accept
+  suggested: defer
+  score: 7
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 124
+  section: 欧洲铁器时代及大迁徙时期
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C011
+  surface: 书面文字
+  type: term
+  sub_type: writing_system
+  proposal: accept
+  suggested: defer
+  score: 8
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 118
+  section: 罗马标识、海报及字体
+  status: reject
+  reason: 通名：「用于书面文字的其他两种简略字体」
+  merged_into: ''
+  card: ''
+- id: C012
+  surface: 克尔利斯椅
+  type: work
+  sub_type: furniture
+  proposal: accept
+  suggested: defer
+  score: 9
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 82
+  section: 罗马工艺品及工程建造
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C013
+  surface: 克罗斯比·加勒特头盔
+  type: work
+  sub_type: armor
+  proposal: accept
+  suggested: defer
+  score: 9
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 76
+  section: 罗马工艺品及工程建造
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C014
+  surface: 克里斯莫斯椅
+  type: work
+  sub_type: furniture
+  proposal: accept
+  suggested: build
+  score: 11
+  confidence: high
+  density: 0
+  figures:
+  - 图3.02
+  lines:
+  - 36
+  - 38
+  - 43
+  - 46
+  section: 希腊手工艺品及发明
+  status: build
+  reason: 人工复核：建卡
+  merged_into: ''
+  card: kismos-chair
+- id: C015
+  surface: 匕首
+  type: work
+  sub_type: weapon
+  proposal: accept
+  suggested: defer
+  score: 10
+  confidence: high
+  density: 1
+  figures: []
+  lines:
+  - 122
+  section: 欧洲铁器时代及大迁徙时期
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C016
+  surface: 古代中东文明
+  type: civilization
+  sub_type: classical
+  proposal: hold
+  suggested: hold
+  score: 8
+  confidence: medium
+  density: 0
+  figures: []
+  lines:
+  - 58
+  section: 希腊手工艺品及发明
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C017
+  surface: 古罗马方块大写字母
+  type: term
+  sub_type: writing_system
+  proposal: accept
+  suggested: build
+  score: 8
+  confidence: high
+  density: 0
+  figures:
+  - 图3.06
+  lines:
+  - 118
+  section: 罗马标识、海报及字体
+  status: defer
+  reason: 人工复核：材料够，本轮不排期
+  merged_into: ''
+  card: ''
+- id: C018
+  surface: 可激发酒壶
+  type: work
+  sub_type: vessel
+  proposal: accept
+  suggested: defer
+  score: 9
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 140
+  section: 拜占庭
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C019
+  surface: 哈尔斯塔特文化
+  type: culture
+  sub_type: archaeological
+  proposal: accept
+  suggested: build
+  score: 11
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 122
+  - 124
+  section: 欧洲铁器时代及大迁徙时期
+  status: build
+  reason: 人工复核：建卡
+  merged_into: ''
+  card: hallstatt-culture
+- id: C020
+  surface: 圆形文字
+  type: term
+  sub_type: writing_system
+  proposal: accept
+  suggested: defer
+  score: 9
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 66
+  section: 希腊文字
+  status: reject
+  reason: 非独立术语：是安色尔字体的描述（「被称为安色尔字体的圆形文字」）
+  merged_into: ''
+  card: ''
+- id: C079
+  surface: 圣十字博物馆
+  type: institution
+  sub_type: museum
+  proposal: hold
+  suggested: insufficient
+  score: 10
+  confidence: high
+  density: 1
+  figures:
+  - 图3.06
+  lines:
+  - 109
+  section: 罗马标识、海报及字体
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C021
+  surface: 如克里斯莫斯椅
+  type: work
+  sub_type: furniture
+  proposal: accept
+  suggested: defer
+  score: 9
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 82
+  section: 罗马工艺品及工程建造
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C022
+  surface: 字母雕刻
+  type: person
+  sub_type: architect
+  proposal: hold
+  suggested: insufficient
+  score: 5
+  confidence: medium
+  density: 0
+  figures: []
+  lines:
+  - 104
+  section: 罗马标识、海报及字体
+  status: hold
+  reason: 1.3.10 精读：实为技法「字母雕刻」，非人物；type=person 系抽取误判。其内容已并由 roman-scripts 卡的造字师ordinator 与石匠雕刻工序覆盖。不建卡。
+  merged_into: ''
+  card: ''
+- id: C023
+  surface: 安色尔字体
+  type: term
+  sub_type: writing_system
+  proposal: accept
+  suggested: build
+  score: 9
+  confidence: high
+  density: 0
+  figures:
+  - 图3.04
+  lines:
+  - 66
+  section: 希腊文字
+  status: defer
+  reason: 人工复核：材料够，本轮不排期
+  merged_into: ''
+  card: ''
+- id: C024
+  surface: 宝剑
+  type: work
+  sub_type: weapon
+  proposal: accept
+  suggested: defer
+  score: 9
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 130
+  section: 欧洲铁器时代及大迁徙时期
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C025
+  surface: 工厂铸造
+  type: procedure
+  sub_type: metalworking
+  proposal: accept
+  suggested: defer
+  score: 11
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 34
+  section: 希腊手工艺品及发明
+  status: hold
+  reason: 1.3.10 精读：「工厂铸造」是工艺动作，非独立对象；本章无具体工厂制度陈述。已由 roman-batch-production 卡的模具铸造工序覆盖。不建卡。
+  merged_into: ''
+  card: ''
+- id: C026
+  surface: 希罗
+  type: person
+  sub_type: inventor
+  proposal: accept
+  suggested: build
+  score: 8
+  confidence: high
+  density: 2
+  figures: []
+  lines:
+  - 48
+  section: 希腊手工艺品及发明
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C027
+  surface: 希腊文化
+  type: culture
+  sub_type: archaeological
+  proposal: hold
+  suggested: insufficient
+  score: 8
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 10
+  - 14
+  - 26
+  - 36
+  - 64
+  section: 简介
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C028
+  surface: 希腊文字
+  type: term
+  sub_type: writing_system
+  proposal: accept
+  suggested: defer
+  score: 10
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 106
+  section: 罗马标识、海报及字体
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C029
+  surface: 希腊罗马文明
+  type: culture
+  sub_type: ''
+  proposal: accept
+  suggested: defer
+  score: 11
+  confidence: medium
+  density: 0
+  figures: []
+  lines:
+  - 6
+  section: 简介
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C030
+  surface: 希腊雅典赤陶基里克斯
+  type: work
+  sub_type: vessel
+  proposal: accept
+  suggested: build
+  score: 4
+  confidence: low
+  density: 1
+  figures:
+  - 图3.01
+  lines:
+  - 31
+  section: 希腊手工艺品及发明
+  status: defer
+  reason: 人工复核：材料够，本轮不排期
+  merged_into: ''
+  card: ''
+- id: C031
+  surface: 库迈字母
+  type: term
+  sub_type: writing_system
+  proposal: accept
+  suggested: defer
+  score: 10
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 106
+  section: 罗马标识、海报及字体
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C032
+  surface: 庞贝（Pompeii）古城
+  type: place
+  sub_type: city
+  proposal: accept
+  suggested: defer
+  score: 6
+  confidence: medium
+  density: 0
+  figures: []
+  lines:
+  - 98
+  section: 罗马标识、海报及字体
+  status: defer
+  reason: 人工复核：材料够，本轮不排期
+  merged_into: ''
+  card: ''
+- id: C033
+  surface: 座椅
+  type: work
+  sub_type: furniture
+  proposal: accept
+  suggested: defer
+  score: 11
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 38
+  section: 希腊手工艺品及发明
+  status: reject
+  reason: 抽取片段：原文是「克里斯莫斯椅或者轻便座椅」的同位说明，左侧残留「者」
+  merged_into: ''
+  card: ''
+- id: C034
+  surface: 征战军队并维护帝国
+  type: polity
+  sub_type: empire
+  proposal: hold
+  suggested: insufficient
+  score: 11
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 16
+  section: 简介
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C035
+  surface: 战剑
+  type: work
+  sub_type: weapon
+  proposal: accept
+  suggested: defer
+  score: 9
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 80
+  section: 罗马工艺品及工程建造
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C036
+  surface: 投射工具床
+  type: work
+  sub_type: furniture
+  proposal: accept
+  suggested: defer
+  score: 9
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 78
+  section: 罗马工艺品及工程建造
+  status: hold
+  reason: 1.3.10 精读：「投射工具床」是 ballista（床弩炮）的断句错误，非器物名。本章 L78 原文为「投射工具床弩炮（ballista）」。不建卡。
+  merged_into: ''
+  card: ''
+- id: C037
+  surface: 折叠椅
+  type: work
+  sub_type: furniture
+  proposal: accept
+  suggested: build
+  score: 9
+  confidence: high
+  density: 2
+  figures: []
+  lines:
+  - 46
+  section: 希腊手工艺品及发明
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C038
+  surface: 拉丁字母
+  type: term
+  sub_type: writing_system
+  proposal: accept
+  suggested: defer
+  score: 9
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 66
+  section: 希腊文字
+  status: defer
+  reason: 人工复核：材料够，本轮不排期
+  merged_into: ''
+  card: ''
+- id: C039
+  surface: 拉坦诺（La Tène）文化
+  type: culture
+  sub_type: archaeological
+  proposal: accept
+  suggested: build
+  score: 9
+  confidence: high
+  density: 1
+  figures: []
+  lines:
+  - 124
+  section: 欧洲铁器时代及大迁徙时期
+  status: build
+  reason: 人工复核：建卡
+  merged_into: ''
+  card: la-tene-culture
+- id: C040
+  surface: 拜占庭帝国
+  type: polity
+  sub_type: empire
+  proposal: accept
+  suggested: defer
+  score: 11
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 134
+  section: 拜占庭
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C041
+  surface: 斗剑
+  type: work
+  sub_type: weapon
+  proposal: accept
+  suggested: defer
+  score: 9
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 102
+  section: 罗马标识、海报及字体
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C042
+  surface: 斯堪的纳维亚半岛
+  type: place
+  sub_type: region
+  proposal: accept
+  suggested: build
+  score: 7
+  confidence: high
+  density: 2
+  figures: []
+  lines:
+  - 126
+  section: 欧洲铁器时代及大迁徙时期
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C044
+  surface: 方形大写字体
+  type: term
+  sub_type: writing_system
+  proposal: accept
+  suggested: defer
+  score: 8
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 118
+  section: 罗马标识、海报及字体
+  status: defer
+  reason: 人工复核：材料够，本轮不排期
+  merged_into: ''
+  card: ''
+- id: C045
+  surface: 方形大写字母
+  type: term
+  sub_type: writing_system
+  proposal: accept
+  suggested: defer
+  score: 9
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 104
+  section: 罗马标识、海报及字体
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C043
+  surface: 曲形椅
+  type: work
+  sub_type: furniture
+  proposal: accept
+  suggested: defer
+  score: 11
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 38
+  section: 希腊手工艺品及发明
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C080
+  surface: 水壶
+  type: work
+  sub_type: vessel
+  proposal: accept
+  suggested: defer
+  score: 11
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 26
+  section: 希腊手工艺品及发明
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C081
+  surface: 水磨
+  type: work
+  sub_type: machine
+  proposal: accept
+  suggested: defer
+  score: 9
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 140
+  section: 拜占庭
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C046
+  surface: 汽转球
+  type: work
+  sub_type: machine
+  proposal: accept
+  suggested: build
+  score: 11
+  confidence: high
+  density: 1
+  figures:
+  - 图3.03
+  lines:
+  - 48
+  section: 希腊手工艺品及发明
+  status: defer
+  reason: 人工复核：材料够，本轮不排期
+  merged_into: ''
+  card: ''
+- id: C047
+  surface: 波斯萨珊王朝
+  type: polity
+  sub_type: dynasty_state
+  proposal: hold
+  suggested: insufficient
+  score: 10
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 136
+  section: 拜占庭
+  status: hold
+  reason: 挂起：本章仅一句提及萨珊王朝与拜占庭的相邻关系，无制度内容可建卡。子类原写 dynasty（不在受控表），1.3.5 归一为 dynasty_state（本章称"王朝"）；若日后判定为帝国，改 empire。
+  merged_into: ''
+  card: ''
+- id: C048
+  surface: 波特兰花瓶
+  type: work
+  sub_type: vessel
+  proposal: accept
+  suggested: build
+  score: 11
+  confidence: high
+  density: 0
+  figures:
+  - 图3.05
+  lines:
+  - 84
+  - 88
+  - 92
+  section: 罗马工艺品及工程建造
+  status: build
+  reason: 人工复核：建卡
+  merged_into: ''
+  card: portland-vase
+- id: C049
+  surface: 特西比乌斯
+  type: person
+  sub_type: inventor
+  proposal: accept
+  suggested: defer
+  score: 8
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 48
+  section: 希腊手工艺品及发明
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C050
+  surface: 玻璃上雕刻
+  type: procedure
+  sub_type: glassmaking
+  proposal: hold
+  suggested: hold
+  score: 5
+  confidence: low
+  density: 0
+  figures:
+  - 图3.05
+  lines:
+  - 84
+  section: 罗马工艺品及工程建造
+  status: hold
+  reason: 1.3.10 精读：「玻璃上雕刻」是玻璃制造的一道工序，ch02 已有 glassmaking 卡；本章 L84 波特兰花瓶是其例证。不另建。
+  merged_into: ''
+  card: ''
+- id: C051
+  surface: 玻璃吹制
+  type: procedure
+  sub_type: glassmaking
+  proposal: accept
+  suggested: defer
+  score: 12
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 84
+  section: 罗马工艺品及工程建造
+  status: defer
+  reason: 人工复核：材料够，本轮不排期
+  merged_into: ''
+  card: ''
+- id: C052
+  surface: 直轮水磨
+  type: work
+  sub_type: machine
+  proposal: accept
+  suggested: defer
+  score: 9
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 74
+  section: 罗马工艺品及工程建造
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C053
+  surface: 硬币
+  type: work
+  sub_type: coin
+  proposal: accept
+  suggested: defer
+  score: 7
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 136
+  section: 拜占庭
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C054
+  surface: 简写大写字体
+  type: term
+  sub_type: writing_system
+  proposal: accept
+  suggested: build
+  score: 8
+  confidence: high
+  density: 1
+  figures:
+  - 图3.07
+  lines:
+  - 113
+  - 118
+  section: 罗马标识、海报及字体
+  status: defer
+  reason: 人工复核：材料够，本轮不排期
+  merged_into: ''
+  card: ''
+- id: C055
+  surface: 简略字体
+  type: term
+  sub_type: writing_system
+  proposal: accept
+  suggested: defer
+  score: 8
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 118
+  section: 罗马标识、海报及字体
+  status: reject
+  reason: 集合名：「两种简略字体」，未给具体所指
+  merged_into: ''
+  card: ''
+- id: C056
+  surface: 紫罗兰双耳瓶
+  type: work
+  sub_type: vessel
+  proposal: accept
+  suggested: defer
+  score: 11
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 84
+  section: 罗马工艺品及工程建造
+  status: merge
+  reason: 与已有卡同一现实对象
+  merged_into: portland-vase
+  card: ''
+- id: C057
+  surface: 罗马字母
+  type: term
+  sub_type: writing_system
+  proposal: accept
+  suggested: defer
+  score: 9
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 104
+  section: 罗马标识、海报及字体
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C058
+  surface: 罗马字母表
+  type: term
+  sub_type: writing_system
+  proposal: accept
+  suggested: defer
+  score: 8
+  confidence: high
+  density: 1
+  figures: []
+  lines:
+  - 116
+  section: 罗马标识、海报及字体
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C059
+  surface: 罗马帝国
+  type: polity
+  sub_type: empire
+  proposal: accept
+  suggested: build
+  score: 11
+  confidence: high
+  density: 1
+  figures: []
+  lines:
+  - 14
+  - 16
+  - 74
+  - 118
+  - 124
+  - 126
+  - 134
+  section: 简介
+  status: build
+  reason: 人工复核：建卡
+  merged_into: ''
+  card: roman-empire
+- id: C060
+  surface: 罗马文明
+  type: civilization
+  sub_type: classical
+  proposal: hold
+  suggested: hold
+  score: 8
+  confidence: medium
+  density: 0
+  figures: []
+  lines:
+  - 20
+  section: 简介
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C061
+  surface: 腓尼基字母
+  type: term
+  sub_type: writing_system
+  proposal: accept
+  suggested: defer
+  score: 8
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 64
+  section: 希腊文字
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C062
+  surface: 菲隆
+  type: person
+  sub_type: inventor
+  proposal: accept
+  suggested: build
+  score: 8
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 48
+  - 138
+  section: 希腊手工艺品及发明
+  status: build
+  reason: 人工复核：建卡
+  merged_into: ''
+  card: philon-of-byzantium
+- id: C063
+  surface: 装甲工厂
+  type: institution
+  sub_type: workshop
+  proposal: hold
+  suggested: insufficient
+  score: 10
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 76
+  section: 罗马工艺品及工程建造
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C064
+  surface: 赫库兰尼姆古城
+  type: place
+  sub_type: city
+  proposal: accept
+  suggested: defer
+  score: 6
+  confidence: medium
+  density: 0
+  figures:
+  - 图3.07
+  lines:
+  - 98
+  - 118
+  section: 罗马标识、海报及字体
+  status: defer
+  reason: 人工复核：材料够，本轮不排期
+  merged_into: ''
+  card: ''
+- id: C065
+  surface: 赫格索（Hegeso）石碑
+  type: work
+  sub_type: sculpture
+  proposal: accept
+  suggested: build
+  score: 11
+  confidence: high
+  density: 1
+  figures:
+  - 图3.02
+  lines:
+  - 43
+  section: 希腊手工艺品及发明
+  status: defer
+  reason: 人工复核：材料够，本轮不排期
+  merged_into: ''
+  card: ''
+- id: C066
+  surface: 酒壶
+  type: work
+  sub_type: vessel
+  proposal: accept
+  suggested: defer
+  score: 9
+  confidence: high
+  density: 1
+  figures: []
+  lines:
+  - 140
+  section: 拜占庭
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C067
+  surface: 金属制品古讷斯楚普大锅
+  type: work
+  sub_type: sculpture
+  proposal: accept
+  suggested: defer
+  score: 10
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 124
+  section: 欧洲铁器时代及大迁徙时期
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C068
+  surface: 金属器件还需经过车床
+  type: work
+  sub_type: furniture
+  proposal: accept
+  suggested: defer
+  score: 9
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 80
+  section: 罗马工艺品及工程建造
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C069
+  surface: 锻造
+  type: procedure
+  sub_type: metalworking
+  proposal: hold
+  suggested: insufficient
+  score: 12
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 74
+  section: 罗马工艺品及工程建造
+  status: hold
+  reason: 1.3.10 精读：「锻造」是通用工艺，本章无铁器锻造的独立工序陈述；已被 iron-smelting（ch02）与 roman-batch-production 覆盖。不建卡。
+  merged_into: ''
+  card: ''
+- id: C070
+  surface: 门楣上雕刻
+  type: person
+  sub_type: ruler
+  proposal: hold
+  suggested: insufficient
+  score: 4
+  confidence: medium
+  density: 1
+  figures:
+  - 图3.04
+  lines:
+  - 69
+  section: 希腊文字
+  status: hold
+  reason: 1.3.10 精读：实为「门楣上雕刻」技法，非人物；type=person 系抽取误判。查士丁尼门楣铭文是 L69 图注，已由 roman-scripts 卡引用。不建卡。
+  merged_into: ''
+  card: ''
+- id: C071
+  surface: 阿基米德
+  type: person
+  sub_type: inventor
+  proposal: accept
+  suggested: defer
+  score: 8
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 48
+  section: 希腊手工艺品及发明
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C072
+  surface: 陶器烧制
+  type: procedure
+  sub_type: ceramic
+  proposal: accept
+  suggested: defer
+  score: 11
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 34
+  section: 希腊手工艺品及发明
+  status: hold
+  reason: 1.3.10 精读：「陶器烧制」是通用工艺，本章 L34 强调陶艺画家的化妆土与烧制显色，已由 image-public-communication 卡与 ch01 相关卡覆盖。不另建。
+  merged_into: ''
+  card: ''
+- id: C073
+  surface: 陶土花瓶
+  type: work
+  sub_type: vessel
+  proposal: accept
+  suggested: defer
+  score: 11
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 26
+  section: 希腊手工艺品及发明
+  status: reject
+  reason: 通名：原文指一类陶容器，不是一件器物
+  merged_into: ''
+  card: ''
+- id: C074
+  surface: 青铜器铸造
+  type: procedure
+  sub_type: metalworking
+  proposal: hold
+  suggested: insufficient
+  score: 9
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 6
+  section: 简介
+  status: hold
+  reason: 1.3.10 精读：「青铜器铸造」是通用工艺，本章 L6 仅提及铸造者属于手艺人阶层；已由 artisan-class 卡与 roman-batch-production 覆盖。不建卡。
+  merged_into: ''
+  card: ''
+- id: C075
+  surface: 青铜阅兵头盔
+  type: work
+  sub_type: armor
+  proposal: accept
+  suggested: defer
+  score: 9
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 76
+  section: 罗马工艺品及工程建造
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C076
+  surface: 青铜雕刻
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: insufficient
+  score: 4
+  confidence: medium
+  density: 0
+  figures: []
+  lines:
+  - 82
+  section: 罗马工艺品及工程建造
+  status: hold
+  reason: 1.3.10 精读：实为「青铜雕刻」技法，非人物；type=person 系抽取误判。不建卡。
+  merged_into: ''
+  card: ''
+- id: C077
+  surface: 音标字母
+  type: term
+  sub_type: writing_system
+  proposal: accept
+  suggested: defer
+  score: 8
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 64
+  section: 希腊文字
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C078
+  surface: 龟盾
+  type: work
+  sub_type: armor
+  proposal: accept
+  suggested: defer
+  score: 9
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 58
+  section: 希腊手工艺品及发明
+  status: hold
+  reason: ''
+  merged_into: ''
+  card: ''
+- id: C082
+  surface: 希腊手艺人阶层
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 6
+  - 8
+  - 10
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.10 第 3 章简介，L6/L8/L10 手艺人阶层
+  merged_into: ''
+  card: artisan-class
+  admission:
+    assertion: L6/L8/L10 三处分别给出统一分类、社会评价、阶层身份，跨三处独立陈述
+    endpoint: concept 类端点：本章社会史骨架，与苏美尔/埃及对照
+    distinction: 与 design-as-toolmaking（ch01）区分：那是设计起源论点，这是特定社会的手艺人分层
+    role_gate: subject，可建卡
+- id: C083
+  surface: 发明作为设计活动
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 12
+  - 48
+  - 50
+  section: 希腊手工艺品及发明
+  status: build
+  reason: 人工精读补录：1.3.10 第 3 章简介与希腊发明节，L12/L50
+  merged_into: ''
+  card: invention-as-design
+  admission:
+    assertion: L12 与 L50 两处给出发明定义与理论-制造分离论点
+    endpoint: concept 类端点：本章设计思想史骨架
+    distinction: 与 philon-of-byzantium 单人卡区分：那是人物，这是发明作为一种活动的概念
+    role_gate: subject，可建卡
+- id: C084
+  surface: 图像的公共交流功能
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 24
+  - 26
+  - 34
+  section: 希腊手工艺品及发明
+  status: build
+  reason: 人工精读补录：1.3.10 第 3 章希腊手工艺品节，L24/L34
+  merged_into: ''
+  card: image-public-communication
+  admission:
+    assertion: L24 给出图像优先与雕像公共价值论点，L34 给出陶器记录功能与被取代
+    endpoint: concept 类端点：图像作为公共交流机制
+    distinction: 与 visual-representation（ch01，设计发端）区分：那是自我意识的视觉再现起源，这是希腊公共交流；与 visual-authority（ch02，印章权威）区分：那是权力符号，这是公共价值与记录
+    role_gate: subject，可建卡
+- id: C085
+  surface: 希腊设计美学的萌芽
+  type: concept
+  sub_type: style_concept
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 36
+  - 38
+  - 40
+  - 46
+  section: 希腊手工艺品及发明
+  status: build
+  reason: 人工精读补录：1.3.10 第 3 章希腊手工艺品节，L38/L46 美学论点
+  merged_into: ''
+  card: greek-design-aesthetics
+  admission:
+    assertion: L38、L46 两处给出结构平衡与美/叙事分离的核心论点
+    endpoint: concept 类端点：与 kismos-chair 实例卡不同指（美学原则 vs 器物）
+    distinction: 与 kismos-chair 区分：那是具体椅型，这是由椅型与神庙归纳出的美学原则
+    role_gate: subject，可建卡
+- id: C086
+  surface: 罗马工程与法律体系
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 12
+  - 14
+  - 16
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.10 第 3 章简介，L12/L14/L16
+  merged_into: ''
+  card: roman-engineering-law
+  admission:
+    assertion: L12/L14/L16 三处给出工程、法律、贸易的实质陈述
+    endpoint: concept 类端点：与 roman-empire 政体卡不同指（贡献机制 vs 政体）
+    distinction: 与 roman-empire 区分：那是帝国政体，这是本章归纳的工程与法律贡献
+    role_gate: subject，可建卡
+- id: C087
+  surface: 罗马视觉标识系统
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 96
+  - 98
+  - 100
+  section: 罗马标识、海报及字体
+  status: build
+  reason: 人工精读补录：1.3.10 第 3 章罗马标识节，L96/L98/L100
+  merged_into: ''
+  card: roman-visual-signs
+  admission:
+    assertion: L96、L98、L100 三处给出符号系统、遗址实例与叙事策略
+    endpoint: concept 类端点：与 ch02 visual-authority 不同指（商业标识 vs 权力符号）
+    distinction: 与 visual-authority 区分：那是印章的权力权威性，这是商店与商品的商业识别
+    role_gate: subject，可建卡
+- id: C088
+  surface: 欧洲铁器时代分期
+  type: concept
+  sub_type: periodization
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 122
+  - 124
+  - 126
+  - 128
+  section: 欧洲铁器时代及大迁徙时期
+  status: build
+  reason: 人工精读补录：1.3.10 第 3 章铁器时代节，L122/L126/L128 分期框架
+  merged_into: ''
+  card: iron-age-periodization
+  admission:
+    assertion: L122/L126/L128 三处给出分期依据、范围与后续，跨三处独立陈述
+    endpoint: concept 类端点：hallstatt/la-tene 文化卡的上位分期框架
+    distinction: 与 hallstatt-culture/la-tene-culture 区分：那是具体文化，这是分期框架
+    role_gate: subject，可建卡
+- id: C089
+  surface: 拜占庭帝国
+  type: polity
+  sub_type: empire
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 134
+  - 136
+  - 138
+  section: 拜占庭
+  status: build
+  reason: 人工精读补录：1.3.10 第 3 章拜占庭节，L134/L136/L138
+  merged_into: ''
+  card: byzantine-empire
+  admission:
+    assertion: L134 给建城沿革与起止，L136 给市徽，L138 给工程传统，跨三处
+    endpoint: polity 类端点：与 roman-empire 区分的独立政治实体
+    distinction: 与 roman-empire 区分：本章明言拜占庭是罗马帝国延伸但独立延续至1453年，有自己的首都与市徽
+    role_gate: subject，可建卡
+- id: C090
+  surface: 希腊音标字母
+  type: term
+  sub_type: writing_system
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 64
+  - 66
+  section: 希腊文字
+  status: build
+  reason: 人工精读补录：1.3.10 第 3 章希腊文字节，L64/L66
+  merged_into: ''
+  card: greek-alphabet
+  admission:
+    assertion: L64 给字母来源与改造，L66 给字体与书写顺序，跨两处独立陈述
+    endpoint: term 类端点：腓尼基字母与拉丁字母之间的文字系统端点
+    distinction: 与 phoenician-alphabet 区分：那是源系统，这是希腊人改造后的音标字母（辅音变元音）
+    role_gate: subject，可建卡
+- id: C091
+  surface: 罗马字体与造字师
+  type: term
+  sub_type: script
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 104
+  - 106
+  - 116
+  - 118
+  section: 罗马标识、海报及字体
+  status: build
+  reason: 人工精读补录：1.3.10 第 3 章罗马标识字体节，L104/L106/L118
+  merged_into: ''
+  card: roman-scripts
+  admission:
+    assertion: L104/L106/L118 三处给造字师、字母来源、两种字体，跨三处
+    endpoint: term 类端点：与 greek-alphabet 区分的罗马书写系统
+    distinction: 与 greek-alphabet 区分：那是希腊音标字母，这是罗马承袭后发展出的字体系统与造字师角色
+    role_gate: subject，可建卡
+- id: C092
+  surface: 罗马批量生产工艺
+  type: procedure
+  sub_type: metalworking
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 74
+  - 80
+  section: 罗马工艺品及工程建造
+  status: build
+  reason: 人工精读补录：1.3.10 第 3 章罗马工艺节，L74/L80 批量生产工序
+  merged_into: ''
+  card: roman-batch-production
+  admission:
+    assertion: L80 给出完整工序与批量生产论点，L74 给水磨应用背景
+    endpoint: procedure 类端点：罗马批量生产方式
+    distinction: 与 piece-mold-casting（ch02）区分：那是青铜范铸法，这是罗马含车床切割的金属批量生产
+    role_gate: subject，可建卡
+- id: C093
+  surface: 《希腊古典时期贸易和工业》
+  type: publication
+  sub_type: monograph
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 146
+  - 160
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.10 第 3 章文献综述，L146/L160 新列著作
+  merged_into: ''
+  card: hopper-trade-industry
+  admission:
+    assertion: L146 给出功能定位，L160 给出完整书目
+    endpoint: publication 类端点：本章匠人节二手信息源
+    distinction: 与 burford-craftsmen 区分：那本讲社会中的手工艺人，本书讲贸易与工业
+    role_gate: source_document，可建卡
+- id: C094
+  surface: 《希腊和罗马社会中的手工艺人》
+  type: publication
+  sub_type: monograph
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 146
+  - 152
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.10 第 3 章文献综述，L146/L152 新列著作
+  merged_into: ''
+  card: burford-craftsmen
+  admission:
+    assertion: L146 给出功能定位，L152 给出完整书目
+    endpoint: publication 类端点：本章手艺人阶层概念的文献来源
+    distinction: 与 hopper-trade-industry 区分：那是贸易工业史，这是社会史
+    role_gate: source_document，可建卡
+- id: C095
+  surface: 《广告通史》
+  type: publication
+  sub_type: monograph
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 146
+  - 174
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.10 第 3 章文献综述，L146/L174 新列著作
+  merged_into: ''
+  card: sampson-advertising
+  admission:
+    assertion: L146 给出功能定位，L174 给出完整书目与重印信息
+    endpoint: publication 类端点：本章标识海报节的文献来源
+    distinction: 与 roman-visual-signs 区分：那是本章论点，这是文献来源
+    role_gate: source_document，可建卡
+- id: C096
+  surface: 《机器、力量及古代经济》
+  type: publication
+  sub_type: periodical
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 146
+  - 184
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.10 第 3 章文献综述，L146/L184 新列论文
+  merged_into: ''
+  card: wilson-machines-paper
+  admission:
+    assertion: L146 给出功能定位与期刊信息，L184 给出完整书目
+    endpoint: publication 类端点：本章罗马战争装备的文献来源
+    distinction: 与 hodge-technology 等通论区分：这是专论古代经济的期刊论文
+    role_gate: source_document，可建卡
+- id: C591
+  surface: 音标字母
+  type: term
+  sub_type: writing_system
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 64
+  section: 希腊文字
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L64 音标字母
+  merged_into: ''
+  card: phonetic-alphabet
+  admission:
+    assertion: L64 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C593
+  surface: 希腊字母表（公元前 400 年前后标准化）
+  type: term
+  sub_type: writing_system
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 64
+  section: 希腊文字
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L64 希腊字母表（公元前 400 年前后标准化）
+  merged_into: ''
+  card: greek-alphabet-standard
+  admission:
+    assertion: L64 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C594
+  surface: 安色尔字体
+  type: term
+  sub_type: script
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 66
+  section: 希腊文字
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L66 安色尔字体
+  merged_into: ''
+  card: uncials
+  admission:
+    assertion: L66 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C595
+  surface: 查士丁尼门楣铭文
+  type: work
+  sub_type: sculpture
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 69
+  section: 希腊文字
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L69 查士丁尼门楣铭文
+  merged_into: ''
+  card: justinian-lintel
+  admission:
+    assertion: L69 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C596
+  surface: 直轮水磨
+  type: work
+  sub_type: machine
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 74
+  section: 罗马工艺品及工程建造
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L74 直轮水磨
+  merged_into: ''
+  card: vertical-water-mill
+  admission:
+    assertion: L74 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C597
+  surface: 罗马装甲工厂
+  type: institution
+  sub_type: workshop
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 76
+  section: 罗马工艺品及工程建造
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L76 罗马装甲工厂
+  merged_into: ''
+  card: armory-factory
+  admission:
+    assertion: L76 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C598
+  surface: 克罗斯比·加勒特头盔
+  type: work
+  sub_type: armor
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 76
+  section: 罗马工艺品及工程建造
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L76 克罗斯比·加勒特头盔
+  merged_into: ''
+  card: crosby-garret-helmet
+  admission:
+    assertion: L76 给出 5 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C599
+  surface: 床弩炮
+  type: work
+  sub_type: weapon
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 78
+  section: 罗马工艺品及工程建造
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L78 床弩炮
+  merged_into: ''
+  card: ballista
+  admission:
+    assertion: L78 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C600
+  surface: 轻弩炮
+  type: work
+  sub_type: weapon
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 78
+  section: 罗马工艺品及工程建造
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L78 轻弩炮
+  merged_into: ''
+  card: carroballista
+  admission:
+    assertion: L78 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C601
+  surface: 蝎式弩
+  type: work
+  sub_type: weapon
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 78
+  section: 罗马工艺品及工程建造
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L78 蝎式弩
+  merged_into: ''
+  card: scorpio
+  admission:
+    assertion: L78 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C602
+  surface: 玻璃吹制
+  type: procedure
+  sub_type: glassmaking
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 84
+  section: 罗马工艺品及工程建造
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L84 玻璃吹制
+  merged_into: ''
+  card: glass-blowing
+  admission:
+    assertion: L84 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: procedure 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C603
+  surface: 克尔利斯椅
+  type: work
+  sub_type: furniture
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 82
+  section: 罗马工艺品及工程建造
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L82 克尔利斯椅
+  merged_into: ''
+  card: sella-curulis
+  admission:
+    assertion: L82 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C604
+  surface: 罗马青铜装饰长沙发
+  type: work
+  sub_type: furniture
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 82
+  section: 罗马工艺品及工程建造
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L82 罗马青铜装饰长沙发
+  merged_into: ''
+  card: roman-couch
+  admission:
+    assertion: L82 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C605
+  surface: 赫库兰尼姆古城
+  type: place
+  sub_type: site
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 96
+  - 98
+  section: 罗马标识、海报及字体
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L96/L98 赫库兰尼姆古城
+  merged_into: ''
+  card: herculaneum
+  admission:
+    assertion: L96/L98 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: place 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C606
+  surface: 庞贝古城
+  type: place
+  sub_type: site
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 102
+  section: 罗马标识、海报及字体
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L102 庞贝古城
+  merged_into: ''
+  card: pompeii
+  admission:
+    assertion: L102 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: place 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C607
+  surface: 罗马海报（libelli）
+  type: term
+  sub_type: technique_term
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 102
+  section: 罗马标识、海报及字体
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L102 罗马海报（libelli）
+  merged_into: ''
+  card: libelli
+  admission:
+    assertion: L102 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C608
+  surface: 库迈字母
+  type: term
+  sub_type: writing_system
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 104
+  section: 罗马标识、海报及字体
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L104 库迈字母
+  merged_into: ''
+  card: cumaean-alphabet
+  admission:
+    assertion: L104 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C609
+  surface: 古罗马方块大写字母
+  type: term
+  sub_type: script
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 118
+  section: 罗马标识、海报及字体
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L118 古罗马方块大写字母
+  merged_into: ''
+  card: roman-square-capitals
+  admission:
+    assertion: L118 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C610
+  surface: 方形大写字体
+  type: term
+  sub_type: script
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 118
+  section: 罗马标识、海报及字体
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L118 方形大写字体
+  merged_into: ''
+  card: capitalis-quadrata
+  admission:
+    assertion: L118 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C611
+  surface: 简写大写字体
+  type: term
+  sub_type: script
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 118
+  section: 罗马标识、海报及字体
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L118 简写大写字体
+  merged_into: ''
+  card: capitalis-rustica
+  admission:
+    assertion: L118 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C612
+  surface: 王室碑文
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 118
+  section: 罗马标识、海报及字体
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L118 王室碑文
+  merged_into: ''
+  card: imperial-inscriptions
+  admission:
+    assertion: L118 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C613
+  surface: 古讷斯楚普大锅
+  type: work
+  sub_type: vessel
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 124
+  section: 欧洲铁器时代及大迁徙时期
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L124 古讷斯楚普大锅
+  merged_into: ''
+  card: gundestrup-cauldron
+  admission:
+    assertion: L124 给出 6 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C614
+  surface: 罗马铁器时代
+  type: concept
+  sub_type: periodization
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 126
+  section: 欧洲铁器时代及大迁徙时期
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L126 罗马铁器时代
+  merged_into: ''
+  card: roman-iron-age
+  admission:
+    assertion: L126 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C615
+  surface: 欧洲民族大迁徙时期
+  type: concept
+  sub_type: periodization
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 128
+  section: 欧洲铁器时代及大迁徙时期
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L128 欧洲民族大迁徙时期
+  merged_into: ''
+  card: migration-period
+  admission:
+    assertion: L128 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C616
+  surface: 丹麦划艇
+  type: work
+  sub_type: vessel
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 128
+  section: 欧洲铁器时代及大迁徙时期
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L128 丹麦划艇
+  merged_into: ''
+  card: danish-rowboat
+  admission:
+    assertion: L128 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C617
+  surface: 木质货车
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 128
+  section: 欧洲铁器时代及大迁徙时期
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L128 木质货车
+  merged_into: ''
+  card: wooden-wagon
+  admission:
+    assertion: L128 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C618
+  surface: 拜占庭城
+  type: place
+  sub_type: city
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 132
+  - 134
+  section: 拜占庭
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L132/L134 拜占庭城
+  merged_into: ''
+  card: byzantium-city
+  admission:
+    assertion: L132/L134 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: place 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C619
+  surface: 拜占斯
+  type: person
+  sub_type: ruler
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 134
+  section: 拜占庭
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L134 拜占斯
+  merged_into: ''
+  card: byzas
+  admission:
+    assertion: L134 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C620
+  surface: 康斯坦丁大帝
+  type: person
+  sub_type: ruler
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 134
+  section: 拜占庭
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L134 康斯坦丁大帝
+  merged_into: ''
+  card: constantine
+  admission:
+    assertion: L134 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C621
+  surface: 星月市徽
+  type: term
+  sub_type: classification
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 136
+  section: 拜占庭
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L136 星月市徽
+  merged_into: ''
+  card: star-crescent-emblem
+  admission:
+    assertion: L136 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C622
+  surface: 《气体力学》
+  type: publication
+  sub_type: monograph
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 48
+  - 140
+  section: 拜占庭
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L48/L140 《气体力学》
+  merged_into: ''
+  card: pneumatics
+  admission:
+    assertion: L48/L140 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C623
+  surface: 菲隆自动装置
+  type: work
+  sub_type: machine
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 140
+  section: 拜占庭
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L140 菲隆自动装置
+  merged_into: ''
+  card: philon-automaton
+  admission:
+    assertion: L140 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C624
+  surface: 拜占庭的工程兴趣
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 138
+  section: 拜占庭
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L138 拜占庭的工程兴趣
+  merged_into: ''
+  card: byzantine-engineering
+  admission:
+    assertion: L138 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C625
+  surface: 1453 年君士坦丁堡陷落
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 134
+  section: 拜占庭
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L134 1453 年君士坦丁堡陷落
+  merged_into: ''
+  card: fall-of-constantinople-1453
+  admission:
+    assertion: L134 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C566
+  surface: 《理想国》
+  type: publication
+  sub_type: monograph
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 6
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L6 《理想国》
+  merged_into: ''
+  card: platon-republic
+  admission:
+    assertion: L6 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C567
+  surface: 波留克列特斯
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 4
+  - 20
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L4/L20 波留克列特斯
+  merged_into: ''
+  card: polykleitos
+  admission:
+    assertion: L4/L20 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C568
+  surface: 执矛人
+  type: work
+  sub_type: sculpture
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 4
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L4 执矛人
+  merged_into: ''
+  card: doryphoros
+  admission:
+    assertion: L4 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C569
+  surface: 帕特农神庙
+  type: building
+  sub_type: temple
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 4
+  - 38
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L4/L38 帕特农神庙
+  merged_into: ''
+  card: parthenon
+  admission:
+    assertion: L4/L38 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: building 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C570
+  surface: 菲狄亚斯
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 20
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L20 菲狄亚斯
+  merged_into: ''
+  card: phidias
+  admission:
+    assertion: L20 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C571
+  surface: 普鲁塔克
+  type: person
+  sub_type: scholar
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 20
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L20 普鲁塔克
+  merged_into: ''
+  card: plutarch
+  admission:
+    assertion: L20 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C572
+  surface: 罗慕路斯·奥古斯都
+  type: person
+  sub_type: ruler
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 24
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L24 罗慕路斯·奥古斯都
+  merged_into: ''
+  card: romulus-augustus
+  admission:
+    assertion: L24 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C573
+  surface: 埃克塞基亚斯
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 36
+  section: 希腊手工艺品及发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L36 埃克塞基亚斯
+  merged_into: ''
+  card: exekias
+  admission:
+    assertion: L36 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C574
+  surface: 欧弗洛尼奥斯
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 36
+  section: 希腊手工艺品及发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L36 欧弗洛尼奥斯
+  merged_into: ''
+  card: euphronios
+  admission:
+    assertion: L36 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C575
+  surface: 双耳瓶
+  type: work
+  sub_type: vessel
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 36
+  - 98
+  section: 希腊手工艺品及发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L36/L98 双耳瓶
+  merged_into: ''
+  card: amphora
+  admission:
+    assertion: L36/L98 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C576
+  surface: 大酒壶
+  type: work
+  sub_type: vessel
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 36
+  section: 希腊手工艺品及发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L36 大酒壶
+  merged_into: ''
+  card: oinochoe
+  admission:
+    assertion: L36 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C577
+  surface: 基里克斯
+  type: work
+  sub_type: vessel
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 36
+  section: 希腊手工艺品及发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L36 基里克斯
+  merged_into: ''
+  card: kylix
+  admission:
+    assertion: L36 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C578
+  surface: 希腊陶器绘画的化妆土与显色
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 34
+  section: 希腊手工艺品及发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L34 希腊陶器绘画的化妆土与显色
+  merged_into: ''
+  card: greek-vase-painting
+  admission:
+    assertion: L34 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C579
+  surface: X型折叠椅
+  type: work
+  sub_type: furniture
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 46
+  - 82
+  section: 希腊手工艺品及发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L46/L82 X型折叠椅
+  merged_into: ''
+  card: x-folding-stool
+  admission:
+    assertion: L46/L82 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C580
+  surface: 婴儿高脚椅
+  type: work
+  sub_type: furniture
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 46
+  section: 希腊手工艺品及发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L46 婴儿高脚椅
+  merged_into: ''
+  card: infant-high-chair
+  admission:
+    assertion: L46 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C581
+  surface: 特西比乌斯
+  type: person
+  sub_type: inventor
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 48
+  section: 希腊手工艺品及发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L48 特西比乌斯
+  merged_into: ''
+  card: ctesibius
+  admission:
+    assertion: L48 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C582
+  surface: 阿基米德
+  type: person
+  sub_type: inventor
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 48
+  section: 希腊手工艺品及发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L48 阿基米德
+  merged_into: ''
+  card: archimedes
+  admission:
+    assertion: L48 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C583
+  surface: 希罗
+  type: person
+  sub_type: inventor
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 48
+  section: 希腊手工艺品及发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L48 希罗
+  merged_into: ''
+  card: hero-of-alexandria
+  admission:
+    assertion: L48 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C584
+  surface: 汽转球
+  type: work
+  sub_type: machine
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 48
+  section: 希腊手工艺品及发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L48 汽转球
+  merged_into: ''
+  card: aeolipile
+  admission:
+    assertion: L48 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C585
+  surface: 风轮
+  type: work
+  sub_type: machine
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 48
+  section: 希腊手工艺品及发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L48 风轮
+  merged_into: ''
+  card: wind-wheel
+  admission:
+    assertion: L48 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C586
+  surface: 螺旋压榨机
+  type: work
+  sub_type: machine
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 48
+  section: 希腊手工艺品及发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L48 螺旋压榨机
+  merged_into: ''
+  card: screw-press
+  admission:
+    assertion: L48 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C587
+  surface: 投石器
+  type: work
+  sub_type: weapon
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 58
+  section: 希腊手工艺品及发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L58 投石器
+  merged_into: ''
+  card: catapult
+  admission:
+    assertion: L58 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C588
+  surface: 龟盾攻城车
+  type: work
+  sub_type: weapon
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 58
+  section: 希腊手工艺品及发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L58 龟盾攻城车
+  merged_into: ''
+  card: siege-tortoise
+  admission:
+    assertion: L58 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C589
+  surface: 攻城槌
+  type: work
+  sub_type: weapon
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 58
+  section: 希腊手工艺品及发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 3 章，L58 攻城槌
+  merged_into: ''
+  card: battering-ram
+  admission:
+    assertion: L58 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡

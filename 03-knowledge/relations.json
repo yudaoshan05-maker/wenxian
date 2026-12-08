@@ -1,0 +1,3405 @@
+{
+  "generated": "2026-12-08T10:31:45",
+  "total": 262,
+  "supported": 3,
+  "pending": 259,
+  "missing_mirror": 11,
+  "dangling": 0,
+  "edges": [
+    {
+      "subject": "units/procedures/levallois-technique",
+      "predicate": "derived_from",
+      "label": "派生自",
+      "object": "units/cultures/acheulean",
+      "mirrors": 1,
+      "written": [
+        "source_of",
+        "derived_from"
+      ],
+      "note": "莫斯特（Mode 3）由阿舍利石器演变，其勒瓦卢瓦技术以阿舍利为技术前提。",
+      "status": "supported"
+    },
+    {
+      "subject": "units/terms/cuneiform",
+      "predicate": "derived_from",
+      "label": "派生自",
+      "object": "units/terms/hieroglyphic-writing",
+      "mirrors": 1,
+      "written": [
+        "derived_from",
+        "source_of"
+      ],
+      "note": "本章明言\"楔形文字发源于象形文字系统\"，后续的抽象化与音化是其谱系下游；象形文字卡已在正文把它列为\"源头形态\"，两卡方向一致。",
+      "status": "supported"
+    },
+    {
+      "subject": "units/terms/hieroglyphic-writing",
+      "predicate": "inscribed_on",
+      "label": "铭刻于",
+      "object": "units/works/tutankhamun-throne",
+      "mirrors": 1,
+      "written": [
+        "inscribed_on",
+        "bears_inscription"
+      ],
+      "note": "王座扶手眼镜蛇神两翼尾端有椭圆框，内刻象形文字，本章给出其含义\"上下埃及之王\"——本卡是埃及侧原理，此件是它在器物上的一个实例。",
+      "status": "supported"
+    },
+    {
+      "subject": "units/buildings/crystal-palace",
+      "predicate": "designed_by",
+      "label": "由…设计",
+      "object": "units/persons/joseph-paxton",
+      "mirrors": 0,
+      "written": [
+        "designed_by"
+      ],
+      "note": "L71「由曾经设计过温室的造园师约瑟夫·帕克斯顿…设计」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/buildings/eiffel-tower",
+      "predicate": "designed_by",
+      "label": "由…设计",
+      "object": "units/persons/gustave-eiffel",
+      "mirrors": 1,
+      "written": [
+        "designed_by",
+        "designer_of"
+      ],
+      "note": "L36「由工程师亚历山大-古斯塔夫·埃菲尔（Alexandre-Gustave Eifel）构想的高耸铁塔」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/buildings/galerie-des-machines-1878",
+      "predicate": "designed_by",
+      "label": "由…设计",
+      "object": "units/persons/ferdinand-dutert",
+      "mirrors": 1,
+      "written": [
+        "designed_by",
+        "designer_of"
+      ],
+      "note": "L48「由建筑师费尔南德·杜特（Ferdinand Dutert, 1845—1906年）」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/buildings/galerie-des-machines-1878",
+      "predicate": "designed_by",
+      "label": "由…设计",
+      "object": "units/persons/victor-contamin",
+      "mirrors": 1,
+      "written": [
+        "designed_by",
+        "designer_of"
+      ],
+      "note": "L48「和工程师维克多·康泰明（Victor Contamin, 1840—1895年）合作设计的巨大的机械馆」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/buildings/houses-of-parliament",
+      "predicate": "designed_by",
+      "label": "由…设计",
+      "object": "units/persons/a-w-n-pugin",
+      "mirrors": 1,
+      "written": [
+        "designed_by",
+        "designer_of"
+      ],
+      "note": "L57「查尔斯·巴里爵士与普金合作设计了哥特复兴风格的议会大厦」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/buildings/peacock-room",
+      "predicate": "commissioned_by",
+      "label": "由…委托",
+      "object": "units/persons/frederick-leyland",
+      "mirrors": 1,
+      "written": [
+        "commissioned_by",
+        "commissioner_of"
+      ],
+      "note": "L150「为一位富有的利物浦商人……所设计的餐厅」；正向镜像见利兰卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/buildings/peacock-room",
+      "predicate": "designed_by",
+      "label": "由…设计",
+      "object": "units/persons/james-mcneill-whistler",
+      "mirrors": 1,
+      "written": [
+        "designed_by",
+        "designer_of"
+      ],
+      "note": "L150「他为……利兰……所设计的餐厅」；正向镜像见惠斯勒卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/buildings/red-house",
+      "predicate": "commissioned_by",
+      "label": "由…委托",
+      "object": "units/persons/william-morris",
+      "mirrors": 1,
+      "written": [
+        "commissioned_by",
+        "commissioner_of"
+      ],
+      "note": "L45「红屋是为莫里斯和他的新婚妻子珍妮而准备的」；正向镜像见莫里斯卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/buildings/red-house",
+      "predicate": "designed_by",
+      "label": "由…设计",
+      "object": "units/persons/philip-webb",
+      "mirrors": 1,
+      "written": [
+        "designed_by",
+        "designer_of"
+      ],
+      "note": "L43「为莫里斯设计了第一处私人住所」；正向镜像见韦伯卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/buildings/rome-cerchi-power-plant",
+      "predicate": "built_by",
+      "label": "由…建造",
+      "object": "units/institutions/ganz-and-company",
+      "mirrors": 1,
+      "written": [
+        "built_by",
+        "builder_of"
+      ],
+      "note": "L191「1886年，他们建立了罗马-瑟其（Rome-Cerchi）发电厂」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/buildings/white-house",
+      "predicate": "designed_by",
+      "label": "由…设计",
+      "object": "units/persons/e-w-godwin",
+      "mirrors": 1,
+      "written": [
+        "designed_by",
+        "designer_of"
+      ],
+      "note": "L148「戈德温1878年给他设计了一处……住所」；正向镜像见戈德温卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/civilizations/egypt-civilization",
+      "predicate": "located_in",
+      "label": "位于",
+      "object": "units/places/nile-valley",
+      "mirrors": 1,
+      "written": [
+        "located_in",
+        "contains_place"
+      ],
+      "note": "本章说埃及文明发源于北非尼罗河流域。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/civilizations/minoan-civilization",
+      "predicate": "predecessor_of",
+      "label": "为…前身",
+      "object": "units/civilizations/mycenaean-civilization",
+      "mirrors": 1,
+      "written": [
+        "predecessor_of",
+        "successor_of"
+      ],
+      "note": "本章说迈锡尼文明“随后”出现于希腊大陆。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/civilizations/sumer",
+      "predicate": "located_in",
+      "label": "位于",
+      "object": "units/places/mesopotamia",
+      "mirrors": 1,
+      "written": [
+        "located_in",
+        "contains_place"
+      ],
+      "note": "文明首次出现于底格里斯河与幼发拉底河附近的美索不达米亚南部。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/civilizations/ubaid-civilization",
+      "predicate": "located_in",
+      "label": "位于",
+      "object": "units/places/mesopotamia",
+      "mirrors": 1,
+      "written": [
+        "located_in",
+        "contains_place"
+      ],
+      "note": "本章把奥贝德系于美索不达米亚南部。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/civilizations/ubaid-civilization",
+      "predicate": "predecessor_of",
+      "label": "为…前身",
+      "object": "units/civilizations/sumer",
+      "mirrors": 1,
+      "written": [
+        "successor_of",
+        "predecessor_of"
+      ],
+      "note": "本章说奥贝德\"在其之前\"（指苏美尔之前），并称苏美尔是\"首个出现文字的早期文明地\"。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/concepts/applied-art-museum-network",
+      "predicate": "influenced_by",
+      "label": "受…影响",
+      "object": "units/institutions/south-kensington-museum",
+      "mirrors": 1,
+      "written": [
+        "influenced_by",
+        "influenced"
+      ],
+      "note": "L109「遵循着伦敦南肯辛顿博物馆的先例，应用艺术博物馆的建立也在逐步进行」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/concepts/british-design-study-1886",
+      "predicate": "influenced_by",
+      "label": "受…影响",
+      "object": "units/institutions/south-kensington-museum",
+      "mirrors": 1,
+      "written": [
+        "influenced_by",
+        "influenced"
+      ],
+      "note": "L103「南肯辛顿博物馆的成立，边远地区的艺术学校和博物馆所具有的创造力」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/concepts/design-as-toolmaking",
+      "predicate": "derived_from",
+      "label": "派生自",
+      "object": "units/concepts/tool-definition",
+      "mirrors": 1,
+      "written": [
+        "derived_from",
+        "source_of"
+      ],
+      "note": "本章把工具制造认定为设计发端，即此论点以工具的定义为前提。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/concepts/poster-as-art-form",
+      "predicate": "influenced_by",
+      "label": "受…影响",
+      "object": "units/persons/jules-cheret",
+      "mirrors": 1,
+      "written": [
+        "influenced_by",
+        "influenced"
+      ],
+      "note": "L78「谢雷特随后的声誉鹊起一方面是由于从美术革命者到使美术民主化的双重尝试」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/concepts/rock-art-writing-link",
+      "predicate": "derived_from",
+      "label": "派生自",
+      "object": "units/concepts/visual-representation",
+      "mirrors": 1,
+      "written": [
+        "derived_from",
+        "source_of"
+      ],
+      "note": "本章说两者都是群体经验的可视化表现，视觉再现是共同前提。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/concepts/steamship-interior-design",
+      "predicate": "influenced_by",
+      "label": "受…影响",
+      "object": "units/persons/johann-poppe",
+      "mirrors": 1,
+      "written": [
+        "influenced_by",
+        "influenced"
+      ],
+      "note": "L135「波佩的一个创新是将一等餐厅放置在客船的中心」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/concepts/writing-origin",
+      "predicate": "derived_from",
+      "label": "派生自",
+      "object": "units/concepts/visual-representation",
+      "mirrors": 1,
+      "written": [
+        "source_of",
+        "source_of"
+      ],
+      "note": "本章说图片为书写系统铺路，视觉再现是书写机制的前提。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/cultures/acheulean",
+      "predicate": "predecessor_of",
+      "label": "为…前身",
+      "object": "units/cultures/mousterian",
+      "mirrors": 1,
+      "written": [
+        "successor_of",
+        "successor_of"
+      ],
+      "note": "本章明言莫斯特由阿舍利石器演变而来。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/cultures/banpo-culture",
+      "predicate": "phase_of",
+      "label": "为…阶段",
+      "object": "units/cultures/yangshao-culture",
+      "mirrors": 1,
+      "written": [
+        "phase_of",
+        "has_phase"
+      ],
+      "note": "本章把半坡作为仰韶文化的一个村落来叙述，未给独立年代序列。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/cultures/dawenkou-culture",
+      "predicate": "located_in",
+      "label": "位于",
+      "object": "units/places/yellow-river-basin",
+      "mirrors": 1,
+      "written": [
+        "located_in",
+        "contains_place"
+      ],
+      "note": "本章把大汶口列在黄河流域诸新石器文化之中。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/cultures/erligang-culture",
+      "predicate": "uses_procedure",
+      "label": "采用工艺",
+      "object": "units/procedures/piece-mold-casting",
+      "mirrors": 1,
+      "written": [
+        "uses_procedure",
+        "procedure_used_by"
+      ],
+      "note": "二里岗延续青铜铸造，工坊位于城墙之外。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/cultures/erlitou-culture",
+      "predicate": "predecessor_of",
+      "label": "为…前身",
+      "object": "units/cultures/erligang-culture",
+      "mirrors": 1,
+      "written": [
+        "successor_of",
+        "predecessor_of"
+      ],
+      "note": "二里岗青铜器受二里头风格与技艺影响，器型更统一。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/cultures/erlitou-culture",
+      "predicate": "uses_procedure",
+      "label": "采用工艺",
+      "object": "units/procedures/piece-mold-casting",
+      "mirrors": 1,
+      "written": [
+        "uses_procedure",
+        "procedure_used_by"
+      ],
+      "note": "二里头青铜工坊现场浇铸，本章称其\"极有可能\"使用范铸法。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/cultures/harappan-culture",
+      "predicate": "located_in",
+      "label": "位于",
+      "object": "units/places/indus-river-basin",
+      "mirrors": 1,
+      "written": [
+        "located_in",
+        "contains_place"
+      ],
+      "note": "本章把哈拉帕文化系于印度河下游。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/cultures/la-tene-culture",
+      "predicate": "conquered_by",
+      "label": "被…征服",
+      "object": "units/polities/roman-empire",
+      "mirrors": 1,
+      "written": [
+        "conquered_by",
+        "conqueror_of"
+      ],
+      "note": "拉坦诺文化在公元 1 世纪后被罗马帝国征服。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/cultures/longshan-culture",
+      "predicate": "located_in",
+      "label": "位于",
+      "object": "units/places/yellow-river-basin",
+      "mirrors": 1,
+      "written": [
+        "located_in",
+        "contains_place"
+      ],
+      "note": "本章称龙山为黄河流域最晚的新石器文化。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/cultures/mousterian",
+      "predicate": "predecessor_of",
+      "label": "为…前身",
+      "object": "units/cultures/aurignacian",
+      "mirrors": 1,
+      "written": [
+        "successor_of",
+        "successor_of"
+      ],
+      "note": "本章按 Mode 3→4 的技术序列叙述，奥瑞纳承接莫斯特。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/cultures/mousterian",
+      "predicate": "uses_procedure",
+      "label": "采用工艺",
+      "object": "units/procedures/levallois-technique",
+      "mirrors": 1,
+      "written": [
+        "uses_procedure",
+        "procedure_used_by"
+      ],
+      "note": "本章说莫斯特的特征是由勒瓦卢瓦技术制作。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/cultures/oldowan",
+      "predicate": "named_from",
+      "label": "得名于",
+      "object": "units/places/olduvai-gorge",
+      "mirrors": 1,
+      "written": [
+        "named_from",
+        "name_source_for"
+      ],
+      "note": "文化名得自坦桑尼亚奥杜韦峡谷，该地出土了第一批此类工具。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/cultures/oldowan",
+      "predicate": "predecessor_of",
+      "label": "为…前身",
+      "object": "units/cultures/acheulean",
+      "mirrors": 1,
+      "written": [
+        "successor_of",
+        "predecessor_of"
+      ],
+      "note": "出现于奥杜韦工具逐渐衰落之时；本章未说前者完全取代后者。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/cultures/peiligang-culture",
+      "predicate": "predecessor_of",
+      "label": "为…前身",
+      "object": "units/cultures/yangshao-culture",
+      "mirrors": 1,
+      "written": [
+        "predecessor_of",
+        "successor_of"
+      ],
+      "note": "本章把仰韶列为“这些早期新石器文化之后的定居农耕文化”，二者年代相接；但未写直接承继，此边只表序列。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/cultures/scandinavian-bronze-culture",
+      "predicate": "influenced_by",
+      "label": "受…影响",
+      "object": "units/cultures/urnfield-culture",
+      "mirrors": 1,
+      "written": [
+        "influenced_by",
+        "influenced"
+      ],
+      "note": "本章明言其装饰倾向受到瓮棺文化影响。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/cultures/uruk-culture",
+      "predicate": "predecessor_of",
+      "label": "为…前身",
+      "object": "units/civilizations/sumer",
+      "mirrors": 1,
+      "written": [
+        "successor_of",
+        "predecessor_of"
+      ],
+      "note": "乌鲁克时期确立了苏美尔的城市与政治模式；两者年代有重叠，不是取代关系。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/cultures/yangshao-culture",
+      "predicate": "located_in",
+      "label": "位于",
+      "object": "units/places/yellow-river-basin",
+      "mirrors": 1,
+      "written": [
+        "located_in",
+        "contains_place"
+      ],
+      "note": "本章把仰韶系于“黄河沿岸”，黄河流域另有专卡收大汶口、龙山。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/events/vienna-weltausstellung-1873",
+      "predicate": "occurred_in",
+      "label": "发生于",
+      "object": "units/polities/austro-hungarian-empire",
+      "mirrors": 1,
+      "written": [
+        "occurred_in",
+        "hosts_event"
+      ],
+      "note": "L168「政府决定1873年在维也纳举办一次世界博览会」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/institutions/aldine-press",
+      "predicate": "founded_by",
+      "label": "由…创立",
+      "object": "units/persons/aldus-manutius",
+      "mirrors": 1,
+      "written": [
+        "founded_by",
+        "founder_of"
+      ],
+      "note": "L362「他在1494年成立了阿尔丁（Aldine）出版社」；正向镜像见阿尔都斯卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/institutions/arts-and-crafts-exhibition-society",
+      "predicate": "led_by",
+      "label": "由…领导",
+      "object": "units/persons/walter-crane",
+      "mirrors": 0,
+      "written": [
+        "leader_of"
+      ],
+      "note": "L183「该协会第一任主席是瓦尔特·克兰」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/institutions/central-school-of-arts-and-crafts",
+      "predicate": "led_by",
+      "label": "由…领导",
+      "object": "units/persons/william-richard-lethaby",
+      "mirrors": 1,
+      "written": [
+        "led_by",
+        "leader_of"
+      ],
+      "note": "L317「被……选定为……联合校长」；正向镜像见莱斯比卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/institutions/century-guild",
+      "predicate": "founded_by",
+      "label": "由…创立",
+      "object": "units/persons/arthur-heygate-mackmurdo",
+      "mirrors": 1,
+      "written": [
+        "founded_by",
+        "founder_of"
+      ],
+      "note": "L114「在1882年成立了“世纪行会”」；正向镜像见马克穆多卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/institutions/cranach-workshop",
+      "predicate": "founded_by",
+      "label": "由…创立",
+      "object": "units/persons/lucas-cranach",
+      "mirrors": 1,
+      "written": [
+        "founded_by",
+        "founder_of"
+      ],
+      "note": "L210「克拉纳赫在维滕堡成立了一家工坊，两个儿子和十多个助手一起帮助他完成各式各样的委托任务」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/institutions/ehl-i-hiref",
+      "predicate": "patronized_by",
+      "label": "受…赞助",
+      "object": "units/persons/suleiman",
+      "mirrors": 1,
+      "written": [
+        "patronized_by",
+        "patron_of"
+      ],
+      "note": "L621「在他的资助下……在宫廷中繁盛起来」；正向镜像见苏莱曼卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/institutions/ericsson",
+      "predicate": "founded_by",
+      "label": "由…创立",
+      "object": "units/persons/lars-magnus-ericsson",
+      "mirrors": 0,
+      "written": [
+        "founder_of"
+      ],
+      "note": "L283 同句所指的爱立信即公司冠名者；正向镜像见公司卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/institutions/gebruder-thonet",
+      "predicate": "founded_by",
+      "label": "由…创立",
+      "object": "units/persons/michael-thonet",
+      "mirrors": 1,
+      "written": [
+        "founded_by",
+        "founder_of"
+      ],
+      "note": "L147「下一年里，他创建了一家公司，以他儿子的名字命名为“格布鲁德·索耐特”（Gebrüder Thonet）」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/institutions/gebruder-thonet",
+      "predicate": "uses_procedure",
+      "label": "采用工艺",
+      "object": "units/procedures/thonet-bentwood-process",
+      "mirrors": 1,
+      "written": [
+        "uses_procedure",
+        "procedure_used_by"
+      ],
+      "note": "L151「训练当地工人组装一系列不同但有关联的部件，工人顺利完成工作取决于计时和团队合作」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/institutions/gobelins-manufactory",
+      "predicate": "led_by",
+      "label": "由…领导",
+      "object": "units/persons/charles-le-brun",
+      "mirrors": 1,
+      "written": [
+        "led_by",
+        "leader_of"
+      ],
+      "note": "L128「查尔斯·勒·布朗……在1663年任主事」；正向镜像见勒·布朗卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/institutions/guild-and-school-of-handicraft",
+      "predicate": "founded_by",
+      "label": "由…创立",
+      "object": "units/persons/charles-robert-ashbee",
+      "mirrors": 1,
+      "written": [
+        "founded_by",
+        "founder_of"
+      ],
+      "note": "L193「他1888年创办的」；正向镜像见阿什比卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/institutions/guild-of-st-george",
+      "predicate": "founded_by",
+      "label": "由…创立",
+      "object": "units/persons/john-ruskin",
+      "mirrors": 1,
+      "written": [
+        "founded_by",
+        "founder_of"
+      ],
+      "note": "L116「拉斯金宣布了……的成立」；正向镜像见拉斯金卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/institutions/imprimerie-chaix",
+      "predicate": "uses_procedure",
+      "label": "采用工艺",
+      "object": "units/procedures/poster-lettering-added-later",
+      "mirrors": 1,
+      "written": [
+        "uses_procedure",
+        "procedure_used_by"
+      ],
+      "note": "L76「对于柴思和其他生产海报的石板印刷企业来说，海报的字体经常是后来添加的」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/institutions/kelmscott-press",
+      "predicate": "founded_by",
+      "label": "由…创立",
+      "object": "units/persons/william-morris",
+      "mirrors": 1,
+      "written": [
+        "founded_by",
+        "founder_of"
+      ],
+      "note": "L260「使莫里斯决心成立自己的印刷企业」；正向镜像见莫里斯卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/institutions/krupp",
+      "predicate": "led_by",
+      "label": "由…领导",
+      "object": "units/persons/alfred-krupp",
+      "mirrors": 1,
+      "written": [
+        "led_by",
+        "leader_of"
+      ],
+      "note": "L123「他的儿子阿尔弗雷德继续着公司的钢铁生意」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/institutions/liberty-company",
+      "predicate": "founded_by",
+      "label": "由…创立",
+      "object": "units/persons/arthur-lasenby-liberty",
+      "mirrors": 1,
+      "written": [
+        "founded_by",
+        "founder_of"
+      ],
+      "note": "L228「在他1875年开业的第一家店里」；正向镜像见利伯提卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/institutions/lobmeyr",
+      "predicate": "founded_by",
+      "label": "由…创立",
+      "object": "units/persons/josef-lobmeyr",
+      "mirrors": 1,
+      "written": [
+        "founded_by",
+        "founder_of"
+      ],
+      "note": "L174「一家由天才玻璃设计师约瑟夫·罗伯麦（Josef Lobmeyr, 1792—1855年）于1823年成立的玻璃制造厂」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/institutions/morris-co",
+      "predicate": "founded_by",
+      "label": "由…创立",
+      "object": "units/persons/william-morris",
+      "mirrors": 1,
+      "written": [
+        "founded_by",
+        "founder_of"
+      ],
+      "note": "L74「莫里斯成为商会的唯一所有人」；正向镜像见莫里斯卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/institutions/morris-marshall-faulkner",
+      "predicate": "founded_by",
+      "label": "由…创立",
+      "object": "units/persons/william-morris",
+      "mirrors": 1,
+      "written": [
+        "founded_by",
+        "founder_of"
+      ],
+      "note": "L45「促使两年后……公司的成立」；正向镜像见莫里斯卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/institutions/muteferrika-press",
+      "predicate": "founded_by",
+      "label": "由…创立",
+      "object": "units/persons/ibrahim-muteferrika",
+      "mirrors": 1,
+      "written": [
+        "founded_by",
+        "founder_of"
+      ],
+      "note": "L683「由易卜拉欣·穆特菲卡……设立于伊斯坦布尔的出版社」；正向镜像见穆特菲卡卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/institutions/nesseldorfer-wagenbau",
+      "predicate": "same_as",
+      "label": "与…同一",
+      "object": "units/institutions/sustala-and-company",
+      "mirrors": 1,
+      "written": [
+        "same_as",
+        "same_as"
+      ],
+      "note": "L205「这促使公司将名字改为尼斯多夫马车制造厂（Nesseldorfer Wagenbau-Fabrikgesellschaft）」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/institutions/plantin-officina",
+      "predicate": "founded_by",
+      "label": "由…创立",
+      "object": "units/persons/christophe-plantin",
+      "mirrors": 1,
+      "written": [
+        "founded_by",
+        "founder_of"
+      ],
+      "note": "L577「于1555年开设了一家印刷社」；正向镜像见普拉丁卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/institutions/rio-press-first-documented",
+      "predicate": "founded_by",
+      "label": "由…创立",
+      "object": "units/persons/antonio-izidoro-da-fonseca",
+      "mirrors": 1,
+      "written": [
+        "founded_by",
+        "founder_of"
+      ],
+      "note": "L149「在里约热内卢成立了一家印刷社」；正向镜像见丰塞卡卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/institutions/royal-college-of-art",
+      "predicate": "led_by",
+      "label": "由…领导",
+      "object": "units/persons/walter-crane",
+      "mirrors": 1,
+      "written": [
+        "led_by",
+        "leader_of"
+      ],
+      "note": "L321「他受邀担任……院长」；正向镜像见克兰卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/institutions/royal-college-of-art",
+      "predicate": "led_by",
+      "label": "由…领导",
+      "object": "units/persons/william-richard-lethaby",
+      "mirrors": 1,
+      "written": [
+        "led_by",
+        "leader_of"
+      ],
+      "note": "L323「莱斯比领导着该学院」；正向镜像见莱斯比卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/institutions/royal-workshop",
+      "predicate": "uses_procedure",
+      "label": "采用工艺",
+      "object": "units/procedures/glassmaking",
+      "mirrors": 1,
+      "written": [
+        "uses_procedure",
+        "procedure_used_by"
+      ],
+      "note": "本章说玻璃壶的生产方法在新王朝被发现，且制造限于皇家工坊。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/institutions/schneider-et-cie",
+      "predicate": "founded_by",
+      "label": "由…创立",
+      "object": "units/persons/schneider-brothers",
+      "mirrors": 1,
+      "written": [
+        "founded_by",
+        "founder_of"
+      ],
+      "note": "L42「该公司由阿道夫（Adolphe）和欧仁·施耐德（Eugène Schneider）兄弟于1836年成立」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/institutions/siemens-halske",
+      "predicate": "founded_by",
+      "label": "由…创立",
+      "object": "units/persons/werner-siemens",
+      "mirrors": 1,
+      "written": [
+        "founded_by",
+        "founder_of"
+      ],
+      "note": "L115「1866年，工程师及创办人之一，维纳·西门子（Werner Siemens, 1816—1892年）发明了发电机」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/institutions/silver-studio",
+      "predicate": "founded_by",
+      "label": "由…创立",
+      "object": "units/persons/arthur-silver",
+      "mirrors": 1,
+      "written": [
+        "founded_by",
+        "founder_of"
+      ],
+      "note": "L236「由……西沃于1880年创办」；正向镜像见西沃卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/institutions/skoda-works",
+      "predicate": "founded_by",
+      "label": "由…创立",
+      "object": "units/persons/emil-skoda",
+      "mirrors": 1,
+      "written": [
+        "founded_by",
+        "founder_of"
+      ],
+      "note": "L197「到1899年，他已经积累起一系列机器厂、锻造厂和模具店，并将它们合并为斯柯达厂（Škoda Works）」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/institutions/tophane-foundry",
+      "predicate": "founded_by",
+      "label": "由…创立",
+      "object": "units/persons/mehmed-ii",
+      "mirrors": 1,
+      "written": [
+        "founded_by",
+        "founder_of"
+      ],
+      "note": "L653「穆罕默德建造了很多加农炮铸造厂」；正向镜像见穆罕默德二世卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/institutions/working-mens-college",
+      "predicate": "founded_by",
+      "label": "由…创立",
+      "object": "units/persons/frederick-denison-maurice",
+      "mirrors": 1,
+      "written": [
+        "founded_by",
+        "founder_of"
+      ],
+      "note": "L23「由……莫里斯创立」；正向镜像见莫里斯卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/agathangelos",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/athens-school-of-arts",
+      "mirrors": 1,
+      "written": [
+        "employer_of",
+        "employed_by"
+      ],
+      "note": "L330「艺术学院教授」；正向镜像见阿加森格罗斯卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/ambrose-heal",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/heal-and-sons",
+      "mirrors": 0,
+      "written": [
+        "employer_of"
+      ],
+      "note": "L218「他进入了……家具商行」；正向镜像见希尔卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/arthur-heygate-mackmurdo",
+      "predicate": "influenced_by",
+      "label": "受…影响",
+      "object": "units/persons/john-ruskin",
+      "mirrors": 1,
+      "written": [
+        "influenced_by",
+        "influenced"
+      ],
+      "note": "L114「拉斯金比莫里斯对马克穆多有着更大的影响」；正向镜像见拉斯金卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/claude-garamond",
+      "predicate": "influenced_by",
+      "label": "受…影响",
+      "object": "units/persons/aldus-manutius",
+      "mirrors": 1,
+      "written": [
+        "influenced",
+        "influenced_by"
+      ],
+      "note": "L340「奥尔都斯是以一位希腊抄书吏伊曼纽尔·罗斯塔特斯（Immanuel Rheostats）的手迹为基础进行设计的」；正向镜像见加拉蒙卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/dante-gabriel-rossetti",
+      "predicate": "member_of",
+      "label": "成员属于",
+      "object": "units/institutions/pre-raphaelite-brotherhood",
+      "mirrors": 1,
+      "written": [
+        "has_member",
+        "member_of"
+      ],
+      "note": "L21「在这群人中，但丁·迦百利·罗塞蒂（Dante Gabriel Rosetti, 1828—1882年）」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/edward-burne-jones",
+      "predicate": "influenced_by",
+      "label": "受…影响",
+      "object": "units/persons/john-ruskin",
+      "mirrors": 1,
+      "written": [
+        "influenced_by",
+        "influenced"
+      ],
+      "note": "L41 同句「两人」之一为琼斯；正向镜像见拉斯金卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/edward-burne-jones",
+      "predicate": "member_of",
+      "label": "成员属于",
+      "object": "units/institutions/morris-marshall-faulkner",
+      "mirrors": 1,
+      "written": [
+        "has_member",
+        "member_of"
+      ],
+      "note": "L47「还包括爱德华·伯恩－琼斯」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/edward-johnston",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/central-school-of-arts-and-crafts",
+      "mirrors": 0,
+      "written": [
+        "employer_of"
+      ],
+      "note": "L319「他后来负责……字母班」；正向镜像见约翰斯顿卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/florence-nightingale",
+      "predicate": "contributed_to",
+      "label": "贡献于",
+      "object": "units/events/crimean-war-sanitary-reform",
+      "mirrors": 1,
+      "written": [
+        "contributed_by",
+        "contributed_to"
+      ],
+      "note": "南丁格尔以护理组织、记录与游说参与改革；改革由卫生委员会与军方多部门共同推进。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/ford-maddox-brown",
+      "predicate": "member_of",
+      "label": "成员属于",
+      "object": "units/institutions/pre-raphaelite-brotherhood",
+      "mirrors": 1,
+      "written": [
+        "has_member",
+        "member_of"
+      ],
+      "note": "L21「福特·马多克斯·布朗（Ford Maddox Brown, 1821—1893年）」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/friedrich-von-schmidt",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/lobmeyr",
+      "mirrors": 1,
+      "written": [
+        "employer_of",
+        "employed_by"
+      ],
+      "note": "L176「罗伯麦公司的其他设计师」；正向镜像见施密特卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/hans-holbein",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/persons/johann-froben",
+      "mirrors": 1,
+      "written": [
+        "employed_by",
+        "employer_of"
+      ],
+      "note": "L306「他雇用了霍尔拜因」；正向镜像见弗罗本卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/hans-ledwinka",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/nesseldorfer-wagenbau",
+      "mirrors": 1,
+      "written": [
+        "employer_of",
+        "employed_by"
+      ],
+      "note": "L205「曾为“总裁”工作的几位设计师」；正向镜像见路德维卡卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/johann-poppe",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/north-german-lloyd",
+      "mirrors": 1,
+      "written": [
+        "employer_of",
+        "employed_by"
+      ],
+      "note": "L133「首席室内设计师」；正向镜像见波佩卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/john-henry-dearle",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/morris-co",
+      "mirrors": 1,
+      "written": [
+        "employer_of",
+        "employed_by"
+      ],
+      "note": "L84 同段所述挂毯项目的分工；正向镜像见戴勒卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/josef-von-storck",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/lobmeyr",
+      "mirrors": 1,
+      "written": [
+        "employer_of",
+        "employed_by"
+      ],
+      "note": "L176「罗伯麦公司的其他设计师」；正向镜像见施多尔克卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/karoly-zipernowsky",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/ganz-and-company",
+      "mirrors": 1,
+      "written": [
+        "employer_of",
+        "employed_by"
+      ],
+      "note": "L189「一位约1878年加入到公司并开创电力部门」；正向镜像见齐博洛夫斯基卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/ludwig-lobmeyr",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/lobmeyr",
+      "mirrors": 1,
+      "written": [
+        "employer_of",
+        "employed_by"
+      ],
+      "note": "L174「继续为公司设计玻璃器」；正向镜像见路德维格卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/may-morris",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/morris-co",
+      "mirrors": 1,
+      "written": [
+        "employer_of",
+        "employed_by"
+      ],
+      "note": "L86「这项工作由……梅负责」；正向镜像见梅·莫里斯卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/nakkas-osman",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/royal-atelier",
+      "mirrors": 1,
+      "written": [
+        "employer_of",
+        "employed_by"
+      ],
+      "note": "L679「在任首席微型画画师期间」；正向镜像见那卡斯·奥斯曼卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/philip-webb",
+      "predicate": "member_of",
+      "label": "成员属于",
+      "object": "units/institutions/morris-marshall-faulkner",
+      "mirrors": 1,
+      "written": [
+        "has_member",
+        "member_of"
+      ],
+      "note": "L47「“莫里斯－马歇尔－福克纳公司”的其他成员……还包括爱德华·伯恩－琼斯和菲利普·韦伯」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/robert-granjon",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/plantin-officina",
+      "mirrors": 1,
+      "written": [
+        "employer_of",
+        "employed_by"
+      ],
+      "note": "L579「雇用了……罗伯特·格兰荣」；正向镜像见格兰荣卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/rudolf-eitelberger",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/osterreichisches-museum-fuer-kunst-und-industrie",
+      "mirrors": 1,
+      "written": [
+        "employer_of",
+        "employed_by"
+      ],
+      "note": "L170「他成为博物馆的最初负责人」；正向镜像见埃特尔伯格卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/selwyn-image",
+      "predicate": "member_of",
+      "label": "成员属于",
+      "object": "units/institutions/century-guild",
+      "mirrors": 1,
+      "written": [
+        "has_member",
+        "member_of"
+      ],
+      "note": "L114「马克穆多和希文·伊米奇……成立了“世纪行会”」；正向镜像见伊米奇卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/theophilus-hansen",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/lobmeyr",
+      "mirrors": 1,
+      "written": [
+        "employer_of",
+        "employed_by"
+      ],
+      "note": "L176「在为公司工作的设计师中」；正向镜像见汉森卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/toulouse-lautrec",
+      "predicate": "influenced_by",
+      "label": "受…影响",
+      "object": "units/persons/jules-cheret",
+      "mirrors": 1,
+      "written": [
+        "influenced",
+        "influenced_by"
+      ],
+      "note": "L86「谢雷特在其职业生涯中大约画出了接近1,000幅海报」；正向镜像见劳特累克卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/william-de-morgan",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/morris-marshall-faulkner",
+      "mirrors": 1,
+      "written": [
+        "employer_of",
+        "employed_by"
+      ],
+      "note": "L53「最初为商行从事彩绘玻璃工作的人」；正向镜像见德·摩根卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/william-morris",
+      "predicate": "influenced_by",
+      "label": "受…影响",
+      "object": "units/persons/john-ruskin",
+      "mirrors": 1,
+      "written": [
+        "influenced",
+        "influenced_by"
+      ],
+      "note": "L41「两人都受拉斐尔前派画家以及卡莱尔（Carlyle）和拉斯金二人著作的影响」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/places/cuzco",
+      "predicate": "capital_of",
+      "label": "为…都城",
+      "object": "units/polities/inca-empire",
+      "mirrors": 1,
+      "written": [
+        "capital_of",
+        "capital_at"
+      ],
+      "note": "L45「12世纪，印加在现今隶属秘鲁的库斯科（Cuzco）建都」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/places/kumasi",
+      "predicate": "capital_of",
+      "label": "为…都城",
+      "object": "units/polities/asante-kingdom",
+      "mirrors": 1,
+      "written": [
+        "capital_of",
+        "capital_at"
+      ],
+      "note": "L29「首都库马西（Kumasi）被分成若干城区」；所属王国见同句前文「17 世纪的阿桑特王国」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/places/kumbi-saleh",
+      "predicate": "capital_of",
+      "label": "为…都城",
+      "object": "units/polities/ghana-empire-trade",
+      "mirrors": 1,
+      "written": [
+        "capital_of",
+        "capital_at"
+      ],
+      "note": "L169「帝国的首都是昆比撒勒城（Kumbi Saleh）」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/places/mohenjo-daro",
+      "predicate": "located_in",
+      "label": "位于",
+      "object": "units/places/indus-river-basin",
+      "mirrors": 1,
+      "written": [
+        "contains_place",
+        "located_in"
+      ],
+      "note": "摩亨佐达罗是本流域最发达的城市。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/polities/egypt-dynastic-state",
+      "predicate": "uses_procedure",
+      "label": "采用工艺",
+      "object": "units/procedures/papyrus-making",
+      "mirrors": 1,
+      "written": [
+        "uses_procedure",
+        "procedure_used_by"
+      ],
+      "note": "埃及以纸莎草薄条带浸湿晒干制成书写材料，取代苏美尔的泥板。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/polities/five-dynasties-ten-kingdoms",
+      "predicate": "predecessor_of",
+      "label": "为…前身",
+      "object": "units/polities/song-dynasty",
+      "mirrors": 1,
+      "written": [
+        "predecessor_of",
+        "successor_of"
+      ],
+      "note": "L35「在公元907年唐朝灭亡至960年宋朝建立的短暂时期内」；L41「北方五代和南方十国的快速崛起和沉沦」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/polities/ghana-empire-trade",
+      "predicate": "conquered_by",
+      "label": "被…征服",
+      "object": "units/polities/takrur",
+      "mirrors": 1,
+      "written": [
+        "conquered_by",
+        "conqueror_of"
+      ],
+      "note": "L171「伊斯兰贸易帝国台克鲁尔（Takrur）在1230年占领其首都，加纳帝国随即灭亡」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/polities/kamakura-shogunate",
+      "predicate": "founded_by",
+      "label": "由…创立",
+      "object": "units/persons/minamoto-yoritomo",
+      "mirrors": 1,
+      "written": [
+        "founder_of",
+        "founded_by"
+      ],
+      "note": "L106「当源赖朝（Minamoto Yoritomo）在长期的部落战争中胜利后，在镰仓建立了一个军事政府」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/polities/muromachi-bakufu",
+      "predicate": "founded_by",
+      "label": "由…创立",
+      "object": "units/persons/ashikaga-takauji",
+      "mirrors": 1,
+      "written": [
+        "founder_of",
+        "founded_by"
+      ],
+      "note": "L412「将军在1338年开启了新的幕府时代——室町（Muromachi）时代」；名讳见 L410 行末。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/polities/shang-dynasty",
+      "predicate": "predecessor_of",
+      "label": "为…前身",
+      "object": "units/polities/zhou-dynasty",
+      "mirrors": 1,
+      "written": [
+        "predecessor_of",
+        "successor_of"
+      ],
+      "note": "周在战争后取代商，但初期沿用商的技术与器用传统。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/polities/shang-dynasty",
+      "predicate": "uses_procedure",
+      "label": "采用工艺",
+      "object": "units/procedures/piece-mold-casting",
+      "mirrors": 1,
+      "written": [
+        "uses_procedure",
+        "procedure_used_by"
+      ],
+      "note": "商的青铜器以范铸法生产；本章把该法溯源到二里头，二里岗与商延续。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/polities/zhou-dynasty",
+      "predicate": "uses_procedure",
+      "label": "采用工艺",
+      "object": "units/procedures/piece-mold-casting",
+      "mirrors": 1,
+      "written": [
+        "uses_procedure",
+        "procedure_used_by"
+      ],
+      "note": "周延续青铜铸造，且冶铁\"铸造方式和青铜一样，是倒入陶范中塑形\"。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/procedures/fast-wheel",
+      "predicate": "derived_from",
+      "label": "派生自",
+      "object": "units/works/potters-wheel",
+      "mirrors": 1,
+      "written": [
+        "derived_from",
+        "source_of"
+      ],
+      "note": "本章以奥贝德与乌鲁克物质文化的主要区别在于是否引入快轮，快轮由慢轮衍生并取代之。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/procedures/iron-smelting",
+      "predicate": "derived_from",
+      "label": "派生自",
+      "object": "units/procedures/piece-mold-casting",
+      "mirrors": 1,
+      "written": [
+        "derived_from",
+        "source_of"
+      ],
+      "note": "本章说中国冶铁的“铸造方式和青铜一样，是倒入陶范中塑形的”。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/albums-statistique-graphique",
+      "predicate": "instantiates",
+      "label": "实例化",
+      "object": "units/terms/statistical-atlas",
+      "mirrors": 1,
+      "written": [
+        "instantiates",
+        "exemplified_by"
+      ],
+      "note": "该系列是\"统计图集\"这一出版类型的实例；实例化关系不主张它是该类型的第一个或唯一范例。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/alhambra-plans-book",
+      "predicate": "authored_by",
+      "label": "由…著述",
+      "object": "units/persons/owen-jones",
+      "mirrors": 1,
+      "written": [
+        "author_of",
+        "authored_by"
+      ],
+      "note": "L99〔镜像〕「他参与合著过一本重要书籍《阿尔汉布拉宫的平面、立面、截面与细节》」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/art-of-decoration",
+      "predicate": "authored_by",
+      "label": "由…著述",
+      "object": "units/persons/christopher-dresser",
+      "mirrors": 1,
+      "written": [
+        "author_of",
+        "authored_by"
+      ],
+      "note": "L117〔镜像〕「在1862年他出版的第一本装饰理论书籍《装饰艺术》中」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/ashbee-craftsmanship-competitive-industry",
+      "predicate": "authored_by",
+      "label": "由…著述",
+      "object": "units/persons/charles-robert-ashbee",
+      "mirrors": 1,
+      "written": [
+        "author_of",
+        "authored_by"
+      ],
+      "note": "L222「出版了他的《竞争性行业中的工艺》（Craftsmanship in Competitive Industry）一书」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/ashbee-should-we-stop-teaching-art",
+      "predicate": "authored_by",
+      "label": "由…著述",
+      "object": "units/persons/charles-robert-ashbee",
+      "mirrors": 1,
+      "written": [
+        "author_of",
+        "authored_by"
+      ],
+      "note": "L224「在他写作《我们应该停止教艺术吗？》（Should We Stop Teaching Art?）时」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/ballad-of-reading-gaol",
+      "predicate": "authored_by",
+      "label": "由…著述",
+      "object": "units/persons/oscar-wilde",
+      "mirrors": 1,
+      "written": [
+        "author_of",
+        "authored_by"
+      ],
+      "note": "L166「他写了一首很有影响力的诗《雷丁监狱之歌》（The Ballad of Reading Gaol）」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/book-of-knowledge-mechanical-devices",
+      "predicate": "authored_by",
+      "label": "由…著述",
+      "object": "units/persons/al-jazari",
+      "mirrors": 1,
+      "written": [
+        "author_of",
+        "authored_by"
+      ],
+      "note": "L198「相较同类型的另一本较晚出的书《精巧机械装置知识》…作者艾尔·加扎利」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/book-of-the-dead",
+      "predicate": "instantiates",
+      "label": "实例化",
+      "object": "units/civilizations/egypt-civilization",
+      "mirrors": 1,
+      "written": [
+        "exemplified_by",
+        "instantiates"
+      ],
+      "note": "本章以《死亡之书》为埃及“文本与图片组合”的卷轴实例。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/caxton-recueil",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/colard-mansion",
+      "mirrors": 1,
+      "written": [
+        "creator_of",
+        "created_by"
+      ],
+      "note": "L571「为了这本书，他与一位书法家兼插画师克拉德·曼森……合作」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/caxton-recueil",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/william-caxton",
+      "mirrors": 1,
+      "written": [
+        "creator_of",
+        "created_by"
+      ],
+      "note": "L558「印刷了第一本英文书籍……的英译本，并设计了标题」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/commercial-and-political-atlas",
+      "predicate": "authored_by",
+      "label": "由…著述",
+      "object": "units/persons/william-playfair",
+      "mirrors": 1,
+      "written": [
+        "author_of",
+        "authored_by"
+      ],
+      "note": "L476「他在1786年出版的里程碑式作品《商业与政治图解》」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/contrasts-pugin",
+      "predicate": "authored_by",
+      "label": "由…著述",
+      "object": "units/persons/a-w-n-pugin",
+      "mirrors": 1,
+      "written": [
+        "author_of",
+        "authored_by"
+      ],
+      "note": "L53〔镜像〕「1836年，普金出版了一本蚀刻版画合集《对照》」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/day-pattern-manuals",
+      "predicate": "authored_by",
+      "label": "由…著述",
+      "object": "units/persons/lewis-foreman-day",
+      "mirrors": 1,
+      "written": [
+        "author_of",
+        "authored_by"
+      ],
+      "note": "L154「这包括《图案解析》（The Anatomy of Pattern, 1887年）、……和《装饰中的自然》」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/epistola-de-secretis",
+      "predicate": "authored_by",
+      "label": "由…著述",
+      "object": "units/persons/roger-bacon",
+      "mirrors": 1,
+      "written": [
+        "author_of",
+        "authored_by"
+      ],
+      "note": "L82「1250年培根发表了他的论著《论艺术和自然界的秘密以及论魔法荒诞的信》」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/fors-clavigera",
+      "predicate": "published_by",
+      "label": "由…刊行",
+      "object": "units/persons/john-ruskin",
+      "mirrors": 1,
+      "written": [
+        "publisher_of",
+        "published_by"
+      ],
+      "note": "L114「他热切地追随着拉斯金的月刊《福斯·克拉维基亚》」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/gimpel-medieval-machine",
+      "predicate": "authored_by",
+      "label": "由…著述",
+      "object": "units/persons/jean-gimpel",
+      "mirrors": 1,
+      "written": [
+        "author_of",
+        "authored_by"
+      ],
+      "note": "L208「以获取欧洲这一时期的环境状况，并从其《大教堂建设者》」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/grammar-of-ornament-book",
+      "predicate": "authored_by",
+      "label": "由…著述",
+      "object": "units/persons/owen-jones",
+      "mirrors": 1,
+      "written": [
+        "author_of",
+        "authored_by"
+      ],
+      "note": "L99〔镜像〕「欧文·琼斯…他在1856年《装饰法则》中的论述」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/gutenberg-bible",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/peter-schoffer",
+      "mirrors": 1,
+      "written": [
+        "creator_of",
+        "created_by"
+      ],
+      "note": "L190「舍弗也设计了大号字体《圣经》中相当多的内容（彩图14）」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/gutenberg-bible",
+      "predicate": "published_by",
+      "label": "由…刊行",
+      "object": "units/persons/johann-fust",
+      "mirrors": 1,
+      "written": [
+        "publisher_of",
+        "published_by"
+      ],
+      "note": "L188「之后，福斯特与皮特达成共同印刷《圣经》的协议，并使其于1455年问世」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/heal-workmanship-pamphlet",
+      "predicate": "authored_by",
+      "label": "由…著述",
+      "object": "units/persons/ambrose-heal",
+      "mirrors": 0,
+      "written": [
+        "authored_by"
+      ],
+      "note": "L218「在一个标题为“工艺”的小册子里」；正向镜像见希尔卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/hobby-horse",
+      "predicate": "published_by",
+      "label": "由…刊行",
+      "object": "units/institutions/century-guild",
+      "mirrors": 1,
+      "written": [
+        "publisher_of",
+        "published_by"
+      ],
+      "note": "L249「世纪行会于1884年开始发行文学与艺术季刊《木马》（Hobby Horse）」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/hypnerotomachia-poliphili",
+      "predicate": "published_by",
+      "label": "由…刊行",
+      "object": "units/institutions/aldine-press",
+      "mirrors": 1,
+      "written": [
+        "publisher_of",
+        "published_by"
+      ],
+      "note": "L371 把《寻爱绮梦》记为阿尔丁出版社的重要图书。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/industrial-art-of-nineteenth-century",
+      "predicate": "authored_by",
+      "label": "由…著述",
+      "object": "units/persons/matthew-digby-wyatt",
+      "mirrors": 1,
+      "written": [
+        "author_of",
+        "authored_by"
+      ],
+      "note": "L179〔镜像〕「马修·迪格比·怀亚特的《十九世纪工业艺术》」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/l-illustrazione-italiana",
+      "predicate": "published_by",
+      "label": "由…刊行",
+      "object": "units/persons/emilio-treves",
+      "mirrors": 1,
+      "written": [
+        "publisher_of",
+        "published_by"
+      ],
+      "note": "L241「成为《意大利图画》的首席编辑」；正向镜像见刊物卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/laborde-union-arts-industrie",
+      "predicate": "authored_by",
+      "label": "由…著述",
+      "object": "units/persons/leon-de-laborde",
+      "mirrors": 1,
+      "written": [
+        "author_of",
+        "authored_by"
+      ],
+      "note": "L15「在书中，他抱怨法国装饰艺术与工业生产的隔离」；正向镜像见拉贝德卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/lucas-industrial-milling",
+      "predicate": "authored_by",
+      "label": "由…著述",
+      "object": "units/persons/adam-lucas",
+      "mirrors": 1,
+      "written": [
+        "author_of",
+        "authored_by"
+      ],
+      "note": "L208「亚当·罗伯特·卢卡斯（Adam Robert Lucas）在他的文章《古代和中世纪世界的工业轧机》。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/magasin-pittoresque",
+      "predicate": "published_by",
+      "label": "由…刊行",
+      "object": "units/persons/edouard-charton",
+      "mirrors": 1,
+      "written": [
+        "publisher_of",
+        "published_by"
+      ],
+      "note": "L60「由艾多德·查顿……创办」；正向镜像见刊物卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/mechanics-syntaxis",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/philon-of-byzantium",
+      "mirrors": 1,
+      "written": [
+        "creator_of",
+        "created_by"
+      ],
+      "note": "本章称他\"编撰了大型力学著作《力学纲要》\"。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/modern-ornamentation",
+      "predicate": "authored_by",
+      "label": "由…著述",
+      "object": "units/persons/christopher-dresser",
+      "mirrors": 1,
+      "written": [
+        "author_of",
+        "authored_by"
+      ],
+      "note": "L125〔镜像〕「直到1886年，他才将此写于《现代装饰品》中」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/muveszi-ipar",
+      "predicate": "published_by",
+      "label": "由…刊行",
+      "object": "units/institutions/hungarian-applied-arts-society",
+      "mirrors": 1,
+      "written": [
+        "publisher_of",
+        "published_by"
+      ],
+      "note": "L187「报刊由协会成立当年创办」；正向镜像见协会卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/news-from-nowhere",
+      "predicate": "authored_by",
+      "label": "由…著述",
+      "object": "units/persons/william-morris",
+      "mirrors": 1,
+      "written": [
+        "author_of",
+        "authored_by"
+      ],
+      "note": "L108「在他出版于1893年的乌托邦小说《乌有乡消息》（News from Nowhere）中」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/nizam-al-umam",
+      "predicate": "authored_by",
+      "label": "由…著述",
+      "object": "units/persons/ibrahim-muteferrika",
+      "mirrors": 1,
+      "written": [
+        "author_of",
+        "authored_by"
+      ],
+      "note": "L687「还包括了穆特菲卡自己的一本书《国家的秩序》（Nizam al-Umam）」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/nuremberg-chronicle",
+      "predicate": "published_by",
+      "label": "由…刊行",
+      "object": "units/institutions/koberger-firm",
+      "mirrors": 1,
+      "written": [
+        "publisher_of",
+        "published_by"
+      ],
+      "note": "L202 把《纽伦堡纪事》记为该公司的出版物。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/pennsylvania-gazette",
+      "predicate": "published_by",
+      "label": "由…刊行",
+      "object": "units/persons/benjamin-franklin-printer",
+      "mirrors": 1,
+      "written": [
+        "publisher_of",
+        "published_by"
+      ],
+      "note": "L335 明言他收购一家费城报纸并改名为《宾夕法尼亚公报》，且以其为印刷厂主持者与版式革新者；原文未出现「出版商」字样，此边据收购经营事实立，判读时按证面边界标注。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/pillow-book",
+      "predicate": "authored_by",
+      "label": "由…著述",
+      "object": "units/persons/sei-shonagon",
+      "mirrors": 1,
+      "written": [
+        "author_of",
+        "authored_by"
+      ],
+      "note": "L118「清少纳言（Sei Shonagon）的宫廷生活回忆录《枕草子》（The Pillow Book）」；该句同类并列《源氏物语》与本书，本边只取本书。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/pirenne-medieval-cities",
+      "predicate": "authored_by",
+      "label": "由…著述",
+      "object": "units/persons/henri-pirenne",
+      "mirrors": 1,
+      "written": [
+        "author_of",
+        "authored_by"
+      ],
+      "note": "L208「《中世纪城市》（Medieval Cities）」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/plantin-polyglot-bible",
+      "predicate": "published_by",
+      "label": "由…刊行",
+      "object": "units/persons/christophe-plantin",
+      "mirrors": 1,
+      "written": [
+        "publisher_of",
+        "published_by"
+      ],
+      "note": "L577「其印刷的《圣经》分为希伯来语、拉丁语和荷兰语版本」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/pneumatics",
+      "predicate": "authored_by",
+      "label": "由…著述",
+      "object": "units/persons/hero-of-alexandria",
+      "mirrors": 1,
+      "written": [
+        "author_of",
+        "authored_by"
+      ],
+      "note": "L48「他的论著包括《气体力学》（Pneumatics）」；正向镜像见《气体力学》卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/salome-wilde",
+      "predicate": "authored_by",
+      "label": "由…著述",
+      "object": "units/persons/oscar-wilde",
+      "mirrors": 1,
+      "written": [
+        "author_of",
+        "authored_by"
+      ],
+      "note": "L170「奥斯卡·王尔德（Oscar Wilde）的剧作《莎乐美》（Salome）」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/seven-lamps-of-architecture",
+      "predicate": "authored_by",
+      "label": "由…著述",
+      "object": "units/persons/john-ruskin",
+      "mirrors": 1,
+      "written": [
+        "author_of",
+        "authored_by"
+      ],
+      "note": "L11「在他的《建筑的七盏灯》（The Seven Lamps of Architecture, 1849年）一书中」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/stones-of-venice",
+      "predicate": "authored_by",
+      "label": "由…著述",
+      "object": "units/persons/john-ruskin",
+      "mirrors": 1,
+      "written": [
+        "author_of",
+        "authored_by"
+      ],
+      "note": "L11「1853年，他出版了《威尼斯之石》（The Stones of Venice）」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/suleiman-name",
+      "predicate": "commissioned_by",
+      "label": "由…委托",
+      "object": "units/persons/suleiman",
+      "mirrors": 1,
+      "written": [
+        "commissioner_of",
+        "commissioned_by"
+      ],
+      "note": "L681「苏莱曼指派了一名特别的宫廷传记作家，命其完成五卷奥斯曼王朝史书」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/talbert-gothic-forms",
+      "predicate": "authored_by",
+      "label": "由…著述",
+      "object": "units/persons/bruce-talbert",
+      "mirrors": 1,
+      "written": [
+        "author_of",
+        "authored_by"
+      ],
+      "note": "L152「因为他1868年的一本书而得到提升，该书名为《应用于家具……的哥特形式》」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/tamil-new-testament",
+      "predicate": "published_by",
+      "label": "由…刊行",
+      "object": "units/institutions/goa-printing-press",
+      "mirrors": 1,
+      "written": [
+        "publisher_of",
+        "published_by"
+      ],
+      "note": "L378「一位德国学者翻译的泰米尔语《新约全书》」；正向镜像见泰米尔语新约卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/tarifa-general-medicinas",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/carlos-habre",
+      "mirrors": 1,
+      "written": [
+        "creator_of",
+        "created_by"
+      ],
+      "note": "L149「《药物的海关费率》（Tarifa General de Precios de Medicinas, 1723年）是他第一份见载的出版物」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/technology-and-civilization",
+      "predicate": "authored_by",
+      "label": "由…著述",
+      "object": "units/persons/lewis-mumford",
+      "mirrors": 1,
+      "written": [
+        "author_of",
+        "authored_by"
+      ],
+      "note": "L21「他在《技术与文明》一书中提到13世纪晚期就有了机械钟表的记录」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/tour-du-monde",
+      "predicate": "published_by",
+      "label": "由…刊行",
+      "object": "units/persons/edouard-charton",
+      "mirrors": 1,
+      "written": [
+        "publisher_of",
+        "published_by"
+      ],
+      "note": "L62「开始出版《世界旅行》」；正向镜像见刊物卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/true-principles-pointed-architecture",
+      "predicate": "authored_by",
+      "label": "由…著述",
+      "object": "units/persons/a-w-n-pugin",
+      "mirrors": 1,
+      "written": [
+        "author_of",
+        "authored_by"
+      ],
+      "note": "L53〔镜像〕「在普金1841年出版的《尖顶或基督教建筑的真正原理》中」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/unto-this-last",
+      "predicate": "authored_by",
+      "label": "由…著述",
+      "object": "units/persons/john-ruskin",
+      "mirrors": 1,
+      "written": [
+        "author_of",
+        "authored_by"
+      ],
+      "note": "L27「这些文章以《给未来者言》（Unto This Last）为名出版」，撰者见同句前文拉斯金。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/villard-sketchbook",
+      "predicate": "authored_by",
+      "label": "由…著述",
+      "object": "units/persons/villard-de-honnecourt",
+      "mirrors": 1,
+      "written": [
+        "author_of",
+        "authored_by"
+      ],
+      "note": "L98「一个例子是13世纪艺术家维拉尔·德·奥内库尔（Villard de Honnecourt）的绘画集」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/white-medieval-technology",
+      "predicate": "authored_by",
+      "label": "由…著述",
+      "object": "units/persons/lynn-white",
+      "mirrors": 1,
+      "written": [
+        "author_of",
+        "authored_by"
+      ],
+      "note": "L208「《中世纪科技和社会变革》（Medieval Technology and Social Change）是一篇标准文本」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/wissenschaft-industrie-kunst",
+      "predicate": "authored_by",
+      "label": "由…著述",
+      "object": "units/persons/gottfried-semper",
+      "mirrors": 1,
+      "written": [
+        "author_of",
+        "authored_by"
+      ],
+      "note": "L91〔镜像〕「1852年，森佩尔用德语出版了一本小书《科学、工业与艺术》」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/terms/aldine-device",
+      "predicate": "introduced_by",
+      "label": "由…引入",
+      "object": "units/persons/aldus-manutius",
+      "mirrors": 1,
+      "written": [
+        "introducer_of",
+        "introduced_by"
+      ],
+      "note": "第 6 章旧关系，第 11 章重读覆盖后复原；证据见第 6 章卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/terms/cuneiform",
+      "predicate": "introduced_by",
+      "label": "由…引入",
+      "object": "units/civilizations/sumer",
+      "mirrors": 1,
+      "written": [
+        "introducer_of",
+        "introduced_by"
+      ],
+      "note": "本章把楔形文字的发明归于苏美尔人，并称其为\"最早有记载的文字\"。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/terms/demotic-script",
+      "predicate": "derived_from",
+      "label": "派生自",
+      "object": "units/terms/hieratic-script",
+      "mirrors": 1,
+      "written": [
+        "derived_from",
+        "source_of"
+      ],
+      "note": "本章说世俗体是祭祀体“之后出现的”书写形式。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/terms/diwani",
+      "predicate": "introduced_by",
+      "label": "由…引入",
+      "object": "units/persons/husam-rumi",
+      "mirrors": 1,
+      "written": [
+        "introducer_of",
+        "introduced_by"
+      ],
+      "note": "L667「这是15世纪晚期到17世纪早期发展起来的一种草体字，由胡萨姆·卢米……发明」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/terms/gupta-script",
+      "predicate": "derived_from",
+      "label": "派生自",
+      "object": "units/terms/brahmi-script",
+      "mirrors": 1,
+      "written": [
+        "source_of",
+        "derived_from"
+      ],
+      "note": "L142「它发源于婆罗米文」；正向镜像见笈多文卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/terms/hieratic-script",
+      "predicate": "derived_from",
+      "label": "派生自",
+      "object": "units/terms/hieroglyphic-writing",
+      "mirrors": 1,
+      "written": [
+        "derived_from",
+        "source_of"
+      ],
+      "note": "本章称祭祀体为“流线型象形文字”，即象形文字的书写变体。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/terms/italic-type-griffo",
+      "predicate": "introduced_by",
+      "label": "由…引入",
+      "object": "units/persons/francesco-griffo",
+      "mirrors": 1,
+      "written": [
+        "introducer_of",
+        "introduced_by"
+      ],
+      "note": "L369「格里夫是斜体字字体设计与制作的第一人」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/terms/jenson-roman-type",
+      "predicate": "introduced_by",
+      "label": "由…引入",
+      "object": "units/persons/nicolas-jenson",
+      "mirrors": 1,
+      "written": [
+        "introducer_of",
+        "introduced_by"
+      ],
+      "note": "L318「用自己的凸模制作出了一种影响深远的罗马字模」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/terms/jinwen",
+      "predicate": "inscribed_on",
+      "label": "铭刻于",
+      "object": "units/works/ding-vessel",
+      "mirrors": 1,
+      "written": [
+        "inscribed_on",
+        "bears_inscription"
+      ],
+      "note": "本章举\"鼎等青铜器\"为金文载体。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/terms/kaishu",
+      "predicate": "derived_from",
+      "label": "派生自",
+      "object": "units/terms/xiaozhuan",
+      "mirrors": 1,
+      "written": [
+        "derived_from",
+        "source_of"
+      ],
+      "note": "本章把楷书列为小篆之后的“最后一阶段”字体。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/terms/oracle-bone-script",
+      "predicate": "introduced_by",
+      "label": "由…引入",
+      "object": "units/polities/shang-dynasty",
+      "mirrors": 1,
+      "written": [
+        "introducer_of",
+        "introduced_by"
+      ],
+      "note": "中国首个文字记载出现于商，刻于兽骨与龟甲用于占卜。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/terms/painted-pottery",
+      "predicate": "derived_from",
+      "label": "派生自",
+      "object": "units/civilizations/ubaid-civilization",
+      "mirrors": 1,
+      "written": [
+        "source_of",
+        "derived_from"
+      ],
+      "note": "本章说彩陶是奥贝德时期工匠的创造。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/terms/phoenician-alphabet",
+      "predicate": "derived_from",
+      "label": "派生自",
+      "object": "units/cultures/phoenician-culture",
+      "mirrors": 1,
+      "written": [
+        "source_of",
+        "derived_from"
+      ],
+      "note": "本章说腓尼基人在北闪米特字母基础上发明字母系统，并由商人传播至整个地中海。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/terms/phoenician-alphabet",
+      "predicate": "inscribed_on",
+      "label": "铭刻于",
+      "object": "units/works/ahiram-sarcophagus",
+      "mirrors": 1,
+      "written": [
+        "inscribed_on",
+        "bears_inscription"
+      ],
+      "note": "现存最早的腓尼基字母刻于比布鲁斯国王阿希雷姆的石棺上。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/terms/saz-style",
+      "predicate": "introduced_by",
+      "label": "由…引入",
+      "object": "units/persons/sah-kulu",
+      "mirrors": 1,
+      "written": [
+        "introducer_of",
+        "introduced_by"
+      ],
+      "note": "L625「这种风格由巴格达一位名叫沙阿·库鲁（Sah Kulu，生卒年不详）的画家创造」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/terms/three-age-system",
+      "predicate": "introduced_by",
+      "label": "由…引入",
+      "object": "units/persons/jurgensen-thomsen",
+      "mirrors": 1,
+      "written": [
+        "introducer_of",
+        "introduced_by"
+      ],
+      "note": "本章将其定位为三时代体系的系统总结者；\"引入\"限于 19 世纪初的系统化，不主张此前无类似区分。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/terms/xiaozhuan",
+      "predicate": "derived_from",
+      "label": "派生自",
+      "object": "units/terms/da-zhuan-script",
+      "mirrors": 1,
+      "written": [
+        "source_of",
+        "derived_from"
+      ],
+      "note": "本章把大篆列为周代主要书写文字，并把小篆列为秦统一后\"比之前的字体更为抽象\"的下一阶段。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/acheulean-handaxe",
+      "predicate": "instantiates",
+      "label": "实例化",
+      "object": "units/cultures/acheulean",
+      "mirrors": 1,
+      "written": [
+        "exemplified_by",
+        "instantiates"
+      ],
+      "note": "图 1.02 所载手斧是该文化的典型器物实例；单件实例不等于文化全体。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/aeolipile",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/hero-of-alexandria",
+      "mirrors": 1,
+      "written": [
+        "creator_of",
+        "created_by"
+      ],
+      "note": "L48「及汽转球」；正向镜像见汽转球卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/bireme",
+      "predicate": "instantiates",
+      "label": "实例化",
+      "object": "units/cultures/phoenician-culture",
+      "mirrors": 1,
+      "written": [
+        "exemplified_by",
+        "instantiates"
+      ],
+      "note": "双排桨快艇是本章记腓尼基造船设计的第一个实例。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/carrack",
+      "predicate": "derived_from",
+      "label": "派生自",
+      "object": "units/works/caravel",
+      "mirrors": 1,
+      "written": [
+        "source_of",
+        "derived_from"
+      ],
+      "note": "L97 明言克拉克大帆船取代卡拉维尔，且葡萄牙船舶设计师融合已知船只类型的各方面设计。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/castle-clock",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/al-jazari",
+      "mirrors": 1,
+      "written": [
+        "creator_of",
+        "created_by"
+      ],
+      "note": "L202「水钟是最实用的装置之一，尤其是城堡时钟」并见 L198 作者署名。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/chariot",
+      "predicate": "derived_from",
+      "label": "派生自",
+      "object": "units/works/wheeled-vehicle",
+      "mirrors": 1,
+      "written": [
+        "derived_from",
+        "source_of"
+      ],
+      "note": "本章说轮车“后来发展为用于军事的二轮战车”。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/chaucer-works-kelmscott",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/institutions/kelmscott-press",
+      "mirrors": 1,
+      "written": [
+        "creator_of",
+        "created_by"
+      ],
+      "note": "L276「凯尔姆斯哥特印刷厂的至高无上荣耀是莫里斯版的《杰弗雷·乔叟作品集》」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/cizhou-pillow",
+      "predicate": "instantiates",
+      "label": "实例化",
+      "object": "units/concepts/song-porcelain-specialization",
+      "mirrors": 1,
+      "written": [
+        "exemplified_by",
+        "instantiates"
+      ],
+      "note": "L57「瓷枕在这段时期也比较常见（图5.03）」；正向镜像见磁州窑瓷枕卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/clay-cart-model",
+      "predicate": "found_at",
+      "label": "出土于",
+      "object": "units/places/mohenjo-daro",
+      "mirrors": 1,
+      "written": [
+        "yields",
+        "found_at"
+      ],
+      "note": "图 2.09 的黏土牛车模型出土于此。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/clermont",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/robert-fulton",
+      "mirrors": 1,
+      "written": [
+        "creator_of",
+        "created_by"
+      ],
+      "note": "L657「富尔顿的『克莱蒙特号』」；同段记其成功设计第一艘商用蒸汽轮船。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/cole-tea-service",
+      "predicate": "designed_by",
+      "label": "由…设计",
+      "object": "units/persons/henry-cole",
+      "mirrors": 0,
+      "written": [
+        "designed_by"
+      ],
+      "note": "L35「科尔唯一的作品是他在1846年为参加艺术协会举办的竞赛而设计的日用茶具」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/colleoni-monument",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/andrea-del-verrocchio",
+      "mirrors": 1,
+      "written": [
+        "creator_of",
+        "created_by"
+      ],
+      "note": "L57「威尼斯政府委托的巴托罗梅奥·克里昂（Bartolomeo Colleoni）雕塑」；委托方见同句前半。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/corliss-steam-engine",
+      "predicate": "manufactured_by",
+      "label": "由…制造",
+      "object": "units/institutions/schneider-et-cie",
+      "mirrors": 0,
+      "written": [
+        "manufacturer_of"
+      ],
+      "note": "L54「这些由施耐德工程师们建造的蒸汽机」；正向镜像见蒸汽机卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/cotton-gin",
+      "predicate": "invented_by",
+      "label": "由…发明",
+      "object": "units/persons/eli-whitney",
+      "mirrors": 1,
+      "written": [
+        "inventor_of",
+        "invented_by"
+      ],
+      "note": "L625「惠特尼轧棉机发明于1793年」；本章明记发明人为惠特尼。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/cymric-tudric",
+      "predicate": "manufactured_by",
+      "label": "由…制造",
+      "object": "units/institutions/liberty-company",
+      "mirrors": 1,
+      "written": [
+        "manufacturer_of",
+        "manufactured_by"
+      ],
+      "note": "L240「他的“Cymric”和“Tudric”系列产品」为利伯提所出，上下文见 L238 起。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/dance-of-death",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/hans-holbein",
+      "mirrors": 1,
+      "written": [
+        "creator_of",
+        "created_by"
+      ],
+      "note": "L308「霍尔拜因……其《死亡之舞》（Dance of Death）系列」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/dancing-hours",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/john-flaxman",
+      "mirrors": 1,
+      "written": [
+        "creator_of",
+        "created_by"
+      ],
+      "note": "L95「《舞蹈时刻》…弗拉克斯曼的浮雕品」；本章以该作为其浮雕例证。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/didot-greek-type",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/firmin-didot",
+      "mirrors": 1,
+      "written": [
+        "creator_of",
+        "created_by"
+      ],
+      "note": "L342「迪多特的希腊字体传达出一种结实、开阔的感觉」；正向镜像见字体卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/ding-vessel",
+      "predicate": "depicts",
+      "label": "描绘",
+      "object": "units/concepts/taotie-motif",
+      "mirrors": 1,
+      "written": [
+        "depicted_in",
+        "depicts"
+      ],
+      "note": "本章记鼎面装饰含\"兽面\"；\"饕餮\"命名存疑，故只写兽面被描绘于鼎。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/ding-ware-lotus-dish",
+      "predicate": "instantiates",
+      "label": "实例化",
+      "object": "units/concepts/song-porcelain-specialization",
+      "mirrors": 1,
+      "written": [
+        "exemplified_by",
+        "instantiates"
+      ],
+      "note": "L53「定窑的代表是」；正向镜像见定窑瓷盘卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/don-quichotte-1836",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/tony-johannot",
+      "mirrors": 1,
+      "written": [
+        "creator_of",
+        "created_by"
+      ],
+      "note": "L64「约翰诺是法国最受欢迎的插图师」；正向镜像见插图本卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/doryphoros",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/polykleitos",
+      "mirrors": 1,
+      "written": [
+        "creator_of",
+        "created_by"
+      ],
+      "note": "L4「波留克列特斯（Polykleitos）所设计的比例匀称的执矛人（Spear Bearer）」；正向镜像见执矛人卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/electric-floor-polisher",
+      "predicate": "invented_by",
+      "label": "由…发明",
+      "object": "units/persons/karoly-zipernowsky",
+      "mirrors": 1,
+      "written": [
+        "inventor_of",
+        "invented_by"
+      ],
+      "note": "L191「打蜡机上的刷子被设计适用于家具下面、拐角处」；正向镜像见打蜡机卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/fairy-ship",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/edmund-evans",
+      "mirrors": 1,
+      "written": [
+        "creator_of",
+        "created_by"
+      ],
+      "note": "L162「其中最好的例子是由彩色印刷商艾德蒙·伊文斯（Edmund Evans）生产」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/fatimid-gold-dinar",
+      "predicate": "commissioned_by",
+      "label": "由…委托",
+      "object": "units/polities/fatimid-caliphate",
+      "mirrors": 1,
+      "written": [
+        "commissioner_of",
+        "commissioned_by"
+      ],
+      "note": "L167「法蒂玛家族开始铸造由当地金匠设计的金币」；正向镜像见法蒂玛金币卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/first-type-specimen",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/erhard-ratdolt",
+      "mirrors": 0,
+      "written": [
+        "created_by"
+      ],
+      "note": "L417「他还创作了第一份已知的字体样表」；正向镜像见拉特多特卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/forteguerri-relief",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/andrea-del-verrocchio",
+      "mirrors": 1,
+      "written": [
+        "creator_of",
+        "created_by"
+      ],
+      "note": "L57「皮斯托亚（Pistoia）大教堂用以纪念……尼科洛·佛特格里红衣主教……的浮雕」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/gil-blas",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/jean-gigoux",
+      "mirrors": 1,
+      "written": [
+        "creator_of",
+        "created_by"
+      ],
+      "note": "L64「吉吉斯为《吉尔·布拉斯》刻的木版」；正向镜像见插图本卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/godwin-sideboard",
+      "predicate": "designed_by",
+      "label": "由…设计",
+      "object": "units/persons/e-w-godwin",
+      "mirrors": 1,
+      "written": [
+        "designer_of",
+        "designed_by"
+      ],
+      "note": "L142「戈德温1867年的自助餐桌最早是设计出来给他自己用的」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/godwin-sideboard",
+      "predicate": "manufactured_by",
+      "label": "由…制造",
+      "object": "units/persons/william-watt",
+      "mirrors": 1,
+      "written": [
+        "manufacturer_of",
+        "manufactured_by"
+      ],
+      "note": "L142「后来由英国家具制造商威廉·瓦特（William Watt）投入批量化生产」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/great-britain-ship",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/isambard-brunel",
+      "mirrors": 1,
+      "written": [
+        "creator_of",
+        "created_by"
+      ],
+      "note": "L43「他设计的另一艘船只」；本章明记该船为布鲁内尔设计。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/great-turkish-bombard",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/orban",
+      "mirrors": 1,
+      "written": [
+        "creator_of",
+        "created_by"
+      ],
+      "note": "L653「铸造了这门大炮，他效忠于穆罕默德二世」；L651 记该炮即「大土耳其射石炮」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/greenaway-birthday-book",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/kate-greenaway",
+      "mirrors": 1,
+      "written": [
+        "creator_of",
+        "created_by"
+      ],
+      "note": "L164「《凯特·格林纳威的生日书》（Kate Greenaway Birthday Book）」前后所述为其所绘。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/guanmao-chair-roundback",
+      "predicate": "variant_of",
+      "label": "为…异体",
+      "object": "units/works/guanmao-chair",
+      "mirrors": 1,
+      "written": [
+        "variant_of",
+        "has_variant"
+      ],
+      "note": "L398「还有一种类似的椅子，靠背换成了圆形的曲面」；所变之器见同段「官帽椅」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/harvester-vase",
+      "predicate": "instantiates",
+      "label": "实例化",
+      "object": "units/civilizations/minoan-civilization",
+      "mirrors": 1,
+      "written": [
+        "exemplified_by",
+        "instantiates"
+      ],
+      "note": "本章以该罐为米诺斯雕刻家制作石制礼器的例证。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/holmgaard-bow",
+      "predicate": "instantiates",
+      "label": "实例化",
+      "object": "units/terms/composite-tool",
+      "mirrors": 1,
+      "written": [
+        "exemplified_by",
+        "instantiates"
+      ],
+      "note": "弓由木条与弦结合，是本章用于说明复合工具设计门槛的实例。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/holy-grail-tapestry",
+      "predicate": "designed_by",
+      "label": "由…设计",
+      "object": "units/persons/william-morris",
+      "mirrors": 1,
+      "written": [
+        "designer_of",
+        "designed_by"
+      ],
+      "note": "L84「他设计过一套六件的挂毯」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/inca-paccha-vessel",
+      "predicate": "instantiates",
+      "label": "实例化",
+      "object": "units/concepts/paccha-planting-cycle",
+      "mirrors": 1,
+      "written": [
+        "exemplified_by",
+        "instantiates"
+      ],
+      "note": "L53 同一句所指的 Paccha 器物；正向镜像见 Paccha 卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/indus-seal",
+      "predicate": "instantiates",
+      "label": "实例化",
+      "object": "units/civilizations/indus-valley-civilization",
+      "mirrors": 1,
+      "written": [
+        "exemplified_by",
+        "instantiates"
+      ],
+      "note": "印模是该文明\"首个独一无二的工艺品\"，也是文字与图像的主要载体。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/islamic-metal-pen-box",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/shazi",
+      "mirrors": 1,
+      "written": [
+        "creator_of",
+        "created_by"
+      ],
+      "note": "L166「艺术家沙兹（Shazi，生卒年不详）也在盒子上签名并注有日期」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/join-or-die-cartoon",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/benjamin-franklin-printer",
+      "mirrors": 1,
+      "written": [
+        "creator_of",
+        "created_by"
+      ],
+      "note": "L335 明言「他在1754年创作了此漫画」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/kamares-ware",
+      "predicate": "instantiates",
+      "label": "实例化",
+      "object": "units/civilizations/minoan-civilization",
+      "mirrors": 1,
+      "written": [
+        "exemplified_by",
+        "instantiates"
+      ],
+      "note": "本章以卡马瑞斯陶为克里特闻名的新型陶瓷。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/krupp-cannon",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/alfred-krupp",
+      "mirrors": 1,
+      "written": [
+        "creator_of",
+        "created_by"
+      ],
+      "note": "L127「这是世界上有史以来最大的大炮」；正向镜像见加农炮卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/krupp-seamless-wheel",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/alfred-krupp",
+      "mirrors": 1,
+      "written": [
+        "creator_of",
+        "created_by"
+      ],
+      "note": "L125「该产品使他进入了欧洲工业家前列」；正向镜像见车轮卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/luther-portrait-prints",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/lucas-cranach",
+      "mirrors": 1,
+      "written": [
+        "creator_of",
+        "created_by"
+      ],
+      "note": "L208「克拉纳赫创作的包含路德肖像的印刷品被作为其信仰的物证」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/lydian-coin",
+      "predicate": "derived_from",
+      "label": "派生自",
+      "object": "units/works/sumerian-cylinder-seal",
+      "mirrors": 1,
+      "written": [
+        "derived_from",
+        "source_of"
+      ],
+      "note": "本章明言硬币\"秉承于苏美尔印章的外形\"，即货币形制取自印章。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/mccormick-reaper",
+      "predicate": "invented_by",
+      "label": "由…发明",
+      "object": "units/persons/cyrus-mccormick",
+      "mirrors": 0,
+      "written": [
+        "inventor_of"
+      ],
+      "note": "L643「麦克尔米克于次年为自己的收割机型号申请了专利」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/miniature-sutra-scrolls",
+      "predicate": "commissioned_by",
+      "label": "由…委托",
+      "object": "units/persons/shotoku-empress",
+      "mirrors": 1,
+      "written": [
+        "commissioner_of",
+        "commissioned_by"
+      ],
+      "note": "L102「于764年命令将这种卷轴放于木塔之中」；正向镜像见微型经卷卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/morris-acanthus",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/william-morris",
+      "mirrors": 1,
+      "written": [
+        "creator_of",
+        "created_by"
+      ],
+      "note": "L76「莫里斯后期的设计，如“莨苕”（Acanthus,1875年）」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/morris-chair",
+      "predicate": "designed_by",
+      "label": "由…设计",
+      "object": "units/persons/philip-webb",
+      "mirrors": 1,
+      "written": [
+        "designer_of",
+        "designed_by"
+      ],
+      "note": "L90「由菲利普·韦伯约1866年设计」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/morris-evenlode",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/william-morris",
+      "mirrors": 1,
+      "written": [
+        "creator_of",
+        "created_by"
+      ],
+      "note": "L82「他所设计出来的最丰富的图案之一是设计于1883年的埃文洛德（Evenlode）印花棉布」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/morris-trellis",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/william-morris",
+      "mirrors": 1,
+      "written": [
+        "creator_of",
+        "created_by"
+      ],
+      "note": "L76「他的第一件壁纸图案——格子（Trellis）」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/moulin-rouge-poster-1891",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/toulouse-lautrec",
+      "mirrors": 1,
+      "written": [
+        "creator_of",
+        "created_by"
+      ],
+      "note": "L86「劳特累克的第一张海报」；正向镜像见海报卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/nightingale-mortality-diagram",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/florence-nightingale",
+      "mirrors": 1,
+      "written": [
+        "creator_of",
+        "created_by"
+      ],
+      "note": "该图出自她主持编制的 1858 年军队卫生报告；图示设计归她，制版与印刷另有人承担。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/nightingale-mortality-diagram",
+      "predicate": "visualizes",
+      "label": "图示",
+      "object": "units/events/crimean-war-sanitary-reform",
+      "mirrors": 1,
+      "written": [
+        "visualized_in",
+        "visualizes"
+      ],
+      "note": "该事件的月度死亡构成被绘入南丁格尔 1858 年报告的两幅极区图。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/plow",
+      "predicate": "instantiates",
+      "label": "实例化",
+      "object": "units/terms/composite-tool",
+      "mirrors": 1,
+      "written": [
+        "exemplified_by",
+        "instantiates"
+      ],
+      "note": "本章称犁\"可能是第一个由动物而非人类驱动的复合工具\"，是本章复合工具一类的第二例，其区别在于动力来自畜力而非人力。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/potters-wheel",
+      "predicate": "instantiates",
+      "label": "实例化",
+      "object": "units/cultures/uruk-culture",
+      "mirrors": 1,
+      "written": [
+        "exemplified_by",
+        "instantiates"
+      ],
+      "note": "与奥贝德物质文化的主要区别就在是否引入快轮，故快轮是判别该文化的技术标志物。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/president-car",
+      "predicate": "manufactured_by",
+      "label": "由…制造",
+      "object": "units/institutions/sustala-and-company",
+      "mirrors": 1,
+      "written": [
+        "manufacturer_of",
+        "manufactured_by"
+      ],
+      "note": "L203「制造四轮马车和车厢」；正向镜像见汽车卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/queens-ware",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/josiah-wedgwood",
+      "mirrors": 1,
+      "written": [
+        "creator_of",
+        "created_by"
+      ],
+      "note": "L89「威治伍德…改进了他最成功的产品之一——纯米色陶器」；王后资助后得名。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/ratdolt-title-page",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/erhard-ratdolt",
+      "mirrors": 0,
+      "written": [
+        "created_by"
+      ],
+      "note": "L417「在1476年……的设计中第一次加入了标题页」；正向镜像见拉特多特卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/rover-safety-bicycle",
+      "predicate": "designed_by",
+      "label": "由…设计",
+      "object": "units/persons/john-kemp-starley",
+      "mirrors": 1,
+      "written": [
+        "designer_of",
+        "designed_by"
+      ],
+      "note": "L131〔镜像〕「由约翰·肯普·斯塔里…设计的『漫游者』…在 1885 年推出『安全漫游者』」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/screw-press",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/hero-of-alexandria",
+      "mirrors": 1,
+      "written": [
+        "creator_of",
+        "created_by"
+      ],
+      "note": "L48「希罗描述了螺旋压榨机」；正向镜像见螺旋压榨机卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/siemens-electric-tram",
+      "predicate": "manufactured_by",
+      "label": "由…制造",
+      "object": "units/institutions/siemens-halske",
+      "mirrors": 1,
+      "written": [
+        "manufacturer_of",
+        "manufactured_by"
+      ],
+      "note": "L121「随后在城市电力交通设计方面起到了巨大作用」；正向镜像见电车卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/skrivekugle",
+      "predicate": "invented_by",
+      "label": "由…发明",
+      "object": "units/persons/malling-hansen",
+      "mirrors": 1,
+      "written": [
+        "inventor_of",
+        "invented_by"
+      ],
+      "note": "L259「最初它是为了给失聪和失明的人用的」；正向镜像见写作球卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/spindle-back-chair",
+      "predicate": "manufactured_by",
+      "label": "由…制造",
+      "object": "units/institutions/nassjo-chair-factory",
+      "mirrors": 1,
+      "written": [
+        "manufacturer_of",
+        "manufactured_by"
+      ],
+      "note": "L269「奈舍的产品以爱贝克斯椅（Ibex Chair）为名出口到了英国」；正向镜像见椅子卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/steinlen-milk-poster",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/theophile-steinlen",
+      "mirrors": 1,
+      "written": [
+        "creator_of",
+        "created_by"
+      ],
+      "note": "L92「把她画在1894年……的海报上」；正向镜像见海报卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/story-of-glittering-plain",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/institutions/kelmscott-press",
+      "mirrors": 1,
+      "written": [
+        "creator_of",
+        "created_by"
+      ],
+      "note": "L272「这是一部名为《闪亮平原的故事》……的神话小说」，印者为凯尔姆斯哥特，见同段。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/sumerian-cylinder-seal",
+      "predicate": "located_at",
+      "label": "所在",
+      "object": "units/places/mesopotamia",
+      "mirrors": 1,
+      "written": [
+        "location_of",
+        "located_at"
+      ],
+      "note": "圆柱印章属苏美尔—美索不达米亚的器物系统。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/thonet-chair-no14",
+      "predicate": "designed_by",
+      "label": "由…设计",
+      "object": "units/persons/michael-thonet",
+      "mirrors": 1,
+      "written": [
+        "designer_of",
+        "designed_by"
+      ],
+      "note": "L162「其在索耐特的作品中被称为“第一把消费者的椅子”」；正向镜像见第 14 号椅卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/trireme",
+      "predicate": "derived_from",
+      "label": "派生自",
+      "object": "units/works/bireme",
+      "mirrors": 1,
+      "written": [
+        "source_of",
+        "derived_from"
+      ],
+      "note": "本章说三排桨座战船“取代了双排桨快艇”。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/trireme",
+      "predicate": "instantiates",
+      "label": "实例化",
+      "object": "units/cultures/phoenician-culture",
+      "mirrors": 1,
+      "written": [
+        "exemplified_by",
+        "instantiates"
+      ],
+      "note": "三排桨座战船是本章记腓尼基造船效率的最高点。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/tutankhamun-folding-chair",
+      "predicate": "contemporary_with",
+      "label": "与…同时",
+      "object": "units/works/tutankhamun-throne",
+      "mirrors": 1,
+      "written": [
+        "contemporary_with",
+        "contemporary_with"
+      ],
+      "note": "两件同出图坦卡蒙墓，是本章\"皇室家具\"一侧并列的两个实例；本件有图 2.07，王座无图号。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/tutankhamun-folding-chair",
+      "predicate": "instantiates",
+      "label": "实例化",
+      "object": "units/terms/folding-furniture",
+      "mirrors": 1,
+      "written": [
+        "exemplified_by",
+        "instantiates"
+      ],
+      "note": "图 2.07 是本类型的代表性实例，也是本章所述最早的可折叠家具。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/verrocchio-candlestick",
+      "predicate": "commissioned_by",
+      "label": "由…委托",
+      "object": "units/institutions/medici-family",
+      "mirrors": 1,
+      "written": [
+        "commissioner_of",
+        "commissioned_by"
+      ],
+      "note": "L53「梅蒂奇家族是佛罗伦萨的主要艺术赞助人，他们还有一件更为重要的委托任务，即1468年为领主宫的一个小教堂制造铜质灯台」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/wind-wheel",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/hero-of-alexandria",
+      "mirrors": 1,
+      "written": [
+        "creator_of",
+        "created_by"
+      ],
+      "note": "L48「能够带动机械部件运转的风轮」；正向镜像见风轮卡。",
+      "status": "pending"
+    }
+  ]
+}

@@ -1,0 +1,693 @@
+version: 1.3.0
+updated: '2026-12-07'
+source: 《知识蒸馏系统搭建手册》7.1：44 个正向谓词，未列入的不得使用
+rules:
+  count: 44
+  legal_names: 44 个 id 及其 inverse 均为合法写法；其余一律非法（validate.py E030）
+  domain_range: 强制。不符的关系不建（validate.py E031）
+  forbidden:
+  - related_to
+  - associated_with
+  - 关联
+  - 相关
+  mirror: 每对正反谓词指向同一张边；graph.py 去重后只存一条
+  direction: 表中 domain 是主语侧，range 是宾语侧。写反向谓词时主语宾语互换，domain/range 随之互换后仍须合法
+groups:
+- id: g00
+  name_zh: 创作与制作
+  types:
+  - id: created_by
+    name_zh: 由…创作
+    domain:
+    - work
+    - building
+    - publication
+    range:
+    - person
+    - institution
+    inverse: creator_of
+    note: 成品归谁做
+    inverse_zh: 创作者
+  - id: authored_by
+    name_zh: 由…著述
+    domain:
+    - publication
+    - archive
+    range:
+    - person
+    inverse: author_of
+    note: 文本作者
+    inverse_zh: 著者
+  - id: commissioned_by
+    name_zh: 由…委托
+    domain:
+    - work
+    - building
+    - publication
+    range:
+    - person
+    - institution
+    - polity
+    - family
+    inverse: commissioner_of
+    note: 委托关系，与创作分开
+    inverse_zh: 委托人
+  - id: built_by
+    name_zh: 由…建造
+    domain:
+    - building
+    range:
+    - person
+    - institution
+    - polity
+    inverse: builder_of
+    note: 建筑专有
+    inverse_zh: 建造者
+  - id: designed_by
+    name_zh: 由…设计
+    domain:
+    - work
+    - building
+    range:
+    - person
+    inverse: designer_of
+    note: 设计者与制作者可不同人
+    inverse_zh: 设计者
+  - id: manufactured_by
+    name_zh: 由…制造
+    domain:
+    - work
+    range:
+    - person
+    - institution
+    inverse: manufacturer_of
+    note: 批量制造
+    inverse_zh: 制造者
+  - id: invented_by
+    name_zh: 由…发明
+    domain:
+    - work
+    - procedure
+    range:
+    - person
+    inverse: inventor_of
+    note: 发明与首次实现
+    inverse_zh: 发明者
+  - id: published_by
+    name_zh: 由…刊行
+    domain:
+    - publication
+    range:
+    - institution
+    - person
+    inverse: publisher_of
+    note: 刊行者，非作者
+    inverse_zh: 刊行者
+- id: g01
+  name_zh: 组织与成员
+  types:
+  - id: member_of
+    name_zh: 成员属于
+    domain:
+    - person
+    range:
+    - family
+    - institution
+    - polity
+    inverse: has_member
+    note: 手册指定 domain/range 示例
+    inverse_zh: 有成员
+  - id: founded_by
+    name_zh: 由…创立
+    domain:
+    - institution
+    - polity
+    range:
+    - person
+    - family
+    inverse: founder_of
+    note: 创立者
+    inverse_zh: 创立者
+  - id: led_by
+    name_zh: 由…领导
+    domain:
+    - institution
+    - polity
+    range:
+    - person
+    inverse: leader_of
+    note: 职务性领导
+    inverse_zh: 领导者
+  - id: employed_by
+    name_zh: 受雇于
+    domain:
+    - person
+    range:
+    - institution
+    - person
+    inverse: employer_of
+    note: 雇佣，与成员资格分开
+    inverse_zh: 雇主
+  - id: patronized_by
+    name_zh: 受…赞助
+    domain:
+    - person
+    - institution
+    range:
+    - person
+    - polity
+    - family
+    inverse: patron_of
+    note: 赞助不等于雇佣
+    inverse_zh: 赞助人
+  - id: apprentice_of
+    name_zh: 师从
+    domain:
+    - person
+    range:
+    - person
+    inverse: master_of
+    note: 技艺传承
+    inverse_zh: 师傅
+- id: g02
+  name_zh: 政治与统治
+  types:
+  - id: ruled_by
+    name_zh: 由…统治
+    domain:
+    - polity
+    range:
+    - person
+    - family
+    inverse: ruler_of
+    note: 统治，非拥有
+    inverse_zh: 统治者
+  - id: subject_to
+    name_zh: 臣属于
+    domain:
+    - polity
+    - culture
+    - civilization
+    range:
+    - polity
+    inverse: has_subject
+    note: 臣属关系
+    inverse_zh: 有臣属
+  - id: conquered_by
+    name_zh: 被…征服
+    domain:
+    - polity
+    - culture
+    - civilization
+    - place
+    range:
+    - polity
+    inverse: conqueror_of
+    note: 征服，一次性
+    inverse_zh: 征服者
+  - id: predecessor_of
+    name_zh: 为…前身
+    domain:
+    - culture
+    - polity
+    - civilization
+    - term
+    - procedure
+    range:
+    - culture
+    - polity
+    - civilization
+    - term
+    - procedure
+    inverse: successor_of
+    note: 序列关系，两向同名
+    inverse_zh: 继承者
+  - id: capital_of
+    name_zh: 为…都城
+    domain:
+    - place
+    range:
+    - polity
+    inverse: capital_at
+    note: 都城
+    inverse_zh: 都城所在
+- id: g03
+  name_zh: 空间与地点
+  types:
+  - id: located_in
+    name_zh: 位于
+    domain:
+    - place
+    - building
+    - polity
+    - culture
+    - civilization
+    range:
+    - place
+    inverse: contains_place
+    note: 可说「在……之内」
+    inverse_zh: 包含地点
+  - id: located_at
+    name_zh: 所在
+    domain:
+    - work
+    - event
+    - building
+    range:
+    - place
+    - building
+    inverse: location_of
+    note: 器物与事件的所在
+    inverse_zh: 处所
+  - id: origin_of
+    name_zh: 源自
+    domain:
+    - place
+    range:
+    - culture
+    - person
+    - procedure
+    - term
+    inverse: originated_from
+    note: 起源地
+    inverse_zh: 起源于
+  - id: found_at
+    name_zh: 出土于
+    domain:
+    - work
+    range:
+    - place
+    inverse: yields
+    note: 考古出土
+    inverse_zh: 出土该物
+  - id: part_of
+    name_zh: 属于整体
+    domain:
+    - place
+    - building
+    - polity
+    range:
+    - place
+    - polity
+    - culture
+    - civilization
+    inverse: has_part
+    note: 部分与整体
+    inverse_zh: 有部分
+- id: g04
+  name_zh: 时间与序列
+  types:
+  - id: contemporary_with
+    name_zh: 与…同时
+    domain:
+    - person
+    - event
+    - polity
+    - culture
+    - work
+    range:
+    - person
+    - event
+    - polity
+    - culture
+    - work
+    inverse: contemporary_with
+    note: 自反
+    inverse_zh: 与…同时
+  - id: occurred_in
+    name_zh: 发生于
+    domain:
+    - event
+    range:
+    - place
+    - polity
+    inverse: hosts_event
+    note: 事件的地点
+    inverse_zh: 发生地
+  - id: phase_of
+    name_zh: 为…阶段
+    domain:
+    - culture
+    - event
+    - polity
+    range:
+    - civilization
+    - culture
+    - polity
+    inverse: has_phase
+    note: 阶段，非部分
+    inverse_zh: 有阶段
+- id: g05
+  name_zh: 影响与传承
+  types:
+  - id: derived_from
+    name_zh: 派生自
+    domain:
+    - term
+    - procedure
+    - culture
+    - work
+    - concept
+    - civilization
+    range:
+    - term
+    - procedure
+    - culture
+    - work
+    - concept
+    - civilization
+    inverse: source_of
+    note: 谱系关系
+    inverse_zh: 为…来源
+  - id: influenced_by
+    name_zh: 受…影响
+    domain:
+    - person
+    - work
+    - term
+    - concept
+    - culture
+    range:
+    - person
+    - work
+    - culture
+    - concept
+    - institution
+    inverse: influenced
+    note: 弱于派生，须有依据
+    inverse_zh: 影响
+  - id: imitates
+    name_zh: 模仿
+    domain:
+    - work
+    - procedure
+    range:
+    - work
+    - procedure
+    inverse: imitated_by
+    note: 形式模仿
+    inverse_zh: 被模仿
+  - id: revived_by
+    name_zh: 由…复兴
+    domain:
+    - term
+    - concept
+    - procedure
+    range:
+    - person
+    - institution
+    - event
+    inverse: revives
+    note: 复兴，非传承
+    inverse_zh: 复兴
+  - id: transmitted_to
+    name_zh: 传入
+    domain:
+    - culture
+    - term
+    - procedure
+    - concept
+    range:
+    - culture
+    - place
+    inverse: received_from
+    note: 传播方向
+    inverse_zh: 得自
+  - id: named_from
+    name_zh: 得名于
+    domain:
+    - culture
+    - place
+    - person
+    - term
+    range:
+    - place
+    - person
+    - event
+    inverse: name_source_for
+    note: 命名来源
+    inverse_zh: 命名来源
+- id: g06
+  name_zh: 表现与象征
+  types:
+  - id: depicts
+    name_zh: 描绘
+    domain:
+    - work
+    range:
+    - person
+    - event
+    - place
+    - concept
+    inverse: depicted_in
+    note: 图像表现
+    inverse_zh: 被描绘于
+  - id: represents
+    name_zh: 象征
+    domain:
+    - work
+    range:
+    - concept
+    - person
+    - polity
+    - term
+    inverse: represented_by
+    note: 象征，非描绘
+    inverse_zh: 被象征
+  - id: inscribed_on
+    name_zh: 铭刻于
+    domain:
+    - term
+    - work
+    range:
+    - work
+    - building
+    inverse: bears_inscription
+    note: 铭文与载体
+    inverse_zh: 载有铭文
+  - id: visualizes
+    name_zh: 图示
+    domain:
+    - work
+    range:
+    - event
+    - procedure
+    - term
+    - concept
+    inverse: visualized_in
+    note: 图示，与描绘区分：图解抽象
+    inverse_zh: 图示于
+- id: g07
+  name_zh: 记载与著录
+  types:
+  - id: mentioned_in
+    name_zh: 见于
+    domain:
+    - person
+    - work
+    - place
+    - event
+    - institution
+    range:
+    - publication
+    - archive
+    inverse: mentions
+    note: 仅提及，不能当证据
+    inverse_zh: 提及
+- id: g08
+  name_zh: 分类与同指
+  types:
+  - id: instantiates
+    name_zh: 实例化
+    domain:
+    - work
+    - building
+    - publication
+    range:
+    - term
+    - concept
+    - culture
+    - civilization
+    inverse: exemplified_by
+    note: 个体属于某类
+    inverse_zh: 例示
+  - id: variant_of
+    name_zh: 为…异体
+    domain:
+    - term
+    - work
+    - publication
+    range:
+    - term
+    - work
+    - publication
+    inverse: has_variant
+    note: 异体，非同一
+    inverse_zh: 有异体
+  - id: same_as
+    name_zh: 与…同一
+    domain:
+    - person
+    - family
+    - institution
+    - polity
+    - civilization
+    - culture
+    - place
+    - building
+    - work
+    - publication
+    - archive
+    - term
+    - concept
+    - event
+    - procedure
+    range:
+    - person
+    - family
+    - institution
+    - polity
+    - civilization
+    - culture
+    - place
+    - building
+    - work
+    - publication
+    - archive
+    - term
+    - concept
+    - event
+    - procedure
+    inverse: same_as
+    note: 同指，合并时用
+    inverse_zh: 与…同一
+- id: g09
+  name_zh: 工艺与技术
+  types:
+  - id: uses_procedure
+    name_zh: 采用工艺
+    domain:
+    - polity
+    - institution
+    - person
+    - culture
+    range:
+    - procedure
+    inverse: procedure_used_by
+    note: 谁用什么工艺
+    inverse_zh: 被采用
+- id: g10
+  name_zh: 引入与贡献
+  types:
+  - id: introduced_by
+    name_zh: 由…引入
+    domain:
+    - term
+    - procedure
+    range:
+    - person
+    - polity
+    - institution
+    - civilization
+    inverse: introducer_of
+    note: 引入者
+    inverse_zh: 引入者
+  - id: contributed_to
+    name_zh: 贡献于
+    domain:
+    - person
+    - institution
+    range:
+    - event
+    - work
+    - publication
+    inverse: contributed_by
+    note: 贡献，与创作区分
+    inverse_zh: 贡献者
+retired:
+- id: text_authored_by
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: text_author_of
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: illustrated_by
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: illustrator_of
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: compiled_by
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: compiler_of
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: contributor_to
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: contains
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: includes_unit
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: occurred_at
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: scene_of
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: host_of
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: hosted_by
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: operated_by
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: operates
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: associated_institution
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: associated_person
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: associated_work
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: renamed_from
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: replaces
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: merged_into
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: translation_of
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: supports_claim
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: supported_by
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: challenges_claim
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: challenged_by
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: cites
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: cited_by
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: commentary_by
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: commentator_on
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: subject_of
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: operationalizes
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: operationalized_by
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: disambiguates
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: popularized_by
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: popularizer_of
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: name_authority_for
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: related_to
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: involves_person
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: relates_to_event
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: relates_to_publication
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: relates_to_term
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用
+- id: relates_to_work
+  reason: 1.3.0 收表：不在 44 条受控表内，且 42 卡 52 条关系中未使用

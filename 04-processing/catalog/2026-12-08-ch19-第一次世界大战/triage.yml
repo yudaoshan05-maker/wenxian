@@ -1,0 +1,1790 @@
+meta:
+  workdir: 2026-12-08-ch19-第一次世界大战
+  source: 02-sources/margolin-world-design-history/ch19/original.md
+  generated: '2026-12-08'
+  rules_version: 1.3.18
+  total: 81
+  note: 逐小节精读，人工裁定建卡，脚本只排版落盘。原始 OCR 照录，图版字样、跨页断句一律排除取证。
+items:
+- id: C3109
+  surface: 第一次世界大战爆发
+  type: event
+  sub_type: war
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 7
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L7 第一次世界大战爆发
+  merged_into: ''
+  card: wwi-outbreak-1914
+  admission:
+    assertion: L7 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3110
+  surface: 一战的伤亡与四大帝国崩溃
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 7
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L7 一战的伤亡与四大帝国崩溃
+  merged_into: ''
+  card: wwi-casualties-and-empires
+  admission:
+    assertion: L7 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3111
+  surface: 第一次机械化战争
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 9
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L9 第一次机械化战争
+  merged_into: ''
+  card: mechanized-warfare
+  admission:
+    assertion: L9 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3112
+  surface: 堑壕战
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 11
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L11 堑壕战
+  merged_into: ''
+  card: trench-warfare
+  admission:
+    assertion: L11 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3113
+  surface: 《西线无战事》
+  type: publication
+  sub_type: monograph
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 11
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L11 《西线无战事》
+  merged_into: ''
+  card: all-quiet-on-the-western-front
+  admission:
+    assertion: L11 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3114
+  surface: 维克斯父子公司
+  type: institution
+  sub_type: firm
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 15
+  section: 武器与火炮
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L15 维克斯父子公司
+  merged_into: ''
+  card: vickers-sons-and-maxim
+  admission:
+    assertion: L15 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3115
+  surface: 马克沁机枪
+  type: work
+  sub_type: weapon
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 15
+  section: 武器与火炮
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L15 马克沁机枪
+  merged_into: ''
+  card: maxim-gun-ch19
+  admission:
+    assertion: L15 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3116
+  surface: 维氏机枪装上飞机
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 15
+  section: 武器与火炮
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L15 维氏机枪装上飞机
+  merged_into: ''
+  card: vickers-gun-aircraft
+  admission:
+    assertion: L15 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3117
+  surface: 克虏伯公司
+  type: institution
+  sub_type: firm
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 17
+  section: 武器与火炮
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L17 克虏伯公司
+  merged_into: ''
+  card: krupp-ch19
+  admission:
+    assertion: L17 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3118
+  surface: 贝尔莎大炮
+  type: work
+  sub_type: weapon
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 17
+  section: 武器与火炮
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L17 贝尔莎大炮
+  merged_into: ''
+  card: big-bertha
+  admission:
+    assertion: L17 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3119
+  surface: 长马克斯大炮
+  type: work
+  sub_type: weapon
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 17
+  section: 武器与火炮
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L17 长马克斯大炮
+  merged_into: ''
+  card: long-max
+  admission:
+    assertion: L17 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3120
+  surface: 小威利坦克
+  type: work
+  sub_type: machine
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 19
+  section: 武器与火炮
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L19 小威利坦克
+  merged_into: ''
+  card: little-willie
+  admission:
+    assertion: L19 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3121
+  surface: 马克I型坦克
+  type: work
+  sub_type: machine
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 19
+  section: 武器与火炮
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L19 马克I型坦克
+  merged_into: ''
+  card: mark-i-tank
+  admission:
+    assertion: L19 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3122
+  surface: 马克V型坦克的圆形支撑框架
+  type: work
+  sub_type: machine
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 21
+  section: 武器与火炮
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L21 马克V型坦克的圆形支撑框架
+  merged_into: ''
+  card: mark-v-tank-trench-frame
+  admission:
+    assertion: L21 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3123
+  surface: 焦施耐德型坦克
+  type: work
+  sub_type: machine
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 21
+  section: 武器与火炮
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L21 焦施耐德型坦克
+  merged_into: ''
+  card: char-schneider
+  admission:
+    assertion: L21 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3124
+  surface: 德国潜艇战
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 25
+  section: 海上战争
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L25 德国潜艇战
+  merged_into: ''
+  card: u-boat-warfare
+  admission:
+    assertion: L25 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3125
+  surface: 1915年卢西塔尼亚号被击沉
+  type: event
+  sub_type: war
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 25
+  section: 海上战争
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L25 1915年卢西塔尼亚号被击沉
+  merged_into: ''
+  card: lusitania-1915
+  admission:
+    assertion: L25 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3126
+  surface: UA潜艇
+  type: work
+  sub_type: machine
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 25
+  section: 海上战争
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L25 UA潜艇
+  merged_into: ''
+  card: ua-submarine
+  admission:
+    assertion: L25 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3127
+  surface: 一战期间飞机设计的质变
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 29
+  section: 空中战争
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L29 一战期间飞机设计的质变
+  merged_into: ''
+  card: aircraft-design-wwi
+  admission:
+    assertion: L29 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3128
+  surface: 杰弗里·德·哈维兰
+  type: person
+  sub_type: engineer
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 31
+  section: 空中战争
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L31 杰弗里·德·哈维兰
+  merged_into: ''
+  card: geoffrey-de-havilland
+  admission:
+    assertion: L31 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3129
+  surface: DH4双翼飞机
+  type: work
+  sub_type: machine
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 41
+  section: 空中战争
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L41 DH4双翼飞机
+  merged_into: ''
+  card: dh4
+  admission:
+    assertion: L41 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3130
+  surface: 索普维斯骆驼型飞机
+  type: work
+  sub_type: machine
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 41
+  section: 空中战争
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L41 索普维斯骆驼型飞机
+  merged_into: ''
+  card: sopwith-camel
+  admission:
+    assertion: L41 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3131
+  surface: 路易斯－夏尔乐·布雷盖
+  type: person
+  sub_type: engineer
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 31
+  section: 空中战争
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L31 路易斯－夏尔乐·布雷盖
+  merged_into: ''
+  card: louis-charles-breguet
+  admission:
+    assertion: L31 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3132
+  surface: 宝玑14型飞机
+  type: work
+  sub_type: machine
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 43
+  section: 空中战争
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L43 宝玑14型飞机
+  merged_into: ''
+  card: breguet-14
+  admission:
+    assertion: L43 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3133
+  surface: 航空运输公司
+  type: institution
+  sub_type: firm
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 43
+  section: 空中战争
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L43 航空运输公司
+  merged_into: ''
+  card: compagnie-des-messageries-aeriennes
+  admission:
+    assertion: L43 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3134
+  surface: 纽波特11型飞机
+  type: work
+  sub_type: machine
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 43
+  section: 空中战争
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L43 纽波特11型飞机
+  merged_into: ''
+  card: nieuport-11
+  admission:
+    assertion: L43 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3135
+  surface: 安东尼·福克
+  type: person
+  sub_type: engineer
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 41
+  section: 空中战争
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L41 安东尼·福克
+  merged_into: ''
+  card: anthony-fokker
+  admission:
+    assertion: L41 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3136
+  surface: 射击电动协调装置
+  type: term
+  sub_type: technique_term
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 51
+  section: 空中战争
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L51 射击电动协调装置
+  merged_into: ''
+  card: interrupter-gear
+  admission:
+    assertion: L51 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3137
+  surface: 福克E1型飞机
+  type: work
+  sub_type: machine
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 51
+  section: 空中战争
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L51 福克E1型飞机
+  merged_into: ''
+  card: fokker-e1
+  admission:
+    assertion: L51 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3138
+  surface: 雨果·容克斯
+  type: person
+  sub_type: engineer
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 51
+  section: 空中战争
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L51 雨果·容克斯
+  merged_into: ''
+  card: hugo-junkers
+  admission:
+    assertion: L51 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3139
+  surface: 容克斯J1型单翼飞机
+  type: work
+  sub_type: machine
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 51
+  section: 空中战争
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L51 容克斯J1型单翼飞机
+  merged_into: ''
+  card: junkers-j1
+  admission:
+    assertion: L51 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3140
+  surface: 斐迪南·冯·齐柏林
+  type: person
+  sub_type: inventor
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 55
+  section: 空中战争
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L55 斐迪南·冯·齐柏林
+  merged_into: ''
+  card: ferdinand-von-zeppelin
+  admission:
+    assertion: L55 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3141
+  surface: 齐柏林飞艇
+  type: work
+  sub_type: machine
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 55
+  section: 空中战争
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L55 齐柏林飞艇
+  merged_into: ''
+  card: zeppelin
+  admission:
+    assertion: L55 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3142
+  surface: 巴恩斯·沃利斯
+  type: person
+  sub_type: engineer
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 61
+  section: 空中战争
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L61 巴恩斯·沃利斯
+  merged_into: ''
+  card: barnes-wallis
+  admission:
+    assertion: L61 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3143
+  surface: R80飞艇
+  type: work
+  sub_type: machine
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 61
+  section: 空中战争
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L61 R80飞艇
+  merged_into: ''
+  card: r80-airship
+  admission:
+    assertion: L61 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3144
+  surface: 宣传
+  type: term
+  sub_type: style_term
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 65
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L65 宣传
+  merged_into: ''
+  card: propaganda-term
+  admission:
+    assertion: L65 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3145
+  surface: 战时宣传的新技术
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 65
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L65 战时宣传的新技术
+  merged_into: ''
+  card: wartime-propaganda-techniques
+  admission:
+    assertion: L65 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3146
+  surface: 国内外宣传的不同目的
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 67
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L67 国内外宣传的不同目的
+  merged_into: ''
+  card: domestic-propaganda-aims
+  admission:
+    assertion: L67 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3147
+  surface: 德国战时新闻办公室
+  type: institution
+  sub_type: firm
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 69
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L69 德国战时新闻办公室
+  merged_into: ''
+  card: german-war-news-office
+  admission:
+    assertion: L69 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3148
+  surface: 查尔斯F.G.马斯特曼
+  type: person
+  sub_type: reformer
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 69
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L69 查尔斯F.G.马斯特曼
+  merged_into: ''
+  card: charles-f-g-masterman
+  admission:
+    assertion: L69 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3149
+  surface: 英国战时宣传部
+  type: institution
+  sub_type: firm
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 69
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L69 英国战时宣传部
+  merged_into: ''
+  card: british-war-propaganda-bureau
+  admission:
+    assertion: L69 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3150
+  surface: 赫伯特·乔治·威尔斯
+  type: person
+  sub_type: scholar
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 69
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L69 赫伯特·乔治·威尔斯
+  merged_into: ''
+  card: h-g-wells
+  admission:
+    assertion: L69 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3151
+  surface: 阿瑟·柯南道尔
+  type: person
+  sub_type: scholar
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 69
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L69 阿瑟·柯南道尔
+  merged_into: ''
+  card: arthur-conan-doyle
+  admission:
+    assertion: L69 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3152
+  surface: 路易斯·雷马克斯
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 69
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L69 路易斯·雷马克斯
+  merged_into: ''
+  card: louis-raemakers
+  admission:
+    assertion: L69 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3153
+  surface: 英国信息科与政府信息部
+  type: institution
+  sub_type: firm
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 69
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L69 英国信息科与政府信息部
+  merged_into: ''
+  card: department-of-information-1917
+  admission:
+    assertion: L69 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3154
+  surface: 比弗布鲁克勋爵
+  type: person
+  sub_type: merchant
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 69
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L69 比弗布鲁克勋爵
+  merged_into: ''
+  card: lord-beaverbrook
+  admission:
+    assertion: L69 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3155
+  surface: 洛德·诺斯克利夫
+  type: person
+  sub_type: merchant
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 69
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L69 洛德·诺斯克利夫
+  merged_into: ''
+  card: lord-northcliffe
+  admission:
+    assertion: L69 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3156
+  surface: 英国招募委员会
+  type: institution
+  sub_type: firm
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 71
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L71 英国招募委员会
+  merged_into: ''
+  card: parliamentary-recruiting-committee
+  admission:
+    assertion: L71 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3157
+  surface: 艾尔弗雷德·利特
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 71
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L71 艾尔弗雷德·利特
+  merged_into: ''
+  card: alfred-leete
+  admission:
+    assertion: L71 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3158
+  surface: 基奇纳勋爵招募海报
+  type: work
+  sub_type: model
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 71
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L71 基奇纳勋爵招募海报
+  merged_into: ''
+  card: kitchener-poster
+  admission:
+    assertion: L71 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3159
+  surface: E.V.凯利
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 71
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L71 E.V.凯利
+  merged_into: ''
+  card: e-v-kealy
+  admission:
+    assertion: L71 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3160
+  surface: 《爸爸，你在战争中做了什么？》
+  type: work
+  sub_type: model
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 71
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L71 《爸爸，你在战争中做了什么？》
+  merged_into: ''
+  card: daddy-what-did-you-do-poster
+  admission:
+    assertion: L71 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3161
+  surface: 萨维尔·卢姆利
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 71
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L71 萨维尔·卢姆利
+  merged_into: ''
+  card: savile-lumley
+  admission:
+    assertion: L71 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3162
+  surface: 弗兰克·布兰格温
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 71
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L71 弗兰克·布兰格温
+  merged_into: ''
+  card: frank-brangwyn-ch19
+  admission:
+    assertion: L71 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3163
+  surface: 美国公共信息委员会
+  type: institution
+  sub_type: firm
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 73
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L73 美国公共信息委员会
+  merged_into: ''
+  card: committee-on-public-information
+  admission:
+    assertion: L73 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3164
+  surface: 乔治·克瑞尔
+  type: person
+  sub_type: reformer
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 73
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L73 乔治·克瑞尔
+  merged_into: ''
+  card: george-creel
+  admission:
+    assertion: L73 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3165
+  surface: 绘画宣传部
+  type: institution
+  sub_type: firm
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 73
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L73 绘画宣传部
+  merged_into: ''
+  card: division-of-pictorial-publicity
+  admission:
+    assertion: L73 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3166
+  surface: 查尔斯·丹吉布森（战时海报组织者）
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 73
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L73 查尔斯·丹吉布森（战时海报组织者）
+  merged_into: ''
+  card: charles-dana-gibson-ch19
+  admission:
+    assertion: L73 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3167
+  surface: 插画家协会
+  type: institution
+  sub_type: academy
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 73
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L73 插画家协会
+  merged_into: ''
+  card: society-of-illustrators-1901
+  admission:
+    assertion: L73 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3168
+  surface: 美国战时海报的产量与风格
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 73
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L73 美国战时海报的产量与风格
+  merged_into: ''
+  card: us-poster-production
+  admission:
+    assertion: L73 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3169
+  surface: 《我需要你加入美军》
+  type: work
+  sub_type: model
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 75
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L75 《我需要你加入美军》
+  merged_into: ''
+  card: uncle-sam-poster
+  admission:
+    assertion: L75 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3170
+  surface: 詹姆斯·蒙哥马利·弗拉格（战时海报）
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 75
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L75 詹姆斯·蒙哥马利·弗拉格（战时海报）
+  merged_into: ''
+  card: james-montgomery-flagg-ch19
+  admission:
+    assertion: L75 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3171
+  surface: 霍华德·钱德勒·克里斯蒂（战时海报）
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 75
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L75 霍华德·钱德勒·克里斯蒂（战时海报）
+  merged_into: ''
+  card: howard-chandler-christy-ch19
+  admission:
+    assertion: L75 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3172
+  surface: 约瑟夫·里因德克
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 73
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L73 约瑟夫·里因德克
+  merged_into: ''
+  card: joseph-c-leyendecker
+  admission:
+    assertion: L73 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3173
+  surface: 路易·费彻
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 73
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L73 路易·费彻
+  merged_into: ''
+  card: louis-fancher
+  admission:
+    assertion: L73 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3174
+  surface: 罗伯特·怀尔德克
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 73
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L73 罗伯特·怀尔德克
+  merged_into: ''
+  card: robert-wildhack
+  admission:
+    assertion: L73 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3175
+  surface: 弗雷德·库珀
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 73
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L73 弗雷德·库珀
+  merged_into: ''
+  card: fred-cooper
+  admission:
+    assertion: L73 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3176
+  surface: 美国海报中的种族刻板印象
+  type: concept
+  sub_type: ideology
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 75
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L75 美国海报中的种族刻板印象
+  merged_into: ''
+  card: us-poster-racial-stereotypes
+  admission:
+    assertion: L75 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3177
+  surface: 亨利·罗利
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 75
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L75 亨利·罗利
+  merged_into: ''
+  card: henry-raleigh
+  admission:
+    assertion: L75 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3178
+  surface: 约翰·沃伦·诺顿
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 75
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L75 约翰·沃伦·诺顿
+  merged_into: ''
+  card: john-warren-norton
+  admission:
+    assertion: L75 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3179
+  surface: 哈利·R.霍普斯
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 75
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L75 哈利·R.霍普斯
+  merged_into: ''
+  card: h-r-hopps
+  admission:
+    assertion: L75 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3180
+  surface: 海报之友协会
+  type: institution
+  sub_type: academy
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 81
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L81 海报之友协会
+  merged_into: ''
+  card: friends-of-the-poster
+  admission:
+    assertion: L81 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3181
+  surface: 德国战时海报的主要设计师
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 81
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L81 德国战时海报的主要设计师
+  merged_into: ''
+  card: german-war-poster-designers
+  admission:
+    assertion: L81 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3182
+  surface: 战时德国海报的黑字母
+  type: concept
+  sub_type: style_concept
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 81
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L81 战时德国海报的黑字母
+  merged_into: ''
+  card: german-blackletter-war-posters
+  admission:
+    assertion: L81 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3183
+  surface: 德国战争贷款与基金海报
+  type: work
+  sub_type: model
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 83
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L83 德国战争贷款与基金海报
+  merged_into: ''
+  card: war-loan-posters
+  admission:
+    assertion: L83 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3184
+  surface: 卢顿多夫基金海报
+  type: work
+  sub_type: model
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 85
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L85 卢顿多夫基金海报
+  merged_into: ''
+  card: ludendorff-fund-poster
+  admission:
+    assertion: L85 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3185
+  surface: 朱尔斯·让·路易·福兰
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 87
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L87 朱尔斯·让·路易·福兰
+  merged_into: ''
+  card: jules-jean-louis-forain
+  admission:
+    assertion: L87 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3186
+  surface: 亚伯·费夫雷
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 87
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L87 亚伯·费夫雷
+  merged_into: ''
+  card: abel-faivre
+  admission:
+    assertion: L87 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3187
+  surface: 米哈利·比罗
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 87
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L87 米哈利·比罗
+  merged_into: ''
+  card: mihaly-biro
+  admission:
+    assertion: L87 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3188
+  surface: 战时海报与先锋运动的脱节
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 87
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L87 战时海报与先锋运动的脱节
+  merged_into: ''
+  card: poster-design-vs-avant-garde
+  admission:
+    assertion: L87 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C3189
+  surface: 约瑟夫·彭内尔
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 75
+  section: 宣传
+  status: build
+  reason: 人工精读补录：1.3.18 第 19 章，L75 约瑟夫·彭内尔
+  merged_into: ''
+  card: joseph-pennell
+  admission:
+    assertion: L75 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡

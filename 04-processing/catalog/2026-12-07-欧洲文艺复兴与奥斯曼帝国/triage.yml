@@ -1,0 +1,5744 @@
+meta:
+  workdir: 2026-12-07-欧洲文艺复兴与奥斯曼帝国
+  source: 02-sources/margolin-world-design-history/ch06/original.md
+  generated: '2026-12-07'
+  rules_version: 1.3.12
+  total: 257
+  note: 欧洲文艺复兴与奥斯曼帝国：1.3.12 逐小节精读，人工裁定建卡，脚本只排版落盘。原始 OCR 照录，图版页书影排除取证。
+items:
+- id: C268
+  surface: 文艺复兴与中世纪非断裂说
+  type: concept
+  sub_type: periodization
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 7
+  - 9
+  - 15
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L7/L9/L15 分期观念
+  merged_into: ''
+  card: renaissance-continuity-debate
+  admission:
+    assertion: L7 给出质疑与时代跨度、L9 给出印刷术与古典复兴的因果、L15 给出术语适用范围的修正，共 4 处独立陈述
+    endpoint: concept 类端点：一个关于历史分期的可陈述论断，不是器物或事件
+    distinction: 与 ch04「中世纪」相关卡不同指：那些卡讲中世纪的生产与制度，本卡讲后世对中世纪与文艺复兴关系的史学判断
+    role_gate: subject，可建卡
+- id: C269
+  surface: 培根的机械艺术观
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 21
+  - 23
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L21/L23 机械艺术观
+  merged_into: ''
+  card: bacon-mechanical-arts
+  admission:
+    assertion: L21 给出观察转向、机械工具象征化、劳动力组织三层陈述，L23 给出《伟大的复兴》里理论与实践的区分，共 4 处
+    endpoint: concept 类端点：需多个术语才能说清的观念，非单件器物
+    distinction: 与 C271 劳动分工卡不同指：本卡讲观念如何改变对机器的看法，彼卡讲分工实践早于工厂系统
+    role_gate: subject，可建卡
+- id: C270
+  surface: 伽利略的机械比例理论
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 27
+  - 29
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L27/L29 比例理论
+  merged_into: ''
+  card: galileo-scaling-theory
+  admission:
+    assertion: L29 给出问题、证明、推广、意义四层独立陈述，L27 补出被挑战的机械著作语境
+    endpoint: concept 类端点：一个可复述的理论命题及其推导链
+    distinction: 与 ch04 的中世纪机械卡不同指：那些卡记装置，本卡记关于尺度与承载力的理论
+    role_gate: subject，可建卡
+- id: C271
+  surface: 劳动分工早于工厂系统
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 31
+  - 33
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L31/L33 劳动分工
+  merged_into: ''
+  card: petty-division-of-labor
+  admission:
+    assertion: L31 给出时序判断、分派方式、工序拆分三处陈述，L33 给出市场整合背景
+    endpoint: concept 类端点：关于生产组织方式及其时间位置的论断
+    distinction: 与 C269 机械艺术观不同指：本卡是分工实践的描述，不是机器象征的观念史
+    role_gate: subject，可建卡
+- id: C272
+  surface: 素描（disegno）作为心智力
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 41
+  - 43
+  - 47
+  - 49
+  section: 意大利
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L41/L43/L47/L49 素描观念
+  merged_into: ''
+  card: disegno-concept
+  admission:
+    assertion: L41 定义与心智力、L43 汉兰达扩展、L47 工坊委托资格、L49 对后世制图指导的影响，共 5 处独立陈述
+    endpoint: concept 类端点：需 disegno / 心智力 / 判断力多个术语才能说清
+    distinction: 与 C268 分期观念不同指：本卡是艺术生产的理论范畴，不是历史分期
+    role_gate: subject，可建卡
+- id: C273
+  surface: 韦罗基奥铜质灯台
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 53
+  - 55
+  section: 意大利
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L53/L55 铜质灯台
+  merged_into: ''
+  card: verrocchio-candlestick
+  admission:
+    assertion: L53 给委托方、年份、场所与纪念意涵，L55 给模具、蜡饰、铸铜、打磨组装的工序，共 5 处独立陈述
+    endpoint: work 类端点：一件被制作、可移动、可观看的具体器物
+    distinction: 与 C274 达·芬奇卡不同指：本卡是器物与工序，彼卡是人物职业角色
+    role_gate: subject，可建卡
+- id: C274
+  surface: 达·芬奇的工坊与工程师角色
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 64
+  - 66
+  - 68
+  - 70
+  - 72
+  section: 意大利
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L64/L66/L68/L70/L72 达·芬奇
+  merged_into: ''
+  card: leonardo-workshop-role
+  admission:
+    assertion: L64 生卒与学徒、行会，L66 自荐职业，L70 创新领域，L72 图纸内容，共 5 处独立陈述
+    endpoint: person 类端点：有生卒、有职业、有可指认活动的人物
+    distinction: 与 ch04 加扎利卡不同指：本章重点在工坊训练与赞助体制下的角色，不是机械装置的作者身份
+    role_gate: subject，可建卡
+- id: C275
+  surface: 威尼斯军械厂水道生产线
+  type: procedure
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 80
+  - 82
+  section: 意大利
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L80/L82 威尼斯军械厂
+  merged_into: ''
+  card: venetian-arsenal-production
+  admission:
+    assertion: L80 给工业化手段与生产线，L82 给三步工序、补给方式、产能，共 4 处独立陈述
+    endpoint: procedure 类端点：可重复、有角色与步骤的制造流程
+    distinction: 与 ch05 兵马俑模块化生产不同指：本卡是带移动产线与标准件的船舶装配流程，不是陶俑模块组合
+    role_gate: subject，可建卡
+- id: C276
+  surface: 卡索奈长箱
+  type: work
+  sub_type: furniture
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 74
+  section: 意大利
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L74 卡索奈长箱
+  merged_into: ''
+  card: cassone-chest
+  admission:
+    assertion: L74 给名称与使用场景、成对与传承、装饰与绘画分工、题材来源，共 4 处独立陈述
+    endpoint: work 类端点：一件被制作、可移动、可观看的家具
+    distinction: 与 C273 铜质灯台不同指：本卡是木质家具与绘画委托，彼卡是失蜡铸铜陈设器
+    role_gate: subject，可建卡
+- id: C277
+  surface: 慕拉诺玻璃产业
+  type: institution
+  sub_type: workshop
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 76
+  - 78
+  section: 意大利
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L76/L78 慕拉诺玻璃
+  merged_into: ''
+  card: murano-glass-industry
+  admission:
+    assertion: L76 给地点与行业地位、L78 给从业规模、技术来源与式样转变，共 4 处独立陈述
+    endpoint: institution 类端点：有场所、有从业群体、有持续生产活动的产业组织
+    distinction: 与 C275 威尼斯军械厂不同指：本卡是玻璃产业与风格，彼卡是造船工序与产线
+    role_gate: subject，可建卡
+- id: C278
+  surface: 卡拉维尔轻帆船
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 95
+  section: 葡萄牙和西班牙
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L95 卡拉维尔轻帆船
+  merged_into: ''
+  card: caravel
+  admission:
+    assertion: L95 给年代与设计归属、委托/使用者、形制三要素、技术史定位，共 4 处独立陈述
+    endpoint: work 类端点：有明确形制、可指认的具体船型
+    distinction: 与 C279 克拉克大帆船不同指：本卡是两到三桅三角帆的轻型探险船，彼卡是三到四桅大吨位远洋船
+    role_gate: subject，可建卡
+- id: C279
+  surface: 克拉克大帆船
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 97
+  section: 葡萄牙和西班牙
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L97 克拉克大帆船
+  merged_into: ''
+  card: carrack
+  admission:
+    assertion: L97 给替代关系与年代、形制三要素、设计用途、帆索具改进，共 4 处独立陈述
+    endpoint: work 类端点：有明确形制与用途的具体船型
+    distinction: 与 C278 卡拉维尔不同指：本卡是大吨位远洋船，且明确为取代关系
+    role_gate: subject，可建卡
+- id: C280
+  surface: 西班牙雕花立橱
+  type: work
+  sub_type: furniture
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 101
+  section: 葡萄牙和西班牙
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L101 雕花立橱
+  merged_into: ''
+  card: vargueno-cabinet
+  admission:
+    assertion: L101 给名称年代与形制、镶嵌材料、风格归属、家具设计背景，共 4 处独立陈述
+    endpoint: work 类端点：一件可移动、有明确材质与形制的家具
+    distinction: 与 C276 卡索奈长箱不同指：本卡是西班牙立式橱柜与几何镶嵌，彼卡是意大利婚礼长箱与叙事绘画
+    role_gate: subject，可建卡
+- id: C281
+  surface: 荷兰东印度公司
+  type: institution
+  sub_type: firm
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 110
+  section: 荷兰
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L110 荷兰东印度公司
+  merged_into: ''
+  card: dutch-east-india-company
+  admission:
+    assertion: L110 给成立时间、公司性质、授权范围、国家权力四项独立陈述
+    endpoint: institution 类端点：有成立年份、授权方与组织职能的公司
+    distinction: 与 C288 英国东印度公司不同指：成立年份 1602 对 1600、授权方荷兰政府对英国政府，两家不合并
+    role_gate: subject，可建卡
+- id: C282
+  surface: 荷兰快速平底船
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 110
+  section: 荷兰
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L110 快速平底船
+  merged_into: ''
+  card: fluyt
+  admission:
+    assertion: L110 给发明动机与历史定位、形制三要素、与克拉克帆船的用途区别、货舱功能，共 4 处独立陈述
+    endpoint: work 类端点：有明确形制与用途的具体船型
+    distinction: 与 C279 克拉克大帆船不同指：本卡是专用货运、少船员、低成本，彼卡兼顾贸易与战争
+    role_gate: subject，可建卡
+- id: C283
+  surface: 塞里尼盐罐
+  type: work
+  sub_type: vessel
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 118
+  - 120
+  section: 法国
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L118/L120 塞里尼盐罐
+  merged_into: ''
+  card: cellini-salt-cellar
+  admission:
+    assertion: L118 给模具来源、作者履历、材质与年代、两主形象的器物构造，L120 给装饰意图，共 5 处独立陈述
+    endpoint: work 类端点：一件有明确材质、形制与委托对象的可移动器物
+    distinction: 与 C273 铜质灯台不同指：本卡是黄金珐琅肖像器物与宫廷取悦功能，彼卡是铸铜工序与城市纪念意涵
+    role_gate: subject，可建卡
+- id: C284
+  surface: 科博特的国家制造体系
+  type: concept
+  sub_type: ideology
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 122
+  - 126
+  section: 法国
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L122/L126 国家制造体系
+  merged_into: ''
+  card: colbert-state-manufacturing
+  admission:
+    assertion: L122 给定性与政策目标、L126 给标准法规、指南监察与后果评价，共 5 处独立陈述
+    endpoint: concept 类端点：需「国家经济主义 / 质量标准 / 行会体系」多个术语才能说清的制度观念
+    distinction: 与 C285 哥白林厂不同指：本卡是跨行业的制度，彼卡是具体皇家工厂
+    role_gate: subject，可建卡
+- id: C285
+  surface: 哥白林皇家家具工厂
+  type: institution
+  sub_type: workshop
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 128
+  - 130
+  section: 法国
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L128/L130 哥白林厂
+  merged_into: ''
+  card: gobelins-manufactory
+  admission:
+    assertion: L128 给正式名称、改制缘起与主事任命，L130 给工匠构成与承制范围，共 4 处独立陈述
+    endpoint: institution 类端点：有正式名称、有主事、有工匠群体与承制职能的皇家工厂
+    distinction: 与 C284 国家制造体系不同指：本卡是单一工厂的组织史，彼卡是跨行业制度
+    role_gate: subject，可建卡
+- id: C286
+  surface: 布勒风格
+  type: term
+  sub_type: style_term
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 134
+  section: 法国
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L134 布勒风格
+  merged_into: ''
+  card: boulle-style
+  admission:
+    assertion: L134 给名称与传播、工艺定义、语义扩展、所关联的巴洛克风格，共 4 处独立陈述
+    endpoint: term 类端点：可下定义、指向一个具体风格词
+    distinction: 与 C285 哥白林厂不同指：本卡是风格术语，彼卡是生产机构
+    role_gate: subject，可建卡
+- id: C287
+  surface: 英国羊毛出口与家庭手工业转型
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 144
+  - 146
+  section: 英国
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L144/L146 英国羊毛转型
+  merged_into: ''
+  card: english-wool-domestic-industry
+  admission:
+    assertion: L144 给两阶段出口结构变化、L146 给行业主体、家庭手工业扩张与行会关系，共 5 处独立陈述
+    endpoint: concept 类端点：一个关于产业结构演变的论述，不是单件器物或单一事件
+    distinction: 与 C284 科博特体系不同指：本卡描述市场驱动的分散生产，彼卡是国家主导的标准化制造
+    role_gate: subject，可建卡
+- id: C288
+  surface: 英国东印度公司
+  type: institution
+  sub_type: firm
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 148
+  section: 英国
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L148 英国东印度公司
+  merged_into: ''
+  card: british-east-india-company
+  admission:
+    assertion: L148 给公司地位、成立年份与经营范围、设立主体、对华贸易，共 4 处独立陈述
+    endpoint: institution 类端点：有成立年份、设立主体与经营职能的公司
+    distinction: 与 C281 荷兰东印度公司不同指：1600 对 1602，英国政府对荷兰政府授权，且本章对两家给出的职能描述不同
+    role_gate: subject，可建卡
+- id: C289
+  surface: 英国无双柜
+  type: work
+  sub_type: furniture
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 154
+  section: 英国
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L154 无双柜
+  merged_into: ''
+  card: nonesuch-chest
+  admission:
+    assertion: L154 给名称与命名来源、镶嵌形式与影响、生产来源、市场面向，共 4 处独立陈述
+    endpoint: work 类端点：一件可移动、有命名与可描述装饰的家具
+    distinction: 与 C290 抽屉柜不同指：本卡是带建筑镶嵌的储藏箱，彼卡是抽屉结构创新
+    role_gate: subject，可建卡
+- id: C290
+  surface: 英国抽屉柜与高脚橱柜
+  type: work
+  sub_type: furniture
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 158
+  section: 英国
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L158 抽屉柜与高脚橱柜
+  merged_into: ''
+  card: drawer-chest-tallboys
+  admission:
+    assertion: L158 给创新年代、结构改造、后续演变、命名与地域差异，共 4 处独立陈述
+    endpoint: work 类端点：有明确结构与名称演变的具体家具类型
+    distinction: 与 C289 无双柜不同指：本卡是抽屉结构创新，彼卡是建筑镶嵌储藏箱
+    role_gate: subject，可建卡
+- id: C291
+  surface: 古腾堡活字印刷体系
+  type: procedure
+  sub_type: printing
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 168
+  - 176
+  - 180
+  section: 德国
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L168/L176/L180 古腾堡活字印刷
+  merged_into: ''
+  card: gutenberg-movable-type
+  admission:
+    assertion: L168 给方法与雕版前提、L176 给三要素与凸模工序、L180 给油墨与印刷机来源，共 5 处独立陈述
+    endpoint: procedure 类端点：可重复、有步骤、有材料与设备的印刷流程
+    distinction: 与 C293 凹雕术不同指：本卡是凸版活字，彼卡是铜版凹雕，本章明言两者相反
+    role_gate: subject，可建卡
+- id: C292
+  surface: 古腾堡《圣经》（四十二行本）
+  type: publication
+  sub_type: monograph
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 188
+  - 190
+  section: 德国
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L188/L190 古腾堡圣经
+  merged_into: ''
+  card: gutenberg-bible
+  admission:
+    assertion: L188 给书名、年份与出版主体，L190 给版式与手工补印边界，L192 补后续书目，共 5 处独立陈述
+    endpoint: publication 类端点：经刊行、有书目身份与可描述版式的印本
+    distinction: 与 C294《纽伦堡纪事》不同指：本卡是活字排印的《圣经》，彼卡是木刻插图本书
+    role_gate: reference，可建卡（本章为二手转述，非一手文献）
+- id: C293
+  surface: 凹雕术（铜版印刷）
+  type: procedure
+  sub_type: printing
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 194
+  - 196
+  section: 德国
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L194/L196 凹雕术
+  merged_into: ''
+  card: intaglio-printmaking
+  admission:
+    assertion: L194 给出现地域与技术定位、凹线制作步骤、与凸版的区别，L196 给意大利技术来源与产品，共 5 处独立陈述
+    endpoint: procedure 类端点：可重复、有材料与步骤的印刷流程
+    distinction: 与 C291 活字印刷不同指：本卡是凹版，彼卡是凸版，本章明言相反
+    role_gate: subject，可建卡
+- id: C294
+  surface: 《纽伦堡纪事》
+  type: publication
+  sub_type: monograph
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 202
+  section: 德国
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L202 纽伦堡纪事
+  merged_into: ''
+  card: nuremberg-chronicle
+  admission:
+    assertion: L202 给书名年代、著者、出版商、插图数量、插图制作者，共 5 处独立陈述
+    endpoint: publication 类端点：经刊行、有书目身份与可核版式数据的印本
+    distinction: 与 C292 古腾堡圣经不同指：本卡是木刻插图本，彼卡是活字排印本
+    role_gate: reference，可建卡（本章为二手转述）
+- id: C295
+  surface: 安东·克伯格印刷公司
+  type: institution
+  sub_type: publisher
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 202
+  section: 德国
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L202 克伯格公司
+  merged_into: ''
+  card: koberger-firm
+  admission:
+    assertion: L202 给名称与地点、行业地位、规模与工种、雕版复用策略，共 4 处独立陈述
+    endpoint: institution 类端点：有名称、有雇佣规模与出版职能的企业
+    distinction: 与 C294《纽伦堡纪事》不同指：本卡是出版机构，彼卡是其出版的具体图书
+    role_gate: subject，可建卡
+- id: C296
+  surface: 九十五条论纲与印刷传播
+  type: event
+  sub_type: reform
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 206
+  section: 德国
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L206 九十五条论纲
+  merged_into: ''
+  card: luther-ninety-five-theses
+  admission:
+    assertion: L206 给时间地点与行为、主要人物、印刷助推的归因、传播后果，共 4 处独立陈述
+    endpoint: event 类端点：一次性、有日期、有参与者与结果的历史事件
+    distinction: 与 ch04 宗教抄写工坊卡不同指：本卡是印刷媒介引发的事件扩散，不是抄写生产组织
+    role_gate: subject，可建卡
+- id: C297
+  surface: 斯温海姆—帕纳茨罗马字体
+  type: term
+  sub_type: script
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 312
+  - 314
+  section: 意大利·印刷
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L312/L314 罗马字体
+  merged_into: ''
+  card: roman-type-sweynheym-pannartz
+  admission:
+    assertion: L312 给字体构成、与 Textura 的区别、卡洛林小草书体背景，L314 给并用范围与德国传统，共 5 处独立陈述
+    endpoint: term 类端点：可下定义、指向具体字体名的字体术语
+    distinction: 与 C298 简森罗马字模不同指：本卡是苏比亚克首次组合成形，彼卡是以排版原则而非手抄本为依据的字模
+    role_gate: subject，可建卡
+- id: C298
+  surface: 简森罗马字模
+  type: term
+  sub_type: script
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 360
+  section: 意大利·印刷
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L360 简森罗马字模
+  merged_into: ''
+  card: jenson-roman-type
+  admission:
+    assertion: L360 给字模对象与评价、设计原则、对手抄传统的突破、版面效果，共 4 处独立陈述
+    endpoint: term 类端点：可下定义、指向具体字模的字体术语
+    distinction: 与 C297 苏比亚克罗马字体不同指：本卡强调以排版原则脱离手抄本，彼卡是首次把碑文大写与圆形小草书体组合成形
+    role_gate: subject，可建卡
+- id: C299
+  surface: 阿尔丁出版社
+  type: institution
+  sub_type: publisher
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 362
+  section: 意大利·印刷
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L362 阿尔丁出版社
+  merged_into: ''
+  card: aldine-press
+  admission:
+    assertion: L362 给成立年份与名称、创办人与字体推广定位、出版目录、范围说明，共 4 处独立陈述
+    endpoint: institution 类端点：有成立年份、创办人与出版职能的出版社
+    distinction: 与 C295 克伯格公司不同指：本卡以罗马字体规范与古典文学出版为职能，彼卡以大规模木刻插图生产为特征
+    role_gate: subject，可建卡
+- id: C300
+  surface: 格里夫斜体字
+  type: term
+  sub_type: script
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 369
+  section: 意大利·印刷
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L369 格里夫斜体字
+  merged_into: ''
+  card: italic-type-griffo
+  admission:
+    assertion: L369 给首创归属、书体来源、现代用法边界、与口袋书的关系，共 4 处独立陈述
+    endpoint: term 类端点：可下定义、指向具体字体名的术语
+    distinction: 与 C297 罗马字体不同指：本卡是草体衍生的辅助字体，彼卡是碑文大写与圆形小草书体的组合
+    role_gate: subject，可建卡
+- id: C301
+  surface: 《寻爱绮梦》
+  type: publication
+  sub_type: monograph
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 371
+  - 415
+  section: 意大利·印刷
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L371/L415 寻爱绮梦
+  merged_into: ''
+  card: hypnerotomachia-poliphili
+  admission:
+    assertion: L371 给书名与作者、内容、在阿尔丁书目中的位置，L415 给排版史定位，共 5 处独立陈述
+    endpoint: publication 类端点：经刊行、有书名与可描述版式的印本
+    distinction: 与 C294《纽伦堡纪事》不同指：本章明确把两者的排版（简洁留白 vs 拥挤）作对比，不合并
+    role_gate: reference，可建卡（本章为二手转述）
+- id: C302
+  surface: 《鲜花遍野》
+  type: publication
+  sub_type: monograph
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 425
+  - 511
+  section: 法国·印刷
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L425/L511 鲜花遍野
+  merged_into: ''
+  card: tory-champ-fleury
+  admission:
+    assertion: L425 给书名性质、作者与年份、任命关联，L511 给理论内容与版式特征，共 5 处独立陈述
+    endpoint: publication 类端点：经刊行、有书名与可描述内容的理论文本
+    distinction: 与 C303 皇家罗马字体不同指：本卡是字体理论著作，彼卡是具体字母表设计
+    role_gate: reference，可建卡（本章为二手转述）
+- id: C303
+  surface: 皇家罗马字体
+  type: term
+  sub_type: script
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 554
+  section: 法国·印刷
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L554 皇家罗马字体
+  merged_into: ''
+  card: romain-du-roi
+  admission:
+    assertion: L554 给名称与刻字者、设计规则、与手抄字模的区别、设立背景、从纸到铜版的转换，共 5 处独立陈述
+    endpoint: term 类端点：可下定义、指向具体字母表名的字体术语
+    distinction: 与 C302《鲜花遍野》不同指：本卡是具体字母表设计，彼卡是字体理论著作
+    role_gate: subject，可建卡
+- id: C304
+  surface: 印刷商作为第一批制造业企业家
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 595
+  - 597
+  section: 后续进展
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L595/L597 印刷企业家
+  merged_into: ''
+  card: printing-entrepreneur
+  admission:
+    assertion: L597 给企业家定位、分工效率、市场化创新，L595 给经营规模与文化后果，共 5 处独立陈述
+    endpoint: concept 类端点：需「制造文化 / 劳动分工 / 市场化」多个术语才能说清的论断
+    distinction: 与 C271 劳动分工早于工厂系统不同指：本卡讲印刷业作为产业组织的历史地位，彼卡讲分工实践的时间前推
+    role_gate: subject，可建卡
+- id: C305
+  surface: 《伦敦宪报》
+  type: publication
+  sub_type: periodical
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 603
+  section: 后续进展
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L603 伦敦宪报
+  merged_into: ''
+  card: london-gazette
+  admission:
+    assertion: L603 给报纸名称与定位、创刊年、前身形态、早期刊名、最早正式报纸的对照，共 5 处独立陈述
+    endpoint: publication 类端点：连续刊行、有刊名与创刊年的期刊
+    distinction: 与 C292 古腾堡圣经不同指：本卡是定期出版物，彼卡是单本印本
+    role_gate: reference，可建卡（本章为二手转述）
+- id: C306
+  surface: 奥斯曼帝国
+  type: polity
+  sub_type: empire
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 609
+  - 611
+  - 619
+  section: 奥斯曼帝国
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L609/L611/L619 奥斯曼帝国
+  merged_into: ''
+  card: ottoman-empire
+  admission:
+    assertion: L609 给国力、命名来源与疆域，L611 给机构融合与定都，L619 给行会与史学修正，共 7 处独立陈述
+    endpoint: polity 类端点：可立法／征税／司法／外交、有疆域与都城的帝国
+    distinction: 与 ch03 拜占庭相关卡不同指：本卡是取代拜占庭的奥斯曼政体，不是其延续
+    role_gate: subject，可建卡
+- id: C307
+  surface: 托普卡皮宫殿
+  type: building
+  sub_type: palace
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 615
+  section: 奥斯曼帝国
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L615 托普卡皮宫殿
+  merged_into: ''
+  card: topkapi-palace
+  admission:
+    assertion: L615 给建筑性质、建成年份、居住规模、施工工种、陈设来源，共 5 处独立陈述
+    endpoint: building 类端点：被建造、不可移动、可进入的宫殿建筑
+    distinction: 与 C285 哥白林厂不同指：本卡是宫殿建筑，彼卡是为其类比对象供应家具的工厂
+    role_gate: subject，可建卡
+- id: C308
+  surface: 才艺人协会（Ehl-i-Hiref）
+  type: institution
+  sub_type: workshop
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 621
+  - 623
+  section: 奥斯曼帝国
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L621/L623 才艺人协会
+  merged_into: ''
+  card: ehl-i-hiref
+  admission:
+    assertion: L621 给名称、与行会的关系、规模时序、苏丹的监理，L623 给材料与产品，共 5 处独立陈述
+    endpoint: institution 类端点：有名称、成员、等级与报酬制度的宫廷工匠组织
+    distinction: 与 C306 奥斯曼帝国的行会描述不同指：本卡是宫廷直属团体，行会是自发组织且只作为对照
+    role_gate: subject，可建卡
+- id: C309
+  surface: saz 装饰风格
+  type: term
+  sub_type: style_term
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 625
+  section: 奥斯曼帝国
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L625 saz 风格
+  merged_into: ''
+  card: saz-style
+  admission:
+    assertion: L625 给名称与描述者、来源影响、母题内容、图案移植机制、相关风格，共 5 处独立陈述
+    endpoint: term 类端点：可下定义、指向具体风格名的术语
+    distinction: 与 C310 伊兹尼克瓷砖不同指：本卡是装饰风格，彼卡是陶瓷生产工序，本章明言陶工风格与皇家装饰工不同
+    role_gate: subject，可建卡
+- id: C310
+  surface: 伊兹尼克瓷砖生产
+  type: procedure
+  sub_type: ceramic
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 629
+  section: 伊兹尼克瓷砖与陶瓷
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L629 伊兹尼克瓷砖
+  merged_into: ''
+  card: iznik-tiles
+  admission:
+    assertion: L629 给产地与年代、工匠调拨与竞争目标、色彩序列、产量扩张、衰落条件，共 5 处独立陈述
+    endpoint: procedure 类端点：可重复、有材料、有产出与组织条件的陶瓷生产
+    distinction: 与 C309 saz 风格不同指：本章明言伊兹尼克陶工创造出与皇家装饰工不同的风格，生产与风格不合并
+    role_gate: subject，可建卡
+- id: C311
+  surface: 图格拉（Tughra）
+  type: term
+  sub_type: script
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 669
+  - 675
+  section: 书法、图书装饰与印刷
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L669/L675 图格拉
+  merged_into: ''
+  card: tughra
+  admission:
+    assertion: L669 给性质、词义与起源、权威功能、专职抄写员，L675 给美学倾向，共 5 处独立陈述
+    endpoint: term 类端点：可下定义、指向具体书法形式名的术语
+    distinction: 与 ch04 阿拉伯书法标准化卡不同指：本卡是皇家印玺式书法，不是书写规范体系
+    role_gate: subject，可建卡
+- id: C312
+  surface: 穆特菲卡出版社
+  type: institution
+  sub_type: publisher
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 683
+  - 687
+  section: 书法、图书装饰与印刷
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L683/L687 穆特菲卡出版社
+  merged_into: ''
+  card: muteferrika-press
+  admission:
+    assertion: L683 给设立年份、资助与许可条件，L687 给出书规模、选题方向与书目举例，共 5 处独立陈述
+    endpoint: institution 类端点：有设立者、年份、许可条件与出版目录的印刷机构
+    distinction: 与 C291 古腾堡活字印刷不同指：本卡是 18 世纪奥斯曼的出版机构与许可制度，彼卡是 15 世纪德国的印刷工艺
+    role_gate: subject，可建卡
+- id: C313
+  surface: 《印刷的效用》
+  type: publication
+  sub_type: monograph
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 685
+  section: 书法、图书装饰与印刷
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L685 印刷的效用
+  merged_into: ''
+  card: utility-of-printing
+  admission:
+    assertion: L685 给篇名与呈递场景、保存文档的论点、词典论点、对欧洲印本的批评，共 5 处独立陈述
+    endpoint: publication 类端点：有篇名、有可概述内容的文本
+    distinction: 与 C312 穆特菲卡出版社不同指：本卡是论证文本，彼卡是出版机构
+    role_gate: reference，可建卡（本章为二手转述）
+- id: C314
+  surface: 《平面设计史》
+  type: publication
+  sub_type: monograph
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 714
+  - 732
+  section: 参考文献
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L714/L732 文献卡
+  merged_into: ''
+  card: meggs-history-graphic-design
+  admission:
+    assertion: L732 给书名版次、作者、出版年与出版社，L714 给本章对它的用途定位，共 5 处独立陈述
+    endpoint: publication 类端点：具书目身份、可著录的专著
+    distinction: 与 C304 印刷企业家论断不同指：本卡是二手文献，不是本章的论断
+    role_gate: reference，只承接二手转述
+- id: C315
+  surface: 《印刷业五百年》
+  type: publication
+  sub_type: monograph
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 714
+  - 736
+  section: 参考文献
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L714/L736 文献卡
+  merged_into: ''
+  card: steinberg-five-hundred-years
+  admission:
+    assertion: L736 给书名版次、作者、出版年与出版社，L714 给本章列举关系，共 5 处独立陈述
+    endpoint: publication 类端点：具书目身份、可著录的专著
+    distinction: 与 C314 梅格斯书不同指：不同作者、不同出版社与年份，且本章对两者的定位措辞不同
+    role_gate: reference，只承接二手转述
+- id: C316
+  surface: 《印刷字体历史、样式和运用的研究》
+  type: publication
+  sub_type: monograph
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 714
+  - 740
+  section: 参考文献
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L714/L740 文献卡
+  merged_into: ''
+  card: updike-printing-types
+  admission:
+    assertion: L740 给书名、作者、出版年与出版社，L714 给本章列举关系，共 5 处独立陈述
+    endpoint: publication 类端点：具书目身份、可著录的专著
+    distinction: 与 C315 斯坦伯格书不同指：本卡聚焦字体史，彼卡是印刷业通史
+    role_gate: reference，只承接二手转述
+- id: C317
+  surface: 《世界文明中的科技》
+  type: publication
+  sub_type: monograph
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 714
+  - 734
+  section: 参考文献
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L714/L734 文献卡
+  merged_into: ''
+  card: pacey-technology-world-civilization
+  admission:
+    assertion: L734 给书名、作者、出版年与出版社，L714 给本章书目归类，共 5 处独立陈述
+    endpoint: publication 类端点：具书目身份、可著录的专著
+    distinction: 与 C269 培根机械艺术观不同指：本卡是文献著录，彼卡是本章转述的论断
+    role_gate: reference，只承接二手转述
+- id: C318
+  surface: 《家具简史》
+  type: publication
+  sub_type: monograph
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 714
+  - 730
+  section: 参考文献
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L714/L730 文献卡
+  merged_into: ''
+  card: lucie-smith-furniture-history
+  admission:
+    assertion: L730 给书名、作者、出版年与出版社，L714 给本章对其内容的定位，共 5 处独立陈述
+    endpoint: publication 类端点：具书目身份、可著录的专著
+    distinction: 与 C286 布勒风格不同指：本卡是二手文献，彼卡是本章的风格术语
+    role_gate: reference，只承接二手转述
+- id: C319
+  surface: 《希伯来手稿》
+  type: publication
+  sub_type: monograph
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 714
+  - 746
+  - 748
+  section: 参考文献
+  status: build
+  reason: 人工精读补录：1.3.12 第 6 章，L714/L746/L748 文献卡
+  merged_into: ''
+  card: yardeni-hebrew-script
+  admission:
+    assertion: L746/L748 给出可著录的作者、书名首段、出版地与年份，L714 给本章对其内容的定位，共 5 处独立陈述
+    endpoint: publication 类端点：具书目身份（虽 OCR 断裂）的专著
+    distinction: 与 ch04 阿拉伯书法文献卡不同指：本卡是希伯来文手稿研究，不是阿拉伯书法
+    role_gate: reference，只承接二手转述
+- id: C757
+  surface: 奥斯曼帝国与欧洲的并行比较
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 7
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L7 奥斯曼帝国与欧洲的并行比较
+  merged_into: ''
+  card: ottoman-european-comparison
+  admission:
+    assertion: L7 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C758
+  surface: 火药武器作为文艺复兴的科技进步
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 11
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L11 火药武器作为文艺复兴的科技进步
+  merged_into: ''
+  card: renaissance-gunpowder-weapons
+  admission:
+    assertion: L11 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C759
+  surface: 帝国企业对外的武力授权
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 13
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L13 帝国企业对外的武力授权
+  merged_into: ''
+  card: imperial-enterprise-authorization
+  admission:
+    assertion: L13 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C760
+  surface: 「文艺复兴」范围超出意大利
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 15
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L15 「文艺复兴」范围超出意大利
+  merged_into: ''
+  card: renaissance-beyond-italy
+  admission:
+    assertion: L15 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C761
+  surface: 意大利工匠与艺术家的外流
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 17
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L17 意大利工匠与艺术家的外流
+  merged_into: ''
+  card: italian-craftsmen-diaspora
+  admission:
+    assertion: L17 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C762
+  surface: 神学影响减弱与科学思想解放
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 19
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L19 神学影响减弱与科学思想解放
+  merged_into: ''
+  card: secularization-of-science
+  admission:
+    assertion: L19 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C763
+  surface: 弗朗西斯·培根
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 21
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L21 弗朗西斯·培根
+  merged_into: ''
+  card: francis-bacon
+  admission:
+    assertion: L21 给出姓名、国别、哲学家身份与生卒年，可指称；仅 1 句，按最低门槛收
+    endpoint: person 类可指称端点：可署名、可被引述的作者
+    distinction: 与既有 bacon-mechanical-arts（concept）不同层；无同名人物卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C764
+  surface: 《伟大的复兴》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 23
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L23 《伟大的复兴》
+  merged_into: ''
+  card: great-instauration
+  admission:
+    assertion: L23 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C765
+  surface: 伽利略·伽利莱
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 25
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L25 伽利略·伽利莱
+  merged_into: ''
+  card: galileo-galilei
+  admission:
+    assertion: L25 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C766
+  surface: 文艺复兴机械图册（拉梅利与荣卡）
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 27
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L27 文艺复兴机械图册（拉梅利与荣卡）
+  merged_into: ''
+  card: renaissance-machine-books
+  admission:
+    assertion: L27 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C767
+  surface: 欧洲政体由城邦到国家的转变
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 33
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L33 欧洲政体由城邦到国家的转变
+  merged_into: ''
+  card: renaissance-state-formation
+  admission:
+    assertion: L33 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C768
+  surface: 银行、簿记与信用体系的扩展
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 35
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L35 银行、簿记与信用体系的扩展
+  merged_into: ''
+  card: renaissance-finance
+  admission:
+    assertion: L35 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C769
+  surface: 梅蒂奇家族
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 35
+  - 53
+  section: 简介 · 意大利
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L35/L53 梅蒂奇家族
+  merged_into: ''
+  card: medici-family
+  admission:
+    assertion: L35/L53 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C770
+  surface: 消费阶级的形成
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 35
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L35 消费阶级的形成
+  merged_into: ''
+  card: consumer-class
+  admission:
+    assertion: L35 给出该群体的社会位置与消费特征，可指称；仅 1 句，按最低门槛收
+    endpoint: concept 类可指称端点：可被后世指名的社会范畴
+    distinction: 与「农民阶级」「贵族」互别；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C771
+  surface: 农民自制的器物与工具
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 37
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L37 农民自制的器物与工具
+  merged_into: ''
+  card: peasant-material-culture
+  admission:
+    assertion: L37 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C772
+  surface: 工坊作为意大利艺术生产的基础
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 41
+  section: 意大利
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L41 工坊作为意大利艺术生产的基础
+  merged_into: ''
+  card: italian-workshop-system
+  admission:
+    assertion: L41 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C773
+  surface: 乔尔乔·瓦萨里
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 41
+  section: 意大利
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L41 乔尔乔·瓦萨里
+  merged_into: ''
+  card: giorgio-vasari
+  admission:
+    assertion: L41 给出姓名、身份与生卒年，可指称；仅 1 句，按最低门槛收
+    endpoint: person 类可指称端点：可署名、可被引述的理论家
+    distinction: 与既有 disegno-concept（观念卡）不同层；无同名人物卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C774
+  surface: 里昂·巴蒂斯塔·阿尔贝蒂
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 41
+  section: 意大利
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L41 里昂·巴蒂斯塔·阿尔贝蒂
+  merged_into: ''
+  card: leon-battista-alberti
+  admission:
+    assertion: L41 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C775
+  surface: 《论建筑艺术》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 41
+  section: 意大利
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L41 《论建筑艺术》
+  merged_into: ''
+  card: alberti-on-building
+  admission:
+    assertion: L41 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C776
+  surface: 弗朗西斯科·德·汉兰达
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 43
+  section: 意大利
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L43 弗朗西斯科·德·汉兰达
+  merged_into: ''
+  card: francesco-de-hollanda
+  admission:
+    assertion: L43 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C777
+  surface: 委托制下的艺术家与工坊分工
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 47
+  section: 意大利
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L47 委托制下的艺术家与工坊分工
+  merged_into: ''
+  card: artist-commission-system
+  admission:
+    assertion: L47 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C778
+  surface: 绘图设计与制造的关系
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 49
+  section: 意大利
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L49 绘图设计与制造的关系
+  merged_into: ''
+  card: design-and-production
+  admission:
+    assertion: L49 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C779
+  surface: 佛罗伦萨富裕家庭的日用品设计
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 51
+  section: 意大利
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L51 佛罗伦萨富裕家庭的日用品设计
+  merged_into: ''
+  card: florentine-luxury-commissions
+  admission:
+    assertion: L51 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C780
+  surface: 安德烈亚·韦罗基奥
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 53
+  - 57
+  section: 意大利
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L53/L57 安德烈亚·韦罗基奥
+  merged_into: ''
+  card: andrea-del-verrocchio
+  admission:
+    assertion: L53/L57 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C781
+  surface: 失蜡法铸铜工序（灯台为例）
+  type: procedure
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 55
+  section: 意大利
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L55 失蜡法铸铜工序（灯台为例）
+  merged_into: ''
+  card: lost-wax-bronze-casting
+  admission:
+    assertion: L55 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: procedure 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C782
+  surface: 巴托罗梅奥·克里昂骑马像
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 57
+  section: 意大利
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L57 巴托罗梅奥·克里昂骑马像
+  merged_into: ''
+  card: colleoni-monument
+  admission:
+    assertion: L57 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C783
+  surface: 佛特格里红衣主教纪念浮雕
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 53
+  - 57
+  section: 意大利
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L53/L57 佛特格里红衣主教纪念浮雕
+  merged_into: ''
+  card: forteguerri-relief
+  admission:
+    assertion: L53/L57 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C784
+  surface: 卢多维克·斯福尔扎
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 64
+  - 68
+  section: 意大利
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L64/L68 卢多维克·斯福尔扎
+  merged_into: ''
+  card: ludovico-sforza
+  admission:
+    assertion: L64/L68 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C785
+  surface: 「公爵阁下的画师与工程师」
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 66
+  - 68
+  section: 意大利
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L66/L68 「公爵阁下的画师与工程师」
+  merged_into: ''
+  card: painter-and-engineer
+  admission:
+    assertion: L66/L68 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C786
+  surface: 达·芬奇的米兰工坊与工程业务
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 68
+  - 70
+  section: 意大利
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L68/L70 达·芬奇的米兰工坊与工程业务
+  merged_into: ''
+  card: leonardo-milan-workshop
+  admission:
+    assertion: L68/L70 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C787
+  surface: 达·芬奇的纺织与剪毛机械设计
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 70
+  section: 意大利
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L70 达·芬奇的纺织与剪毛机械设计
+  merged_into: ''
+  card: leonardo-textile-machines
+  admission:
+    assertion: L70 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C788
+  surface: 达·芬奇的机械与飞行器图纸
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 72
+  - 86
+  section: 意大利
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L72/L86 达·芬奇的机械与飞行器图纸
+  merged_into: ''
+  card: leonardo-technical-drawings
+  admission:
+    assertion: L72/L86 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C789
+  surface: 赞助体制对技术实现的约束
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 72
+  section: 意大利
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L72 赞助体制对技术实现的约束
+  merged_into: ''
+  card: patronage-constraint
+  admission:
+    assertion: L72 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C790
+  surface: 印刷对装饰纹样传播的作用
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 74
+  section: 意大利
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L74 印刷对装饰纹样传播的作用
+  merged_into: ''
+  card: print-ornament-diffusion
+  admission:
+    assertion: L74 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C791
+  surface: 威尼斯军械厂
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 80
+  section: 意大利
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L80 威尼斯军械厂
+  merged_into: ''
+  card: venetian-arsenal
+  admission:
+    assertion: L80 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C792
+  surface: 军械厂作为前工业时代最大工业综合体
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 82
+  section: 意大利
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L82 军械厂作为前工业时代最大工业综合体
+  merged_into: ''
+  card: arsenal-industrial-complex
+  admission:
+    assertion: L82 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C793
+  surface: 慕拉诺玻璃的成型与装饰风格
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 78
+  section: 意大利
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L78 慕拉诺玻璃的成型与装饰风格
+  merged_into: ''
+  card: murano-glass-style
+  admission:
+    assertion: L78 给出成型与装饰三项特征，可指称；仅 1 句，按最低门槛收
+    endpoint: concept 类可指称端点：可被后世指名的风格类型
+    distinction: 与旧卡 murano-glass-industry（机构/产业）不同层
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C794
+  surface: 葡萄牙的海上扩张与奴隶贸易
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 93
+  section: 葡萄牙和西班牙
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L93 葡萄牙的海上扩张与奴隶贸易
+  merged_into: ''
+  card: portuguese-maritime-expansion
+  admission:
+    assertion: L93 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C795
+  surface: 果阿
+  type: place
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 93
+  section: 葡萄牙和西班牙
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L93 果阿
+  merged_into: ''
+  card: goa
+  admission:
+    assertion: L93 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: place 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C796
+  surface: 克里斯托弗·哥伦布
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 99
+  section: 葡萄牙和西班牙
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L99 克里斯托弗·哥伦布
+  merged_into: ''
+  card: christopher-columbus
+  admission:
+    assertion: L99 给出姓名、资助者、目标与 1492 年登陆结果，可指称；仅 1 句，按最低门槛收
+    endpoint: person 类可指称端点：可署名、可被指派的航海者
+    distinction: 与本章其他人物不同指；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C797
+  surface: 费迪南德与伊莎贝拉（天主教双王）
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 99
+  - 587
+  section: 葡萄牙和西班牙 · 希伯来排版
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L99/L587 费迪南德与伊莎贝拉（天主教双王）
+  merged_into: ''
+  card: catholic-monarchs
+  admission:
+    assertion: L99/L587 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C798
+  surface: 修士椅（sillón frailero）
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 101
+  - 106
+  section: 葡萄牙和西班牙
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L101/L106 修士椅（sillón frailero）
+  merged_into: ''
+  card: sillon-frailero
+  admission:
+    assertion: L101/L106 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C799
+  surface: 西葡作为新世界开拓的先行者
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 91
+  - 99
+  section: 葡萄牙和西班牙
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L91/L99 西葡作为新世界开拓的先行者
+  merged_into: ''
+  card: iberian-pioneer
+  admission:
+    assertion: L91/L99 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C800
+  surface: 殖民地榨取型经济
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 112
+  section: 荷兰
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L112 殖民地榨取型经济
+  merged_into: ''
+  card: colonial-extractive-economy
+  admission:
+    assertion: L112 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C801
+  surface: 荷兰造船厂的系统化效率
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 110
+  section: 荷兰
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L110 荷兰造船厂的系统化效率
+  merged_into: ''
+  card: dutch-shipyard-efficiency
+  admission:
+    assertion: L110 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C802
+  surface: 荷兰室内设计的素朴取向
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 110
+  section: 荷兰
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L110 荷兰室内设计的素朴取向
+  merged_into: ''
+  card: dutch-interior-design
+  admission:
+    assertion: L110 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C803
+  surface: 海上强国的资源上限与更替
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 112
+  section: 荷兰
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L112 海上强国的资源上限与更替
+  merged_into: ''
+  card: dutch-hegemony-limits
+  admission:
+    assertion: L112 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C804
+  surface: 从贸易到生产的渐进转型
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 112
+  section: 荷兰
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L112 从贸易到生产的渐进转型
+  merged_into: ''
+  card: trade-to-production-transition
+  admission:
+    assertion: L112 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C805
+  surface: 弗朗西斯一世
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 116
+  section: 法国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L116 弗朗西斯一世
+  merged_into: ''
+  card: francis-i
+  admission:
+    assertion: L116 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C806
+  surface: 法国皇家赞助工厂制
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 116
+  section: 法国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L116 法国皇家赞助工厂制
+  merged_into: ''
+  card: royal-manufactories
+  admission:
+    assertion: L116 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C807
+  surface: 本韦努托·塞里尼
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 118
+  - 120
+  section: 法国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L118/L120 本韦努托·塞里尼
+  merged_into: ''
+  card: benvenuto-cellini
+  admission:
+    assertion: L118/L120 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C808
+  surface: 《本韦努托·塞里尼自传》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 714
+  - 718
+  section: 法国 · 著作
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L714/L718 《本韦努托·塞里尼自传》
+  merged_into: ''
+  card: cellini-autobiography
+  admission:
+    assertion: L714/L718 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C809
+  surface: 路易十四
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 122
+  - 128
+  section: 法国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L122/L128 路易十四
+  merged_into: ''
+  card: louis-xiv
+  admission:
+    assertion: L122/L128 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C810
+  surface: 简·巴普蒂斯特·科博特
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 122
+  section: 法国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L122 简·巴普蒂斯特·科博特
+  merged_into: ''
+  card: colbert
+  admission:
+    assertion: L122 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C811
+  surface: 法国东印度公司
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 124
+  section: 法国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L124 法国东印度公司
+  merged_into: ''
+  card: french-east-india-company
+  admission:
+    assertion: L124 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C812
+  surface: 法国造船理论学校
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 124
+  section: 法国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L124 法国造船理论学校
+  merged_into: ''
+  card: french-naval-schools
+  admission:
+    assertion: L124 给出年代、召集对象与设校结果，机构可指称；仅 1 句，按最低门槛收
+    endpoint: institution 类可指称端点：可被设立、可被指名的学校
+    distinction: 与法国东印度公司、哥白林厂互别；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C813
+  surface: 查尔斯·勒·布朗
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 128
+  section: 法国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L128 查尔斯·勒·布朗
+  merged_into: ''
+  card: charles-le-brun
+  admission:
+    assertion: L128 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C814
+  surface: 尼古拉斯·福格
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 128
+  section: 法国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L128 尼古拉斯·福格
+  merged_into: ''
+  card: nicolas-fouquet
+  admission:
+    assertion: L128 给出姓名、官职、生卒年与设坊行为，可指称；仅 1 句，按最低门槛收
+    endpoint: person 类可指称端点：可任职、可设坊的官员
+    distinction: 与科博特（同为财政部长）不同指；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C815
+  surface: 圣安东尼制镜工厂
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 128
+  section: 法国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L128 圣安东尼制镜工厂
+  merged_into: ''
+  card: saint-antoine-mirror-works
+  admission:
+    assertion: L128 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C816
+  surface: 凡尔赛宫
+  type: building
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 128
+  - 152
+  section: 法国 · 英国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L128/L152 凡尔赛宫
+  merged_into: ''
+  card: versailles-palace
+  admission:
+    assertion: L128/L152 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: building 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C817
+  surface: 雅克·瓦伦丁·方丹
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 130
+  section: 法国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L130 雅克·瓦伦丁·方丹
+  merged_into: ''
+  card: jacques-valentin-fontaine
+  admission:
+    assertion: L130 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C818
+  surface: 安德烈·查尔斯·布勒
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 134
+  section: 法国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L134 安德烈·查尔斯·布勒
+  merged_into: ''
+  card: andre-charles-boulle
+  admission:
+    assertion: L134 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C819
+  surface: 《家具和物品的铜质与镶嵌细工新设计》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 136
+  section: 法国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L136 《家具和物品的铜质与镶嵌细工新设计》
+  merged_into: ''
+  card: boulle-nouveaux-deisseins
+  admission:
+    assertion: L136 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C820
+  surface: 英国城市化的后发与加速
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 140
+  section: 英国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L140 英国城市化的后发与加速
+  merged_into: ''
+  card: english-urban-growth
+  admission:
+    assertion: L140 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C821
+  surface: 英国工业活动的多样化
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 142
+  section: 英国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L142 英国工业活动的多样化
+  merged_into: ''
+  card: english-industrial-diversification
+  admission:
+    assertion: L142 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C822
+  surface: 议会权力与企业家自由
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 152
+  section: 英国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L152 议会权力与企业家自由
+  merged_into: ''
+  card: english-parliamentary-freedom
+  admission:
+    assertion: L152 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C823
+  surface: 伊丽莎白一世
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 154
+  section: 英国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L154 伊丽莎白一世
+  merged_into: ''
+  card: elizabeth-i
+  admission:
+    assertion: L154 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C825
+  surface: 百褶裙式椅
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 156
+  section: 英国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L156 百褶裙式椅
+  merged_into: ''
+  card: farthingale-chair
+  admission:
+    assertion: L156 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C826
+  surface: 伸缩桌
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 156
+  section: 英国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L156 伸缩桌
+  merged_into: ''
+  card: extension-table
+  admission:
+    assertion: L156 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C827
+  surface: 卧椅与软垫沙发
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 160
+  section: 英国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L160 卧椅与软垫沙发
+  merged_into: ''
+  card: daybed-sofa
+  admission:
+    assertion: L160 给出器物名、动因与演化结果，可指称；仅 1 句，按最低门槛收
+    endpoint: work 类可指称端点：可制造、可使用的具体家具
+    distinction: 与百褶裙式椅、伸缩桌互别；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C828
+  surface: 封闭式办公桌（拉盖书桌雏形）
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 160
+  section: 英国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L160 封闭式办公桌（拉盖书桌雏形）
+  merged_into: ''
+  card: escritoire
+  admission:
+    assertion: L160 给出形制要素与后世类型关系，可指称；仅 1 句，按最低门槛收
+    endpoint: work 类可指称端点：可制造、可使用的具体家具
+    distinction: 与抽屉柜（tallboy）互别；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C829
+  surface: 加瑞特·简森
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 162
+  section: 英国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L162 加瑞特·简森
+  merged_into: ''
+  card: gerrit-jensen
+  admission:
+    assertion: L162 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C830
+  surface: 约翰·古腾堡
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 174
+  - 176
+  section: 印刷业与文艺复兴理念的传播 · 德国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L174/L176 约翰·古腾堡
+  merged_into: ''
+  card: johann-gutenberg
+  admission:
+    assertion: L174/L176 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C831
+  surface: 约翰·福斯特
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 184
+  - 186
+  section: 印刷业与文艺复兴理念的传播 · 德国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L184/L186 约翰·福斯特
+  merged_into: ''
+  card: johann-fust
+  admission:
+    assertion: L184/L186 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C832
+  surface: 皮特·舍弗
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 176
+  - 186
+  - 190
+  section: 印刷业与文艺复兴理念的传播 · 德国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L176/L186/L190 皮特·舍弗
+  merged_into: ''
+  card: peter-schoffer
+  admission:
+    assertion: L176/L186/L190 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C833
+  surface: Textura（哥特体）
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 176
+  section: 印刷业与文艺复兴理念的传播 · 德国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L176 Textura（哥特体）
+  merged_into: ''
+  card: textura-type
+  admission:
+    assertion: L176 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C834
+  surface: 螺旋压印机
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 180
+  section: 印刷业与文艺复兴理念的传播 · 德国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L180 螺旋压印机
+  merged_into: ''
+  card: printing-press
+  admission:
+    assertion: L180 给出关键构件与来源装置，可指称；仅 1 句，按最低门槛收
+    endpoint: work 类可指称端点：可制造、可操作的器械
+    distinction: 与活字、油墨分述（旧卡 gutenberg-movable-type 记工序）；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C835
+  surface: 1452 年赎罪券印刷
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 182
+  section: 印刷业与文艺复兴理念的传播 · 德国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L182 1452 年赎罪券印刷
+  merged_into: ''
+  card: indulgence-printing
+  admission:
+    assertion: L182 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C836
+  surface: 木刻书籍（雕版印刷书）
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 170
+  section: 印刷业与文艺复兴理念的传播 · 德国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L170 木刻书籍（雕版印刷书）
+  merged_into: ''
+  card: woodcut-book
+  admission:
+    assertion: L170 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C837
+  surface: 木刻图书生产的行会分工
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 172
+  section: 印刷业与文艺复兴理念的传播 · 德国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L172 木刻图书生产的行会分工
+  merged_into: ''
+  card: woodcut-production-guilds
+  admission:
+    assertion: L172 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C838
+  surface: 印刷业兴起的三重需求
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 172
+  section: 印刷业与文艺复兴理念的传播 · 德国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L172 印刷业兴起的三重需求
+  merged_into: ''
+  card: printing-demand
+  admission:
+    assertion: L172 以分号列出三项独立动力，可指称；仅 1 句，按最低门槛收
+    endpoint: concept 类可指称端点：可被归纳的因果结构
+    distinction: 与「木刻图书行会分工」互别；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C839
+  surface: 乌银镶嵌（niello）
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 196
+  section: 印刷业与文艺复兴理念的传播 · 德国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L196 乌银镶嵌（niello）
+  merged_into: ''
+  card: niello
+  admission:
+    assertion: L196 给出技艺名称、应用范围与器物例证，可指称；仅 1 句，按最低门槛收
+    endpoint: term 类可指称端点：可被命名的工艺
+    distinction: 与 intaglio（凹雕印刷）相邻而不同指；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C840
+  surface: 「E. S. 大师」与「纸牌大师」
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 194
+  section: 印刷业与文艺复兴理念的传播 · 德国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L194 「E. S. 大师」与「纸牌大师」
+  merged_into: ''
+  card: anonymous-masters
+  admission:
+    assertion: L194 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C841
+  surface: 阿伯特·皮菲斯特
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 200
+  section: 印刷业与文艺复兴理念的传播 · 德国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L200 阿伯特·皮菲斯特
+  merged_into: ''
+  card: albert-pfister
+  admission:
+    assertion: L200 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C842
+  surface: 老卢卡斯·克拉纳赫
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 208
+  section: 印刷业与文艺复兴理念的传播 · 德国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L208 老卢卡斯·克拉纳赫
+  merged_into: ''
+  card: lucas-cranach
+  admission:
+    assertion: L208 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C843
+  surface: 克拉纳赫维滕堡工坊
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 210
+  section: 印刷业与文艺复兴理念的传播 · 德国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L210 克拉纳赫维滕堡工坊
+  merged_into: ''
+  card: cranach-workshop
+  admission:
+    assertion: L210 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C844
+  surface: 阿尔布雷特·丢勒
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 298
+  - 300
+  section: 印刷业与文艺复兴理念的传播 · 德国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L298/L300 阿尔布雷特·丢勒
+  merged_into: ''
+  card: albrecht-durer
+  admission:
+    assertion: L298/L300 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C845
+  surface: 《度量的艺术，圆规和尺子》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 300
+  section: 印刷业与文艺复兴理念的传播 · 德国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L300 《度量的艺术，圆规和尺子》
+  merged_into: ''
+  card: durer-messung
+  admission:
+    assertion: L300 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C846
+  surface: 纽伦堡市盾形纹章
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 300
+  - 303
+  section: 印刷业与文艺复兴理念的传播 · 德国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L300/L303 纽伦堡市盾形纹章
+  merged_into: ''
+  card: durer-nuremberg-arms
+  admission:
+    assertion: L300/L303 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C847
+  surface: 汉斯·霍尔拜因（小霍尔拜因）
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 306
+  - 308
+  section: 印刷业与文艺复兴理念的传播 · 德国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L306/L308 汉斯·霍尔拜因（小霍尔拜因）
+  merged_into: ''
+  card: hans-holbein
+  admission:
+    assertion: L306/L308 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C848
+  surface: 约翰·弗罗本
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 306
+  section: 印刷业与文艺复兴理念的传播 · 德国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L306 约翰·弗罗本
+  merged_into: ''
+  card: johann-froben
+  admission:
+    assertion: L306 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C849
+  surface: 伊拉兹马斯
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 306
+  section: 印刷业与文艺复兴理念的传播 · 德国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L306 伊拉兹马斯
+  merged_into: ''
+  card: erasmus
+  admission:
+    assertion: L306 给出身份（人文学者）、与印坊的关系与行为，可指称；仅 1 句，按最低门槛收
+    endpoint: person 类可指称端点：可署名、可交稿的作者
+    distinction: 与弗罗本（印刷匠）不同指；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C850
+  surface: 约翰·欧普瑞纳斯
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 306
+  section: 印刷业与文艺复兴理念的传播 · 德国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L306 约翰·欧普瑞纳斯
+  merged_into: ''
+  card: johann-oporinus
+  admission:
+    assertion: L306 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C851
+  surface: 《死亡之舞》
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 308
+  section: 印刷业与文艺复兴理念的传播 · 德国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L308 《死亡之舞》
+  merged_into: ''
+  card: dance-of-death
+  admission:
+    assertion: L308 给出作品名、作者与影响判断，可指称；仅 1 句，按最低门槛收
+    endpoint: work 类可指称端点：可指名的系列作品
+    distinction: 与霍尔拜因其他书籍装饰互别；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C852
+  surface: 马丁·路德
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 208
+  - 210
+  section: 印刷业与文艺复兴理念的传播 · 德国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L208/L210 马丁·路德
+  merged_into: ''
+  card: martin-luther
+  admission:
+    assertion: L208/L210 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C853
+  surface: 路德肖像版画
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 208
+  - 210
+  section: 印刷业与文艺复兴理念的传播 · 德国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L208/L210 路德肖像版画
+  merged_into: ''
+  card: luther-portrait-prints
+  admission:
+    assertion: L208/L210 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C854
+  surface: 托尔克马达红衣主教
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 312
+  section: 印刷业与文艺复兴理念的传播 · 意大利
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L312 托尔克马达红衣主教
+  merged_into: ''
+  card: torquemada
+  admission:
+    assertion: L312 给出姓名、教职与行为，可指称；仅 1 句，按最低门槛收
+    endpoint: person 类可指称端点：可任职、可接待的教士
+    distinction: 与苏比亚克印坊（机构）不同指；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C855
+  surface: 苏比亚克印坊（斯温海姆与帕纳茨）
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 312
+  section: 印刷业与文艺复兴理念的传播 · 意大利
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L312 苏比亚克印坊（斯温海姆与帕纳茨）
+  merged_into: ''
+  card: subiaco-press
+  admission:
+    assertion: L312 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C856
+  surface: 苏比亚克本尼迪克特修道院
+  type: building
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 312
+  section: 印刷业与文艺复兴理念的传播 · 意大利
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L312 苏比亚克本尼迪克特修道院
+  merged_into: ''
+  card: subiaco-monastery
+  admission:
+    assertion: L312 给出修会、地名与功能，可指称；仅 1 句，按最低门槛收
+    endpoint: building 类可指称端点：可指名的修道院
+    distinction: 与苏比亚克印坊（机构）不同层；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C857
+  surface: 苏比亚克印本两种（《论雄辩家》《上帝之城》）
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 312
+  section: 印刷业与文艺复兴理念的传播 · 意大利
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L312 苏比亚克印本两种（《论雄辩家》《上帝之城》）
+  merged_into: ''
+  card: subiaco-editions
+  admission:
+    assertion: L312 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C858
+  surface: 西塞罗
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 192
+  section: 印刷业与文艺复兴理念的传播 · 德国 · 意大利
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L192 西塞罗
+  merged_into: ''
+  card: cicero
+  admission:
+    assertion: L192 给出姓名与著作，可指称；仅 1 句，按最低门槛收
+    endpoint: person 类可指称端点：可署名、可被印行的古典作者
+    distinction: 与本章其他人物不同指；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C859
+  surface: 尼古拉斯·简森
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 318
+  section: 印刷业与文艺复兴理念的传播 · 意大利
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L318 尼古拉斯·简森
+  merged_into: ''
+  card: nicolas-jenson
+  admission:
+    assertion: L318 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C860
+  surface: 阿尔都斯·马努蒂乌斯
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 362
+  - 371
+  section: 印刷业与文艺复兴理念的传播 · 意大利
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L362/L371 阿尔都斯·马努蒂乌斯
+  merged_into: ''
+  card: aldus-manutius
+  admission:
+    assertion: L362/L371 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C861
+  surface: 阿尔丁「海豚与锚」社徽
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 413
+  section: 印刷业与文艺复兴理念的传播 · 意大利
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L413 阿尔丁「海豚与锚」社徽
+  merged_into: ''
+  card: aldine-device
+  admission:
+    assertion: L413 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C862
+  surface: 弗兰西斯科·格里夫
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 369
+  - 371
+  section: 印刷业与文艺复兴理念的传播 · 意大利
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L369/L371 弗兰西斯科·格里夫
+  merged_into: ''
+  card: francesco-griffo
+  admission:
+    assertion: L369/L371 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C863
+  surface: 艾哈德·拉特多特
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 308
+  - 417
+  section: 印刷业与文艺复兴理念的传播 · 意大利
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L308/L417 艾哈德·拉特多特
+  merged_into: ''
+  card: erhard-ratdolt
+  admission:
+    assertion: L308/L417 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C864
+  surface: 最早的标题页（《天文法》1476）
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 417
+  section: 印刷业与文艺复兴理念的传播 · 意大利
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L417 最早的标题页（《天文法》1476）
+  merged_into: ''
+  card: ratdolt-title-page
+  admission:
+    assertion: L417 给出年份、书名为「首次」判断的载体，可指称；仅 1 句且带「据说」，按最低门槛收
+    endpoint: work 类可指称端点：可指名的版面构件
+    distinction: 与字体样表、科学图解分述；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C865
+  surface: 最早的字体样表（1486）
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 417
+  section: 印刷业与文艺复兴理念的传播 · 意大利
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L417 最早的字体样表（1486）
+  merged_into: ''
+  card: first-type-specimen
+  admission:
+    assertion: L417 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C866
+  surface: 欧几里得《几何原理》（1482 印本）
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 417
+  section: 印刷业与文艺复兴理念的传播 · 意大利
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L417 欧几里得《几何原理》（1482 印本）
+  merged_into: ''
+  card: euclid-elementa
+  admission:
+    assertion: L417 给出书名、年份与图解性质，可指称；仅 1 句且带「据说」，按最低门槛收
+    endpoint: publication 类可指称端点：可指名的印本
+    distinction: 与字体样表、标题页分述；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C867
+  surface: 佛罗伦萨书法学校与手稿优先主义
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 316
+  section: 印刷业与文艺复兴理念的传播 · 意大利
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L316 佛罗伦萨书法学校与手稿优先主义
+  merged_into: ''
+  card: florentine-scribal-school
+  admission:
+    assertion: L316 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C868
+  surface: 安东尼奥·辛尼巴蒂
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 316
+  section: 印刷业与文艺复兴理念的传播 · 意大利
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L316 安东尼奥·辛尼巴蒂
+  merged_into: ''
+  card: antonio-sinibaldi
+  admission:
+    assertion: L316 给出姓名、职业与生卒年，可指称；仅 1 句，按最低门槛收
+    endpoint: person 类可指称端点：可署名的抄写员
+    distinction: 与同句的 Gherardo 不同指；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C869
+  surface: 吉拉多·迪·吉尔瓦尼·弗拉
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 316
+  section: 印刷业与文艺复兴理念的传播 · 意大利
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L316 吉拉多·迪·吉尔瓦尼·弗拉
+  merged_into: ''
+  card: gherardo-del-fora
+  admission:
+    assertion: L316 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C870
+  surface: 亨利·艾斯提艾尼
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 421
+  section: 印刷业与文艺复兴理念的传播 · 法国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L421 亨利·艾斯提艾尼
+  merged_into: ''
+  card: henri-estienne
+  admission:
+    assertion: L421 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C871
+  surface: 杰弗里·托里
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 423
+  section: 印刷业与文艺复兴理念的传播 · 法国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L423 杰弗里·托里
+  merged_into: ''
+  card: geoffroy-tory
+  admission:
+    assertion: L423 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C872
+  surface: 以重音与标点精确化法语拼写
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 425
+  - 511
+  section: 印刷业与文艺复兴理念的传播 · 法国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L425/L511 以重音与标点精确化法语拼写
+  merged_into: ''
+  card: french-orthography-reform
+  admission:
+    assertion: L425/L511 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C873
+  surface: 以 10×10 网格构造罗马字母
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 511
+  section: 印刷业与文艺复兴理念的传播 · 法国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L511 以 10×10 网格构造罗马字母
+  merged_into: ''
+  card: tory-letter-grid
+  admission:
+    assertion: L511 给出字母数、网格规格与作图主张，可指称；仅 1 句，按最低门槛收
+    endpoint: concept 类可指称端点：可被复述的造字方法
+    distinction: 与「皇家罗马字体」的 48×48 网格不同指；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C874
+  surface: 克劳德·加拉蒙蒂
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 515
+  - 517
+  section: 印刷业与文艺复兴理念的传播 · 法国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L515/L517 克劳德·加拉蒙蒂
+  merged_into: ''
+  card: claude-garamond
+  admission:
+    assertion: L515/L517 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C875
+  surface: 希腊皇家字体（Grec du Roi）
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 515
+  section: 印刷业与文艺复兴理念的传播 · 法国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L515 希腊皇家字体（Grec du Roi）
+  merged_into: ''
+  card: grec-du-roi
+  admission:
+    assertion: L515 给出名称、委托关系与历史地位，可指称；仅 1 句，按最低门槛收
+    endpoint: term 类可指称端点：可被命名的字模系统
+    distinction: 与 Garamond 罗马体、皇家罗马字体互别；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C876
+  surface: 字体设计与书法的分离
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 517
+  section: 印刷业与文艺复兴理念的传播 · 法国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L517 字体设计与书法的分离
+  merged_into: ''
+  card: type-design-calligraphy-decline
+  admission:
+    assertion: L517 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C877
+  surface: 法国皇家印刷局
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 554
+  section: 印刷业与文艺复兴理念的传播 · 法国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L554 法国皇家印刷局
+  merged_into: ''
+  card: imprimerie-royale
+  admission:
+    assertion: L554 给出设立年、设立者与目的，机构可指称；仅 1 句，按最低门槛收
+    endpoint: institution 类可指称端点：可被设立、可指名的官署
+    distinction: 与阿尔丁出版社等商业印坊互别；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C878
+  surface: 威廉·卡克斯顿
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 558
+  - 573
+  section: 印刷业与文艺复兴理念的传播 · 英国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L558/L573 威廉·卡克斯顿
+  merged_into: ''
+  card: william-caxton
+  admission:
+    assertion: L558/L573 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C879
+  surface: 《特洛伊历史回溯》英译本
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 558
+  section: 印刷业与文艺复兴理念的传播 · 英国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L558 《特洛伊历史回溯》英译本
+  merged_into: ''
+  card: caxton-recueil
+  admission:
+    assertion: L558 给出原著者、书名与「第一本英文书」的判断，可指称；仅 1 句，按最低门槛收
+    endpoint: publication 类可指称端点：可指名的印本
+    distinction: 与《国际象棋游戏》等卡克斯顿印本分述；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C880
+  surface: 克拉德·曼森
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 571
+  section: 印刷业与文艺复兴理念的传播 · 英国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L571 克拉德·曼森
+  merged_into: ''
+  card: colard-mansion
+  admission:
+    assertion: L571 给出姓名、身份、生卒年与合作事项，可指称；仅 1 句，按最低门槛收
+    endpoint: person 类可指称端点：可署名的书法家
+    distinction: 与卡克斯顿不同指；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C881
+  surface: 《国际象棋游戏》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 564
+  section: 印刷业与文艺复兴理念的传播 · 英国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L564 《国际象棋游戏》
+  merged_into: ''
+  card: caxton-chesse
+  admission:
+    assertion: L564 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C882
+  surface: 乔叟
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 573
+  section: 印刷业与文艺复兴理念的传播 · 英国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L573 乔叟
+  merged_into: ''
+  card: chaucer
+  admission:
+    assertion: L573 给出姓名、两部作品与被印行的事实，可指称；仅 1 句，按最低门槛收
+    endpoint: person 类可指称端点：可署名的诗人
+    distinction: 与马洛里不同指；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C883
+  surface: 《亚瑟之死》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 573
+  section: 印刷业与文艺复兴理念的传播 · 英国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L573 《亚瑟之死》
+  merged_into: ''
+  card: malory-morte-darthur
+  admission:
+    assertion: L573 给出作者、书名与印行事实，可指称；仅 1 句，按最低门槛收
+    endpoint: publication 类可指称端点：可指名的印本
+    distinction: 与乔叟作品同句并列而不同指；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C884
+  surface: 英国黑体沿用与字体创新受阻
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 573
+  section: 印刷业与文艺复兴理念的传播 · 英国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L573 英国黑体沿用与字体创新受阻
+  merged_into: ''
+  card: english-black-letter-conservatism
+  admission:
+    assertion: L573 给出时段、沿用的字体与后果判断，可指称；仅 1 句，按最低门槛收
+    endpoint: concept 类可指称端点：可被归纳的技术选择惯习
+    distinction: 与既有 william-caslon（人物卡）分层：彼记其人与字体，此记英国用字惯性
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C885
+  surface: 印刷匠兼出版人的企业模式
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 573
+  section: 印刷业与文艺复兴理念的传播 · 英国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L573 印刷匠兼出版人的企业模式
+  merged_into: ''
+  card: caxton-enterprise-model
+  admission:
+    assertion: L573 给出身份组合与运作要点，可指称；仅 1 句，按最低门槛收
+    endpoint: concept 类可指称端点：可被后世指名的经营模式
+    distinction: 与旧卡 printing-entrepreneur（泛论欧陆印商）互为特例，不合并
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C886
+  surface: 克里斯托弗·普拉丁
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 577
+  - 579
+  section: 印刷业与文艺复兴理念的传播 · 低地国家
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L577/L579 克里斯托弗·普拉丁
+  merged_into: ''
+  card: christophe-plantin
+  admission:
+    assertion: L577/L579 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C887
+  surface: 普拉丁印坊（安特卫普）
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 577
+  - 579
+  section: 印刷业与文艺复兴理念的传播 · 低地国家
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L577/L579 普拉丁印坊（安特卫普）
+  merged_into: ''
+  card: plantin-officina
+  admission:
+    assertion: L577/L579 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C888
+  surface: 普拉丁多语种《圣经》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 577
+  section: 印刷业与文艺复兴理念的传播 · 低地国家
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L577 普拉丁多语种《圣经》
+  merged_into: ''
+  card: plantin-polyglot-bible
+  admission:
+    assertion: L577 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C889
+  surface: 罗伯特·格兰荣
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 693
+  section: 印刷业与文艺复兴理念的传播 · 低地国家 · 奥斯曼
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L693 罗伯特·格兰荣
+  merged_into: ''
+  card: robert-granjon
+  admission:
+    assertion: L693 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C890
+  surface: 简·莫雷特斯
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 579
+  section: 印刷业与文艺复兴理念的传播 · 低地国家
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L579 简·莫雷特斯
+  merged_into: ''
+  card: jan-moretus
+  admission:
+    assertion: L579 给出姓名、亲属关系、生卒年与接管事实，可指称；仅 1 句，按最低门槛收
+    endpoint: person 类可指称端点：可接管、可署名的印坊主
+    distinction: 与普拉丁不同指；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C891
+  surface: 艾尔塞维尔家族印坊
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 581
+  section: 印刷业与文艺复兴理念的传播 · 低地国家
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L581 艾尔塞维尔家族印坊
+  merged_into: ''
+  card: house-of-elzevir
+  admission:
+    assertion: L581 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C892
+  surface: 克里斯托弗·万·迪克
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 581
+  section: 印刷业与文艺复兴理念的传播 · 低地国家
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L581 克里斯托弗·万·迪克
+  merged_into: ''
+  card: christoffel-van-dijck
+  admission:
+    assertion: L581 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C893
+  surface: 尼古拉斯·凯斯
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 581
+  section: 印刷业与文艺复兴理念的传播 · 低地国家
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L581 尼古拉斯·凯斯
+  merged_into: ''
+  card: nicolas-kis
+  admission:
+    assertion: L581 给出姓名、籍贯、生卒年与作品归属事件，可指称；仅 1 句，按最低门槛收
+    endpoint: person 类可指称端点：可署名的雕刻师
+    distinction: 与简森（受模者）不同指；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C894
+  surface: 雅各布·克罗姆博格
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 583
+  section: 印刷业与文艺复兴理念的传播 · 低地国家
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L583 雅各布·克罗姆博格
+  merged_into: ''
+  card: jacob-cromberger
+  admission:
+    assertion: L583 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C895
+  surface: 康望·克罗姆博格
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 583
+  section: 印刷业与文艺复兴理念的传播 · 低地国家
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L583 康望·克罗姆博格
+  merged_into: ''
+  card: juan-cromberger
+  admission:
+    assertion: L583 给出亲属关系、生卒年与经营行为，可指称；仅 1 句，按最低门槛收
+    endpoint: person 类可指称端点：可经营、可派人的印坊主
+    distinction: 与其父雅各布不同指；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C896
+  surface: 乔万尼保利
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 583
+  section: 印刷业与文艺复兴理念的传播 · 低地国家
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L583 乔万尼保利
+  merged_into: ''
+  card: giovanni-paoli
+  admission:
+    assertion: L583 给出姓名、职别与生卒年，可指称；仅 1 句，按最低门槛收
+    endpoint: person 类可指称端点：可被派驻的技工
+    distinction: 与克罗姆博格父子不同指；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C897
+  surface: 塞维利亚印业与美洲市场
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 583
+  section: 印刷业与文艺复兴理念的传播 · 低地国家
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L583 塞维利亚印业与美洲市场
+  merged_into: ''
+  card: seville-print-trade
+  admission:
+    assertion: L583 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C898
+  surface: 亚伯拉罕·嘉顿
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 587
+  section: 希伯来排版与印刷行业
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L587 亚伯拉罕·嘉顿
+  merged_into: ''
+  card: abraham-garton
+  admission:
+    assertion: L587 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C899
+  surface: 拉什《摩西五经》评注
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 587
+  section: 希伯来排版与印刷行业
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L587 拉什《摩西五经》评注
+  merged_into: ''
+  card: rashi-commentary
+  admission:
+    assertion: L587 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C900
+  surface: 松奇诺印坊
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 589
+  section: 希伯来排版与印刷行业
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L589 松奇诺印坊
+  merged_into: ''
+  card: soncino-family
+  admission:
+    assertion: L589 给出家庭构成、地点与产出量，机构可指称；仅 1 句，按最低门槛收
+    endpoint: institution 类可指称端点：可指名的印坊
+    distinction: 与同段的库西、冈森豪斯等印工分述；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C901
+  surface: 丹尼尔·鲍姆博格
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 589
+  section: 希伯来排版与印刷行业
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L589 丹尼尔·鲍姆博格
+  merged_into: ''
+  card: daniel-bomberg
+  admission:
+    assertion: L589 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C902
+  surface: 鲍姆博格《犹太法典》印本
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 589
+  section: 希伯来排版与印刷行业
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L589 鲍姆博格《犹太法典》印本
+  merged_into: ''
+  card: bomberg-talmud
+  admission:
+    assertion: L589 给出卷数、语种与书名，可指称；仅 1 句，按最低门槛收
+    endpoint: publication 类可指称端点：可指名的印本
+    distinction: 与拉什评注、彼得拉克诗集分述；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C903
+  surface: Vaybertayts（妇女读物体）
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 591
+  section: 希伯来排版与印刷行业
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L591 Vaybertayts（妇女读物体）
+  merged_into: ''
+  card: vaybertayts
+  admission:
+    assertion: L591 给出名称、字体类别与字面义，可指称；仅 1 句，按最低门槛收
+    endpoint: term 类可指称端点：可命名的字体
+    distinction: 与意第绪语（语言）不同指；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C904
+  surface: 意第绪语
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 591
+  section: 希伯来排版与印刷行业
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L591 意第绪语
+  merged_into: ''
+  card: yiddish
+  admission:
+    assertion: L591 给出语言基础、使用群体与印刷用途，可指称；仅 1 句，按最低门槛收
+    endpoint: term 类可指称端点：可命名的语言
+    distinction: 与 Vaybertayts（字体）不同指；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C905
+  surface: 报纸作为新的信息媒介
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 603
+  section: 印刷业与文艺复兴理念的传播 · 后续进展
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L603 报纸作为新的信息媒介
+  merged_into: ''
+  card: print-new-media
+  admission:
+    assertion: L603 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C906
+  surface: 公共辩论与公众事务参与
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 605
+  section: 印刷业与文艺复兴理念的传播 · 后续进展
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L605 公共辩论与公众事务参与
+  merged_into: ''
+  card: public-debate
+  admission:
+    assertion: L605 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C907
+  surface: 约翰·菲尔
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 601
+  section: 印刷业与文艺复兴理念的传播 · 后续进展
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L601 约翰·菲尔
+  merged_into: ''
+  card: john-fell
+  admission:
+    assertion: L601 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C908
+  surface: 菲尔字体（Fell types）
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 601
+  section: 印刷业与文艺复兴理念的传播 · 后续进展
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L601 菲尔字体（Fell types）
+  merged_into: ''
+  card: fell-types
+  admission:
+    assertion: L601 给出刻模者、字体类别与名称，可指称；仅 1 句，按最低门槛收
+    endpoint: term 类可指称端点：可命名的字模群
+    distinction: 与「皇家罗马字体」等分述；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C909
+  surface: 牛津大学出版社
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 601
+  section: 印刷业与文艺复兴理念的传播 · 后续进展
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L601 牛津大学出版社
+  merged_into: ''
+  card: oxford-university-press
+  admission:
+    assertion: L601 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C910
+  surface: 穆罕默德二世
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 611
+  - 617
+  section: 奥斯曼帝国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L611/L617 穆罕默德二世
+  merged_into: ''
+  card: mehmed-ii
+  admission:
+    assertion: L611/L617 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C911
+  surface: 1453 年攻陷君士坦丁堡
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 611
+  section: 奥斯曼帝国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L611 1453 年攻陷君士坦丁堡
+  merged_into: ''
+  card: constantinople-conquest
+  admission:
+    assertion: L611 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C912
+  surface: 巴耶济德二世
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 617
+  - 651
+  section: 奥斯曼帝国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L617/L651 巴耶济德二世
+  merged_into: ''
+  card: bayezid-ii
+  admission:
+    assertion: L617/L651 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C913
+  surface: 塞利姆一世
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 617
+  section: 奥斯曼帝国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L617 塞利姆一世
+  merged_into: ''
+  card: selim-i
+  admission:
+    assertion: L617 给出在位年、政策取向与财政结果，可指称；仅 1 句，按最低门槛收
+    endpoint: person 类可指称端点：可记年在位的君主
+    distinction: 与其父巴耶济德二世、其子苏莱曼分述；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C914
+  surface: 苏莱曼大帝
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 619
+  - 621
+  section: 奥斯曼帝国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L619/L621 苏莱曼大帝
+  merged_into: ''
+  card: suleiman
+  admission:
+    assertion: L619/L621 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C915
+  surface: 「奥斯曼式」宫廷礼仪
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 619
+  section: 奥斯曼帝国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L619 「奥斯曼式」宫廷礼仪
+  merged_into: ''
+  card: ottoman-court-etiquette
+  admission:
+    assertion: L619 给出名称、形成时期与性质，可指称；仅 1 句，按最低门槛收
+    endpoint: term 类可指称端点：可命名的礼制
+    distinction: 与图格拉、迪瓦尼等符号制度分述；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C916
+  surface: 沙阿·库鲁
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 625
+  section: 奥斯曼帝国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L625 沙阿·库鲁
+  merged_into: ''
+  card: sah-kulu
+  admission:
+    assertion: L625 给出籍贯、任职年序与风格首创，可指称；仅 1 句，按最低门槛收
+    endpoint: person 类可指称端点：可署名、可任职的画家
+    distinction: 与弟子卡拉·梅米分述；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C917
+  surface: 卡拉·梅米
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 625
+  section: 奥斯曼帝国
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L625 卡拉·梅米
+  merged_into: ''
+  card: kara-memi
+  admission:
+    assertion: L625 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C918
+  surface: 伊兹尼克
+  type: place
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 629
+  section: 奥斯曼帝国 · 伊兹尼克瓷砖与陶瓷
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L629 伊兹尼克
+  merged_into: ''
+  card: iznik
+  admission:
+    assertion: L629 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: place 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C919
+  surface: 苏丹艾哈迈德清真寺
+  type: building
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 629
+  section: 奥斯曼帝国 · 伊兹尼克瓷砖与陶瓷
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L629 苏丹艾哈迈德清真寺
+  merged_into: ''
+  card: sultan-ahmed-mosque
+  admission:
+    assertion: L629 给出建成年代、地点与装饰特征，可指称；仅 1 句，按最低门槛收
+    endpoint: building 类可指称端点：可指名的清真寺
+    distinction: 与苏雷曼尼亚清真寺分述；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C920
+  surface: 土耳其洛可可式
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 635
+  section: 奥斯曼帝国 · 伊兹尼克瓷砖与陶瓷
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L635 土耳其洛可可式
+  merged_into: ''
+  card: turkish-rococo
+  admission:
+    assertion: L635 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C921
+  surface: Murassa（宝石镶嵌装饰）
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 639
+  section: 奥斯曼帝国 · 金属工艺
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L639 Murassa（宝石镶嵌装饰）
+  merged_into: ''
+  card: murassa
+  admission:
+    assertion: L639 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C922
+  surface: 苏雷曼尼亚火盆
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 641
+  section: 奥斯曼帝国 · 金属工艺
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L641 苏雷曼尼亚火盆
+  merged_into: ''
+  card: suleymaniye-brazier
+  admission:
+    assertion: L641 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C923
+  surface: 苏雷曼尼亚清真寺
+  type: building
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 641
+  section: 奥斯曼帝国 · 金属工艺
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L641 苏雷曼尼亚清真寺
+  merged_into: ''
+  card: suleymaniye-mosque
+  admission:
+    assertion: L641 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: building 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C924
+  surface: 奥斯曼金工风格的形成
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 639
+  section: 奥斯曼帝国 · 金属工艺
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L639 奥斯曼金工风格的形成
+  merged_into: ''
+  card: ottoman-metalwork
+  admission:
+    assertion: L639 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C925
+  surface: 奥斯曼环扣铠甲
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 645
+  section: 奥斯曼帝国 · 武器和船舶
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L645 奥斯曼环扣铠甲
+  merged_into: ''
+  card: ottoman-armour
+  admission:
+    assertion: L645 给出年代、结构与板材位置，可指称；仅 1 句，按最低门槛收
+    endpoint: work 类可指称端点：可制造、可使用的甲胄
+    distinction: 与亚塔安弯刀等兵器分述；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C926
+  surface: 亚塔安弯刀
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 645
+  section: 奥斯曼帝国 · 武器和船舶
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L645 亚塔安弯刀
+  merged_into: ''
+  card: yatagan
+  admission:
+    assertion: L645 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C927
+  surface: 奥斯曼火器的演进
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 645
+  - 651
+  section: 奥斯曼帝国 · 武器和船舶
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L645/L651 奥斯曼火器的演进
+  merged_into: ''
+  card: ottoman-firearms
+  admission:
+    assertion: L645/L651 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C928
+  surface: 大土耳其射石炮
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 651
+  section: 奥斯曼帝国 · 武器和船舶
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L651 大土耳其射石炮
+  merged_into: ''
+  card: great-turkish-bombard
+  admission:
+    assertion: L651 给出名称、尺寸与弹重，可指称；仅 1 句，按最低门槛收
+    endpoint: work 类可指称端点：可指名的火炮
+    distinction: 与托普哈内厂所铸各炮分述；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C929
+  surface: 奥班（匈牙利炮匠）
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 653
+  section: 奥斯曼帝国 · 武器和船舶
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L653 奥班（匈牙利炮匠）
+  merged_into: ''
+  card: orban
+  admission:
+    assertion: L653 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C930
+  surface: 托普哈内铸造厂
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 653
+  section: 奥斯曼帝国 · 武器和船舶
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L653 托普哈内铸造厂
+  merged_into: ''
+  card: tophane-foundry
+  admission:
+    assertion: L653 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C931
+  surface: 地中海轻帆船（kadırga）
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 655
+  section: 奥斯曼帝国 · 武器和船舶
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L655 地中海轻帆船（kadırga）
+  merged_into: ''
+  card: kadirga
+  admission:
+    assertion: L655 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C932
+  surface: 奥斯曼海军军械厂
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 661
+  section: 奥斯曼帝国 · 武器和船舶
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L661 奥斯曼海军军械厂
+  merged_into: ''
+  card: ottoman-navy-arsenal
+  admission:
+    assertion: L661 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C933
+  surface: 奥斯曼与威尼斯的造舰竞赛
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 661
+  section: 奥斯曼帝国 · 武器和船舶
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L661 奥斯曼与威尼斯的造舰竞赛
+  merged_into: ''
+  card: venetian-ottoman-naval-rivalry
+  admission:
+    assertion: L661 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C934
+  surface: 皇家海军工程学校
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 663
+  section: 奥斯曼帝国 · 武器和船舶
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L663 皇家海军工程学校
+  merged_into: ''
+  card: naval-engineers-school
+  admission:
+    assertion: L663 给出设立者、年份与培养目标，机构可指称；仅 1 句，按最低门槛收
+    endpoint: institution 类可指称端点：可被设立的学校
+    distinction: 与法国造船学校（1680—81）分属两国，不合并
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C935
+  surface: 迪瓦尼体（Diwani）
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 667
+  section: 奥斯曼帝国 · 书法、图书装饰与印刷
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L667 迪瓦尼体（Diwani）
+  merged_into: ''
+  card: diwani
+  admission:
+    assertion: L667 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C936
+  surface: 胡萨姆·卢米
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 667
+  section: 奥斯曼帝国 · 书法、图书装饰与印刷
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L667 胡萨姆·卢米
+  merged_into: ''
+  card: husam-rumi
+  admission:
+    assertion: L667 给出姓名、发明事项与流行时段，可指称；仅 1 句，按最低门槛收
+    endpoint: person 类可指称端点：可署名的书家
+    distinction: 与雅谷特（另一书家）分述；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C937
+  surface: Riq'a Diwani 与 Jeli Diwani
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 667
+  section: 奥斯曼帝国 · 书法、图书装饰与印刷
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L667 Riq'a Diwani 与 Jeli Diwani
+  merged_into: ''
+  card: riqa-jeli-diwani
+  admission:
+    assertion: L667 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C938
+  surface: 巴格达书法传统在奥斯曼的延续
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 667
+  section: 奥斯曼帝国 · 书法、图书装饰与印刷
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L667 巴格达书法传统在奥斯曼的延续
+  merged_into: ''
+  card: ottoman-calligraphy-lineage
+  admission:
+    assertion: L667 给出传承关系与影响范围，可指称；仅 1 句，按最低门槛收
+    endpoint: concept 类可指称端点：可被追溯的书法谱系
+    distinction: 与既有 yaqut-al-mustasimi（人物卡）分层
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C939
+  surface: 图格拉形制的演化
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 675
+  section: 奥斯曼帝国 · 书法、图书装饰与印刷
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L675 图格拉形制的演化
+  merged_into: ''
+  card: tughra-evolution
+  admission:
+    assertion: L675 给出形制演化的阶段性描述，可指称；仅 1 句，按最低门槛收
+    endpoint: concept 类可指称端点：可被分期的符号形制
+    distinction: 与旧卡 tughra（术语卡）分层：彼记定义，此记演化
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C940
+  surface: 奥斯曼皇家画坊（nakkaşhane）
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 677
+  section: 奥斯曼帝国 · 书法、图书装饰与印刷
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L677 奥斯曼皇家画坊（nakkaşhane）
+  merged_into: ''
+  card: royal-atelier
+  admission:
+    assertion: L677 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C941
+  surface: Rumi 纹样
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 677
+  section: 奥斯曼帝国 · 书法、图书装饰与印刷
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L677 Rumi 纹样
+  merged_into: ''
+  card: rumi-motif
+  admission:
+    assertion: L677 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C942
+  surface: 那卡斯·奥斯曼
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 679
+  section: 奥斯曼帝国 · 书法、图书装饰与印刷
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L679 那卡斯·奥斯曼
+  merged_into: ''
+  card: nakkas-osman
+  admission:
+    assertion: L679 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C943
+  surface: 《苏莱曼大帝》（五卷王朝史末卷）
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 681
+  section: 奥斯曼帝国 · 书法、图书装饰与印刷
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L681 《苏莱曼大帝》（五卷王朝史末卷）
+  merged_into: ''
+  card: suleiman-name
+  admission:
+    assertion: L681 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C944
+  surface: 易卜拉欣·穆特菲卡
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 683
+  section: 奥斯曼帝国 · 书法、图书装饰与印刷
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L683 易卜拉欣·穆特菲卡
+  merged_into: ''
+  card: ibrahim-muteferrika
+  admission:
+    assertion: L683 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C945
+  surface: 《国家的秩序》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 687
+  section: 奥斯曼帝国 · 书法、图书装饰与印刷
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L687 《国家的秩序》
+  merged_into: ''
+  card: nizam-al-umam
+  admission:
+    assertion: L687 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C946
+  surface: 《世界之镜》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 687
+  section: 奥斯曼帝国 · 书法、图书装饰与印刷
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L687 《世界之镜》
+  merged_into: ''
+  card: jihan-numah
+  admission:
+    assertion: L687 给出书名、作者线索与内容判断，可指称；仅 1 句，按最低门槛收
+    endpoint: publication 类可指称端点：可指名的印本
+    distinction: 与《国家的秩序》等同批印本分述；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C947
+  surface: 《美洲大陆发现史》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 687
+  - 696
+  section: 奥斯曼帝国 · 书法、图书装饰与印刷
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L687/L696 《美洲大陆发现史》
+  merged_into: ''
+  card: tarih-i-hind-i-garbi
+  admission:
+    assertion: L687/L696 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C948
+  surface: 《Kitab salat al-sawa'i》（1514 阿拉伯语祈祷书）
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 691
+  section: 奥斯曼帝国 · 书法、图书装饰与印刷
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L691 《Kitab salat al-sawa'i》（1514 阿拉伯语祈祷书）
+  merged_into: ''
+  card: kitab-salat-al-sawai
+  admission:
+    assertion: L691 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C949
+  surface: 梅蒂奇东方语出版社（罗马）
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 693
+  - 704
+  section: 奥斯曼帝国 · 书法、图书装饰与印刷
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L693/L704 梅蒂奇东方语出版社（罗马）
+  merged_into: ''
+  card: medici-oriental-press
+  admission:
+    assertion: L693/L704 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C950
+  surface: 阿维森纳《用药标准》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 693
+  section: 奥斯曼帝国 · 书法、图书装饰与印刷
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L693 阿维森纳《用药标准》
+  merged_into: ''
+  card: canon-of-medicine
+  admission:
+    assertion: L693 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C951
+  surface: 《阿拉伯语字母表》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 704
+  section: 奥斯曼帝国 · 书法、图书装饰与印刷
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L704 《阿拉伯语字母表》
+  merged_into: ''
+  card: alphabetum-arabicum
+  admission:
+    assertion: L704 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C952
+  surface: 黎巴嫩山印坊（1704）
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 706
+  section: 奥斯曼帝国 · 书法、图书装饰与印刷
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L706 黎巴嫩山印坊（1704）
+  merged_into: ''
+  card: lebanon-press
+  admission:
+    assertion: L706 给出年份、设立者身份与出版内容，机构可指称；仅 1 句，按最低门槛收
+    endpoint: institution 类可指称端点：可被设立的印坊
+    distinction: 与梅蒂奇东方语社分述；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C953
+  surface: 阿布德·阿拉·扎克希尔
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 712
+  section: 奥斯曼帝国 · 书法、图书装饰与印刷
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L712 阿布德·阿拉·扎克希尔
+  merged_into: ''
+  card: abd-allah-zakhir
+  admission:
+    assertion: L712 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C954
+  surface: 阿拉伯字模的独立雕铸
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 712
+  section: 奥斯曼帝国 · 书法、图书装饰与印刷
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L712 阿拉伯字模的独立雕铸
+  merged_into: ''
+  card: arabic-type-founding
+  admission:
+    assertion: L712 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C955
+  surface: 纳什基体（nashki）
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 689
+  section: 奥斯曼帝国 · 书法、图书装饰与印刷
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L689 纳什基体（nashki）
+  merged_into: ''
+  card: naskhi
+  admission:
+    assertion: L689 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C956
+  surface: 科尔《1250—1550 年的意大利艺术》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 714
+  - 724
+  section: 参考文献 · 文献综述
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L714/L724 科尔《1250—1550 年的意大利艺术》
+  merged_into: ''
+  card: bruce-cole-italian-art
+  admission:
+    assertion: L714/L724 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C957
+  surface: 威廉姆斯《十六世纪意大利的艺术、理论和文化》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 714
+  - 744
+  section: 参考文献 · 文献综述
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L714/L744 威廉姆斯《十六世纪意大利的艺术、理论和文化》
+  merged_into: ''
+  card: williams-art-theory-culture
+  admission:
+    assertion: L714/L744 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C958
+  surface: 《李奥纳多·达·芬奇：工程师和建筑师》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 714
+  - 726
+  section: 参考文献 · 文献综述
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L714/L726 《李奥纳多·达·芬奇：工程师和建筑师》
+  merged_into: ''
+  card: leonardo-engineer-architect
+  admission:
+    assertion: L714/L726 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C959
+  surface: 黑德里克《世界科技史》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 714
+  - 728
+  section: 参考文献 · 文献综述
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L714/L728 黑德里克《世界科技史》
+  merged_into: ''
+  card: headrick-technology-world-history
+  admission:
+    assertion: L714/L728 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C960
+  surface: 查普尔《文字印刷简史》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 714
+  - 720
+  section: 参考文献 · 文献综述
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L714/L720 查普尔《文字印刷简史》
+  merged_into: ''
+  card: chappell-short-history-printed-word
+  admission:
+    assertion: L714/L720 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C961
+  surface: 韦尔奇《穆斯林世界的书法艺术》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 714
+  - 742
+  section: 参考文献 · 文献综述
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L714/L742 韦尔奇《穆斯林世界的书法艺术》
+  merged_into: ''
+  card: welch-calligraphy-muslim-world
+  admission:
+    assertion: L714/L742 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C962
+  surface: 霍尔〈早期现代科技，至 1600 年〉
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 752
+  section: 参考文献 · 著作章节
+  status: build
+  reason: 人工精读补录：1.3.16 第 6 章，L752 霍尔〈早期现代科技，至 1600 年〉
+  merged_into: ''
+  card: hall-early-modern-technology
+  admission:
+    assertion: L752 给出作者、篇名、编者与丛书信息，可指称；仅 1 句，按最低门槛收
+    endpoint: publication 类可指称端点：可指名的著作章节
+    distinction: 与整本专著分述；无同名卡
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理

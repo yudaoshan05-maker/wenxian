@@ -1,0 +1,3541 @@
+meta:
+  workdir: 2026-12-07-早期文明
+  source: 02-sources/margolin-world-design-history/ch02/original.md
+  generated: '2026-12-07'
+  rules_version: 1.3.1
+  total: 184
+  note: '第 2 章：1.3.2 抽取器产出 111 条候选（采纳 74 / 挂起 37）；逐条裁定后重建台账。判据为 reading-inventory.yml（87 个对象，逐段读原文后整理）与 accept-labels.yml（74 条采纳的标签）。本章原文已获用户确认；19 张既有卡仍在隔离区，待逐张重判。
+
+    2026-12-07：商周青铜专题补卡 8 张（C003/C148/C150/C151/C152/C154/C155 由 defer 转 build，新增 C170 饕餮纹）；本轮只有原章节内材料，未引入外部文献。'
+items:
+- id: C001
+  surface: 《Tell Abr》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: insufficient
+  score: 9
+  confidence: high
+  density: 1
+  figures: []
+  lines:
+  - 18
+  section: 美索不达米亚
+  status: reject
+  reason: 句子碎片：左端从量词/副词/动词起，不指称单个对象（抽取边界 · boundary-reading.md §3）（机器曾挂起，人复核仍不成立）
+  merged_into: ''
+  card: ''
+- id: C002
+  surface: 《死亡之书》
+  type: publication
+  sub_type: manuscript
+  proposal: accept
+  suggested: build
+  score: 12
+  confidence: high
+  density: 2
+  figures: []
+  lines:
+  - 109
+  section: 埃及
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（书目形态四要素齐备）
+  merged_into: ''
+  card: book-of-the-dead
+  admission:
+    assertion: L109 给用途（来世咒语）、多版本与委托抄本、抄写员与艺术家的分工、图文互补
+    endpoint: instantiates → 埃及文明；“图文协作的定制抄本”的唯一实例
+    distinction: 与《考工记》区分：一为墓葬咒语抄本，一为工艺检验指南；本章分属埃及与中国两节
+    role_gate: subject，可建卡
+- id: C003
+  surface: 《考工记》
+  type: publication
+  sub_type: monograph
+  proposal: hold
+  suggested: insufficient
+  score: 9
+  confidence: high
+  density: 2
+  figures: []
+  lines:
+  - 198
+  section: 中国
+  status: build
+  reason: 人工补录：已建卡（1.3.6 商周青铜专题：defer 转 build）
+  merged_into: ''
+  card: kaogongji
+  admission:
+    assertion: L198 称《考工记》为"中国手工业史上最早的书籍"，并给六大类三十种工作的内容范围
+    endpoint: 周代手工业制度的唯一文献端点；本章无第二处记载可比
+    distinction: 与《死亡之书》区分：一为工艺检验指南，一为墓葬咒语抄本；与《力学纲要》分属不同章、不同文体
+    role_gate: source_document，可建卡
+- id: C004
+  surface: 中国首个文字
+  type: term
+  sub_type: writing_system
+  proposal: accept
+  suggested: defer
+  score: 9
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 202
+  section: 中国
+  status: reject
+  reason: 句子碎片：左端从量词/副词/动词起，不指称单个对象（抽取边界 · boundary-reading.md §3）
+  merged_into: ''
+  card: ''
+- id: C005
+  surface: 中文印章
+  type: work
+  sub_type: seal
+  proposal: accept
+  suggested: defer
+  score: 9
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 204
+  section: 中国
+  status: reject
+  reason: 泛称/普通名词：原文未给专名，不能拿专名分（判型要件 · §3）
+  merged_into: ''
+  card: ''
+- id: C006
+  surface: 之前出现过奥贝德文明
+  type: civilization
+  sub_type: river_valley
+  proposal: hold
+  suggested: hold
+  score: 9
+  confidence: low
+  density: 0
+  figures: []
+  lines:
+  - 13
+  section: 美索不达米亚
+  status: merge
+  reason: 机器因要件缺失挂起且表面被切坏；人判即「奥贝德文明」，合并
+  merged_into: 奥贝德文明
+  card: ''
+- id: C007
+  surface: 乌鲁克文化
+  type: culture
+  sub_type: archaeological
+  proposal: hold
+  suggested: insufficient
+  score: 8
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 27
+  section: 美索不达米亚
+  status: build
+  reason: 人工补录：人判真对象，已有卡承接；1.3.0 前建卡未留记录，本轮补齐
+  merged_into: ''
+  card: uruk-culture
+- id: C008
+  surface: 乌鲁克物质文化
+  type: culture
+  sub_type: archaeological
+  proposal: hold
+  suggested: insufficient
+  score: 8
+  confidence: high
+  density: 1
+  figures: []
+  lines:
+  - 31
+  section: 美索不达米亚
+  status: merge
+  reason: 机器因要件缺失挂起且表面被切坏；人判即「乌鲁克文化」，合并
+  merged_into: 乌鲁克文化
+  card: ''
+- id: C009
+  surface: 些碗
+  type: work
+  sub_type: vessel
+  proposal: accept
+  suggested: defer
+  score: 9
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 170
+  section: 中国
+  status: reject
+  reason: 句子碎片：左端从量词/副词/动词起，不指称单个对象（抽取边界 · boundary-reading.md §3）
+  merged_into: ''
+  card: ''
+- id: C010
+  surface: 以供奉城邦
+  type: polity
+  sub_type: city_state
+  proposal: accept
+  suggested: defer
+  score: 10
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 27
+  section: 美索不达米亚
+  status: reject
+  reason: 句子碎片：左端从量词/副词/动词起，不指称单个对象（抽取边界 · boundary-reading.md §3）
+  merged_into: ''
+  card: ''
+- id: C011
+  surface: 以钱币
+  type: work
+  sub_type: coin
+  proposal: accept
+  suggested: defer
+  score: 9
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 72
+  section: 美索不达米亚
+  status: reject
+  reason: 句子碎片：左端从量词/副词/动词起，不指称单个对象（抽取边界 · boundary-reading.md §3）
+  merged_into: ''
+  card: ''
+- id: C012
+  surface: 们雕刻
+  type: person
+  sub_type: craftsman
+  proposal: hold
+  suggested: insufficient
+  score: 4
+  confidence: low
+  density: 0
+  figures: []
+  lines:
+  - 111
+  section: 埃及
+  status: reject
+  reason: 句子碎片：左端从量词/副词/动词起，不指称单个对象（抽取边界 · boundary-reading.md §3）（机器曾挂起，人复核仍不成立）
+  merged_into: ''
+  card: ''
+- id: C013
+  surface: 仰韶文化
+  type: culture
+  sub_type: archaeological
+  proposal: accept
+  suggested: build
+  score: 11
+  confidence: high
+  density: 1
+  figures: []
+  lines:
+  - 168
+  - 170
+  - 172
+  section: 中国
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（原判“人判真对象，建卡留待下一轮”，本轮执行）
+  merged_into: ''
+  card: yangshao-culture
+  admission:
+    assertion: L168 给年代与分布、骨制工具与犁头；L170 给半坡专门制陶区、模制法与彩陶纹样，并有“早期汉字”之争
+    endpoint: located_in → 黄河流域；三代以前中国史前陶器装饰的唯一文化端点
+    distinction: 与半坡区分：半坡是仰韶的一个村落与阶段，不是另一种文化；与龙山区分：本章以彩陶对黑陶、以农耕村落对城址
+    role_gate: subject，可建卡
+- id: C014
+  surface: 便椅
+  type: work
+  sub_type: furniture
+  proposal: accept
+  suggested: defer
+  score: 11
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 121
+  section: 埃及
+  status: merge
+  reason: 机器切坏：同一对象被左端/图注前缀污染；合并到「木质折椅」
+  merged_into: 木质折椅
+  card: ''
+- id: C015
+  surface: 克里特文明
+  type: civilization
+  sub_type: ''
+  proposal: hold
+  suggested: hold
+  score: 8
+  confidence: low
+  density: 0
+  figures: []
+  lines:
+  - 136
+  section: 爱琴海文明
+  status: merge
+  reason: 机器因要件缺失挂起且表面被切坏；人判即「克里特线形文字」，合并
+  merged_into: 克里特线形文字
+  card: ''
+- id: C016
+  surface: 公元前2世纪秦始皇统一文字
+  type: term
+  sub_type: writing_system
+  proposal: accept
+  suggested: defer
+  score: 10
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 212
+  section: 中国汉字
+  status: merge
+  reason: 机器切坏：同一对象被左端/图注前缀污染；合并到「秦始皇统一文字」
+  merged_into: 秦始皇统一文字
+  card: ''
+- id: C017
+  surface: 匕首
+  type: work
+  sub_type: weapon
+  proposal: accept
+  suggested: defer
+  score: 9
+  confidence: high
+  density: 1
+  figures: []
+  lines:
+  - 140
+  section: 爱琴海文明
+  status: reject
+  reason: 泛称/普通名词：原文未给专名，不能拿专名分（判型要件 · §3）
+  merged_into: ''
+  card: ''
+- id: C018
+  surface: 北非尼罗河流域
+  type: place
+  sub_type: region
+  proposal: accept
+  suggested: defer
+  score: 7
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 99
+  section: 埃及
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（材料薄，但为埃及文明的唯一地点端点，作锚点建卡并写明限制）
+  merged_into: ''
+  card: nile-valley
+  admission:
+    assertion: L99 给发源年代、可耕地限制与王朝序列三项
+    endpoint: contains_place → 埃及文明；本章无第二处流域陈述
+    distinction: 与美索不达米亚区分：本章以“土地有限、人口分散、城市为仪礼中心”作对照；与黄河流域区分：分属两节
+    role_gate: subject，可建卡
+- id: C019
+  surface: 半坡文化
+  type: culture
+  sub_type: archaeological
+  proposal: hold
+  suggested: insufficient
+  score: 10
+  confidence: high
+  density: 1
+  figures: []
+  lines:
+  - 170
+  section: 中国
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（本章对半坡有独立的空间与工艺陈述）
+  merged_into: ''
+  card: banpo-culture
+  admission:
+    assertion: L170 记半坡存在专门制陶区，并给出成形二法、彩陶纹样、器型与符号之争
+    endpoint: phase_of → 仰韶文化；“专门制陶区”在本章无第二个实例
+    distinction: 与仰韶区分：半坡是村落与阶段，仰韶是文化整体；本章明确以“半坡文化村落”称之
+    role_gate: subject，可建卡
+- id: C020
+  surface: 印刻文字
+  type: term
+  sub_type: writing_system
+  proposal: accept
+  suggested: defer
+  score: 8
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 204
+  section: 中国
+  status: reject
+  reason: 句子碎片：左端从量词/副词/动词起，不指称单个对象（抽取边界 · boundary-reading.md §3）
+  merged_into: ''
+  card: ''
+- id: C021
+  surface: 印度河流域
+  type: place
+  sub_type: region
+  proposal: accept
+  suggested: build
+  score: 7
+  confidence: medium
+  density: 0
+  figures:
+  - 图2.08
+  - 图2.09
+  lines:
+  - 13
+  - 48
+  - 146
+  - 150
+  - 153
+  - 158
+  - 161
+  - 164
+  section: 美索不达米亚
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（作为区域锚点，与哈拉帕、摩亨佐达罗成对）
+  merged_into: ''
+  card: indus-river-basin
+  admission:
+    assertion: L146 给位置（巴基斯坦东部、印度东北部）与“第三大早期文明”的地位；L164 给延续年数与衰落之争
+    endpoint: contains_place → 哈拉帕文化、摩亨佐达罗；本流域无第二处地点记载
+    distinction: 与印度河流域文明区分：本卡为区域，文明卡为制度与技术组合；本章分述二者
+    role_gate: subject，可建卡
+- id: C022
+  surface: 印度河流域文明
+  type: civilization
+  sub_type: river_valley
+  proposal: hold
+  suggested: hold
+  score: 9
+  confidence: low
+  density: 0
+  figures: []
+  lines:
+  - 48
+  - 146
+  - 153
+  - 161
+  section: 美索不达米亚
+  status: build
+  reason: 人工补录：人判真对象，已有卡承接；1.3.0 前建卡未留记录，本轮补齐
+  merged_into: ''
+  card: indus-valley-civilization
+- id: C023
+  surface: 印章雕刻
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: insufficient
+  score: 5
+  confidence: medium
+  density: 0
+  figures: []
+  lines:
+  - 138
+  section: 爱琴海文明
+  status: reject
+  reason: 句子碎片：左端从量词/副词/动词起，不指称单个对象（抽取边界 · boundary-reading.md §3）（机器曾挂起，人复核仍不成立）
+  merged_into: ''
+  card: ''
+- id: C024
+  surface: 即克里特线形文字
+  type: term
+  sub_type: writing_system
+  proposal: accept
+  suggested: defer
+  score: 8
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 142
+  section: 爱琴海文明
+  status: merge
+  reason: 机器切坏：同一对象被左端/图注前缀污染；合并到「克里特线形文字」
+  merged_into: 克里特线形文字
+  card: ''
+- id: C025
+  surface: 古希腊角状杯
+  type: work
+  sub_type: vessel
+  proposal: accept
+  suggested: defer
+  score: 9
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 138
+  section: 爱琴海文明
+  status: merge
+  reason: 机器切坏：同一对象被左端/图注前缀污染；合并到「丰收者陶罐」
+  merged_into: 丰收者陶罐
+  card: ''
+- id: C026
+  surface: 古文
+  type: term
+  sub_type: writing_system
+  proposal: accept
+  suggested: defer
+  score: 8
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 204
+  section: 中国
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（材料仅一句，但为不可替代的类型端点；已在卡内写明不判同指）
+  merged_into: ''
+  card: guwen-script
+  admission:
+    assertion: L204 定义古文为“与甲骨文相关的”、见于商晚期与周早期铭文的“古代图形文字”
+    endpoint: 甲骨文与周代铭文之间的类型端点；本章无第二处提及
+    distinction: 与甲骨文区分：本章以“相关”而非“同一”表述；与大篆区分：本章把大篆另立为周代主要书写文字
+    role_gate: subject，可建卡
+- id: C027
+  surface: 吹制
+  type: procedure
+  sub_type: glassmaking
+  proposal: hold
+  suggested: insufficient
+  score: 11
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 76
+  section: 腓尼基
+  status: reject
+  reason: 句子碎片：左端从量词/副词/动词起，不指称单个对象（抽取边界 · boundary-reading.md §3）（机器曾挂起，人复核仍不成立）
+  merged_into: ''
+  card: ''
+- id: C028
+  surface: 周朝
+  type: polity
+  sub_type: dynasty_state
+  proposal: hold
+  suggested: insufficient
+  score: 8
+  confidence: high
+  density: 2
+  figures: []
+  lines:
+  - 186
+  section: 中国
+  status: build
+  reason: 人工补录：人判真对象，已有卡承接；1.3.0 前建卡未留记录，本轮补齐
+  merged_into: ''
+  card: zhou-dynasty
+- id: C029
+  surface: 商朝文化
+  type: culture
+  sub_type: archaeological
+  proposal: hold
+  suggested: insufficient
+  score: 11
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 182
+  section: 中国
+  status: reject
+  reason: 句子碎片：左端从量词/副词/动词起，不指称单个对象（抽取边界 · boundary-reading.md §3）（机器曾挂起，人复核仍不成立）
+  merged_into: ''
+  card: ''
+- id: C030
+  surface: '图 2.01: 奥贝德碗'
+  type: work
+  sub_type: vessel
+  proposal: accept
+  suggested: build
+  score: 11
+  confidence: high
+  density: 1
+  figures:
+  - 图2.01
+  lines:
+  - 18
+  section: 美索不达米亚
+  status: merge
+  reason: 机器切坏：同一对象被左端/图注前缀污染；合并到「奥贝德碗」
+  merged_into: 奥贝德碗
+  card: ''
+- id: C031
+  surface: 多种书法字体
+  type: term
+  sub_type: script
+  proposal: accept
+  suggested: defer
+  score: 8
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 204
+  section: 中国
+  status: reject
+  reason: 句子碎片：左端从量词/副词/动词起，不指称单个对象（抽取边界 · boundary-reading.md §3）
+  merged_into: ''
+  card: ''
+- id: C032
+  surface: 奥尔梅克（Olmec）文化
+  type: culture
+  sub_type: archaeological
+  proposal: hold
+  suggested: insufficient
+  score: 8
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 218
+  section: 其他早期文化
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（有两条独立可引断言，虽均为推测语气）
+  merged_into: ''
+  card: olmec-culture
+  admission:
+    assertion: L218 给年代、地理、奢侈工艺品材料，并以推测语气记文字系统与长历法
+    endpoint: 西半球最早文字与长历法两项推测的唯一端点；本章无第二处提及
+    distinction: 与萨巴特克区分：本章只把后者当年代参照；与玛雅（本章未提）区分：本章未涉
+    role_gate: subject，可建卡
+- id: C033
+  surface: 如宝剑工坊
+  type: institution
+  sub_type: workshop
+  proposal: hold
+  suggested: insufficient
+  score: 10
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 140
+  section: 爱琴海文明
+  status: reject
+  reason: 句子碎片：左端从量词/副词/动词起，不指称单个对象（抽取边界 · boundary-reading.md §3）（机器曾挂起，人复核仍不成立）
+  merged_into: ''
+  card: ''
+- id: C034
+  surface: 如宝剑工坊制造刀剑
+  type: work
+  sub_type: weapon
+  proposal: accept
+  suggested: defer
+  score: 9
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 140
+  section: 爱琴海文明
+  status: reject
+  reason: 句子碎片：左端从量词/副词/动词起，不指称单个对象（抽取边界 · boundary-reading.md §3）
+  merged_into: ''
+  card: ''
+- id: C035
+  surface: 定居农耕文化
+  type: culture
+  sub_type: archaeological
+  proposal: accept
+  suggested: defer
+  score: 11
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 168
+  section: 中国
+  status: reject
+  reason: 判错：判成考古学文化：原文是类别过渡语「定居农耕文化，例如…仰韶文化」
+  merged_into: ''
+  card: ''
+- id: C036
+  surface: 定居文明
+  type: civilization
+  sub_type: ''
+  proposal: hold
+  suggested: hold
+  score: 8
+  confidence: medium
+  density: 0
+  figures: []
+  lines:
+  - 7
+  section: 简介
+  status: reject
+  reason: 句子碎片：左端从量词/副词/动词起，不指称单个对象（抽取边界 · boundary-reading.md §3）（机器曾挂起，人复核仍不成立）
+  merged_into: ''
+  card: ''
+- id: C037
+  surface: 导致战船
+  type: work
+  sub_type: ''
+  proposal: accept
+  suggested: defer
+  score: 9
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 88
+  section: 腓尼基
+  status: reject
+  reason: 句子碎片：左端从量词/副词/动词起，不指称单个对象（抽取边界 · boundary-reading.md §3）
+  merged_into: ''
+  card: ''
+- id: C038
+  surface: 尼（Mycenaean）文明
+  type: culture
+  sub_type: archaeological
+  proposal: hold
+  suggested: insufficient
+  score: 8
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 136
+  section: 爱琴海文明
+  status: reject
+  reason: 句子碎片：左端从量词/副词/动词起，不指称单个对象（抽取边界 · boundary-reading.md §3）（机器曾挂起，人复核仍不成立）
+  merged_into: ''
+  card: ''
+- id: C039
+  surface: 工艺作坊
+  type: institution
+  sub_type: workshop
+  proposal: accept
+  suggested: defer
+  score: 10
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 180
+  section: 中国
+  status: reject
+  reason: 泛称/普通名词：原文未给专名，不能拿专名分（判型要件 · §3）
+  merged_into: ''
+  card: ''
+- id: C040
+  surface: 工艺工坊
+  type: institution
+  sub_type: workshop
+  proposal: hold
+  suggested: insufficient
+  score: 10
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 101
+  section: 埃及
+  status: reject
+  reason: 句子碎片：左端从量词/副词/动词起，不指称单个对象（抽取边界 · boundary-reading.md §3）（机器曾挂起，人复核仍不成立）
+  merged_into: ''
+  card: ''
+- id: C041
+  surface: 希伯来字母
+  type: term
+  sub_type: writing_system
+  proposal: accept
+  suggested: defer
+  score: 8
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 95
+  section: 腓尼基
+  status: merge
+  reason: 人判真对象，被「phoenician-alphabet」这张卡吸收，不另建卡
+  merged_into: 腓尼基字母
+  card: phoenician-alphabet
+- id: C042
+  surface: 并径直向铁器铸造
+  type: procedure
+  sub_type: metalworking
+  proposal: accept
+  suggested: defer
+  score: 11
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 196
+  section: 中国
+  status: reject
+  reason: 句子碎片：左端从量词/副词/动词起，不指称单个对象（抽取边界 · boundary-reading.md §3）
+  merged_into: ''
+  card: ''
+- id: C043
+  surface: 座椅
+  type: work
+  sub_type: furniture
+  proposal: accept
+  suggested: defer
+  score: 11
+  confidence: high
+  density: 0
+  figures:
+  - 图2.09
+  lines:
+  - 156
+  section: 印度河流域文明
+  status: reject
+  reason: 泛称/普通名词：原文未给专名，不能拿专名分（判型要件 · §3）
+  merged_into: ''
+  card: ''
+- id: C044
+  surface: 意味着每个文字
+  type: term
+  sub_type: writing_system
+  proposal: accept
+  suggested: defer
+  score: 10
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 212
+  section: 中国汉字
+  status: reject
+  reason: 句子碎片：左端从量词/副词/动词起，不指称单个对象（抽取边界 · boundary-reading.md §3）
+  merged_into: ''
+  card: ''
+- id: C045
+  surface: 手工艺工坊
+  type: institution
+  sub_type: workshop
+  proposal: hold
+  suggested: insufficient
+  score: 10
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 158
+  section: 印度河流域文明
+  status: reject
+  reason: 句子碎片：左端从量词/副词/动词起，不指称单个对象（抽取边界 · boundary-reading.md §3）（机器曾挂起，人复核仍不成立）
+  merged_into: ''
+  card: ''
+- id: C046
+  surface: 折叠床
+  type: work
+  sub_type: furniture
+  proposal: accept
+  suggested: defer
+  score: 11
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 121
+  section: 埃及
+  status: merge
+  reason: 人判真对象，被「folding-furniture」这张卡吸收，不另建卡
+  merged_into: 折叠家具
+  card: folding-furniture
+- id: C047
+  surface: 折叠椅
+  type: work
+  sub_type: furniture
+  proposal: accept
+  suggested: build
+  score: 12
+  confidence: high
+  density: 0
+  figures:
+  - 图2.07
+  lines:
+  - 130
+  section: 埃及
+  status: merge
+  reason: 机器切坏：同一对象被左端/图注前缀污染；合并到「木质折椅」
+  merged_into: 木质折椅
+  card: ''
+- id: C048
+  surface: 最后一阶段字体
+  type: term
+  sub_type: script
+  proposal: accept
+  suggested: defer
+  score: 10
+  confidence: high
+  density: 1
+  figures: []
+  lines:
+  - 212
+  section: 中国汉字
+  status: reject
+  reason: 句子碎片：左端从量词/副词/动词起，不指称单个对象（抽取边界 · boundary-reading.md §3）
+  merged_into: ''
+  card: ''
+- id: C049
+  surface: 木质折椅
+  type: work
+  sub_type: furniture
+  proposal: accept
+  suggested: build
+  score: 11
+  confidence: high
+  density: 0
+  figures:
+  - 图2.07
+  lines:
+  - 121
+  section: 埃及
+  status: build
+  reason: 人工补录：人判真对象，已有卡承接；1.3.0 前建卡未留记录，本轮补齐
+  merged_into: ''
+  card: tutankhamun-folding-chair
+- id: C050
+  surface: 朴素红陶壶
+  type: work
+  sub_type: vessel
+  proposal: accept
+  suggested: defer
+  score: 9
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 168
+  section: 中国
+  status: reject
+  reason: 泛称/普通名词：原文未给专名，不能拿专名分（判型要件 · §3）
+  merged_into: ''
+  card: ''
+- id: C051
+  surface: 楔形文字
+  type: term
+  sub_type: writing_system
+  proposal: accept
+  suggested: build
+  score: 10
+  confidence: high
+  density: 3
+  figures: []
+  lines:
+  - 35
+  - 48
+  - 105
+  section: 美索不达米亚
+  status: build
+  reason: 人工补录：人判真对象，已有卡承接；1.3.0 前建卡未留记录，本轮补齐
+  merged_into: ''
+  card: cuneiform
+- id: C052
+  surface: 模制
+  type: procedure
+  sub_type: ceramic
+  proposal: hold
+  suggested: insufficient
+  score: 11
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 170
+  section: 中国
+  status: reject
+  reason: 句子碎片：左端从量词/副词/动词起，不指称单个对象（抽取边界 · boundary-reading.md §3）（机器曾挂起，人复核仍不成立）
+  merged_into: ''
+  card: ''
+- id: C053
+  surface: 每个城邦
+  type: polity
+  sub_type: city_state
+  proposal: accept
+  suggested: defer
+  score: 10
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 27
+  section: 美索不达米亚
+  status: reject
+  reason: 句子碎片：左端从量词/副词/动词起，不指称单个对象（抽取边界 · boundary-reading.md §3）
+  merged_into: ''
+  card: ''
+- id: C054
+  surface: 水晶等硬石来制作印章
+  type: work
+  sub_type: seal
+  proposal: accept
+  suggested: defer
+  score: 9
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 138
+  section: 爱琴海文明
+  status: reject
+  reason: 句子碎片：左端从量词/副词/动词起，不指称单个对象（抽取边界 · boundary-reading.md §3）
+  merged_into: ''
+  card: ''
+- id: C055
+  surface: 泥条盘筑陶泥制壶
+  type: work
+  sub_type: vessel
+  proposal: accept
+  suggested: defer
+  score: 9
+  confidence: high
+  density: 1
+  figures: []
+  lines:
+  - 23
+  section: 美索不达米亚
+  status: reject
+  reason: 判错：判成器物：本体是工序「泥条盘筑」，被并进了所制的壶
+  merged_into: ''
+  card: ''
+- id: C056
+  surface: 流线型象形文字
+  type: term
+  sub_type: writing_system
+  proposal: accept
+  suggested: defer
+  score: 9
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 107
+  section: 埃及
+  status: merge
+  reason: 机器切坏：同一对象被左端/图注前缀污染；合并到「祭祀体」
+  merged_into: 祭祀体
+  card: ''
+- id: C057
+  surface: 浅碗
+  type: work
+  sub_type: vessel
+  proposal: accept
+  suggested: defer
+  score: 9
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 170
+  section: 中国
+  status: reject
+  reason: 泛称/普通名词：原文未给专名，不能拿专名分（判型要件 · §3）
+  merged_into: ''
+  card: ''
+- id: C058
+  surface: 湿黏土上刻写楔形文字
+  type: term
+  sub_type: writing_system
+  proposal: hold
+  suggested: insufficient
+  score: 8
+  confidence: high
+  density: 1
+  figures: []
+  lines:
+  - 37
+  section: 美索不达米亚
+  status: merge
+  reason: 机器因要件缺失挂起且表面被切坏；人判即「楔形文字」，合并
+  merged_into: 楔形文字
+  card: ''
+- id: C059
+  surface: 漆碗
+  type: work
+  sub_type: vessel
+  proposal: accept
+  suggested: defer
+  score: 9
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 176
+  section: 中国
+  status: reject
+  reason: 泛称/普通名词：原文未给专名，不能拿专名分（判型要件 · §3）
+  merged_into: ''
+  card: ''
+- id: C060
+  surface: 爱琴海文明
+  type: civilization
+  sub_type: ''
+  proposal: hold
+  suggested: hold
+  score: 8
+  confidence: low
+  density: 0
+  figures: []
+  lines:
+  - 136
+  - 142
+  section: 爱琴海文明
+  status: reject
+  reason: 句子碎片：左端从量词/副词/动词起，不指称单个对象（抽取边界 · boundary-reading.md §3）（机器曾挂起，人复核仍不成立）
+  merged_into: ''
+  card: ''
+- id: C061
+  surface: 玻璃花瓶
+  type: work
+  sub_type: vessel
+  proposal: accept
+  suggested: defer
+  score: 11
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 113
+  section: 埃及
+  status: reject
+  reason: 泛称/普通名词：原文未给专名，不能拿专名分（判型要件 · §3）
+  merged_into: ''
+  card: ''
+- id: C062
+  surface: 瓮棺（Umfield）文化
+  type: culture
+  sub_type: archaeological
+  proposal: accept
+  suggested: build
+  score: 11
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 230
+  section: 其他早期文化
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（有年代、分布与三项器物，够格）
+  merged_into: ''
+  card: urnfield-culture
+  admission:
+    assertion: L230 给年代、分布、金属器具分布广于陶器、战车与丧葬马车三项器物
+    endpoint: 斯堪的纳维亚青铜装饰来源的唯一端点
+    distinction: 与哈尔斯塔特、拉坦诺区分：年代在前，且本章只以“影响北欧装饰”的角色出现
+    role_gate: subject，可建卡
+- id: C063
+  surface: 生产玻璃壶
+  type: work
+  sub_type: vessel
+  proposal: accept
+  suggested: defer
+  score: 11
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 113
+  section: 埃及
+  status: reject
+  reason: 句子碎片：左端从量词/副词/动词起，不指称单个对象（抽取边界 · boundary-reading.md §3）
+  merged_into: ''
+  card: ''
+- id: C064
+  surface: 生产铸造
+  type: procedure
+  sub_type: metalworking
+  proposal: accept
+  suggested: defer
+  score: 10
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 178
+  section: 中国
+  status: reject
+  reason: 句子碎片：左端从量词/副词/动词起，不指称单个对象（抽取边界 · boundary-reading.md §3）
+  merged_into: ''
+  card: ''
+- id: C065
+  surface: 皂石雕刻
+  type: work
+  sub_type: seal
+  proposal: accept
+  suggested: defer
+  score: 4
+  confidence: low
+  density: 0
+  figures: []
+  lines:
+  - 150
+  section: 印度河流域文明
+  status: reject
+  reason: 判错：判成器物：原文是「用…皂石雕刻而成」，材料+技法被当成印模
+  merged_into: ''
+  card: ''
+- id: C066
+  surface: 皇家工坊
+  type: institution
+  sub_type: workshop
+  proposal: accept
+  suggested: defer
+  score: 10
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 113
+  section: 埃及
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（材料仅一句，但给出制度性限制，作 institution 类实例）
+  merged_into: ''
+  card: royal-workshop
+  admission:
+    assertion: L113 记玻璃制造限于皇家工坊、雇用专业玻璃工人、只供上层委托
+    endpoint: uses_procedure → 玻璃制造；“限制性生产”的制度端点
+    distinction: 与普通作坊区分：本章明确说“不向普通民众提供”；与神庙区分：服务对象含祭司但机构为工坊
+    role_gate: subject，可建卡
+- id: C067
+  surface: 知识文化
+  type: culture
+  sub_type: archaeological
+  proposal: hold
+  suggested: insufficient
+  score: 8
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 200
+  section: 中国
+  status: reject
+  reason: 句子碎片：左端从量词/副词/动词起，不指称单个对象（抽取边界 · boundary-reading.md §3）（机器曾挂起，人复核仍不成立）
+  merged_into: ''
+  card: ''
+- id: C068
+  surface: 硬币
+  type: work
+  sub_type: coin
+  proposal: accept
+  suggested: defer
+  score: 9
+  confidence: high
+  density: 2
+  figures: []
+  lines:
+  - 56
+  - 58
+  section: 美索不达米亚
+  status: merge
+  reason: 机器切坏：同一对象被左端/图注前缀污染；合并到「吕底亚钱币」
+  merged_into: 吕底亚钱币
+  card: ''
+- id: C069
+  surface: 硬币之一铸造
+  type: procedure
+  sub_type: metalworking
+  proposal: hold
+  suggested: insufficient
+  score: 9
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 58
+  section: 美索不达米亚
+  status: reject
+  reason: 句子碎片：左端从量词/副词/动词起，不指称单个对象（抽取边界 · boundary-reading.md §3）（机器曾挂起，人复核仍不成立）
+  merged_into: ''
+  card: ''
+- id: C070
+  surface: 第一批印章
+  type: work
+  sub_type: seal
+  proposal: accept
+  suggested: defer
+  score: 9
+  confidence: high
+  density: 1
+  figures: []
+  lines:
+  - 50
+  section: 美索不达米亚
+  status: merge
+  reason: 机器切坏：同一对象被左端/图注前缀污染；合并到「苏美尔圆柱印章」
+  merged_into: 苏美尔圆柱印章
+  card: ''
+- id: C071
+  surface: 第一王朝
+  type: polity
+  sub_type: dynasty_state
+  proposal: accept
+  suggested: defer
+  score: 10
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 105
+  section: 埃及
+  status: merge
+  reason: 机器切坏：同一对象被左端/图注前缀污染；合并到「早期王朝」
+  merged_into: 早期王朝
+  card: ''
+- id: C072
+  surface: 第一艘战船
+  type: work
+  sub_type: ''
+  proposal: accept
+  suggested: defer
+  score: 7
+  confidence: medium
+  density: 1
+  figures: []
+  lines:
+  - 78
+  section: 腓尼基
+  status: merge
+  reason: 机器切坏：同一对象被左端/图注前缀污染；合并到「双排桨快艇」
+  merged_into: 双排桨快艇
+  card: ''
+- id: C073
+  surface: 第四王朝
+  type: polity
+  sub_type: dynasty_state
+  proposal: accept
+  suggested: build
+  score: 10
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 119
+  section: 埃及
+  status: defer
+  reason: 人判真对象；本轮只到抽取与边界审查，建卡留待下一轮
+  merged_into: ''
+  card: ''
+- id: C074
+  surface: 等相关文明
+  type: civilization
+  sub_type: ''
+  proposal: hold
+  suggested: hold
+  score: 9
+  confidence: low
+  density: 0
+  figures: []
+  lines:
+  - 72
+  section: 美索不达米亚
+  status: reject
+  reason: 句子碎片：左端从量词/副词/动词起，不指称单个对象（抽取边界 · boundary-reading.md §3）（机器曾挂起，人复核仍不成立）
+  merged_into: ''
+  card: ''
+- id: C075
+  surface: 米诺斯文明
+  type: civilization
+  sub_type: ''
+  proposal: hold
+  suggested: hold
+  score: 8
+  confidence: medium
+  density: 0
+  figures: []
+  lines:
+  - 138
+  section: 爱琴海文明
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（跨 L136–L142 连续叙述）
+  merged_into: ''
+  card: minoan-civilization
+  admission:
+    assertion: L136 给年代、得名与宫殿；L138 给石礼器、卡马瑞斯陶、印章；L140 给武器工坊；L142 给文字
+    endpoint: predecessor_of → 迈锡尼文明；石礼器与卡马瑞斯陶的文明端点
+    distinction: 与迈锡尼区分：本章以克里特/希腊大陆、宫殿/竖穴墓分置；与基克拉迪区分：后者只有年代
+    role_gate: subject，可建卡
+- id: C076
+  surface: 线形文字
+  type: term
+  sub_type: writing_system
+  proposal: accept
+  suggested: build
+  score: 8
+  confidence: high
+  density: 2
+  figures: []
+  lines:
+  - 142
+  section: 爱琴海文明
+  status: merge
+  reason: 机器切坏：同一对象被左端/图注前缀污染；合并到「克里特线形文字」
+  merged_into: 克里特线形文字
+  card: ''
+- id: C077
+  surface: 继美索不达米亚文明
+  type: civilization
+  sub_type: river_valley
+  proposal: hold
+  suggested: hold
+  score: 9
+  confidence: low
+  density: 1
+  figures: []
+  lines:
+  - 146
+  section: 印度河流域文明
+  status: merge
+  reason: 机器因要件缺失挂起且表面被切坏；人判即「美索不达米亚」，合并
+  merged_into: 美索不达米亚
+  card: ''
+- id: C078
+  surface: 罗马字母
+  type: term
+  sub_type: writing_system
+  proposal: accept
+  suggested: defer
+  score: 8
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 95
+  section: 腓尼基
+  status: merge
+  reason: 人判真对象，被「phoenician-alphabet」这张卡吸收，不另建卡
+  merged_into: 腓尼基字母
+  card: phoenician-alphabet
+- id: C079
+  surface: 美索不达米亚文化
+  type: culture
+  sub_type: archaeological
+  proposal: hold
+  suggested: insufficient
+  score: 10
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 158
+  section: 印度河流域文明
+  status: merge
+  reason: 机器因要件缺失挂起且表面被切坏；人判即「美索不达米亚」，合并
+  merged_into: 美索不达米亚
+  card: ''
+- id: C080
+  surface: 腓尼基三排桨座战船
+  type: work
+  sub_type: ''
+  proposal: accept
+  suggested: defer
+  score: 7
+  confidence: medium
+  density: 0
+  figures: []
+  lines:
+  - 80
+  section: 腓尼基
+  status: merge
+  reason: 机器切坏：同一对象被左端/图注前缀污染；合并到「三排桨座战船」
+  merged_into: 三排桨座战船
+  card: ''
+- id: C081
+  surface: 腓尼基字母
+  type: term
+  sub_type: writing_system
+  proposal: accept
+  suggested: build
+  score: 8
+  confidence: high
+  density: 3
+  figures:
+  - 图2.06
+  lines:
+  - 95
+  section: 腓尼基
+  status: build
+  reason: 人工补录：人判真对象，已有卡承接；1.3.0 前建卡未留记录，本轮补齐
+  merged_into: ''
+  card: phoenician-alphabet
+- id: C082
+  surface: 腓尼基字母雕刻
+  type: person
+  sub_type: inventor
+  proposal: hold
+  suggested: insufficient
+  score: 5
+  confidence: medium
+  density: 0
+  figures: []
+  lines:
+  - 95
+  section: 腓尼基
+  status: merge
+  reason: 机器因要件缺失挂起且表面被切坏；人判即「腓尼基」，合并
+  merged_into: 腓尼基
+  card: ''
+- id: C083
+  surface: 腓尼基文化
+  type: culture
+  sub_type: ''
+  proposal: hold
+  suggested: insufficient
+  score: 8
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 76
+  section: 腓尼基
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（本章对腓尼基有跨三节的连续叙述）
+  merged_into: ''
+  card: phoenician-culture
+  admission:
+    assertion: L76 给活动年代、城市、出口品、四项工艺专长与吹制玻璃之争；L78–L82 给造船设计
+    endpoint: source_of → 腓尼基字母；exemplified_by → 双排桨快艇、三排桨座战船
+    distinction: 与希腊区分：本章把字母与造船的发明归腓尼基，希腊为接受者；与迦太基区分：后者只是殖民地
+    role_gate: subject，可建卡
+- id: C084
+  surface: 苏美尔印章
+  type: work
+  sub_type: seal
+  proposal: accept
+  suggested: build
+  score: 9
+  confidence: high
+  density: 1
+  figures: []
+  lines:
+  - 56
+  section: 美索不达米亚
+  status: merge
+  reason: 机器切坏：同一对象被左端/图注前缀污染；合并到「苏美尔圆柱印章」
+  merged_into: 苏美尔圆柱印章
+  card: ''
+- id: C085
+  surface: 苏美尔圆柱印章
+  type: work
+  sub_type: seal
+  proposal: accept
+  suggested: build
+  score: 11
+  confidence: high
+  density: 1
+  figures:
+  - 图2.03
+  lines:
+  - 63
+  section: 美索不达米亚
+  status: build
+  reason: 人工补录：人判真对象，已有卡承接；1.3.0 前建卡未留记录，本轮补齐
+  merged_into: ''
+  card: sumerian-cylinder-seal
+- id: C086
+  surface: 苏美尔文字
+  type: term
+  sub_type: writing_system
+  proposal: accept
+  suggested: defer
+  score: 10
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 212
+  section: 中国汉字
+  status: merge
+  reason: 机器切坏：同一对象被左端/图注前缀污染；合并到「楔形文字」
+  merged_into: 楔形文字
+  card: ''
+- id: C087
+  surface: 苏美尔文明
+  type: civilization
+  sub_type: river_valley
+  proposal: hold
+  suggested: hold
+  score: 9
+  confidence: low
+  density: 1
+  figures: []
+  lines:
+  - 27
+  section: 美索不达米亚
+  status: build
+  reason: 人工补录：人判真对象（规范名「苏美尔」），已有卡承接；1.3.0 前建卡未留记录，本轮补齐
+  merged_into: ''
+  card: sumer
+- id: C088
+  surface: 虽然之前类文字
+  type: term
+  sub_type: writing_system
+  proposal: accept
+  suggested: defer
+  score: 10
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 35
+  section: 美索不达米亚
+  status: reject
+  reason: 句子碎片：左端从量词/副词/动词起，不指称单个对象（抽取边界 · boundary-reading.md §3）
+  merged_into: ''
+  card: ''
+- id: C089
+  surface: 裴李岗文化
+  type: culture
+  sub_type: archaeological
+  proposal: accept
+  suggested: build
+  score: 11
+  confidence: high
+  density: 2
+  figures: []
+  lines:
+  - 168
+  section: 中国
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（有年代、地位与典型器三项）
+  merged_into: ''
+  card: peiligang-culture
+  admission:
+    assertion: L168 给年代、“最早制陶之一”的地位与典型器（带小把手朴素红陶壶）
+    endpoint: predecessor_of → 仰韶文化的序列端点；本章无第二个“最古老”候选被分述
+    distinction: 与磁山区分：本章并称但只给裴李岗典型器；与仰韶区分：年代早约两千年、器物为素面红陶
+    role_gate: subject，可建卡
+- id: C090
+  surface: 西半球首个发明文字
+  type: term
+  sub_type: writing_system
+  proposal: accept
+  suggested: defer
+  score: 8
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 218
+  section: 其他早期文化
+  status: reject
+  reason: 句子碎片：左端从量词/副词/动词起，不指称单个对象（抽取边界 · boundary-reading.md §3）
+  merged_into: ''
+  card: ''
+- id: C091
+  surface: 西安东部半坡文化
+  type: culture
+  sub_type: archaeological
+  proposal: hold
+  suggested: insufficient
+  score: 10
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 170
+  section: 中国
+  status: reject
+  reason: 句子碎片：左端从量词/副词/动词起，不指称单个对象（抽取边界 · boundary-reading.md §3）（机器曾挂起，人复核仍不成立）
+  merged_into: ''
+  card: ''
+- id: C092
+  surface: 记录象形文字
+  type: term
+  sub_type: writing_system
+  proposal: hold
+  suggested: insufficient
+  score: 8
+  confidence: medium
+  density: 0
+  figures: []
+  lines:
+  - 109
+  section: 埃及
+  status: merge
+  reason: 机器因要件缺失挂起且表面被切坏；人判即「象形文字」，合并
+  merged_into: 象形文字
+  card: ''
+- id: C093
+  surface: 许多印章
+  type: work
+  sub_type: seal
+  proposal: accept
+  suggested: defer
+  score: 11
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 156
+  section: 印度河流域文明
+  status: reject
+  reason: 句子碎片：左端从量词/副词/动词起，不指称单个对象（抽取边界 · boundary-reading.md §3）
+  merged_into: ''
+  card: ''
+- id: C094
+  surface: 证明印度河流域
+  type: place
+  sub_type: region
+  proposal: accept
+  suggested: defer
+  score: 7
+  confidence: medium
+  density: 0
+  figures: []
+  lines:
+  - 156
+  section: 印度河流域文明
+  status: merge
+  reason: 机器切坏：同一对象被左端/图注前缀污染；合并到「印度河流域文明」
+  merged_into: 印度河流域文明
+  card: ''
+- id: C095
+  surface: 语标文字
+  type: term
+  sub_type: writing_system
+  proposal: accept
+  suggested: defer
+  score: 10
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 212
+  section: 中国汉字
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（有定义与量化规模，非裸名）
+  merged_into: ''
+  card: logographic-writing
+  admission:
+    assertion: L212 给“每字一义（物体或语法要素）”的定义与公元前 1400 年 2,500—3,000 字的规模
+    endpoint: 中文书写系统的类型端点；本章无第二个语标系统被命名
+    distinction: 与“字体”区分：一为文字系统类型，一为阶段书体（小篆、楷书）；与楔形文字区分：本章把楔形记为象形→音韵化的另一路径
+    role_gate: subject，可建卡
+- id: C096
+  surface: 象形文字
+  type: term
+  sub_type: writing_system
+  proposal: accept
+  suggested: build
+  score: 10
+  confidence: high
+  density: 1
+  figures:
+  - 图2.02
+  lines:
+  - 35
+  - 37
+  - 105
+  - 109
+  - 119
+  - 156
+  section: 美索不达米亚
+  status: build
+  reason: 四问通过。判读要点：①本章未把“象形文字”当作单一具体文字系统，而是当作一类书写原理，苏美尔与埃及是两个实例，本卡据此写，不写成一个系统的名称；②机器把图2.02 挂给本条，但图2.02 图注为“苏美尔文和阿卡德文双语楔形铭文”（L41），并非象形文字图版，本卡不采该图证；③“数量缩减近三分之二”出自 L35，与图2.02 同句，但图版本身不能证数量，作文字陈述处理
+  merged_into: ''
+  card: hieroglyphic-writing
+  role: subject
+  admission:
+    assertion: L35 给出定义句“象形文字系统，即每个单字都形似实物”，并给出演变陈述（逐渐抽象化、数量缩减近三分之二，图2.02）；L105 给出埃及一侧的同类系统及其得名（hieroglyphs，hieros＋glyphein）。
+    endpoint: 本章“图像→文字”这条线索以象形文字为中继：它上承图画、下启楔形文字的抽象化，删去它则 L35 的演变叙述无起点。
+    distinction: 与已建 cuneiform 区分——楔形文字是笔画的楔形结果，象形文字是字符与实物同形；本章明言前者“发源于”后者，两者是先后关系不是同物。与仍 defer 的埃及象形文字（C129）区分——本卡是“字与物同形”这一书写原理，C129 是埃及采用该原理的具体系统；本章两处均用“系统”一词，故本卡按原理建，不并埃及实例。
+    role_gate: subject（L35 整段在解释它是什么、如何演变），可建卡；判读时曾误标 subject_matter，依 roles.md §一 更正——它不是“被描绘的题材”，而是本章论述的对象
+- id: C097
+  surface: 象形文字雕刻
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: insufficient
+  score: 4
+  confidence: medium
+  density: 0
+  figures: []
+  lines:
+  - 105
+  section: 埃及
+  status: merge
+  reason: 机器因要件缺失挂起且表面被切坏；人判即「象形文字」，合并
+  merged_into: 象形文字
+  card: ''
+- id: C098
+  surface: 较软材料铜制作盾
+  type: work
+  sub_type: armor
+  proposal: accept
+  suggested: defer
+  score: 9
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 70
+  section: 美索不达米亚
+  status: reject
+  reason: 句子碎片：左端从量词/副词/动词起，不指称单个对象（抽取边界 · boundary-reading.md §3）
+  merged_into: ''
+  card: ''
+- id: C099
+  surface: 连续音节文字
+  type: term
+  sub_type: writing_system
+  proposal: accept
+  suggested: defer
+  score: 8
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 142
+  section: 爱琴海文明
+  status: reject
+  reason: 句子碎片：左端从量词/副词/动词起，不指称单个对象（抽取边界 · boundary-reading.md §3）
+  merged_into: ''
+  card: ''
+- id: C100
+  surface: 钱币
+  type: work
+  sub_type: coin
+  proposal: accept
+  suggested: defer
+  score: 9
+  confidence: high
+  density: 1
+  figures: []
+  lines:
+  - 56
+  - 224
+  section: 美索不达米亚
+  status: merge
+  reason: 机器切坏：同一对象被左端/图注前缀污染；合并到「吕底亚钱币」
+  merged_into: 吕底亚钱币
+  card: ''
+- id: C101
+  surface: 镂空雕刻
+  type: person
+  sub_type: ruler
+  proposal: accept
+  suggested: defer
+  score: 6
+  confidence: medium
+  density: 0
+  figures: []
+  lines:
+  - 119
+  section: 埃及
+  status: reject
+  reason: 判错：判成「统治者」：原文是「王座扶手为镂空雕刻的眼镜蛇神」，技法被当成人名
+  merged_into: ''
+  card: ''
+- id: C102
+  surface: 陶器工坊
+  type: institution
+  sub_type: workshop
+  proposal: accept
+  suggested: defer
+  score: 10
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 180
+  section: 中国
+  status: reject
+  reason: 泛称/普通名词：原文未给专名，不能拿专名分（判型要件 · §3）
+  merged_into: ''
+  card: ''
+- id: C103
+  surface: 陶壶
+  type: work
+  sub_type: vessel
+  proposal: accept
+  suggested: defer
+  score: 9
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 90
+  - 111
+  section: 腓尼基
+  status: reject
+  reason: 泛称/普通名词：原文未给专名，不能拿专名分（判型要件 · §3）
+  merged_into: ''
+  card: ''
+- id: C104
+  surface: 雅典三排桨座战船
+  type: work
+  sub_type: ''
+  proposal: accept
+  suggested: build
+  score: 9
+  confidence: high
+  density: 1
+  figures:
+  - 图2.05
+  lines:
+  - 84
+  section: 腓尼基
+  status: merge
+  reason: 机器切坏：同一对象被左端/图注前缀污染；合并到「三排桨座战船」
+  merged_into: 三排桨座战船
+  card: ''
+- id: C105
+  surface: 青铜工坊
+  type: institution
+  sub_type: workshop
+  proposal: hold
+  suggested: insufficient
+  score: 10
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 178
+  section: 中国
+  status: reject
+  reason: 句子碎片：左端从量词/副词/动词起，不指称单个对象（抽取边界 · boundary-reading.md §3）（机器曾挂起，人复核仍不成立）
+  merged_into: ''
+  card: ''
+- id: C106
+  surface: 音标字母
+  type: term
+  sub_type: writing_system
+  proposal: accept
+  suggested: defer
+  score: 8
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 95
+  section: 腓尼基
+  status: merge
+  reason: 人判真对象（规范名「音标字母系统」），被「phoenician-alphabet」这张卡吸收，不另建卡
+  merged_into: 音标字母系统
+  card: phoenician-alphabet
+- id: C107
+  surface: 首个出现文字
+  type: term
+  sub_type: writing_system
+  proposal: hold
+  suggested: insufficient
+  score: 10
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 13
+  section: 美索不达米亚
+  status: reject
+  reason: 句子碎片：左端从量词/副词/动词起，不指称单个对象（抽取边界 · boundary-reading.md §3）（机器曾挂起，人复核仍不成立）
+  merged_into: ''
+  card: ''
+- id: C108
+  surface: 首个字母
+  type: term
+  sub_type: writing_system
+  proposal: accept
+  suggested: defer
+  score: 8
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 95
+  section: 腓尼基
+  status: merge
+  reason: 机器切坏：同一对象被左端/图注前缀污染；合并到「音标字母系统」
+  merged_into: 音标字母系统
+  card: ''
+- id: C109
+  surface: 首个文明
+  type: civilization
+  sub_type: ''
+  proposal: hold
+  suggested: hold
+  score: 8
+  confidence: low
+  density: 0
+  figures: []
+  lines:
+  - 11
+  section: 美索不达米亚
+  status: reject
+  reason: 句子碎片：左端从量词/副词/动词起，不指称单个对象（抽取边界 · boundary-reading.md §3）（机器曾挂起，人复核仍不成立）
+  merged_into: ''
+  card: ''
+- id: C110
+  surface: 黄河流域
+  type: place
+  sub_type: region
+  proposal: accept
+  suggested: build
+  score: 7
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 172
+  - 174
+  section: 中国
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（区域锚点，与三张文化卡成对）
+  merged_into: ''
+  card: yellow-river-basin
+  admission:
+    assertion: L168/L172/L174 把仰韶、大汶口、龙山依次系于黄河沿岸；L176 给二里头的相对位置
+    endpoint: contains_place → 三支文化；三张文化卡的 located_in 均指向本卡
+    distinction: 与美索不达米亚区分：本章分属两节，无地理重叠；与尼罗河流域区分：同为区域锚，文化序列不同
+    role_gate: subject，可建卡
+- id: C111
+  surface: 龙山文化
+  type: culture
+  sub_type: archaeological
+  proposal: accept
+  suggested: build
+  score: 11
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 172
+  - 174
+  section: 中国
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（城址与黑陶两项均有独立引文）
+  merged_into: ''
+  card: longshan-culture
+  admission:
+    assertion: L172 给年代、夯土城墙与护城河、磨光薄壁黑陶、养蚕；L174 给“最晚的新石器文化”与夏的年代重叠
+    endpoint: located_in → 黄河流域；“城址+黑陶”组合在本章无第二个实例
+    distinction: 与仰韶区分：彩陶对黑陶、村落对城址；与大汶口区分：年代与器物均不同
+    role_gate: subject，可建卡
+- id: C112
+  surface: 文明
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 11
+  section: ''
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（concept 类第二个实例，补“文明”这一全章判据）
+  merged_into: ''
+  card: civilization-concept
+  admission:
+    assertion: L11 给出“文明”的完整定义与两类对照，并说明分工正式化是其节点；L13 给首次出现地与独立发展
+    endpoint: 全章排序的判据端点；无“文明”则各区域材料无法分层
+    distinction: 与“文化”（culture 类）区分：本章的 culture 指考古学文化（仰韶、龙山），civilization 指城市社会；与“城邦”区分：一为概念，一为政体形式
+    role_gate: subject，可建卡
+- id: C113
+  surface: 奥贝德文明
+  type: civilization
+  sub_type: river_valley
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 13
+  section: ''
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（技术组与年代均厚）
+  merged_into: ''
+  card: ubaid-civilization
+  admission:
+    assertion: L13 给年代与“先于苏美尔”；L15/L23/L25 给农业、四业、贸易网、彩陶、陶轮、犁
+    endpoint: predecessor_of → 苏美尔；彩陶、陶轮、犁三项技术的发明端点
+    distinction: 与苏美尔区分：本章以文字出现与否分界（苏美尔“首个出现文字”，奥贝德在其前）；与乌鲁克区分：乌鲁克另有专卡，以快轮与城市分层为标志
+    role_gate: subject，可建卡
+- id: C114
+  surface: 彩陶
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 15
+  section: ''
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（有工艺定义与协作机制，非裸名）
+  merged_into: ''
+  card: painted-pottery
+  admission:
+    assertion: L15 给创造者、两道工序（制陶与上釉）、工匠协作与“深度各异的碗”的形制
+    endpoint: derived_from → 奥贝德文明；“制陶+上釉”这一工艺定义的唯一端点
+    distinction: 与仰韶彩陶区分：本章一为奥贝德上釉陶，一为仰韶三色彩绘陶，工艺不同且分属两节
+    role_gate: subject，可建卡
+- id: C115
+  surface: 陶轮
+  type: work
+  sub_type: machine
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 23
+  section: ''
+  status: build
+  reason: 人工补录：机器未提案（后缀表不覆盖）；人读原文确认为该卡主体，补齐建卡记录
+  merged_into: ''
+  card: potters-wheel
+- id: C116
+  surface: 犁
+  type: work
+  sub_type: machine
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 25
+  section: ''
+  status: build
+  role: subject
+  admission:
+    assertion: L25 作出多重实质陈述：重要性比于弓箭之于狩猎、可能是第一个由动物而非人驱动的复合工具、最早可追溯至 6000 年前、结构为套在牲口上的木质框架加固定竖直木桩、前 3000 年苏美尔人加青铜刀片提高效率。
+    endpoint: “复合工具”与“由动物驱动”两条关系在本章只由犁承担；犁是本章唯一把畜力引入造物的器物，删去它则 W1.3（复合工具）/W3.3（定居农业技术转型）两条线索在本章断端。
+    distinction: 与已建 potters-wheel 区分——同为 work.machine，但陶轮的机器性来自“储存并释放动能”，犁的机器性来自“以畜力替代人力并复合木与青铜两种材料”；本章对两者的论证句不同，不构成同型重复。
+    role_gate: subject，可建卡
+  reason: 人工补录：机器未提案（后缀表不覆盖），人读原文收录。四问通过——判读要点：原文通篇用“很可能”“可能”限定首创与年代，本卡须逐处保留限定，不得写成“最早的犁”；“第一个机械装置”一类判语本章给的是陶轮而非犁，不可移用
+  merged_into: ''
+  card: plow
+- id: C117
+  surface: 城邦
+  type: polity
+  sub_type: city_state
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 27
+  section: ''
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（形式卡，材料为一般描述；已在卡内写明“非单一城邦”的边界）
+  merged_into: ''
+  card: city-state
+  admission:
+    assertion: L27 给城邦数目、神庙与统治者、兴起机制；L29 给四级阶层与工匠分化
+    endpoint: 苏美尔政体形式的唯一端点；本章无第二个政体形式被如此描述
+    distinction: 与“文明”概念区分：一为政体形式，一为判定尺；与埃及王朝国家区分：本章明确说埃及“没有类似于苏美尔的城邦体制”
+    role_gate: subject，可建卡
+- id: C118
+  surface: 快轮
+  type: work
+  sub_type: machine
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 31
+  section: ''
+  status: merge
+  reason: 机器未提案；人判真对象，被「potters-wheel」吸收
+  merged_into: 陶轮
+  card: potters-wheel
+- id: C119
+  surface: 印章
+  type: work
+  sub_type: seal
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 48
+  section: ''
+  status: merge
+  reason: 机器未提案；人判真对象，被「sumerian-cylinder-seal」吸收
+  merged_into: 苏美尔圆柱印章
+  card: sumerian-cylinder-seal
+- id: C120
+  surface: 吕底亚钱币
+  type: work
+  sub_type: coin
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 56
+  section: ''
+  status: build
+  reason: 人工补录：机器未提案（后缀表不覆盖）；人读原文确认为该卡主体，补齐建卡记录
+  merged_into: ''
+  card: lydian-coin
+- id: C121
+  surface: 轮动车辆
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 60
+  section: ''
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（有一整段技术叙述）
+  merged_into: ''
+  card: wheeled-vehicle
+  admission:
+    assertion: L60 给出现年代、三地分布、木轮与车轴结构、牛马牵引、两轮推车与辐条轮
+    endpoint: source_of → 二轮战车；运输需求→轮车的唯一端点
+    distinction: 与犁区分：同为畜力复合工具，但一为耕作、一为运输；与陶轮区分：陶轮是旋转装置，非车辆
+    role_gate: subject，可建卡
+- id: C122
+  surface: 二轮战车
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 60
+  section: ''
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（两句独立断言，够最低线）
+  merged_into: ''
+  card: chariot
+  admission:
+    assertion: L60 说轮车发展为军用二轮战车，前端弯曲以防投石，并成为浮雕素材
+    endpoint: derived_from → 轮动车辆；“作战改形→浮雕再现”的唯一端点
+    distinction: 与轮动车辆区分：一为运输，一为作战，形制因用途改变；与四排/五排桨战船区分：水陆两系
+    role_gate: subject，可建卡
+- id: C123
+  surface: 冶铁
+  type: procedure
+  sub_type: metalworking
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 70
+  section: ''
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（跨三节，工序与产物均完整）
+  merged_into: ''
+  card: iron-smelting
+  admission:
+    assertion: L70 给加热—打造—冷却的锻造工序；L196 给中国西周晚期冶铁与陶范铸造；L224 给非洲熔炉与用途
+    endpoint: derived_from → 范铸法；铁器技术组的唯一端点
+    distinction: 与范铸法区分：范铸法为青铜铸造，冶铁在中国借用其陶范但材料不同；与玻璃制造区分：材料与工序均不同
+    role_gate: subject，可建卡
+- id: C124
+  surface: 铁匠
+  type: person
+  sub_type: craftsman
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 70
+  section: ''
+  status: defer
+  reason: 机器未提案（后缀表不覆盖）；人读原文收录，待建卡
+  merged_into: ''
+  card: ''
+- id: C125
+  surface: 双排桨快艇
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 78
+  section: ''
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（设计逻辑完整，另有帆桨并用一句）
+  merged_into: ''
+  card: bireme
+  admission:
+    assertion: L78 给无甲板长艇形制、每边 15—25 桨手、船首金属尖钉与“桨手加倍提速”的设计逻辑；L80 给帆桨并用
+    endpoint: instantiates → 腓尼基文化；source_of → 三排桨座战船
+    distinction: 与三排桨座战船区分：排数、桨手数与补给空间不同；与单排桨船区分：本章说它“取代了原先的单排桨船只”
+    role_gate: subject，可建卡
+- id: C126
+  surface: 三排桨座战船
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 80
+  section: ''
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（本章对它有最完整的设计分析）
+  merged_into: ''
+  card: trireme
+  admission:
+    assertion: L80 给取代时点、轻便与补给限制；L88 给帆桨系统构思、错层甲板、皮垫滑动与排数扩张
+    endpoint: derived_from → 双排桨快艇；instantiates → 腓尼基文化；“帆桨整体构思”的唯一端点
+    distinction: 与双排桨快艇区分：三层桨位、错层甲板、补给空间更小；与四排/五排船区分：本章把它们系于迦太基与雅典
+    role_gate: subject，可建卡
+- id: C127
+  surface: 阿希拉姆石棺
+  type: work
+  sub_type: sculpture
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 93
+  section: ''
+  status: build
+  reason: 人工补录：机器未提案（后缀表不覆盖）；人读原文确认为该卡主体，补齐建卡记录
+  merged_into: ''
+  card: ahiram-sarcophagus
+- id: C128
+  surface: 埃及文明
+  type: civilization
+  sub_type: river_valley
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 99
+  section: ''
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（跨七节，是本批材料最厚的文明卡）
+  merged_into: ''
+  card: egypt-civilization
+  admission:
+    assertion: L99 给发源、王朝序列、无城邦体制与城市性质；L101 给国家控制经济；L103–L115 给建造、文字、玻璃、家具
+    endpoint: located_in → 尼罗河流域；“无城邦、单一王朝”的对照端点
+    distinction: 与埃及王朝国家（polity）区分：文明卡收地理、文字、技术组合；政体卡收王朝形式与统治结构。与苏美尔区分：本章以城邦有无作对照
+    role_gate: subject，可建卡
+- id: C129
+  surface: 埃及象形文字
+  type: term
+  sub_type: writing_system
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 105
+  section: ''
+  status: defer
+  reason: 机器未提案（后缀表不覆盖）；人读原文收录。1.3.7 复核：本章 L105 对埃及系统只有一句定义，未达「≥2 处独立可引句 + ≥3 字段」建卡门槛；且与原理卡 hieroglyphic-writing 不同指（原理 vs 实例），不并入。保持 defer。
+  merged_into: ''
+  card: ''
+- id: C130
+  surface: 纸莎草纸
+  type: procedure
+  sub_type: writing_material
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 107
+  section: ''
+  status: build
+  reason: 人工补录：机器未提案（后缀表不覆盖）；人读原文确认为该卡主体，补齐建卡记录
+  merged_into: ''
+  card: papyrus-making
+- id: C131
+  surface: 祭祀体
+  type: term
+  sub_type: script
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 107
+  section: ''
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（有形态与用途两项，虽仅一句）
+  merged_into: ''
+  card: hieratic-script
+  admission:
+    assertion: L107 给名称（hieratic）、形态（流线型象形文字）与用途（纸莎草卷轴记文）
+    endpoint: derived_from → 象形文字；世俗体的前身端点
+    distinction: 与世俗体区分：本章以“最早”与“之后…更易驾驭”分置先后；与象形文字区分：一为书写变体，一为文字系统
+    role_gate: subject，可建卡
+- id: C132
+  surface: 世俗体
+  type: term
+  sub_type: script
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 107
+  section: ''
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（有词源与形态判断）
+  merged_into: ''
+  card: demotic-script
+  admission:
+    assertion: L107 给名称、词源（demos=平民）与“更受欢迎、更易驾驭”的判断
+    endpoint: derived_from → 祭祀体；埃及书写体序列的末段端点
+    distinction: 与祭祀体区分：本章以“之后”与“更易驾驭”分置；与象形文字区分：书写变体 vs 文字系统
+    role_gate: subject，可建卡
+- id: C133
+  surface: 玻璃制造
+  type: procedure
+  sub_type: glassmaking
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 113
+  section: ''
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（时间线与制度限制均可引）
+  merged_into: ''
+  card: glassmaking
+  admission:
+    assertion: L113 给三段时间线（前 3500 珠、前 1600 花瓶、前 1500 壶法）、产物与皇家工坊限制
+    endpoint: procedure_used_by → 皇家工坊；玻璃工艺的唯一端点
+    distinction: 与陶器区分：本章把玻璃与制陶分述，且玻璃限于皇家工坊；与冶铁区分：材料与工序不同
+    role_gate: subject，可建卡
+- id: C134
+  surface: 赫特弗瑞丝家具
+  type: work
+  sub_type: furniture
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 117
+  section: ''
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（器物清单完整，可支撑家具史专题）
+  merged_into: ''
+  card: hetepheres-furniture
+  admission:
+    assertion: L117 逐件列出五件器物、出土位置与“奢侈和舒适”的社会对照；L119 给第四王朝年代
+    endpoint: 埃及家具千年序列的起点端点（与图坦卡蒙王座对照）
+    distinction: 与图坦卡蒙王座区分：一为王后日常陈设（含床、储物箱），一为王权象征（叙事浮雕、眼镜蛇扶手）；与折叠椅区分：形制与功能不同
+    role_gate: subject，可建卡
+- id: C135
+  surface: 图坦卡蒙王座
+  type: work
+  sub_type: furniture
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 119
+  section: ''
+  status: build
+  role: subject
+  admission:
+    assertion: L119 给出形制（木质王座，饰叙事性绘画，椅背浮雕，扶手镂空眼镜蛇神、两翼托椭圆铭文）、铭文内容（“上下埃及之王”）、装饰母题（狮头、狮腿熊爪）与象征判断（国王身份标志、为现世与来世而备），是同段对单件器物的最长描述。
+    endpoint: 王座是“皇室家具”这一奢侈用器类别在本章的唯一具体实例端点，且与图坦卡蒙墓家具群（折叠椅、折叠床）构成并列实例，删去它则本章“象征性家具”一侧无实物。
+    distinction: 与已建 tutankhamun-folding-chair 明确区分——后者是图 2.07 的折叠椅（L121–L123），形制为交叉木框架、功能推为军官便椅；本件是 L119 的王座，形制为高背座具、饰镂空雕刻与铭文。两件同出图坦卡蒙墓，不是同一物，也不是同一类型。
+    role_gate: subject，可建卡
+  reason: 人工补录：机器未提案（后缀表不覆盖），人读原文收录。四问通过——材料为本章对单件器物描述最完整的一处；判读要点：L119 未给图号（文中指“彩图3”，不在本章黑白图序列），故本卡不绑图证，只以正文为据
+  merged_into: ''
+  card: tutankhamun-throne
+- id: C136
+  surface: 基克拉迪文化
+  type: culture
+  sub_type: archaeological
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 136
+  section: ''
+  status: defer
+  reason: 机器未提案（后缀表不覆盖）；人读原文收录，待建卡
+  merged_into: ''
+  card: ''
+- id: C137
+  surface: 迈锡尼文明
+  type: civilization
+  sub_type: ''
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 136
+  section: ''
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（三处独立陈述，够格）
+  merged_into: ''
+  card: mycenaean-civilization
+  admission:
+    assertion: L136 给年代与“短命”；L140 给匕首镶嵌图像及其与洞穴狩猎图像的分离；L142 给线形文字 B
+    endpoint: successor_of → 米诺斯文明；匕首镶嵌在本章的唯一端点
+    distinction: 与米诺斯区分：本章以希腊大陆/克里特、竖穴墓/宫殿分置
+    role_gate: subject，可建卡
+- id: C138
+  surface: 丰收者陶罐
+  type: work
+  sub_type: vessel
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 138
+  section: ''
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（四要素齐备的单件器物）
+  merged_into: ''
+  card: harvester-vase
+  admission:
+    assertion: L138 给材质（滑石）、年代（约前 1500）、形制（蛋状角状杯）与浮雕内容（丰收游行）
+    endpoint: instantiates → 米诺斯文明；“石制礼器+叙事浮雕”的唯一实例
+    distinction: 与卡马瑞斯陶罐区分：一为滑石雕刻礼器，一为彩绘陶瓷；与埃及王座区分：材质与叙事载体不同
+    role_gate: subject，可建卡
+- id: C139
+  surface: 卡马瑞斯陶罐
+  type: work
+  sub_type: vessel
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 138
+  section: ''
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（有四要素，且含得名与出土地）
+  merged_into: ''
+  card: kamares-ware
+  admission:
+    assertion: L138 给英文名、发现洞穴与斐斯托斯的位置关系、前 2000 年已有样例、用色与形制来源
+    endpoint: instantiates → 米诺斯文明；“得名于发现洞穴”的唯一实例
+    distinction: 与丰收者陶罐区分：一为陶瓷彩绘，一为滑石雕刻；年代亦不同（前 2000 对前 1500）
+    role_gate: subject，可建卡
+- id: C140
+  surface: 克里特线形文字
+  type: term
+  sub_type: writing_system
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 142
+  section: ''
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（三段序列完整，是本批材料最厚的术语卡）
+  merged_into: ''
+  card: cretan-script
+  admission:
+    assertion: L142 给“未破译”、象形阶段（前 2100—前 1700）、线形文字 A（前 1700—前 1550，连续音节）、线形文字 B（前 1450）与克诺索斯泥板
+    endpoint: 爱琴海文字系统的唯一端点；线形文字 B 泥板的载体端点
+    distinction: 与埃及象形文字区分：本章只说克里特最早“是象形的”，未说同源；与楔形文字区分：分属两节
+    role_gate: subject，可建卡
+- id: C141
+  surface: 哈拉帕文化
+  type: culture
+  sub_type: archaeological
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 148
+  section: ''
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（有三城序列与器物组合）
+  merged_into: ''
+  card: harappan-culture
+  admission:
+    assertion: L148 记其为“早期的”文化，工具与陶器出于此，并“随后”发展出三座城市
+    endpoint: 印度河流域文明前的文化序列端点
+    distinction: 与印度河流域文明区分：本章以“早期的”与“更为发达的城市”分置两层
+    role_gate: subject，可建卡
+- id: C142
+  surface: 摩亨佐达罗
+  type: place
+  sub_type: city
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 148
+  section: ''
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（有规划与出土物两项实质陈述）
+  merged_into: ''
+  card: mohenjo-daro
+  admission:
+    assertion: L148 给街道路网规划、公共建筑/市场布局与“南亚最发达城市”的判断；L150/L156 给出土物
+    endpoint: located_in → 印度河流域；印章与木轮车的出土地端点
+    distinction: 与哈拉帕区分：本章只给摩亨佐达罗的布局与出土物，哈拉帕只作城市名并列
+    role_gate: subject，可建卡
+- id: C143
+  surface: 印度河流域印模
+  type: work
+  sub_type: seal
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 150
+  section: ''
+  status: build
+  reason: 人工补录：机器未提案（后缀表不覆盖）；人读原文确认为该卡主体，补齐建卡记录
+  merged_into: ''
+  card: indus-seal
+- id: C144
+  surface: 木轮车
+  type: work
+  sub_type: model
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 156
+  section: ''
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（有图注与正文两处证据）
+  merged_into: ''
+  card: clay-cart-model
+  admission:
+    assertion: L156 记模型证明木轮与牛拉车、两类车箱、纵横木梁挽具；图注给材质、出土地与年代
+    endpoint: found_at → 摩亨佐达罗；印度河流域轮车技术的唯一实物证据
+    distinction: 与轮动车辆区分：一为两河流域的类名，一为印度河流域的单件模型，本章未说传播
+    role_gate: subject，可建卡
+- id: C145
+  surface: 磁山文化
+  type: culture
+  sub_type: archaeological
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 168
+  section: ''
+  status: defer
+  reason: 机器未提案（后缀表不覆盖）；人读原文收录，待建卡
+  merged_into: ''
+  card: ''
+- id: C146
+  surface: 大汶口文化
+  type: culture
+  sub_type: archaeological
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 172
+  section: ''
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（年代、典型器、异材质工艺品三项齐备）
+  merged_into: ''
+  card: dawenkou-culture
+  admission:
+    assertion: L172 给年代、白黏土三足大口陶器（“Lou”）与绿松石、玉、象牙工艺品
+    endpoint: located_in → 黄河流域；白陶三足大口器在本章无第二例
+    distinction: 与龙山区分：白陶“Lou”对黑陶；与仰韶区分：本章把它们并列为不同类型
+    role_gate: subject，可建卡
+- id: C147
+  surface: 夏朝
+  type: polity
+  sub_type: dynasty_state
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 174
+  section: ''
+  status: build
+  role: subject
+  admission:
+    assertion: L174 给出三项实质陈述：传统年代学与中国夏商周年表工程称其为第一个朝代（前 2070—前 1600）、与龙山文化年代重叠、莎拉·艾兰等学者对其存在有很大争议并认为商朝才是考古能证实的第一个朝代。
+    endpoint: 本章“中国第一个朝代”这一位置只由夏朝承担，且它是本章唯一陈述“某个政治体存在与否有争议”的端点；删去它，本章的中国早期国家序列就只剩商朝，且失去唯一的史学争议样本。
+    distinction: 与已建 shang-dynasty / zhou-dynasty 区分——两卡均无疑义存在，年代与考古对应明确；夏朝的区别恰在“传统记载有、考古证实待定”，本章对此有专句，故不是同一序列的重复条目。
+    role_gate: subject，可建卡
+  reason: 人工补录：机器未提案（后缀表不覆盖），人读原文收录。四问通过——判读要点：这是本章唯一把“存在性争议”写进正文的对象，本卡须以 disputed 记录，把传统年代学与艾兰质疑并列为两种立场，不得选边；不得据“二里头文化”反推夏朝已证实（本章未作此断定）
+  merged_into: ''
+  card: xia-dynasty
+- id: C148
+  surface: 二里头文化
+  type: culture
+  sub_type: archaeological
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 176
+  section: ''
+  status: build
+  reason: 人工补录：已建卡（1.3.6 商周青铜专题：defer 转 build）
+  merged_into: ''
+  card: erlitou-culture
+  admission:
+    assertion: L176 给出年代、地理范围、宫城、车辙、漆器；L178 青铜工坊、现场浇铸与范铸法
+    endpoint: predecessor_of → 二里岗文化，本章无替代端点
+    distinction: 与二里岗区分：年代在前，器型尚未统一
+    role_gate: subject，可建卡
+- id: C149
+  surface: 范铸法
+  type: procedure
+  sub_type: metalworking
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 178
+  section: ''
+  status: build
+  reason: 人工补录：机器未提案（后缀表不覆盖）；人读原文确认为该卡主体，补齐建卡记录
+  merged_into: ''
+  card: piece-mold-casting
+- id: C150
+  surface: 二里岗文化
+  type: culture
+  sub_type: archaeological
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 180
+  section: ''
+  status: build
+  reason: 人工补录：已建卡（1.3.6 商周青铜专题：defer 转 build）
+  merged_into: ''
+  card: erligang-culture
+  admission:
+    assertion: L180 记其承接二里头青铜风格与技艺，器型更统一、使用更广，工坊位于城墙之外
+    endpoint: successor_of → 二里头文化
+    distinction: 与二里头区分：年代、器型统一度、工坊布局三项均不同
+    role_gate: subject，可建卡
+- id: C151
+  surface: 鼎
+  type: work
+  sub_type: vessel
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 184
+  section: ''
+  status: build
+  reason: 人工补录：已建卡（1.3.6 商周青铜专题：defer 转 build）
+  merged_into: ''
+  card: ding-vessel
+  admission:
+    assertion: L184 给立鼎（圆腹三足）、方鼎（方腹四足两耳）两种形制，及装饰与礼器功能
+    endpoint: 金文（inscribed_on 的反向）与礼器功能的端点
+    distinction: 与簋区分：鼎为商代流行器型，簋为周代新器型，器形不同
+    role_gate: subject，可建卡
+- id: C152
+  surface: 簋
+  type: work
+  sub_type: vessel
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 192
+  section: ''
+  status: build
+  reason: 人工补录：已建卡（1.3.6 商周青铜专题：defer 转 build）
+  merged_into: ''
+  card: gui-vessel
+  admission:
+    assertion: L192 记簋为周代最著名新器型：碗与圆盘各带三足，两簋相叠成球
+    endpoint: 与鼎构成礼器组合对照的端点
+    distinction: 与鼎区分：器形（相叠成球 vs 三足四足）、年代（周 vs 商）
+    role_gate: subject，可建卡
+- id: C153
+  surface: 甲骨文
+  type: term
+  sub_type: writing_system
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 202
+  section: ''
+  status: build
+  reason: 人工补录：机器未提案（后缀表不覆盖）；人读原文确认为该卡主体，补齐建卡记录
+  merged_into: ''
+  card: oracle-bone-script
+- id: C154
+  surface: 金文
+  type: term
+  sub_type: writing_system
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 202
+  section: ''
+  status: build
+  reason: 人工补录：已建卡（1.3.6 商周青铜专题：defer 转 build）
+  merged_into: ''
+  card: jinwen
+  admission:
+    assertion: L202 定义金文为青铜器上的文字，并记其亦见于钱币与印章
+    endpoint: 与甲骨文、大篆对照的文字系统端点
+    distinction: 与甲骨文区分：载体为青铜器而非兽骨龟甲；与甲骨文并置而不同指
+    role_gate: subject，可建卡
+- id: C155
+  surface: 大篆
+  type: term
+  sub_type: script
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 204
+  section: ''
+  status: build
+  reason: 人工补录：已建卡（1.3.6 商周青铜专题：defer 转 build）
+  merged_into: ''
+  card: da-zhuan-script
+  admission:
+    assertion: L204 记大篆为周代主要书写文字，由曲线与直线组成，后为多种书法字体基础
+    endpoint: 周代书体的唯一端点
+    distinction: 与金文区分：金文指青铜器铭文，大篆指周代书体；本章分述二者
+    role_gate: subject，可建卡
+- id: C156
+  surface: 小篆
+  type: term
+  sub_type: script
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 212
+  section: ''
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（材料仅半句，但为书体序列的必要环节）
+  merged_into: ''
+  card: xiaozhuan
+  admission:
+    assertion: L212 给名称、时点（秦统一之后）与“比之前更抽象”的形态判断
+    endpoint: derived_from → 大篆；秦以后书体序列的起点
+    distinction: 与大篆区分：本章把大篆系于周代、小篆系于秦统一之后；与楷书区分：楷书为“最后一阶段”
+    role_gate: subject，可建卡
+- id: C157
+  surface: 楷书
+  type: term
+  sub_type: script
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 212
+  section: ''
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（有三项形态与制度性判断）
+  merged_into: ''
+  card: kaishu
+  admission:
+    assertion: L212 给名称（真书/楷书）、“规范”释义、近两千年时长、更流畅与个人风格的自由度
+    endpoint: derived_from → 小篆；中文书体序列的末端端点
+    distinction: 与小篆区分：本章以“最后一阶段”与“更流畅、允许个人风格”分置
+    role_gate: subject，可建卡
+- id: C158
+  surface: 绳文文化
+  type: culture
+  sub_type: archaeological
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 216
+  section: ''
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（有工艺、用途、器形三项独立陈述）
+  merged_into: ''
+  card: jomon-culture
+  admission:
+    assertion: L216 给定居年代、陶器用途、绳压纹工艺与器形恒定的特征
+    endpoint: 绳压纹工艺在本章的唯一端点（第一章另有器物卡）
+    distinction: 与绳文陶制炊具区分：一为文化，一为器物；本章明确把装饰方法回指第一章
+    role_gate: subject，可建卡
+- id: C159
+  surface: 萨巴特克文字
+  type: term
+  sub_type: writing_system
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 218
+  section: ''
+  status: defer
+  reason: 机器未提案（后缀表不覆盖）；人读原文收录，待建卡
+  merged_into: ''
+  card: ''
+- id: C160
+  surface: 长历法
+  type: term
+  sub_type: measure
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 218
+  section: ''
+  status: defer
+  reason: 机器未提案（后缀表不覆盖）；人读原文收录，待建卡
+  merged_into: ''
+  card: ''
+- id: C161
+  surface: 泥条盘筑法
+  type: procedure
+  sub_type: ceramic
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 170
+  section: ''
+  status: insufficient
+  role: subject
+  admission:
+    assertion: 未通过。L170 全章关于该法只有一句“工匠们使用模制法和泥条盘筑法制作黏土陶器”，属提及工序名，未作出任何关于“怎么做”的陈述：无泥条如何搓制、盘筑如何叠压、如何接合与修整。
+    endpoint: 不成立。该句同时并列模制法与泥条盘筑法，两者均无独立描述，无法判断哪一条关系非它不可。
+    distinction: 与已建 papyrus-making / piece-mold-casting 无法区分到操作层面——后两卡各有三句以上工序句，本对象只有名字。
+    role_gate: subject，角色可建；否决项来自第 1 问（无断言）
+  reason: 缺工序内容，判 insufficient 而非 build。这是本轮确立的 procedure 准入门槛：工序类卡至少要有一句“怎么做”的陈述，仅有“使用了X法”不足；若将来补入工艺文献，可回改 build
+  merged_into: ''
+  card: ''
+- id: C162
+  surface: 模制法
+  type: procedure
+  sub_type: ceramic
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 170
+  section: ''
+  status: defer
+  reason: 机器未提案（后缀表不覆盖）；人读原文收录，待建卡
+  merged_into: ''
+  card: ''
+- id: C163
+  surface: 早期王朝
+  type: polity
+  sub_type: dynasty_state
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 99
+  section: ''
+  status: merge
+  reason: 机器未提案；人判真对象，被「egypt-dynastic-state」吸收
+  merged_into: 埃及王朝
+  card: egypt-dynastic-state
+- id: C164
+  surface: 秦始皇统一文字
+  type: event
+  sub_type: reform
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 212
+  section: ''
+  status: build
+  reason: 人工补录：1.3.7 扩容，defer 转 build（时点、行动者、结果三项齐备，虽只有一句半）
+  merged_into: ''
+  card: qin-script-unification
+  admission:
+    assertion: L212 给统一时点（公元前 2 世纪）、行动者（秦始皇）与结果（小篆，更抽象）
+    endpoint: 小篆这一阶段的时点端点；本章无第二个文字改革事件
+    distinction: 与“大篆”区分：事件 vs 书体；本章把大篆系于周代、小篆系于秦统一之后
+    role_gate: subject，可建卡
+- id: C165
+  surface: 波斯征服巴比伦
+  type: event
+  sub_type: conquest
+  proposal: hold
+  suggested: ''
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 72
+  section: ''
+  status: defer
+  reason: 机器未提案（后缀表不覆盖）；人读原文收录，待建卡
+  merged_into: ''
+  card: ''
+- id: C166
+  surface: 美索不达米亚
+  type: place
+  sub_type: region
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 0
+  section: ''
+  status: build
+  reason: 人工补录：人读原文确认为该卡主体；补齐建卡记录
+  merged_into: ''
+  card: mesopotamia
+- id: C167
+  surface: 埃及王朝
+  type: polity
+  sub_type: dynasty_state
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 0
+  section: ''
+  status: build
+  reason: 人工补录：人读原文确认为该卡主体；补齐建卡记录
+  merged_into: ''
+  card: egypt-dynastic-state
+- id: C168
+  surface: 商朝
+  type: polity
+  sub_type: dynasty_state
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 0
+  section: ''
+  status: build
+  reason: 人工补录：人读原文确认为该卡主体；补齐建卡记录
+  merged_into: ''
+  card: shang-dynasty
+- id: C169
+  surface: 折叠家具
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 0
+  section: ''
+  status: build
+  reason: 人工补录：人读原文确认为该卡主体；补齐建卡记录
+  merged_into: ''
+  card: folding-furniture
+- id: C170
+  surface: 饕餮纹
+  type: concept
+  sub_type: style_concept
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 184
+  section: 中国
+  status: build
+  reason: 人工补录：商代兽面装饰母题；concept 类首例（此前该类为空）
+  merged_into: ''
+  card: taotie-motif
+  admission:
+    assertion: L184 记商代礼器表面的兽面装饰，并明确"饕餮"一词可能晚出
+    endpoint: concept 类首例；与鼎的装饰关系端点（本章证据不足，未立边）
+    distinction: 与周代窃曲纹、龙纹区分：后者见于 L194 周代器皿
+    role_gate: subject，可建卡
+- id: C171
+  surface: 图像的公众权威性
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 48
+  - 50
+  - 52
+  - 54
+  section: 美索不达米亚
+  status: build
+  reason: 人工精读补录：1.3.9 第 2 章美索不达米亚节，L48-54 概念骨架
+  merged_into: ''
+  card: visual-authority
+  admission:
+    assertion: L52 给出“图像具备公众权威性”的明确论点，并列出三条继承链
+    endpoint: concept 类端点，与圆柱印章实物卡不同指（机制 vs 器物）
+    distinction: 与 sumerian-cylinder-seal 区分：那是器物实体，这是符号权威机制；与 lydian-coin 区分：那是货币实物
+    role_gate: subject，可建卡
+- id: C172
+  surface: 货币作为价值符号系统
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 56
+  - 58
+  section: 美索不达米亚
+  status: build
+  reason: 人工精读补录：1.3.9 第 2 章美索不达米亚节，L56-58 概念骨架
+  merged_into: ''
+  card: money-as-sign
+  admission:
+    assertion: L56 给出货币作为符号系统的核心论点及语言类比，L58 给出实例年代
+    endpoint: concept 类端点，与 lydian-coin 实物卡不同指（符号机制 vs 器物）
+    distinction: 与 lydian-coin 区分：那是铸币实物，这是价值符号的运作机制
+    role_gate: subject，可建卡
+- id: C173
+  surface: 造船作为设计活动
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 82
+  - 90
+  section: 腓尼基
+  status: build
+  reason: 人工精读补录：1.3.9 第 2 章腓尼基节，L82/L90 设计职业论点
+  merged_into: ''
+  card: shipbuilding-design
+  admission:
+    assertion: L82、L90 两处给出设计职业分化的实质论点，非单句
+    endpoint: concept 类端点，与 bireme/trireme 船型实例卡不同指（设计机制 vs 器物）
+    distinction: 与 bireme/trireme 区分：那是船型，这是职业与设计方法
+    role_gate: subject，可建卡
+- id: C174
+  surface: 非洲冶铁起源之争
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 224
+  - 226
+  section: 其他早期文化
+  status: build
+  reason: 人工精读补录：1.3.9 第 2 章其他早期文化节，L224/L226 争论结构
+  merged_into: ''
+  card: african-iron-debate
+  admission:
+    assertion: L224 给出两派对立及具体假说，L226 给出社会地位旁证，跨两处独立陈述
+    endpoint: concept 类端点：起源争论与社会角色，与 iron-smelting 工艺卡不同指
+    distinction: 与 iron-smelting 区分：那是工艺步骤，这是起源争论与社会分层
+    role_gate: subject，可建卡
+- id: C175
+  surface: 制陶快轮
+  type: procedure
+  sub_type: ceramic
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 23
+  - 31
+  - 33
+  section: 美索不达米亚
+  status: build
+  reason: 人工精读补录：1.3.9 第 2 章美索不达米亚节，L23/L31/L33 快轮工序
+  merged_into: ''
+  card: fast-wheel
+  admission:
+    assertion: L31 给出变速轮原理与机器/工具之别，L33 给出产量效果，L23 给出慢轮对照
+    endpoint: procedure 类端点，与 works/potters-wheel 构成 successor_of 序列
+    distinction: 与 potters-wheel 区分：慢轮手脚转动、快轮发条储能，本章明言两者是主要区别
+    role_gate: subject，可建卡
+- id: C176
+  surface: 美索不达米亚泥板文书
+  type: archive
+  sub_type: register
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 37
+  - 44
+  - 46
+  section: 美索不达米亚
+  status: build
+  reason: 人工精读补录：1.3.9 第 2 章美索不达米亚节，L37/L44/L46 档案类首例
+  merged_into: ''
+  card: clay-tablet-records
+  admission:
+    assertion: L37 给载体与刻写工具，L44 给抄写员职能定义，L46 给五类用途，跨三处独立陈述
+    endpoint: archive 类首例端点：泥板作为记录载体与用途集合
+    distinction: 与 cuneiform 区分：那是文字系统，这是承载记录；与 papyrus-making 区分：那是莎草纸工艺，这是两河泥板
+    role_gate: subject，可建卡
+- id: C177
+  surface: 斯堪的纳维亚青铜文化
+  type: culture
+  sub_type: artistic
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 228
+  - 230
+  section: 其他早期文化
+  status: build
+  reason: 人工精读补录：1.3.9 第 2 章其他早期文化节，L228/L230 北欧青铜文化
+  merged_into: ''
+  card: scandinavian-bronze-culture
+  admission:
+    assertion: L228 给原料与装饰语汇，L230 给进口器物与瓮棺影响，跨两处独立陈述
+    endpoint: culture 类端点，与 urnfield-culture 构成 influenced_by 边
+    distinction: 与 urnfield-culture 区分：那是影响源（中欧），这是受影响的北欧文化
+    role_gate: subject，可建卡
+- id: C178
+  surface: 《古代世界的科技》
+  type: publication
+  sub_type: monograph
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 236
+  - 242
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.9 第 2 章文献综述，L236/L242 新列文献
+  merged_into: ''
+  card: hodge-technology
+  admission:
+    assertion: L236 给出该书的功能定位与重点范围，L242 给出完整书目
+    endpoint: publication 类端点：本章技术史背景参考书
+    distinction: 与 Ponting/Stokstad 区分：那两本是叙述框架，本书被注明重点在后世
+    role_gate: source_document，可建卡
+- id: C179
+  surface: 《中国传统工艺》
+  type: publication
+  sub_type: translation
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 236
+  - 246
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.9 第 2 章文献综述，L236/L246 新列译著
+  merged_into: ''
+  card: hang-guo-crafts
+  admission:
+    assertion: L236 给出功能定位，L246 给出译本完整书目
+    endpoint: publication 类端点：本章中国工艺部分的二手译著来源
+    distinction: 与考工记卡区分：那是古籍原典（一手），本书是现代译著（二手）
+    role_gate: source_document，可建卡
+- id: C180
+  surface: 《二里头和中国文明的形成》
+  type: publication
+  sub_type: periodical
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 174
+  - 176
+  - 178
+  - 236
+  - 258
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.9 第 2 章，正文三次引用 + 文献综述列明的关键论文
+  merged_into: ''
+  card: allan-erlitou-article
+  admission:
+    assertion: L236 给完整书目与功能定位，正文 L174/L176/L178 三次具名引用
+    endpoint: publication 类端点：本章二里头论断的主要二手学术依据
+    distinction: 与 kaogongji 区分：那是古籍原典，这是现代期刊论文；与 hodge-technology 区分：那是背景参考，这是正文直接引用
+    role_gate: source_document，可建卡
+- id: C181
+  surface: 《他们是否发明了它？》
+  type: publication
+  sub_type: periodical
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 236
+  - 260
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.9 第 2 章文献综述，L236/L260 新列论文
+  merged_into: ''
+  card: alpern-iron-article
+  admission:
+    assertion: L236 给出功能定位与完整出处，L260 给出书目行
+    endpoint: publication 类端点：非洲冶铁争论的文献来源
+    distinction: 与 african-iron-debate 区分：那是本章据文献写出的论点，这是文献本身
+    role_gate: source_document，可建卡
+- id: C182
+  surface: 《家具简史》
+  type: publication
+  sub_type: monograph
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 236
+  - 248
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.9 第 2 章文献综述，L236/L248 新列著作
+  merged_into: ''
+  card: lucie-smith-furniture
+  admission:
+    assertion: L236 给出功能定位，L248 给出完整书目
+    endpoint: publication 类端点：本章埃及家具段落的背景来源
+    distinction: 与 book-of-the-dead 区分：那是古籍原典，这是现代家具史通论
+    role_gate: source_document，可建卡
+- id: C183
+  surface: 《青铜时代的斯堪的纳维亚》
+  type: publication
+  sub_type: periodical
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 236
+  - 238
+  - 272
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.9 第 2 章文献综述，L236/L238/L272 新列网络文章
+  merged_into: ''
+  card: stig-sorensen-bronze
+  admission:
+    assertion: L238 给功能定位，L272 给网络出处与访问日期
+    endpoint: publication 类端点：网络资源一类文献的首例
+    distinction: 与 hodge-technology 等印刷出版物区分：本章单列网络资源，访问日期是必要著录项
+    role_gate: source_document，可建卡
+- id: C184
+  surface: 《斜边碗》论文
+  type: publication
+  sub_type: periodical
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 33
+  - 262
+  - 264
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.9 第 2 章文献综述，L262/L264 新列论文
+  merged_into: ''
+  card: beale-bowls-article
+  admission:
+    assertion: L262/L264 给出跨行完整书目，L33 给本章提及该器物的语境
+    endpoint: publication 类端点：本章斜边碗段落的专门文献
+    distinction: 与 hodge-technology 区分：那是通论参考，这是单一器物的专题论文
+    role_gate: source_document，可建卡

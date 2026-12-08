@@ -1,0 +1,814 @@
+
+########## great-exhibition-1851 (万国工业博览会) [event] ##########
+  [字段 date] 1851年5月，万国工业博览会（The Great Exhibition of the Works of Industry of All Nations）在位于伦敦的水晶宫开幕 [S1 L7]
+  [字段 location] 在位于伦敦的水晶宫开幕 [S1 L7]
+  [字段 participants] 本次展览约有14,000名参展商，半数来自外国 [S1 L73]
+  [字段 result] 超过600万人从这座庞大的展会建筑中穿行而过，而且这次盛会盈利颇丰 [S1 L81]
+  [字段 source_basis] 他们将这次世博会看作将本国产品推入世界市场的一条渠道 [S1 L11]
+  [limit] 参展商与观众数字照录本章措辞；未给展期起止日与主办机构正式名称。
+  --- evd-great-exhibition-1851-001 [date @ L7] 引文: 1851年5月，万国工业博览会（The Great Exhibition of the Works of Industry of All Nations）在位于伦敦的水晶宫开幕
+  --- evd-great-exhibition-1851-002 [location @ L7] 引文: 在位于伦敦的水晶宫开幕
+  --- evd-great-exhibition-1851-003 [participants @ L73] 引文: 本次展览约有14,000名参展商，半数来自外国
+  --- evd-great-exhibition-1851-004 [result @ L81] 引文: 超过600万人从这座庞大的展会建筑中穿行而过，而且这次盛会盈利颇丰
+  --- evd-great-exhibition-1851-005 [source_basis @ L11] 引文: 他们将这次世博会看作将本国产品推入世界市场的一条渠道
+
+########## crystal-palace (水晶宫) [building] ##########
+  [字段 building_type] 这是一座设计前卫、采用玻璃和钢铁材质建成的建筑 [S1 L7]
+  [字段 built_when] 水晶宫的建造历时九个月 [S1 L71]
+  [字段 commissioner] “水晶宫”是第一届世界博览会的主场馆 [S1 L11]
+  [字段 material] 由铁与玻璃材质构成的建筑方案得以实施 [S1 L71]
+  [字段 plan] 帕克斯顿基于早年的温室设计经验提出由铁与玻璃材质构成的建筑方案得以实施 [S1 L71]
+  [字段 current_state] 所需的预制铁质零件与大幅玻璃被运往伦敦海德公园（Hyde Park）内的建筑工地 [S1 L71]
+  [limit] 「设计前卫」是本章评价；未给建筑尺寸与拆除年代。
+  --- evd-crystal-palace-001 [building_type @ L7] 引文: 这是一座设计前卫、采用玻璃和钢铁材质建成的建筑
+  --- evd-crystal-palace-002 [built_when @ L71] 引文: 水晶宫的建造历时九个月
+  --- evd-crystal-palace-003 [commissioner @ L11] 引文: “水晶宫”是第一届世界博览会的主场馆
+  --- evd-crystal-palace-004 [material @ L71] 引文: 由铁与玻璃材质构成的建筑方案得以实施
+  --- evd-crystal-palace-005 [plan @ L71] 引文: 帕克斯顿基于早年的温室设计经验提出由铁与玻璃材质构成的建筑方案得以实施
+  --- evd-crystal-palace-006 [current_state @ L71] 引文: 所需的预制铁质零件与大幅玻璃被运往伦敦海德公园（Hyde Park）内的建筑工地
+
+########## joseph-paxton (约瑟夫·帕克斯顿) [person] ##########
+  [字段 birth_death] 约瑟夫·帕克斯顿（1801—1865年） [S1 L71]
+  [字段 occupation] 由曾经设计过温室的造园师约瑟夫·帕克斯顿（1801—1865年）设计 [S1 L71]
+  [字段 contribution_scope] 约瑟夫·帕克斯顿（Joseph Paxton）所设计的这座怪异工业建筑 [S1 L11]
+  [字段 representative_works] 设计过温室的造园师约瑟夫·帕克斯顿（1801—1865年）设计 [S1 L71]
+  [limit] 「怪异工业建筑」是《Punch》编辑的讽刺评论，照录不转为设计评价。
+  --- evd-joseph-paxton-001 [birth_death @ L71] 引文: 约瑟夫·帕克斯顿（1801—1865年）
+  --- evd-joseph-paxton-002 [occupation @ L71] 引文: 由曾经设计过温室的造园师约瑟夫·帕克斯顿（1801—1865年）设计
+  --- evd-joseph-paxton-003 [contribution_scope @ L11] 引文: 约瑟夫·帕克斯顿（Joseph Paxton）所设计的这座怪异工业建筑
+  --- evd-joseph-paxton-004 [representative_works @ L71] 引文: 设计过温室的造园师约瑟夫·帕克斯顿（1801—1865年）设计
+
+########## henry-cole (亨利·科尔) [person] ##########
+  [字段 birth_death] 英国公务员亨利·科尔（1808—1882年） [S1 L27]
+  [字段 occupation] 曾就职于档案局，并在此开始他的行政生涯 [S1 L27]
+  [字段 associated_institutions] 领头人是英国官员亨利·科尔（Henry Cole）以及维多利亚女王的丈夫阿尔伯特（Albert）亲王 [S1 L11]
+  [字段 contribution_scope] 他在1849年创办了一份设计杂志《设计与制造学报》（Journal of Design and Manufactures） [S1 L61]
+  [字段 representative_works] 科尔建成了产品博物馆 [S1 L83]
+  [limit] 费列克斯·萨默利为其化名，别名合并入本卡；未给出生地。
+  --- evd-henry-cole-001 [birth_death @ L27] 引文: 英国公务员亨利·科尔（1808—1882年）
+  --- evd-henry-cole-002 [occupation @ L27] 引文: 曾就职于档案局，并在此开始他的行政生涯
+  --- evd-henry-cole-003 [associated_institutions @ L11] 引文: 领头人是英国官员亨利·科尔（Henry Cole）以及维多利亚女王的丈夫阿尔伯特（Albert）亲王
+  --- evd-henry-cole-004 [contribution_scope @ L61] 引文: 他在1849年创办了一份设计杂志《设计与制造学报》（Journal of Design and Manufactures）
+  --- evd-henry-cole-005 [representative_works @ L83] 引文: 科尔建成了产品博物馆
+
+########## prince-albert (阿尔伯特亲王) [person] ##########
+  [字段 occupation] 维多利亚女王的丈夫阿尔伯特（Albert）亲王 [S1 L11]
+  [字段 contribution_scope] 他的建议激发了阿尔伯特亲王的兴趣，随后艺术协会主席采纳了这一建议 [S1 L71]
+  [字段 associated_institutions] 展会后不久，科尔与阿尔伯特亲王商讨，制订了一系列计划 [S1 L83]
+  [limit] 本章未给生卒年与出生地，字段留空不补。
+  --- evd-prince-albert-001 [occupation @ L11] 引文: 维多利亚女王的丈夫阿尔伯特（Albert）亲王
+  --- evd-prince-albert-002 [contribution_scope @ L71] 引文: 他的建议激发了阿尔伯特亲王的兴趣，随后艺术协会主席采纳了这一建议
+  --- evd-prince-albert-003 [associated_institutions @ L83] 引文: 展会后不久，科尔与阿尔伯特亲王商讨，制订了一系列计划
+
+########## select-committee-arts-manufactures (艺术与制造特选委员会) [institution] ##########
+  [字段 official_name] 艺术与制造特选委员会（Select Committee on Arts and Manufactures） [S1 L15]
+  [字段 institution_type] 当时的英国政府感受到法国出口产品对于本国经济的威胁，于是成立了艺术与制造特选委员会 [S1 L15]
+  [字段 active_period] 1849年提请召开世界博览会的决议实际要追溯到1835年 [S1 L15]
+  [字段 publishing_roles] 希望“在本国的民众（特别是制造业群体）中征询传播艺术知识和设计原则的最佳方法” [S1 L15]
+  [limit] publishing_roles 在此宽义记传播设计原则的宗旨，非出版业务；未给解散年代。
+  --- evd-select-committee-arts-manufactures-001 [official_name @ L15] 引文: 艺术与制造特选委员会（Select Committee on Arts and Manufactures）
+  --- evd-select-committee-arts-manufactures-002 [institution_type @ L15] 引文: 当时的英国政府感受到法国出口产品对于本国经济的威胁，于是成立了艺术与制造特选委员会
+  --- evd-select-committee-arts-manufactures-003 [active_period @ L15] 引文: 1849年提请召开世界博览会的决议实际要追溯到1835年
+  --- evd-select-committee-arts-manufactures-004 [publishing_roles @ L15] 引文: 希望“在本国的民众（特别是制造业群体）中征询传播艺术知识和设计原则的最佳方法”
+
+########## british-design-schools (英国设计学校体系) [institution] ##########
+  [字段 official_name] 设计学校的成立也许是特选委员会调查与建议所能实现的最重要成就 [S1 L19]
+  [字段 institution_type] 其目的在于培养设计师，而不是像传统艺术学院一样培养艺术家 [S1 L19]
+  [字段 active_period] 1837年，第一所设计学校建成开班，主要教授绘画课程 [S1 L19]
+  [字段 location] 总共有 21 家公办分校在曼彻斯特（Manchester）、伯明翰（Birmingham）、谢菲尔德（Sheffield）、纽卡斯尔（Newcastle）、考文垂（Coventry）、利兹（Leeds）和其他城市创立或捐建成立 [S1 L23]
+  [limit] 21 家分校为 1842—1852 年区间数字，照录不扩成常数。
+  --- evd-british-design-schools-001 [official_name @ L19] 引文: 设计学校的成立也许是特选委员会调查与建议所能实现的最重要成就
+  --- evd-british-design-schools-002 [institution_type @ L19] 引文: 其目的在于培养设计师，而不是像传统艺术学院一样培养艺术家
+  --- evd-british-design-schools-003 [active_period @ L19] 引文: 1837年，第一所设计学校建成开班，主要教授绘画课程
+  --- evd-british-design-schools-004 [location @ L23] 引文: 总共有 21 家公办分校在曼彻斯特（Manchester）、伯明翰（Birmingham）、谢菲尔德（Sheffield）、纽卡斯尔（Newcastle）、考文垂（Coventry）、利兹（Leeds）和其他城市创立或捐建成立
+
+########## grammar-of-ornament-term (装饰规则) [term] ##########
+  [字段 term_original] “装饰规则”（grammar of ornament）的概念 [S1 L19]
+  [字段 definition] 它指的是一系列可用于产品设计的装饰性元素的合集 [S1 L19]
+  [字段 scope_note] 如果设计师在这个概念下进行产品和艺术创造，那么就会被称作装饰设计师 [S1 L19]
+  [limit] 与琼斯 1856 年《装饰法则》为不同对象，本卡只记概念术语；不合并。
+  --- evd-grammar-of-ornament-term-001 [term_original @ L19] 引文: “装饰规则”（grammar of ornament）的概念
+  --- evd-grammar-of-ornament-term-002 [definition @ L19] 引文: 它指的是一系列可用于产品设计的装饰性元素的合集
+  --- evd-grammar-of-ornament-term-003 [scope_note @ L19] 引文: 如果设计师在这个概念下进行产品和艺术创造，那么就会被称作装饰设计师
+
+########## william-dyce (威廉·戴斯) [person] ##########
+  [字段 birth_death] 威廉·戴斯（William Dyce, 1806—1864年） [S1 L19]
+  [字段 occupation] 是一位著名教师和艺术家 [S1 L19]
+  [字段 contribution_scope] 他明确强调其位于伦敦的学校把重点放在装饰设计上，而非其他 [S1 L19]
+  [字段 associated_institutions] 联系了一批广受尊敬的学院派画家和雕塑家，如威廉·戴斯 [S1 L37]
+  [limit] 本章未给出生地；「广受尊敬」是本章措辞。
+  --- evd-william-dyce-001 [birth_death @ L19] 引文: 威廉·戴斯（William Dyce, 1806—1864年）
+  --- evd-william-dyce-002 [occupation @ L19] 引文: 是一位著名教师和艺术家
+  --- evd-william-dyce-003 [contribution_scope @ L19] 引文: 他明确强调其位于伦敦的学校把重点放在装饰设计上，而非其他
+  --- evd-william-dyce-004 [associated_institutions @ L37] 引文: 联系了一批广受尊敬的学院派画家和雕塑家，如威廉·戴斯
+
+########## fanny-mclan (范尼·麦克兰) [person] ##########
+  [字段 birth_death] 范尼·麦克兰（Fanny Mclan, 1814—1897 年） [S1 L21]
+  [字段 occupation] 校长是艺术家范尼·麦克兰 [S1 L21]
+  [字段 associated_institutions] 政府下设的女子设计学校 [S1 L21]
+  [字段 contribution_scope] 直到 1857 年疑似被迫离职之前，麦克兰一直担任校长职位 [S1 L21]
+  [limit] 「疑似被迫离职」照录本章的不确定措辞，不作确定因果。
+  --- evd-fanny-mclan-001 [birth_death @ L21] 引文: 范尼·麦克兰（Fanny Mclan, 1814—1897 年）
+  --- evd-fanny-mclan-002 [occupation @ L21] 引文: 校长是艺术家范尼·麦克兰
+  --- evd-fanny-mclan-003 [associated_institutions @ L21] 引文: 政府下设的女子设计学校
+  --- evd-fanny-mclan-004 [contribution_scope @ L21] 引文: 直到 1857 年疑似被迫离职之前，麦克兰一直担任校长职位
+
+########## london-female-school-of-design (伦敦女子设计学校) [institution] ##########
+  [字段 official_name] 一所政府下设的女子设计学校于 1843 年在伦敦开学 [S1 L21]
+  [字段 active_period] 1843 年 [S1 L21]
+  [字段 location] 在伦敦开学 [S1 L21]
+  [字段 collections] 45 位来自英国中上流社会的年轻女性在一间教室中工作和学习 [S1 L21]
+  [limit] collections 在此宽义记学员构成，非馆藏；1857 年后转私立本章只作叙述，未落字段。
+  --- evd-london-female-school-of-design-001 [official_name @ L21] 引文: 一所政府下设的女子设计学校于 1843 年在伦敦开学
+  --- evd-london-female-school-of-design-002 [active_period @ L21] 引文: 1843 年
+  --- evd-london-female-school-of-design-003 [location @ L21] 引文: 在伦敦开学
+  --- evd-london-female-school-of-design-004 [collections @ L21] 引文: 45 位来自英国中上流社会的年轻女性在一间教室中工作和学习
+
+########## christmas-card-horsley (第一张圣诞贺卡) [work] ##########
+  [字段 title_original] 他还制作了第一张圣诞节贺卡 [S1 L29]
+  [字段 creator] 并由艺术家约翰·考克特·霍斯利（John Callcott Horsley, 1817—1903年）设计插图 [S1 L29]
+  [字段 visual_features] 由于插图展示了一个儿童喝酒的画面，引发了一些争议 [S1 L29]
+  [limit] 「第一张」照录本章措辞，未核贺卡史；未给年代与馆藏。
+  --- evd-christmas-card-horsley-001 [title_original @ L29] 引文: 他还制作了第一张圣诞节贺卡
+  --- evd-christmas-card-horsley-002 [creator @ L29] 引文: 并由艺术家约翰·考克特·霍斯利（John Callcott Horsley, 1817—1903年）设计插图
+  --- evd-christmas-card-horsley-003 [visual_features @ L29] 引文: 由于插图展示了一个儿童喝酒的画面，引发了一些争议
+
+########## john-callcott-horsley (约翰·考克特·霍斯利) [person] ##########
+  [字段 birth_death] 约翰·考克特·霍斯利（John Callcott Horsley, 1817—1903年） [S1 L29]
+  [字段 occupation] 并由艺术家约翰·考克特·霍斯利 [S1 L29]
+  [字段 representative_works] 他还制作了第一张圣诞节贺卡，并由艺术家约翰·考克特·霍斯利（John Callcott Horsley, 1817—1903年）设计插图 [S1 L29]
+  [limit] 本章只记此一项工作；未给其他作品与出生地。
+  --- evd-john-callcott-horsley-001 [birth_death @ L29] 引文: 约翰·考克特·霍斯利（John Callcott Horsley, 1817—1903年）
+  --- evd-john-callcott-horsley-002 [occupation @ L29] 引文: 并由艺术家约翰·考克特·霍斯利
+  --- evd-john-callcott-horsley-003 [representative_works @ L29] 引文: 他还制作了第一张圣诞节贺卡，并由艺术家约翰·考克特·霍斯利（John Callcott Horsley, 1817—1903年）设计插图
+
+########## society-of-arts-exhibition (艺术协会) [institution] ##########
+  [字段 official_name] 为参加艺术协会（Society of Arts）举办的竞赛而设计的日用茶具 [S1 L35]
+  [字段 institution_type] 费列克斯·萨默利的艺术产品公司一直在艺术协会的展览上展出作品 [S1 L41]
+  [字段 publishing_roles] 随后艺术协会主席采纳了这一建议，并且将展览规模从全国范围扩大到世界范围 [S1 L71]
+  [limit] 本章未给成立年代与地址。
+  --- evd-society-of-arts-exhibition-001 [official_name @ L35] 引文: 为参加艺术协会（Society of Arts）举办的竞赛而设计的日用茶具
+  --- evd-society-of-arts-exhibition-002 [institution_type @ L41] 引文: 费列克斯·萨默利的艺术产品公司一直在艺术协会的展览上展出作品
+  --- evd-society-of-arts-exhibition-003 [publishing_roles @ L71] 引文: 随后艺术协会主席采纳了这一建议，并且将展览规模从全国范围扩大到世界范围
+
+########## cole-tea-service (科尔日用茶具) [work] ##########
+  [字段 title_original] 在艺术制造领域，科尔唯一的作品是他在1846年为参加艺术协会（Society of Arts）举办的竞赛而设计的日用茶具 [S1 L35]
+  [字段 year] 他在1846年为参加艺术协会（Society of Arts）举办的竞赛而设计 [S1 L35]
+  [字段 medium] 在对茶壶、碗、杯子、碟子和奶壶的素白色骨瓷设计上 [S1 L35]
+  [字段 visual_features] 茶具的主要装饰元素是，作为茶壶把手的公羊羊头造型以及作为壶嘴的另一种动物头造型 [S1 L35]
+  [字段 collection] 科尔说服了著名的瓷器制造商明顿（Minton）以他为名生产这套茶具，后来的销售情况非常理想 [S1 L35]
+  [limit] collection 在此宽义记生产与销售，非馆藏；未给博物馆收藏信息。
+  --- evd-cole-tea-service-001 [title_original @ L35] 引文: 在艺术制造领域，科尔唯一的作品是他在1846年为参加艺术协会（Society of Arts）举办的竞赛而设计的日用茶具
+  --- evd-cole-tea-service-002 [year @ L35] 引文: 他在1846年为参加艺术协会（Society of Arts）举办的竞赛而设计
+  --- evd-cole-tea-service-003 [medium @ L35] 引文: 在对茶壶、碗、杯子、碟子和奶壶的素白色骨瓷设计上
+  --- evd-cole-tea-service-004 [visual_features @ L35] 引文: 茶具的主要装饰元素是，作为茶壶把手的公羊羊头造型以及作为壶嘴的另一种动物头造型
+  --- evd-cole-tea-service-005 [collection @ L35] 引文: 科尔说服了著名的瓷器制造商明顿（Minton）以他为名生产这套茶具，后来的销售情况非常理想
+
+########## minton (明顿) [institution] ##########
+  [字段 official_name] 著名的瓷器制造商明顿（Minton） [S1 L35]
+  [字段 institution_type] 瓷器制造商明顿（Minton） [S1 L35]
+  [字段 active_period] 以他为名生产这套茶具，后来的销售情况非常理想 [S1 L35]
+  [limit] 本章未给成立年代、厂址与产品目录。
+  --- evd-minton-001 [official_name @ L35] 引文: 著名的瓷器制造商明顿（Minton）
+  --- evd-minton-002 [institution_type @ L35] 引文: 瓷器制造商明顿（Minton）
+  --- evd-minton-003 [active_period @ L35] 引文: 以他为名生产这套茶具，后来的销售情况非常理想
+
+########## summerly-art-manufactures (萨默利艺术产品公司) [institution] ##########
+  [字段 official_name] 1847年，科尔创建了英国最早的设计公司之一——萨默利艺术产品公司（Summerly's Art Manufactures） [S1 L37]
+  [字段 institution_type] 希望借此机会重扬“将最好的艺术与日常用具结合起来”的古老而优秀的传统 [S1 L37]
+  [字段 active_period] 1847年，科尔创建了英国最早的设计公司之一 [S1 L37]
+  [字段 collections] 生产出了花瓶、陶土罐、盛面包的盘子、面包切片刀、台灯、衣帽架、洗礼仪式杯具以及书信架、刷握盒与墨水台等用具 [S1 L39]
+  [字段 publishing_roles] 1849年前，费列克斯·萨默利的艺术产品公司一直在艺术协会的展览上展出作品 [S1 L41]
+  [limit] collections 在此宽义记产品种类；publishing_roles 宽义记参展，非出版。
+  --- evd-summerly-art-manufactures-001 [official_name @ L37] 引文: 1847年，科尔创建了英国最早的设计公司之一——萨默利艺术产品公司（Summerly's Art Manufactures）
+  --- evd-summerly-art-manufactures-002 [institution_type @ L37] 引文: 希望借此机会重扬“将最好的艺术与日常用具结合起来”的古老而优秀的传统
+  --- evd-summerly-art-manufactures-003 [active_period @ L37] 引文: 1847年，科尔创建了英国最早的设计公司之一
+  --- evd-summerly-art-manufactures-004 [collections @ L39] 引文: 生产出了花瓶、陶土罐、盛面包的盘子、面包切片刀、台灯、衣帽架、洗礼仪式杯具以及书信架、刷握盒与墨水台等用具
+  --- evd-summerly-art-manufactures-005 [publishing_roles @ L41] 引文: 1849年前，费列克斯·萨默利的艺术产品公司一直在艺术协会的展览上展出作品
+
+########## richard-redgrave (理查德·瑞德格瑞福) [person] ##########
+  [字段 birth_death] 理查德·瑞德格瑞福（Richard Redgrave, 1804—1888年） [S1 L37]
+  [字段 occupation] 艺术家理查德·瑞德格瑞福作为杂志主编，在其有力领导下 [S1 L61]
+  [字段 contribution_scope] 理查德·瑞德格瑞福负责原创图纸的绘制 [S1 L39]
+  [字段 representative_works] 瑞德格瑞福1848年为萨默利艺术产品公司设计的马克杯在1865年才投入生产 [S1 L41]
+  [字段 associated_institutions] 在其有力领导下，杂志发行了三年 [S1 L61]
+  [limit] 本章未给出生地。
+  --- evd-richard-redgrave-001 [birth_death @ L37] 引文: 理查德·瑞德格瑞福（Richard Redgrave, 1804—1888年）
+  --- evd-richard-redgrave-002 [occupation @ L61] 引文: 艺术家理查德·瑞德格瑞福作为杂志主编，在其有力领导下
+  --- evd-richard-redgrave-003 [contribution_scope @ L39] 引文: 理查德·瑞德格瑞福负责原创图纸的绘制
+  --- evd-richard-redgrave-004 [representative_works @ L41] 引文: 瑞德格瑞福1848年为萨默利艺术产品公司设计的马克杯在1865年才投入生产
+  --- evd-richard-redgrave-005 [associated_institutions @ L61] 引文: 在其有力领导下，杂志发行了三年
+
+########## a-w-n-pugin (奥古斯塔斯·威尔比·诺斯摩尔·普金) [person] ##########
+  [字段 birth_death] 奥古斯塔斯·威尔比·诺斯摩尔·普金（Augustus Welby Northmore Pugin, 1812—1852年） [S1 L45]
+  [字段 occupation] 建筑师奥古斯塔斯·威尔比·诺斯摩尔·普金 [S1 L45]
+  [字段 contribution_scope] 普金强调的是建筑结构的重要性，并且主张装饰应被用来丰富结构而不是简单充当装饰的功能 [S1 L51]
+  [字段 representative_works] 普金出版了一本蚀刻版画合集 [S1 L53]
+  [字段 associated_institutions] 他与约翰·哈德曼（John Hardman）合伙开办了一家面向普通大众销售的金属工艺品加工厂 [S1 L55]
+  [limit] 1835 年加入天主教本章只作叙述；未给出生地。
+  --- evd-a-w-n-pugin-001 [birth_death @ L45] 引文: 奥古斯塔斯·威尔比·诺斯摩尔·普金（Augustus Welby Northmore Pugin, 1812—1852年）
+  --- evd-a-w-n-pugin-002 [occupation @ L45] 引文: 建筑师奥古斯塔斯·威尔比·诺斯摩尔·普金
+  --- evd-a-w-n-pugin-003 [contribution_scope @ L51] 引文: 普金强调的是建筑结构的重要性，并且主张装饰应被用来丰富结构而不是简单充当装饰的功能
+  --- evd-a-w-n-pugin-004 [representative_works @ L53] 引文: 普金出版了一本蚀刻版画合集
+  --- evd-a-w-n-pugin-005 [associated_institutions @ L55] 引文: 他与约翰·哈德曼（John Hardman）合伙开办了一家面向普通大众销售的金属工艺品加工厂
+
+########## gothic-revival-pugin (哥特风格整体回归) [concept] ##########
+  [字段 thesis] 却提倡哥特风格的整体回归，原因是他认为从高耸的哥特式天主教堂提炼出的建筑形式蕴藏着精神内涵 [S1 L45]
+  [字段 constitutive_terms] 式风格不仅仅是一种简单的图形样式 [S1 L51]
+  [字段 context] 这与贺瑞斯·沃普尔（Horace Walpole）早期的观点相左 [S1 L51]
+  [字段 critique] 普金认为，通过哥特式的建筑和物品才能充分体现设计的完整性，但是在《真正原理》一书中他并没有明确地提倡哥特式建筑的回归 [S1 L53]
+  [limit] L45 末「哥特」与 L51 首「式风格」为跨书影断句，本行只取 L51 行内片段，不拼接复原。
+  --- evd-gothic-revival-pugin-001 [thesis @ L45] 引文: 却提倡哥特风格的整体回归，原因是他认为从高耸的哥特式天主教堂提炼出的建筑形式蕴藏着精神内涵
+  --- evd-gothic-revival-pugin-002 [constitutive_terms @ L51] 引文: 式风格不仅仅是一种简单的图形样式
+  --- evd-gothic-revival-pugin-003 [context @ L51] 引文: 这与贺瑞斯·沃普尔（Horace Walpole）早期的观点相左
+  --- evd-gothic-revival-pugin-004 [critique @ L53] 引文: 普金认为，通过哥特式的建筑和物品才能充分体现设计的完整性，但是在《真正原理》一书中他并没有明确地提倡哥特式建筑的回归
+
+########## contrasts-pugin (《对照》) [publication] ##########
+  [字段 title_original] 1836年，普金出版了一本蚀刻版画合集《对照》（Contrasts） [S1 L53]
+  [字段 author] 普金出版了一本蚀刻版画合集《对照》（Contrasts） [S1 L53]
+  [字段 publication_year] 1836年 [S1 L53]
+  [字段 contents] 对中世纪城镇与现代工业城市的优点进行了对比 [S1 L53]
+  [字段 bibliographic_boundary] 在一系列的图片展示中，他将他所认为的现代教堂、门庭、圣坛、纪念碑甚至公共喷水池存在的缺陷，与中世纪作品的优势进行了对比 [S1 L53]
+  [limit] 本章未给出版社与版次。
+  --- evd-contrasts-pugin-001 [title_original @ L53] 引文: 1836年，普金出版了一本蚀刻版画合集《对照》（Contrasts）
+  --- evd-contrasts-pugin-002 [author @ L53] 引文: 普金出版了一本蚀刻版画合集《对照》（Contrasts）
+  --- evd-contrasts-pugin-003 [publication_year @ L53] 引文: 1836年
+  --- evd-contrasts-pugin-004 [contents @ L53] 引文: 对中世纪城镇与现代工业城市的优点进行了对比
+  --- evd-contrasts-pugin-005 [bibliographic_boundary @ L53] 引文: 在一系列的图片展示中，他将他所认为的现代教堂、门庭、圣坛、纪念碑甚至公共喷水池存在的缺陷，与中世纪作品的优势进行了对比
+
+########## true-principles-pointed-architecture (《尖顶或基督教建筑的真正原理》) [publication] ##########
+  [字段 title_original] 《尖顶或基督教建筑的真正原理》（The True Principles of Pointed or Christian Architecture） [S1 L53]
+  [字段 author] 在普金1841年出版的 [S1 L53]
+  [字段 publication_year] 1841年 [S1 L53]
+  [字段 contents] 他清楚地表明了将中世纪的形式作为当代建筑和装饰艺术源泉的主张 [S1 L53]
+  [字段 bibliographic_boundary] 他在书中提倡的几点原则也得到了其他维多利亚时代的设计评论家的支持 [S1 L53]
+  [limit] 本章未给出版社与版次。
+  --- evd-true-principles-pointed-architecture-001 [title_original @ L53] 引文: 《尖顶或基督教建筑的真正原理》（The True Principles of Pointed or Christian Architecture）
+  --- evd-true-principles-pointed-architecture-002 [author @ L53] 引文: 在普金1841年出版的
+  --- evd-true-principles-pointed-architecture-003 [publication_year @ L53] 引文: 1841年
+  --- evd-true-principles-pointed-architecture-004 [contents @ L53] 引文: 他清楚地表明了将中世纪的形式作为当代建筑和装饰艺术源泉的主张
+  --- evd-true-principles-pointed-architecture-005 [bibliographic_boundary @ L53] 引文: 他在书中提倡的几点原则也得到了其他维多利亚时代的设计评论家的支持
+
+########## horace-walpole (贺瑞斯·沃普尔) [person] ##########
+  [字段 occupation] 贺瑞斯·沃普尔（Horace Walpole）早期的观点 [S1 L51]
+  [字段 representative_works] 后者的宅邸草莓山庄（Strawberry Hill）就充斥着对哥特样式的仿制 [S1 L51]
+  [字段 contribution_scope] 早期的观点相左，后者的宅邸草莓山庄 [S1 L51]
+  [limit] 本章未给生卒年与出生地；「充斥着仿制」是本章措辞。
+  --- evd-horace-walpole-001 [occupation @ L51] 引文: 贺瑞斯·沃普尔（Horace Walpole）早期的观点
+  --- evd-horace-walpole-002 [representative_works @ L51] 引文: 后者的宅邸草莓山庄（Strawberry Hill）就充斥着对哥特样式的仿制
+  --- evd-horace-walpole-003 [contribution_scope @ L51] 引文: 早期的观点相左，后者的宅邸草莓山庄
+
+########## strawberry-hill (草莓山庄) [building] ##########
+  [字段 building_type] 后者的宅邸草莓山庄（Strawberry Hill） [S1 L51]
+  [字段 structure] 就充斥着对哥特样式的仿制 [S1 L51]
+  [limit] 本章只给两处短语，未给建造年代、设计者与材料；字段不足，不据此扩写。
+  --- evd-strawberry-hill-001 [building_type @ L51] 引文: 后者的宅邸草莓山庄（Strawberry Hill）
+  --- evd-strawberry-hill-002 [structure @ L51] 引文: 就充斥着对哥特样式的仿制
+
+########## houses-of-parliament (议会大厦) [building] ##########
+  [字段 building_type] 查尔斯·巴里爵士（Sir Charles Barry）与普金合作设计了哥特复兴风格的议会大厦（Houses of Parliament） [S1 L57]
+  [字段 built_when] 议会大厦始建于1837年，但直到1860年才完工，即普金辞世之后 [S1 L57]
+  [字段 commissioner] 与普金合作设计了哥特复兴风格的议会大厦 [S1 L57]
+  [字段 structure] 当年普金所负责的部分很可能是建筑正面的哥特式装潢，以及上议院的室内装修部分 [S1 L57]
+  [字段 plan] 从华丽的宝座到彩色玻璃窗户都蕴含着丰富绝伦的细节刻画 [S1 L57]
+  [limit] 「很可能是」照录本章推测，不确证分工。
+  --- evd-houses-of-parliament-001 [building_type @ L57] 引文: 查尔斯·巴里爵士（Sir Charles Barry）与普金合作设计了哥特复兴风格的议会大厦（Houses of Parliament）
+  --- evd-houses-of-parliament-002 [built_when @ L57] 引文: 议会大厦始建于1837年，但直到1860年才完工，即普金辞世之后
+  --- evd-houses-of-parliament-003 [commissioner @ L57] 引文: 与普金合作设计了哥特复兴风格的议会大厦
+  --- evd-houses-of-parliament-004 [structure @ L57] 引文: 当年普金所负责的部分很可能是建筑正面的哥特式装潢，以及上议院的室内装修部分
+  --- evd-houses-of-parliament-005 [plan @ L57] 引文: 从华丽的宝座到彩色玻璃窗户都蕴含着丰富绝伦的细节刻画
+
+########## journal-of-design-manufactures (《设计与制造学报》) [publication] ##########
+  [字段 title_original] 设计杂志《设计与制造学报》（Journal of Design and Manufactures） [S1 L61]
+  [字段 author] 普金和约翰·拉斯金等作者为英国刚刚萌芽的设计评论传统做出了贡献 [S1 L61]
+  [字段 editor] 艺术家理查德·瑞德格瑞福作为杂志主编 [S1 L61]
+  [字段 publication_year] 他在1849年创办了一份设计杂志 [S1 L61]
+  [字段 contents] 在此期间倡导了一种美学，目的是扭转当时英国大多数产品呈现出的历史折中主义以及视觉夸张混乱的状态 [S1 L61]
+  [字段 bibliographic_boundary] 杂志还主张在挂毯或墙纸上应用平面化的图案来替换当时流行的浮雕样式或者立体图形 [S1 L63]
+  [limit] 「作者」列仅表示曾撰稿，非主编；本章未给出版社。
+  --- evd-journal-of-design-manufactures-001 [title_original @ L61] 引文: 设计杂志《设计与制造学报》（Journal of Design and Manufactures）
+  --- evd-journal-of-design-manufactures-002 [author @ L61] 引文: 普金和约翰·拉斯金等作者为英国刚刚萌芽的设计评论传统做出了贡献
+  --- evd-journal-of-design-manufactures-003 [editor @ L61] 引文: 艺术家理查德·瑞德格瑞福作为杂志主编
+  --- evd-journal-of-design-manufactures-004 [publication_year @ L61] 引文: 他在1849年创办了一份设计杂志
+  --- evd-journal-of-design-manufactures-005 [contents @ L61] 引文: 在此期间倡导了一种美学，目的是扭转当时英国大多数产品呈现出的历史折中主义以及视觉夸张混乱的状态
+  --- evd-journal-of-design-manufactures-006 [bibliographic_boundary @ L63] 引文: 杂志还主张在挂毯或墙纸上应用平面化的图案来替换当时流行的浮雕样式或者立体图形
+
+########## hyde-park (海德公园) [place] ##########
+  [字段 modern_name] 伦敦海德公园（Hyde Park） [S1 L71]
+  [字段 spatial_scope] 海德公园（Hyde Park）内的建筑工地 [S1 L71]
+  [字段 related_events] 水晶宫是英国政府的一项重大成就 [S1 L81]
+  [limit] 本章只记工地一处，未给面积与范围。
+  --- evd-hyde-park-001 [modern_name @ L71] 引文: 伦敦海德公园（Hyde Park）
+  --- evd-hyde-park-002 [spatial_scope @ L71] 引文: 海德公园（Hyde Park）内的建筑工地
+  --- evd-hyde-park-003 [related_events @ L81] 引文: 水晶宫是英国政府的一项重大成就
+
+########## gas-chandelier-cornelius (燃气水晶吊灯) [work] ##########
+  [字段 title_original] 科尼利厄斯（Cornelius）的燃气水晶吊灯（Gas Chandelier） [S1 L75]
+  [字段 creator] 科尼利厄斯（Cornelius）的燃气水晶吊灯 [S1 L75]
+  [字段 visual_features] 展示了一种将产品的外部装饰细节融入其基本结构的方式，承重柱和基座向外延伸出很多装饰性部分 [S1 L75]
+  [字段 what_it_encodes] 而这种方式曾遭到普金和《设计与制造学报》的反对 [S1 L75]
+  [limit] 本章未给年代、材质与馆藏。
+  --- evd-gas-chandelier-cornelius-001 [title_original @ L75] 引文: 科尼利厄斯（Cornelius）的燃气水晶吊灯（Gas Chandelier）
+  --- evd-gas-chandelier-cornelius-002 [creator @ L75] 引文: 科尼利厄斯（Cornelius）的燃气水晶吊灯
+  --- evd-gas-chandelier-cornelius-003 [visual_features @ L75] 引文: 展示了一种将产品的外部装饰细节融入其基本结构的方式，承重柱和基座向外延伸出很多装饰性部分
+  --- evd-gas-chandelier-cornelius-004 [what_it_encodes @ L75] 引文: 而这种方式曾遭到普金和《设计与制造学报》的反对
+
+########## daydreamer-chair (“空想家”扶手椅) [work] ##########
+  [字段 title_original] “空想家”（Daydreamer）扶手椅 [S1 L75]
+  [字段 creator] 而H.菲茨·库克（H.Fitz Cook）为詹宁和贝特里奇（Jennens & Bettridge）公司设计的 [S1 L75]
+  [字段 medium] 它采用一种按压成模的纸浆混凝纸制作而成 [S1 L75]
+  [字段 what_it_encodes] 但是被用于诸如椅子这类大型产品的制作中，这还是第一次 [S1 L75]
+  [limit] 「第一次」照录本章措辞，未核工艺史；未给年代与馆藏。
+  --- evd-daydreamer-chair-001 [title_original @ L75] 引文: “空想家”（Daydreamer）扶手椅
+  --- evd-daydreamer-chair-002 [creator @ L75] 引文: 而H.菲茨·库克（H.Fitz Cook）为詹宁和贝特里奇（Jennens & Bettridge）公司设计的
+  --- evd-daydreamer-chair-003 [medium @ L75] 引文: 它采用一种按压成模的纸浆混凝纸制作而成
+  --- evd-daydreamer-chair-004 [what_it_encodes @ L75] 引文: 但是被用于诸如椅子这类大型产品的制作中，这还是第一次
+
+########## garrard (加拉德公司) [institution] ##########
+  [字段 official_name] 加拉德公司（Garrard，译者注：英国著名的王室珠宝商） [S1 L75]
+  [字段 institution_type] 英国著名的王室珠宝商 [S1 L75]
+  [字段 collections] 为俄国沙皇制作的敞口水壶上面刻绘着大力神赫拉克勒斯（Hercules）的第八项任务的故事 [S1 L75]
+  [limit] collections 在此宽义记产品，非馆藏；本章未给成立年代。
+  --- evd-garrard-001 [official_name @ L75] 引文: 加拉德公司（Garrard，译者注：英国著名的王室珠宝商）
+  --- evd-garrard-002 [institution_type @ L75] 引文: 英国著名的王室珠宝商
+  --- evd-garrard-003 [collections @ L75] 引文: 为俄国沙皇制作的敞口水壶上面刻绘着大力神赫拉克勒斯（Hercules）的第八项任务的故事
+
+########## south-kensington-museum (南肯辛顿博物馆) [institution] ##########
+  [字段 official_name] 在那里，科尔建成了产品博物馆，1857年改称为南肯辛顿博物馆 [S1 L83]
+  [字段 institution_type] 博物馆希望通过展示历史上各个时期的优秀产品设计来改善英国的“装饰艺术制造业” [S1 L83]
+  [字段 active_period] 1857年改称为南肯辛顿博物馆 [S1 L83]
+  [字段 publishing_roles] 博物馆展览意在说服制造商们改进其产品以扩大英国的出口份额 [S1 L85]
+  [字段 collections] 激发英国公众对于优秀设计产品的需求，希望公众品位的提高能够反过来向制造商施加压力 [S1 L85]
+  [limit] 「后改称维多利亚和阿尔伯特博物馆」为译者注，照录不扩成正文事实；publishing_roles 宽义记展览宗旨。
+  --- evd-south-kensington-museum-001 [official_name @ L83] 引文: 在那里，科尔建成了产品博物馆，1857年改称为南肯辛顿博物馆
+  --- evd-south-kensington-museum-002 [institution_type @ L83] 引文: 博物馆希望通过展示历史上各个时期的优秀产品设计来改善英国的“装饰艺术制造业”
+  --- evd-south-kensington-museum-003 [active_period @ L83] 引文: 1857年改称为南肯辛顿博物馆
+  --- evd-south-kensington-museum-004 [publishing_roles @ L85] 引文: 博物馆展览意在说服制造商们改进其产品以扩大英国的出口份额
+  --- evd-south-kensington-museum-005 [collections @ L85] 引文: 激发英国公众对于优秀设计产品的需求，希望公众品位的提高能够反过来向制造商施加压力
+
+########## college-of-applied-art (应用艺术学院) [institution] ##########
+  [字段 official_name] 将设计学校改建为应用艺术学院（College of Applied Art） [S1 L83]
+  [字段 parent_institution] 科尔就受到贸易委员会主席的委派接管艺术学校的行政工作 [S1 L83]
+  [字段 active_period] 新建学校的计划尚未实施 [S1 L83]
+  [字段 institution_type] 致力于组建一个新的实用艺术系，一年之后改称为科学与艺术系 [S1 L83]
+  [limit] 本章明言计划未实施，不据此记为已成立机构。
+  --- evd-college-of-applied-art-001 [official_name @ L83] 引文: 将设计学校改建为应用艺术学院（College of Applied Art）
+  --- evd-college-of-applied-art-002 [parent_institution @ L83] 引文: 科尔就受到贸易委员会主席的委派接管艺术学校的行政工作
+  --- evd-college-of-applied-art-003 [active_period @ L83] 引文: 新建学校的计划尚未实施
+  --- evd-college-of-applied-art-004 [institution_type @ L83] 引文: 致力于组建一个新的实用艺术系，一年之后改称为科学与艺术系
+
+########## gottfried-semper (戈特弗里德·森佩尔) [person] ##########
+  [字段 birth_death] 戈特弗里德·森佩尔（Gottfried Semper, 1803—1879年） [S1 L91]
+  [字段 occupation] 德国建筑师和理论家戈特弗里德·森佩尔 [S1 L91]
+  [字段 nationality] 德国建筑师和理论家 [S1 L91]
+  [字段 contribution_scope] 在水晶宫时代前后的所有英国设计理论家中，森佩尔是唯一一个将设计概念从“艺术制造”（art manufactures）延伸到更广领域的人 [S1 L91]
+  [字段 associated_institutions] 到苏黎世联邦理工学院（Zurich Polytechnic）建筑学系任主任一职 [S1 L95]
+  [字段 representative_works] 1852年，森佩尔用德语出版了一本小书《科学、工业与艺术》（Wissenschaft, Industrie und Kunst） [S1 L91]
+  [limit] 1849 年被驱离德国照录；未给出生地。
+  --- evd-gottfried-semper-001 [birth_death @ L91] 引文: 戈特弗里德·森佩尔（Gottfried Semper, 1803—1879年）
+  --- evd-gottfried-semper-002 [occupation @ L91] 引文: 德国建筑师和理论家戈特弗里德·森佩尔
+  --- evd-gottfried-semper-003 [nationality @ L91] 引文: 德国建筑师和理论家
+  --- evd-gottfried-semper-004 [contribution_scope @ L91] 引文: 在水晶宫时代前后的所有英国设计理论家中，森佩尔是唯一一个将设计概念从“艺术制造”（art manufactures）延伸到更广领域的人
+  --- evd-gottfried-semper-005 [associated_institutions @ L95] 引文: 到苏黎世联邦理工学院（Zurich Polytechnic）建筑学系任主任一职
+  --- evd-gottfried-semper-006 [representative_works @ L91] 引文: 1852年，森佩尔用德语出版了一本小书《科学、工业与艺术》（Wissenschaft, Industrie und Kunst）
+
+########## wissenschaft-industrie-kunst (《科学、工业与艺术》) [publication] ##########
+  [字段 title_original] 《科学、工业与艺术》（Wissenschaft, Industrie und Kunst） [S1 L91]
+  [字段 author] 森佩尔用德语出版了一本小书 [S1 L91]
+  [字段 publication_year] 1852年 [S1 L91]
+  [字段 contents] 他在书中批评了水晶宫世博会中各种风格的杂乱混合 [S1 L91]
+  [字段 bibliographic_boundary] 森佩尔在这本书中强调自然为装饰设计提供了最好的模板 [S1 L93]
+  [limit] 「最初目标可能源于阿尔伯特亲王的要求」为本章推测，未落字段；未给出版社。
+  --- evd-wissenschaft-industrie-kunst-001 [title_original @ L91] 引文: 《科学、工业与艺术》（Wissenschaft, Industrie und Kunst）
+  --- evd-wissenschaft-industrie-kunst-002 [author @ L91] 引文: 森佩尔用德语出版了一本小书
+  --- evd-wissenschaft-industrie-kunst-003 [publication_year @ L91] 引文: 1852年
+  --- evd-wissenschaft-industrie-kunst-004 [contents @ L91] 引文: 他在书中批评了水晶宫世博会中各种风格的杂乱混合
+  --- evd-wissenschaft-industrie-kunst-005 [bibliographic_boundary @ L93] 引文: 森佩尔在这本书中强调自然为装饰设计提供了最好的模板
+
+########## zurich-polytechnic (苏黎世联邦理工学院) [institution] ##########
+  [字段 official_name] 苏黎世联邦理工学院（Zurich Polytechnic） [S1 L95]
+  [字段 institution_type] 建筑学系任主任一职 [S1 L95]
+  [字段 location] 并于1855年离开英国，到苏黎世联邦理工学院 [S1 L95]
+  [字段 active_period] 并于1855年离开英国 [S1 L95]
+  [limit] 本章未给成立年代与校址细节。
+  --- evd-zurich-polytechnic-001 [official_name @ L95] 引文: 苏黎世联邦理工学院（Zurich Polytechnic）
+  --- evd-zurich-polytechnic-002 [institution_type @ L95] 引文: 建筑学系任主任一职
+  --- evd-zurich-polytechnic-003 [location @ L95] 引文: 并于1855年离开英国，到苏黎世联邦理工学院
+  --- evd-zurich-polytechnic-004 [active_period @ L95] 引文: 并于1855年离开英国
+
+########## owen-jones (欧文·琼斯) [person] ##########
+  [字段 birth_death] 欧文·琼斯（1809—1874年） [S1 L99]
+  [字段 occupation] 建筑师、设计师和理论家欧文·琼斯 [S1 L99]
+  [字段 contribution_scope] 琼斯的首要观点是装饰源自建筑，这种观点得到了建筑师沃尔特·格罗皮乌斯的赞同 [S1 L105]
+  [字段 representative_works] 他在1856年《装饰法则》（The Grammar of Ornament）中的论述则更为温和 [S1 L99]
+  [字段 associated_institutions] 也是科尔的圈中好友 [S1 L99]
+  [limit] 本章未给出生地；「更为温和」是相对森佩尔的本章措辞。
+  --- evd-owen-jones-001 [birth_death @ L99] 引文: 欧文·琼斯（1809—1874年）
+  --- evd-owen-jones-002 [occupation @ L99] 引文: 建筑师、设计师和理论家欧文·琼斯
+  --- evd-owen-jones-003 [contribution_scope @ L105] 引文: 琼斯的首要观点是装饰源自建筑，这种观点得到了建筑师沃尔特·格罗皮乌斯的赞同
+  --- evd-owen-jones-004 [representative_works @ L99] 引文: 他在1856年《装饰法则》（The Grammar of Ornament）中的论述则更为温和
+  --- evd-owen-jones-005 [associated_institutions @ L99] 引文: 也是科尔的圈中好友
+
+########## grammar-of-ornament-book (《装饰法则》) [publication] ##########
+  [字段 title_original] 《装饰法则》（The Grammar of Ornament） [S1 L99]
+  [字段 publication_year] 他在1856年《装饰法则》（The Grammar of Ornament）中的论述 [S1 L99]
+  [字段 contents] 《装饰法则》收纳了112幅平版印刷的彩页，它是维多利亚时代彩色印刷的一本奇妙之作 [S1 L101]
+  [字段 edition] 其中有超过2,400幅装饰设计案例，比之前任何装饰类书籍都有更加翔实的内容以及更加全面的分析 [S1 L101]
+  [字段 bibliographic_boundary] 才能翻到选自世界各地的装饰插图 [S1 L103]
+  [字段 author] 琼斯与森佩尔等科尔的其他圈中好友一样 [S1 L107]
+  [limit] 本章未给出版社；「野蛮部落」为本章照录的旧称，不作价值判断。
+  --- evd-grammar-of-ornament-book-001 [title_original @ L99] 引文: 《装饰法则》（The Grammar of Ornament）
+  --- evd-grammar-of-ornament-book-002 [publication_year @ L99] 引文: 他在1856年《装饰法则》（The Grammar of Ornament）中的论述
+  --- evd-grammar-of-ornament-book-003 [contents @ L101] 引文: 《装饰法则》收纳了112幅平版印刷的彩页，它是维多利亚时代彩色印刷的一本奇妙之作
+  --- evd-grammar-of-ornament-book-004 [edition @ L101] 引文: 其中有超过2,400幅装饰设计案例，比之前任何装饰类书籍都有更加翔实的内容以及更加全面的分析
+  --- evd-grammar-of-ornament-book-005 [bibliographic_boundary @ L103] 引文: 才能翻到选自世界各地的装饰插图
+  --- evd-grammar-of-ornament-book-006 [author @ L107] 引文: 琼斯与森佩尔等科尔的其他圈中好友一样
+
+########## alhambra-plans-book (《阿尔汉布拉宫的平面、立面、截面与细节》) [publication] ##########
+  [字段 title_original] 《阿尔汉布拉宫的平面、立面、截面与细节》（Plans, Elevations, Sections and Details of the Alhambra） [S1 L99]
+  [字段 author] 他参与合著过一本重要书籍 [S1 L99]
+  [字段 contents] 也涵盖了西班牙格拉纳达（Granada）摩尔（Moorish）王宫 [S1 L99]
+  [字段 bibliographic_boundary] 在1834年到1845年早期的职业生涯中 [S1 L99]
+  [limit] 本章未给合著者姓名与出版社；「译者注：即阿尔汉布拉宫」照录不扩写。
+  --- evd-alhambra-plans-book-001 [title_original @ L99] 引文: 《阿尔汉布拉宫的平面、立面、截面与细节》（Plans, Elevations, Sections and Details of the Alhambra）
+  --- evd-alhambra-plans-book-002 [author @ L99] 引文: 他参与合著过一本重要书籍
+  --- evd-alhambra-plans-book-003 [contents @ L99] 引文: 也涵盖了西班牙格拉纳达（Granada）摩尔（Moorish）王宫
+  --- evd-alhambra-plans-book-004 [bibliographic_boundary @ L99] 引文: 在1834年到1845年早期的职业生涯中
+
+########## jones-37-principles (琼斯的设计原则) [concept] ##########
+  [字段 thesis] 你必须先读完书中的37项设计原则，才能翻到选自世界各地的装饰插图 [S1 L103]
+  [字段 constitutive_terms] 所有的装饰都应该“适宜、合乎比例、和谐，只有综合这些属性才能达到稳定状态” [S1 L105]
+  [字段 context] 琼斯站在普世的立场上看待装饰行为，他把装饰需求看作是一种所有社会都具备的属性特征 [S1 L103]
+  [字段 influence] 这种观点得到了建筑师沃尔特·格罗皮乌斯的赞同，他在1919年包豪斯建筑学派的创建宣言中提出了同样的主张 [S1 L105]
+  [字段 critique] 他虽然推崇世界各地的一系列装饰设计，但他不鼓励复制任何一种古代风格 [S1 L107]
+  [limit] 「所有社会都具备」是琼斯立场，不作当代价值判断；未逐条列出 37 项。
+  --- evd-jones-37-principles-001 [thesis @ L103] 引文: 你必须先读完书中的37项设计原则，才能翻到选自世界各地的装饰插图
+  --- evd-jones-37-principles-002 [constitutive_terms @ L105] 引文: 所有的装饰都应该“适宜、合乎比例、和谐，只有综合这些属性才能达到稳定状态”
+  --- evd-jones-37-principles-003 [context @ L103] 引文: 琼斯站在普世的立场上看待装饰行为，他把装饰需求看作是一种所有社会都具备的属性特征
+  --- evd-jones-37-principles-004 [influence @ L105] 引文: 这种观点得到了建筑师沃尔特·格罗皮乌斯的赞同，他在1919年包豪斯建筑学派的创建宣言中提出了同样的主张
+  --- evd-jones-37-principles-005 [critique @ L107] 引文: 他虽然推崇世界各地的一系列装饰设计，但他不鼓励复制任何一种古代风格
+
+########## christopher-dresser (克里斯托弗·德雷瑟) [person] ##########
+  [字段 birth_death] 克里斯托弗·德雷瑟（1834—1904年） [S1 L111]
+  [字段 education] 而且获得德国耶拿（Jena）大学颁发的荣誉博士学位 [S1 L113]
+  [字段 occupation] 英国19世纪晚期最重要的一名“艺术产品”设计师 [S1 L111]
+  [字段 contribution_scope] 德雷瑟在植物学领域的知识和对自然的兴趣为其艺术设计生涯打下了坚实的基础 [S1 L115]
+  [字段 representative_works] 在1862年他出版的第一本装饰理论书籍《装饰艺术》（The Art of Decoration） [S1 L117]
+  [字段 associated_institutions] 从1879年到1881年，他为伯明翰玻璃制品生产商休金和希思公司（Hukin & Heath）设计了敞口葡萄酒壶 [S1 L123]
+  [limit] 「最重要」「鼻祖」是本章评价，照录不扩；未给出生地。
+  --- evd-christopher-dresser-001 [birth_death @ L111] 引文: 克里斯托弗·德雷瑟（1834—1904年）
+  --- evd-christopher-dresser-002 [education @ L113] 引文: 而且获得德国耶拿（Jena）大学颁发的荣誉博士学位
+  --- evd-christopher-dresser-003 [occupation @ L111] 引文: 英国19世纪晚期最重要的一名“艺术产品”设计师
+  --- evd-christopher-dresser-004 [contribution_scope @ L115] 引文: 德雷瑟在植物学领域的知识和对自然的兴趣为其艺术设计生涯打下了坚实的基础
+  --- evd-christopher-dresser-005 [representative_works @ L117] 引文: 在1862年他出版的第一本装饰理论书籍《装饰艺术》（The Art of Decoration）
+  --- evd-christopher-dresser-006 [associated_institutions @ L123] 引文: 从1879年到1881年，他为伯明翰玻璃制品生产商休金和希思公司（Hukin & Heath）设计了敞口葡萄酒壶
+
+########## art-botanist (艺术界的植物学家) [term] ##########
+  [字段 term_original] “艺术界的植物学家”（art-botanist） [S1 L113]
+  [字段 definition] 他在设计学校教授植物学图绘课程，为艺术学生出版了两本植物学图书 [S1 L113]
+  [字段 scope_note] 虽然他不是接受过专业植物学教育的植物学家，但其学识仍然得到几家大学的认可 [S1 L113]
+  [limit] 本章明言非正式植物学家，照录边界不升格。
+  --- evd-art-botanist-001 [term_original @ L113] 引文: “艺术界的植物学家”（art-botanist）
+  --- evd-art-botanist-002 [definition @ L113] 引文: 他在设计学校教授植物学图绘课程，为艺术学生出版了两本植物学图书
+  --- evd-art-botanist-003 [scope_note @ L113] 引文: 虽然他不是接受过专业植物学教育的植物学家，但其学识仍然得到几家大学的认可
+
+########## art-of-decoration (《装饰艺术》) [publication] ##########
+  [字段 title_original] 《装饰艺术》（The Art of Decoration） [S1 L117]
+  [字段 author] 他出版的第一本装饰理论书籍 [S1 L117]
+  [字段 publication_year] 在1862年 [S1 L117]
+  [字段 contents] “少数几种兴盛的装饰风格，如果确实存在的话，也缺乏某些美学特点。” [S1 L117]
+  [字段 bibliographic_boundary] 产品的外形也是根据他在《装饰艺术》中所提及的顺应性理论设计而成 [S1 L123]
+  [limit] 本章未给出版社；引文为德雷瑟原话的本章中译。
+  --- evd-art-of-decoration-001 [title_original @ L117] 引文: 《装饰艺术》（The Art of Decoration）
+  --- evd-art-of-decoration-002 [author @ L117] 引文: 他出版的第一本装饰理论书籍
+  --- evd-art-of-decoration-003 [publication_year @ L117] 引文: 在1862年
+  --- evd-art-of-decoration-004 [contents @ L117] 引文: “少数几种兴盛的装饰风格，如果确实存在的话，也缺乏某些美学特点。”
+  --- evd-art-of-decoration-005 [bibliographic_boundary @ L123] 引文: 产品的外形也是根据他在《装饰艺术》中所提及的顺应性理论设计而成
+
+########## hukin-heath (休金和希思公司) [institution] ##########
+  [字段 official_name] 休金和希思公司（Hukin & Heath） [S1 L123]
+  [字段 institution_type] 伯明翰玻璃制品生产商 [S1 L123]
+  [字段 active_period] 从1879年到1881年 [S1 L123]
+  [字段 collections] 设计了敞口葡萄酒壶，酒壶将玻璃容器的优雅弧线与电镀处理的金属壶嘴、手柄托和乌木手柄完美结合为一体 [S1 L123]
+  [limit] collections 在此宽义记产品；本章未给成立年代。
+  --- evd-hukin-heath-001 [official_name @ L123] 引文: 休金和希思公司（Hukin & Heath）
+  --- evd-hukin-heath-002 [institution_type @ L123] 引文: 伯明翰玻璃制品生产商
+  --- evd-hukin-heath-003 [active_period @ L123] 引文: 从1879年到1881年
+  --- evd-hukin-heath-004 [collections @ L123] 引文: 设计了敞口葡萄酒壶，酒壶将玻璃容器的优雅弧线与电镀处理的金属壶嘴、手柄托和乌木手柄完美结合为一体
+
+########## james-dixon-sons (詹姆斯·迪克森公司) [institution] ##########
+  [字段 official_name] 詹姆斯·迪克森公司（James Dixon & Sons） [S1 L123]
+  [字段 location] 德雷瑟还为谢菲尔德的詹姆斯·迪克森公司 [S1 L123]
+  [字段 institution_type] 这些公司都设有实验室，用来进行镀银工艺和合金材料生产的试验 [S1 L123]
+  [字段 collections] 1880年，他们生产出一套电镀茶具 [S1 L123]
+  [limit] collections 在此宽义记产品，非馆藏。
+  --- evd-james-dixon-sons-001 [official_name @ L123] 引文: 詹姆斯·迪克森公司（James Dixon & Sons）
+  --- evd-james-dixon-sons-002 [location @ L123] 引文: 德雷瑟还为谢菲尔德的詹姆斯·迪克森公司
+  --- evd-james-dixon-sons-003 [institution_type @ L123] 引文: 这些公司都设有实验室，用来进行镀银工艺和合金材料生产的试验
+  --- evd-james-dixon-sons-004 [collections @ L123] 引文: 1880年，他们生产出一套电镀茶具
+
+########## modern-ornamentation (《现代装饰品》) [publication] ##########
+  [字段 title_original] 《现代装饰品》（Modern Ornamentation） [S1 L125]
+  [字段 author] 直到1886年，他才将此写于 [S1 L125]
+  [字段 publication_year] 直到1886年 [S1 L125]
+  [字段 contents] 这取决于“我在多大程度上受到了中国人或者阿拉伯人等民族的影响，我需要向他们学习” [S1 L125]
+  [limit] 本章未给出版社；引文为德雷瑟自述的本章中译。
+  --- evd-modern-ornamentation-001 [title_original @ L125] 引文: 《现代装饰品》（Modern Ornamentation）
+  --- evd-modern-ornamentation-002 [author @ L125] 引文: 直到1886年，他才将此写于
+  --- evd-modern-ornamentation-003 [publication_year @ L125] 引文: 直到1886年
+  --- evd-modern-ornamentation-004 [contents @ L125] 引文: 这取决于“我在多大程度上受到了中国人或者阿拉伯人等民族的影响，我需要向他们学习”
+
+########## john-kemp-starley (约翰·肯普·斯塔里) [person] ##########
+  [字段 birth_death] 约翰·肯普·斯塔里（John Kemp Starley, 1854—1901 年） [S1 L131]
+  [字段 contribution_scope] 现代自行车的原型，由约翰·肯普·斯塔里（John Kemp Starley, 1854—1901 年）设计的“漫游者”（the Rover） [S1 L131]
+  [字段 associated_institutions] 坐落在考文垂的斯塔里与萨顿公司（Starley & Sutton） [S1 L131]
+  [字段 representative_works] 在 1885 年推出“安全漫游者”自行车（the Rover Safety）取代了“便士法辛车” [S1 L131]
+  [limit] 本章未给出生地；「现代自行车原型」照录本章措辞。
+  --- evd-john-kemp-starley-001 [birth_death @ L131] 引文: 约翰·肯普·斯塔里（John Kemp Starley, 1854—1901 年）
+  --- evd-john-kemp-starley-002 [contribution_scope @ L131] 引文: 现代自行车的原型，由约翰·肯普·斯塔里（John Kemp Starley, 1854—1901 年）设计的“漫游者”（the Rover）
+  --- evd-john-kemp-starley-003 [associated_institutions @ L131] 引文: 坐落在考文垂的斯塔里与萨顿公司（Starley & Sutton）
+  --- evd-john-kemp-starley-004 [representative_works @ L131] 引文: 在 1885 年推出“安全漫游者”自行车（the Rover Safety）取代了“便士法辛车”
+
+########## rover-safety-bicycle (“安全漫游者”自行车) [work] ##########
+  [字段 title_original] “安全漫游者”自行车（the Rover Safety） [S1 L131]
+  [字段 creator] 坐落在考文垂的斯塔里与萨顿公司（Starley & Sutton）在 1885 年推出 [S1 L131]
+  [字段 year] 1885 年 [S1 L131]
+  [字段 visual_features] 新车的代表性特点主要有：前后相似的轮子、靠背座椅、车把以及一根连接了前后轮的铰链 [S1 L131]
+  [字段 what_it_encodes] 取代了“便士法辛车” [S1 L131]
+  [limit] 本章未给馆藏；「取代」照录本章措辞。
+  --- evd-rover-safety-bicycle-001 [title_original @ L131] 引文: “安全漫游者”自行车（the Rover Safety）
+  --- evd-rover-safety-bicycle-002 [creator @ L131] 引文: 坐落在考文垂的斯塔里与萨顿公司（Starley & Sutton）在 1885 年推出
+  --- evd-rover-safety-bicycle-003 [year @ L131] 引文: 1885 年
+  --- evd-rover-safety-bicycle-004 [visual_features @ L131] 引文: 新车的代表性特点主要有：前后相似的轮子、靠背座椅、车把以及一根连接了前后轮的铰链
+  --- evd-rover-safety-bicycle-005 [what_it_encodes @ L131] 引文: 取代了“便士法辛车”
+
+########## penny-farthing (便士法辛车) [term] ##########
+  [字段 term_original] “便士法辛车”（penny farthing） [S1 L131]
+  [字段 term_zh] 这就是人们所知的“便士法辛车” [S1 L131]
+  [字段 definition] 顾名思义，它的轮子看起来就像是英国硬币“便士”（penny）和“法辛”（farthing）被放在一起 [S1 L131]
+  [字段 scope_note] 脚踏板被焊在车子的前轮上，这一点与之前包括高轮车在内的自行车如出一辙 [S1 L131]
+  [字段 scope_note] 由于高轮车巨大的前轮和高座椅使得骑行非常不安全 [S1 L131]
+  [limit] 本章未给发明年份与creator，不补。
+  --- evd-penny-farthing-001 [term_original @ L131] 引文: “便士法辛车”（penny farthing）
+  --- evd-penny-farthing-002 [term_zh @ L131] 引文: 这就是人们所知的“便士法辛车”
+  --- evd-penny-farthing-003 [definition @ L131] 引文: 顾名思义，它的轮子看起来就像是英国硬币“便士”（penny）和“法辛”（farthing）被放在一起
+  --- evd-penny-farthing-004 [scope_note @ L131] 引文: 脚踏板被焊在车子的前轮上，这一点与之前包括高轮车在内的自行车如出一辙
+  --- evd-penny-farthing-005 [scope_note @ L131] 引文: 由于高轮车巨大的前轮和高座椅使得骑行非常不安全
+
+########## pneumatic-tyre (充气轮胎) [term] ##########
+  [字段 term_original] 充气轮胎 [S1 L131]
+  [字段 definition] 后来的改进还包括轻质车架以及 1888 年贝尔法斯特（Belfast）的 J. B. 邓禄普（J. B. Dunlop, 1840—1921 年）发明的充气轮胎 [S1 L131]
+  [字段 scope_note] 1888 年贝尔法斯特（Belfast） [S1 L131]
+  [limit] 本章未给轮胎结构与材料，字段留空不补。
+  --- evd-pneumatic-tyre-001 [term_original @ L131] 引文: 充气轮胎
+  --- evd-pneumatic-tyre-002 [definition @ L131] 引文: 后来的改进还包括轻质车架以及 1888 年贝尔法斯特（Belfast）的 J. B. 邓禄普（J. B. Dunlop, 1840—1921 年）发明的充气轮胎
+  --- evd-pneumatic-tyre-003 [scope_note @ L131] 引文: 1888 年贝尔法斯特（Belfast）
+
+########## thames-ironworks-shipbuilding (泰晤士钢铁与造船公司) [institution] ##########
+  [字段 official_name] 泰晤士钢铁与造船公司（Thames Ironworks and Ship Building Company） [S1 L152]
+  [字段 active_period] 成立于1857年，曾是英国最大的造船厂之一 [S1 L152]
+  [字段 institution_type] 船厂的组织类似于大型工厂，由相互独立的不同部门协同工作 [S1 L152]
+  [字段 collections] 后来，造船厂还为皇家海军建造了1890年完工的“绝伦号”（Sans Pareil） [S1 L154]
+  [字段 publishing_roles] 泰晤士钢铁公司还为日本海军建造了多艘战船 [S1 L154]
+  [limit] collections 与 publishing_roles 在此宽义记建造与订单，非馆藏/出版。
+  --- evd-thames-ironworks-shipbuilding-001 [official_name @ L152] 引文: 泰晤士钢铁与造船公司（Thames Ironworks and Ship Building Company）
+  --- evd-thames-ironworks-shipbuilding-002 [active_period @ L152] 引文: 成立于1857年，曾是英国最大的造船厂之一
+  --- evd-thames-ironworks-shipbuilding-003 [institution_type @ L152] 引文: 船厂的组织类似于大型工厂，由相互独立的不同部门协同工作
+  --- evd-thames-ironworks-shipbuilding-004 [collections @ L154] 引文: 后来，造船厂还为皇家海军建造了1890年完工的“绝伦号”（Sans Pareil）
+  --- evd-thames-ironworks-shipbuilding-005 [publishing_roles @ L154] 引文: 泰晤士钢铁公司还为日本海军建造了多艘战船
+
+########## hms-warrior (“勇士号”) [work] ##########
+  [字段 title_original] 英国皇家海军舰艇“勇士号”（HMS Warrior） [S1 L154]
+  [字段 year] 1860年的英国皇家海军舰艇 [S1 L154]
+  [字段 medium] 这是一艘铁制船身的三桅帆船 [S1 L154]
+  [字段 what_it_encodes] 英国海军部对造船厂下达的第一项生产任务 [S1 L154]
+  [limit] 本章未给尺寸与馆藏。
+  --- evd-hms-warrior-001 [title_original @ L154] 引文: 英国皇家海军舰艇“勇士号”（HMS Warrior）
+  --- evd-hms-warrior-002 [year @ L154] 引文: 1860年的英国皇家海军舰艇
+  --- evd-hms-warrior-003 [medium @ L154] 引文: 这是一艘铁制船身的三桅帆船
+  --- evd-hms-warrior-004 [what_it_encodes @ L154] 引文: 英国海军部对造船厂下达的第一项生产任务
+
+########## hms-minotaur (“牛头人号”) [work] ##########
+  [字段 title_original] 英国皇家海军舰艇“牛头人号”（HMS Minotaur） [S1 L154]
+  [字段 year] 1863年的英国皇家海军舰艇 [S1 L154]
+  [字段 format] 这是一艘四百英尺长并且配备了后膛装填加农炮的舰船 [S1 L154]
+  [limit] 本章未给建造厂与馆藏。
+  --- evd-hms-minotaur-001 [title_original @ L154] 引文: 英国皇家海军舰艇“牛头人号”（HMS Minotaur）
+  --- evd-hms-minotaur-002 [year @ L154] 引文: 1863年的英国皇家海军舰艇
+  --- evd-hms-minotaur-003 [format @ L154] 引文: 这是一艘四百英尺长并且配备了后膛装填加农炮的舰船
+
+########## sans-pareil (“绝伦号”) [work] ##########
+  [字段 title_original] “绝伦号”（Sans Pareil） [S1 L154]
+  [字段 year] 1890年完工 [S1 L154]
+  [字段 medium] 装配了跨时代的重型火炮 [S1 L154]
+  [字段 visual_features] “绝伦号”装载了两门111吨16.25英寸炮，直到第一次世界大战结束之前都是英国战船上口径最大的火炮 [S1 L154]
+  [limit] 「最大口径」为截至一战前的本章说法，不作技术史核定。
+  --- evd-sans-pareil-001 [title_original @ L154] 引文: “绝伦号”（Sans Pareil）
+  --- evd-sans-pareil-002 [year @ L154] 引文: 1890年完工
+  --- evd-sans-pareil-003 [medium @ L154] 引文: 装配了跨时代的重型火炮
+  --- evd-sans-pareil-004 [visual_features @ L154] 引文: “绝伦号”装载了两门111吨16.25英寸炮，直到第一次世界大战结束之前都是英国战船上口径最大的火炮
+
+########## shikishima (“敷岛号”) [work] ##########
+  [字段 title_original] “敷岛号”（Shikishima） [S1 L154]
+  [字段 year] 于1898年下水 [S1 L154]
+  [字段 creator] 还为日本海军建造了多艘战船 [S1 L154]
+  [字段 what_it_encodes] 是日本的第一艘战列舰 [S1 L154]
+  [limit] 「第一艘」照录本章措辞，未核海军史。
+  --- evd-shikishima-001 [title_original @ L154] 引文: “敷岛号”（Shikishima）
+  --- evd-shikishima-002 [year @ L154] 引文: 于1898年下水
+  --- evd-shikishima-003 [creator @ L154] 引文: 还为日本海军建造了多艘战船
+  --- evd-shikishima-004 [what_it_encodes @ L154] 引文: 是日本的第一艘战列舰
+
+########## wg-armstrong (W. G. 阿姆斯特朗公司) [institution] ##########
+  [字段 official_name] W. G. 阿姆斯特朗公司（W. G. Armstrong） [S1 L156]
+  [字段 active_period] 该公司成立于1847年，原先是一家生产液压机器的机械制造厂 [S1 L156]
+  [字段 institution_type] 在19世纪90年代把海军舰船纳入自己的军备产品生产范围 [S1 L156]
+  [字段 collections] 到1859年，阿姆斯特朗公司成功生产出一门后膛装填野战加农炮 [S1 L161]
+  [字段 publishing_roles] 事实上，阿姆斯特朗为美国内战时期的南北双方都提供了军火 [S1 L161]
+  [limit] collections 与 publishing_roles 在此宽义记产品与供货，非馆藏/出版。
+  --- evd-wg-armstrong-001 [official_name @ L156] 引文: W. G. 阿姆斯特朗公司（W. G. Armstrong）
+  --- evd-wg-armstrong-002 [active_period @ L156] 引文: 该公司成立于1847年，原先是一家生产液压机器的机械制造厂
+  --- evd-wg-armstrong-003 [institution_type @ L156] 引文: 在19世纪90年代把海军舰船纳入自己的军备产品生产范围
+  --- evd-wg-armstrong-004 [collections @ L161] 引文: 到1859年，阿姆斯特朗公司成功生产出一门后膛装填野战加农炮
+  --- evd-wg-armstrong-005 [publishing_roles @ L161] 引文: 事实上，阿姆斯特朗为美国内战时期的南北双方都提供了军火
+
+########## armstrong-gun (阿姆斯特朗火炮) [work] ##########
+  [字段 title_original] 阿姆斯特朗火炮，1862 年 [S1 L156]
+  [字段 year] 到1859年 [S1 L161]
+  [字段 medium] 它可以从钢制炮筒发射榴霰弹、霰弹或开花弹 [S1 L161]
+  [字段 what_it_encodes] 从日本到美国，世界各处的军队竞相购买这种火炮 [S1 L161]
+  [字段 visual_features] 在19世纪末，该公司在弹道和抛射剂上的深入研究为其赢得了声誉 [S1 L161]
+  [limit] 标题年 1862 来自图注（L156），year 字段取正文 1859；图注照录不混同。
+  --- evd-armstrong-gun-001 [title_original @ L156] 引文: 阿姆斯特朗火炮，1862 年
+  --- evd-armstrong-gun-002 [year @ L161] 引文: 到1859年
+  --- evd-armstrong-gun-003 [medium @ L161] 引文: 它可以从钢制炮筒发射榴霰弹、霰弹或开花弹
+  --- evd-armstrong-gun-004 [what_it_encodes @ L161] 引文: 从日本到美国，世界各处的军队竞相购买这种火炮
+  --- evd-armstrong-gun-005 [visual_features @ L161] 引文: 在19世纪末，该公司在弹道和抛射剂上的深入研究为其赢得了声誉
+
+########## illustrated-london-news (《伦敦新闻画报》) [publication] ##########
+  [字段 title_original] 《伦敦新闻画报》（The Illustrated London News） [S1 L173]
+  [字段 publication_year] 自1842年开始实现每周发行 [S1 L173]
+  [字段 contents] 发行初期，《画报》的主要内容是英国社会生活，但是最终演变成出版社把艺术家们送往世界各地采集的当地新闻 [S1 L173]
+  [字段 editor] 大量的图画需要快速处理并赶在大众市场发行前完成所有工作，这推动了木刻雕版制作组装线的诞生 [S1 L175]
+  [字段 bibliographic_boundary] 就成了研究19世纪伦敦人审视自己、观察世界的一份重要视觉档案 [S1 L173]
+  [limit] editor 字段在此宽义记生产机制，未给具体主编姓名；「第一份带插图周刊」照录本章措辞。
+  --- evd-illustrated-london-news-001 [title_original @ L173] 引文: 《伦敦新闻画报》（The Illustrated London News）
+  --- evd-illustrated-london-news-002 [publication_year @ L173] 引文: 自1842年开始实现每周发行
+  --- evd-illustrated-london-news-003 [contents @ L173] 引文: 发行初期，《画报》的主要内容是英国社会生活，但是最终演变成出版社把艺术家们送往世界各地采集的当地新闻
+  --- evd-illustrated-london-news-004 [editor @ L175] 引文: 大量的图画需要快速处理并赶在大众市场发行前完成所有工作，这推动了木刻雕版制作组装线的诞生
+  --- evd-illustrated-london-news-005 [bibliographic_boundary @ L173] 引文: 就成了研究19世纪伦敦人审视自己、观察世界的一份重要视觉档案
+
+########## penny-magazine (《便士杂志》) [publication] ##########
+  [字段 title_original] 《便士杂志》（Penny Magazine） [S1 L173]
+  [字段 publication_year] 发行于1832年至1846年 [S1 L173]
+  [字段 bibliographic_boundary] 伦敦的第一份周刊出版物 [S1 L173]
+  [limit] 「第一份周刊」照录本章措辞（区别于下条「第一份带插图周刊」），不合并两卡。
+  --- evd-penny-magazine-001 [title_original @ L173] 引文: 《便士杂志》（Penny Magazine）
+  --- evd-penny-magazine-002 [publication_year @ L173] 引文: 发行于1832年至1846年
+  --- evd-penny-magazine-003 [bibliographic_boundary @ L173] 引文: 伦敦的第一份周刊出版物
+
+########## wood-engraving-assembly-line (木刻雕版制作组装线) [procedure] ##########
+  [字段 action_name] 木刻雕版制作组装线的诞生 [S1 L175]
+  [字段 inputs] 由于《伦敦新闻画报》和其他类似的杂志刺激图片需求不断增加 [S1 L175]
+  [字段 process_steps] 他们必须深化自己的专业技能，与其他工匠一起合作完成最终产品 [S1 L175]
+  [字段 outputs] 大量的图画需要快速处理并赶在大众市场发行前完成所有工作 [S1 L175]
+  [字段 constraints] 木刻工再不能像托马斯·比威克当时那样控制整个绘画与雕刻工序 [S1 L175]
+  [limit] 本章未给工位数与产量，字段留空不补。
+  --- evd-wood-engraving-assembly-line-001 [action_name @ L175] 引文: 木刻雕版制作组装线的诞生
+  --- evd-wood-engraving-assembly-line-002 [inputs @ L175] 引文: 由于《伦敦新闻画报》和其他类似的杂志刺激图片需求不断增加
+  --- evd-wood-engraving-assembly-line-003 [process_steps @ L175] 引文: 他们必须深化自己的专业技能，与其他工匠一起合作完成最终产品
+  --- evd-wood-engraving-assembly-line-004 [outputs @ L175] 引文: 大量的图画需要快速处理并赶在大众市场发行前完成所有工作
+  --- evd-wood-engraving-assembly-line-005 [constraints @ L175] 引文: 木刻工再不能像托马斯·比威克当时那样控制整个绘画与雕刻工序
+
+########## art-director (艺术总监) [term] ##########
+  [字段 term_original] 艺术总监 [S1 L177]
+  [字段 definition] 这就引出了艺术总监这一需要负责整个出版流程的新职位 [S1 L177]
+  [字段 scope_note] 早在1848年，一位匿名英国出版商开始使用“艺术总监”的职位名来招聘全职员工 [S1 L177]
+  [字段 related_terms] 相当数量的杂志将“艺术编辑”（ArtEditor）一职放置在发行人一栏 [S1 L177]
+  [字段 broader_terms] 起初，相比新闻报纸或周刊来说，艺术总监的功能更清晰地定位于大规模发行的插画图书 [S1 L179]
+  [limit] 本章明言该职位演变「目前仍不清楚」，照录不补因果。
+  --- evd-art-director-001 [term_original @ L177] 引文: 艺术总监
+  --- evd-art-director-002 [definition @ L177] 引文: 这就引出了艺术总监这一需要负责整个出版流程的新职位
+  --- evd-art-director-003 [scope_note @ L177] 引文: 早在1848年，一位匿名英国出版商开始使用“艺术总监”的职位名来招聘全职员工
+  --- evd-art-director-004 [related_terms @ L177] 引文: 相当数量的杂志将“艺术编辑”（ArtEditor）一职放置在发行人一栏
+  --- evd-art-director-005 [broader_terms @ L179] 引文: 起初，相比新闻报纸或周刊来说，艺术总监的功能更清晰地定位于大规模发行的插画图书
+
+########## matthew-digby-wyatt (马修·迪格比·怀亚特) [person] ##########
+  [字段 occupation] 马修·迪格比·怀亚特（Matthew Digby Wyatt） [S1 L179]
+  [字段 contribution_scope] 怀亚特维持着整个生产流程的正常运转，同时也要自己处理绘图、印刷和排版的细节问题 [S1 L179]
+  [字段 representative_works] 马修·迪格比·怀亚特（Matthew Digby Wyatt）的《十九世纪工业艺术》（The Industrial Art of the Nineteenth Century）是一个典型案例 [S1 L179]
+  [字段 associated_institutions] 20名艺术家组成的队伍在博览会上绘出展品 [S1 L179]
+  [limit] 本章未给生卒年与出生地；「典型案例」为本章措辞。
+  --- evd-matthew-digby-wyatt-001 [occupation @ L179] 引文: 马修·迪格比·怀亚特（Matthew Digby Wyatt）
+  --- evd-matthew-digby-wyatt-002 [contribution_scope @ L179] 引文: 怀亚特维持着整个生产流程的正常运转，同时也要自己处理绘图、印刷和排版的细节问题
+  --- evd-matthew-digby-wyatt-003 [representative_works @ L179] 引文: 马修·迪格比·怀亚特（Matthew Digby Wyatt）的《十九世纪工业艺术》（The Industrial Art of the Nineteenth Century）是一个典型案例
+  --- evd-matthew-digby-wyatt-004 [associated_institutions @ L179] 引文: 20名艺术家组成的队伍在博览会上绘出展品
+
+########## industrial-art-of-nineteenth-century (《十九世纪工业艺术》) [publication] ##########
+  [字段 title_original] 《十九世纪工业艺术》（The Industrial Art of the Nineteenth Century） [S1 L179]
+  [字段 author] 马修·迪格比·怀亚特 [S1 L179]
+  [字段 publication_year] 这套书在1851年到1853年被分部出版 [S1 L179]
+  [字段 edition] 这是一套两卷的作品集 [S1 L179]
+  [字段 contents] 收录了水晶宫博览会的产品图片 [S1 L179]
+  [字段 bibliographic_boundary] 最终，《十九世纪工业艺术》成为评估水晶宫博览会展品的一个无价宝库 [S1 L179]
+  [limit] 本章未给出版社；「无价宝库」为本章评价。
+  --- evd-industrial-art-of-nineteenth-century-001 [title_original @ L179] 引文: 《十九世纪工业艺术》（The Industrial Art of the Nineteenth Century）
+  --- evd-industrial-art-of-nineteenth-century-002 [author @ L179] 引文: 马修·迪格比·怀亚特
+  --- evd-industrial-art-of-nineteenth-century-003 [publication_year @ L179] 引文: 这套书在1851年到1853年被分部出版
+  --- evd-industrial-art-of-nineteenth-century-004 [edition @ L179] 引文: 这是一套两卷的作品集
+  --- evd-industrial-art-of-nineteenth-century-005 [contents @ L179] 引文: 收录了水晶宫博览会的产品图片
+  --- evd-industrial-art-of-nineteenth-century-006 [bibliographic_boundary @ L179] 引文: 最终，《十九世纪工业艺术》成为评估水晶宫博览会展品的一个无价宝库
+
+########## frederick-walker (弗雷德里克·沃克) [person] ##########
+  [字段 birth_death] 克·沃克（Frederick Walker, 1840—1875年） [S1 L239]
+  [字段 occupation] 传统学院派画家弗雷 [S1 L228]
+  [字段 contribution_scope] 他认为海报可能发展成为一种新的艺术形式 [S1 L239]
+  [字段 representative_works] 为威尔基·柯林斯(Wilkie Collins)的《白衣女郎》(The Woman in White)改编剧绘制的宣传画 [S1 L239]
+  [字段 associated_institutions] 这是第一份由皇家学院（Royal Academy）艺术家创作的海报 [S1 L239]
+  [limit] 「第一份」照录本章措辞；本章明言这是其海报领域唯一贡献。
+  --- evd-frederick-walker-001 [birth_death @ L239] 引文: 克·沃克（Frederick Walker, 1840—1875年）
+  --- evd-frederick-walker-002 [occupation @ L228] 引文: 传统学院派画家弗雷
+  --- evd-frederick-walker-003 [contribution_scope @ L239] 引文: 他认为海报可能发展成为一种新的艺术形式
+  --- evd-frederick-walker-004 [representative_works @ L239] 引文: 为威尔基·柯林斯(Wilkie Collins)的《白衣女郎》(The Woman in White)改编剧绘制的宣传画
+  --- evd-frederick-walker-005 [associated_institutions @ L239] 引文: 这是第一份由皇家学院（Royal Academy）艺术家创作的海报
+
+########## woman-in-white-poster (《白衣女郎》海报) [work] ##########
+  [字段 title_original] 《白衣女郎》(The Woman in White)改编剧绘制的宣传画 [S1 L239]
+  [字段 creator] 克·沃克（Frederick Walker, 1840—1875年）是一个例外 [S1 L239]
+  [字段 medium] 之后另有人制作了海报的木刻雕版 [S1 L239]
+  [字段 visual_features] 沃克的绘画表现了一位神秘女郎从一幢建筑中走进漆黑的夜晚 [S1 L239]
+  [字段 what_it_encodes] 画面呈现出典型的19世纪海报风格，即在叙事情景中突出戏剧化的场景 [S1 L239]
+  [limit] 年份 1871 来自图 9.09 图注（L236），year 字段因非正文不落；本章未给馆藏。
+  --- evd-woman-in-white-poster-001 [title_original @ L239] 引文: 《白衣女郎》(The Woman in White)改编剧绘制的宣传画
+  --- evd-woman-in-white-poster-002 [creator @ L239] 引文: 克·沃克（Frederick Walker, 1840—1875年）是一个例外
+  --- evd-woman-in-white-poster-003 [medium @ L239] 引文: 之后另有人制作了海报的木刻雕版
+  --- evd-woman-in-white-poster-004 [visual_features @ L239] 引文: 沃克的绘画表现了一位神秘女郎从一幢建筑中走进漆黑的夜晚
+  --- evd-woman-in-white-poster-005 [what_it_encodes @ L239] 引文: 画面呈现出典型的19世纪海报风格，即在叙事情景中突出戏剧化的场景
+
+########## pears-soap-bubbles (《泡泡》皮尔斯肥皂海报) [work] ##########
+  [字段 title_original] 《泡泡》（Bubbles） [S1 L241]
+  [字段 creator] 他们从约翰·埃弗雷特·米莱斯爵士（Sir John Everett Millais）那里购买了一幅内容感性的绘画 [S1 L241]
+  [字段 visual_features] 上面绘着一个小男孩拿着一只陶土管吹肥皂泡的场景 [S1 L241]
+  [字段 what_it_encodes] 皮尔斯公司在购入这幅画之后将公司名添加上去制成宣传海报 [S1 L241]
+  [字段 collection] 而且还将这幅画用在广告中，登载于《伦敦新闻画报》上 [S1 L241]
+  [limit] collection 在此宽义记刊载媒介，非馆藏；本章未给海报年代。
+  --- evd-pears-soap-bubbles-001 [title_original @ L241] 引文: 《泡泡》（Bubbles）
+  --- evd-pears-soap-bubbles-002 [creator @ L241] 引文: 他们从约翰·埃弗雷特·米莱斯爵士（Sir John Everett Millais）那里购买了一幅内容感性的绘画
+  --- evd-pears-soap-bubbles-003 [visual_features @ L241] 引文: 上面绘着一个小男孩拿着一只陶土管吹肥皂泡的场景
+  --- evd-pears-soap-bubbles-004 [what_it_encodes @ L241] 引文: 皮尔斯公司在购入这幅画之后将公司名添加上去制成宣传海报
+  --- evd-pears-soap-bubbles-005 [collection @ L241] 引文: 而且还将这幅画用在广告中，登载于《伦敦新闻画报》上
+
+########## sunlight-soap-ad (“阳光香皂”广告) [work] ##########
+  [字段 title_original] “阳光香皂”（Sunlight Soap）的广告 [S1 L243]
+  [字段 creator] W.P.弗里斯（W.P.Frith）的学院派画作《新连衣裙》（The New Frock） [S1 L243]
+  [字段 visual_features] 它展示了一位年轻女孩炫耀自己新衣服的情形 [S1 L243]
+  [字段 what_it_encodes] 只是在图画上直接加入了一句标语“真干净”（So Clean） [S1 L243]
+  [limit] 本章未给年代与馆藏。
+  --- evd-sunlight-soap-ad-001 [title_original @ L243] 引文: “阳光香皂”（Sunlight Soap）的广告
+  --- evd-sunlight-soap-ad-002 [creator @ L243] 引文: W.P.弗里斯（W.P.Frith）的学院派画作《新连衣裙》（The New Frock）
+  --- evd-sunlight-soap-ad-003 [visual_features @ L243] 引文: 它展示了一位年轻女孩炫耀自己新衣服的情形
+  --- evd-sunlight-soap-ad-004 [what_it_encodes @ L243] 引文: 只是在图画上直接加入了一句标语“真干净”（So Clean）
+
+########## beggarstaff-brothers (贝格斯塔夫兄弟) [institution] ##########
+  [字段 official_name] “贝格斯塔夫兄弟”（Beggarstaff Brothers） [S1 L245]
+  [字段 institution_type] 两位学院派画家 [S1 L245]
+  [字段 active_period] 从1894年到1899年的合作期间 [S1 L245]
+  [字段 collections] 他们为剧场、博览会和商业产品制作各种海报，但是总量不大 [S1 L245]
+  [字段 publishing_roles] 那些被印刷出来的作品立即就能在海内外设计师圈子里产生巨大影响 [S1 L245]
+  [limit] collections 与 publishing_roles 在此宽义记作品与影响；合作性质为两人组合，非公司。
+  --- evd-beggarstaff-brothers-001 [official_name @ L245] 引文: “贝格斯塔夫兄弟”（Beggarstaff Brothers）
+  --- evd-beggarstaff-brothers-002 [institution_type @ L245] 引文: 两位学院派画家
+  --- evd-beggarstaff-brothers-003 [active_period @ L245] 引文: 从1894年到1899年的合作期间
+  --- evd-beggarstaff-brothers-004 [collections @ L245] 引文: 他们为剧场、博览会和商业产品制作各种海报，但是总量不大
+  --- evd-beggarstaff-brothers-005 [publishing_roles @ L245] 引文: 那些被印刷出来的作品立即就能在海内外设计师圈子里产生巨大影响
+
+########## rowntree-cocoa-poster (朗特里可可海报) [work] ##########
+  [字段 title_original] 朗特里可可公司（Rowntree Cocoa）设计的海报 [S1 L245]
+  [字段 year] 1895年 [S1 L245]
+  [字段 creator] 贝格斯塔夫兄弟 [S1 L245]
+  [字段 visual_features] 其内容是一杯浓热的可可和三位具有上层阶级特征的人形简图 [S1 L245]
+  [字段 what_it_encodes] 可可和人物之间的关系映射了三个人对于可可的价值取向，暗示了朗特里公司高质量的传统 [S1 L245]
+  [limit] 「商业艺术的一个标志」为本章评价，照录不扩。
+  --- evd-rowntree-cocoa-poster-001 [title_original @ L245] 引文: 朗特里可可公司（Rowntree Cocoa）设计的海报
+  --- evd-rowntree-cocoa-poster-002 [year @ L245] 引文: 1895年
+  --- evd-rowntree-cocoa-poster-003 [creator @ L245] 引文: 贝格斯塔夫兄弟
+  --- evd-rowntree-cocoa-poster-004 [visual_features @ L245] 引文: 其内容是一杯浓热的可可和三位具有上层阶级特征的人形简图
+  --- evd-rowntree-cocoa-poster-005 [what_it_encodes @ L245] 引文: 可可和人物之间的关系映射了三个人对于可可的价值取向，暗示了朗特里公司高质量的传统
+
+########## dudley-hardy (达德利·哈迪) [person] ##########
+  [字段 birth_death] 达德利·哈迪（Dudley Hardy, 1866—1922年） [S1 L245]
+  [字段 occupation] 达德利·哈迪（Dudley Hardy, 1866—1922年）设计的海报 [S1 L245]
+  [字段 contribution_scope] 哈迪的设计特点是加工单个人物形象，使其具备图形展示效果 [S1 L256]
+  [字段 representative_works] 一位热情洋溢的女性张开双臂的形象被用作《快活姑娘》（A Gaiety Girl）戏剧的广告 [S1 L256]
+  [limit] 本章称其海报「在伦敦街头更为常见」，未给数量；未给出生地。
+  --- evd-dudley-hardy-001 [birth_death @ L245] 引文: 达德利·哈迪（Dudley Hardy, 1866—1922年）
+  --- evd-dudley-hardy-002 [occupation @ L245] 引文: 达德利·哈迪（Dudley Hardy, 1866—1922年）设计的海报
+  --- evd-dudley-hardy-003 [contribution_scope @ L256] 引文: 哈迪的设计特点是加工单个人物形象，使其具备图形展示效果
+  --- evd-dudley-hardy-004 [representative_works @ L256] 引文: 一位热情洋溢的女性张开双臂的形象被用作《快活姑娘》（A Gaiety Girl）戏剧的广告
+
+########## jules-cheret (朱尔斯·谢雷) [person] ##########
+  [字段 occupation] 法国海报设计师朱尔斯·谢雷（Jules Chéret） [S1 L245]
+  [字段 contribution_scope] 但更为流行的是法国海报设计师朱尔斯·谢雷（Jules Chéret）的蹩脚设计 [S1 L245]
+  [limit] 「蹩脚设计」是本章评价，照录不转为定论；本章未给生卒年与作品清单。
+  --- evd-jules-cheret-001 [occupation @ L245] 引文: 法国海报设计师朱尔斯·谢雷（Jules Chéret）
+  --- evd-jules-cheret-002 [contribution_scope @ L245] 引文: 但更为流行的是法国海报设计师朱尔斯·谢雷（Jules Chéret）的蹩脚设计

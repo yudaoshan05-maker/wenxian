@@ -1,0 +1,2541 @@
+{
+  "generated": "2026-12-07T01:51:48",
+  "stats": {
+    "generated": "2026-12-07T01:51:48",
+    "total_cards": 42,
+    "main_cards": 16,
+    "quarantined_cards": 26,
+    "by_chapter_confirmation": {
+      "confirmed": 16,
+      "unconfirmed": 26
+    },
+    "by_type": {
+      "culture": 2,
+      "event": 1,
+      "person": 2,
+      "place": 1,
+      "procedure": 2,
+      "publication": 1,
+      "term": 3,
+      "work": 4
+    },
+    "by_type_all": {
+      "culture": 6,
+      "event": 1,
+      "person": 3,
+      "place": 2,
+      "polity": 5,
+      "procedure": 4,
+      "publication": 2,
+      "term": 7,
+      "work": 12
+    },
+    "by_domain": {
+      "world-design-history": 10,
+      "information-visualization-history-and-theory": 6
+    },
+    "by_dimension": {
+      "W1": 7,
+      "E": 3,
+      "W5": 2,
+      "C": 3,
+      "W2": 1
+    },
+    "by_confidence": {
+      "medium": 16
+    },
+    "by_consensus": {
+      "tentative": 16
+    },
+    "by_evidence_status": {
+      "source_backed": 16
+    },
+    "by_verification_level": {
+      "L3": 10,
+      "L1": 6
+    },
+    "unmapped_theme": [],
+    "relations_total": 52,
+    "relations_resolved": 52,
+    "relations_unmirrored": [],
+    "relations_unresolved": [],
+    "review_overdue": [],
+    "quarantined": [
+      {
+        "slug": "ahiram-sarcophagus",
+        "type": "work",
+        "theme": "W4.5",
+        "path": "03-knowledge/units/works/ahiram-sarcophagus.md"
+      },
+      {
+        "slug": "cuneiform",
+        "type": "term",
+        "theme": "W4.5",
+        "path": "03-knowledge/units/terms/cuneiform.md"
+      },
+      {
+        "slug": "egypt-dynastic-state",
+        "type": "polity",
+        "theme": "W5.6",
+        "path": "03-knowledge/units/polities/egypt-dynastic-state.md"
+      },
+      {
+        "slug": "folding-furniture",
+        "type": "term",
+        "theme": "W2.1",
+        "path": "03-knowledge/units/terms/folding-furniture.md"
+      },
+      {
+        "slug": "hallstatt-culture",
+        "type": "culture",
+        "theme": "W1.6",
+        "path": "03-knowledge/units/cultures/hallstatt-culture.md"
+      },
+      {
+        "slug": "indus-seal",
+        "type": "work",
+        "theme": "W4.5",
+        "path": "03-knowledge/units/works/indus-seal.md"
+      },
+      {
+        "slug": "indus-valley-civilization",
+        "type": "culture",
+        "theme": "W3.3",
+        "path": "03-knowledge/units/cultures/indus-valley-civilization.md"
+      },
+      {
+        "slug": "kismos-chair",
+        "type": "work",
+        "theme": "W2.2",
+        "path": "03-knowledge/units/works/kismos-chair.md"
+      },
+      {
+        "slug": "la-tene-culture",
+        "type": "culture",
+        "theme": "W5.1",
+        "path": "03-knowledge/units/cultures/la-tene-culture.md"
+      },
+      {
+        "slug": "lydian-coin",
+        "type": "work",
+        "theme": "W5.2",
+        "path": "03-knowledge/units/works/lydian-coin.md"
+      },
+      {
+        "slug": "mechanics-syntaxis",
+        "type": "publication",
+        "theme": "W3.2",
+        "path": "03-knowledge/units/publications/mechanics-syntaxis.md"
+      },
+      {
+        "slug": "mesopotamia",
+        "type": "place",
+        "theme": "W3.3",
+        "path": "03-knowledge/units/places/mesopotamia.md"
+      },
+      {
+        "slug": "oracle-bone-script",
+        "type": "term",
+        "theme": "W4.5",
+        "path": "03-knowledge/units/terms/oracle-bone-script.md"
+      },
+      {
+        "slug": "papyrus-making",
+        "type": "procedure",
+        "theme": "W4.5",
+        "path": "03-knowledge/units/procedures/papyrus-making.md"
+      },
+      {
+        "slug": "philon-of-byzantium",
+        "type": "person",
+        "theme": "W3.2",
+        "path": "03-knowledge/units/persons/philon-of-byzantium.md"
+      },
+      {
+        "slug": "phoenician-alphabet",
+        "type": "term",
+        "theme": "W4.5",
+        "path": "03-knowledge/units/terms/phoenician-alphabet.md"
+      },
+      {
+        "slug": "piece-mold-casting",
+        "type": "procedure",
+        "theme": "W1.6",
+        "path": "03-knowledge/units/procedures/piece-mold-casting.md"
+      },
+      {
+        "slug": "portland-vase",
+        "type": "work",
+        "theme": "W4.2",
+        "path": "03-knowledge/units/works/portland-vase.md"
+      },
+      {
+        "slug": "potters-wheel",
+        "type": "work",
+        "theme": "W1.4",
+        "path": "03-knowledge/units/works/potters-wheel.md"
+      },
+      {
+        "slug": "roman-empire",
+        "type": "polity",
+        "theme": "W5.6",
+        "path": "03-knowledge/units/polities/roman-empire.md"
+      },
+      {
+        "slug": "shang-dynasty",
+        "type": "polity",
+        "theme": "W5.6",
+        "path": "03-knowledge/units/polities/shang-dynasty.md"
+      },
+      {
+        "slug": "sumer",
+        "type": "polity",
+        "theme": "W5.6",
+        "path": "03-knowledge/units/polities/sumer.md"
+      },
+      {
+        "slug": "sumerian-cylinder-seal",
+        "type": "work",
+        "theme": "W5.2",
+        "path": "03-knowledge/units/works/sumerian-cylinder-seal.md"
+      },
+      {
+        "slug": "tutankhamun-folding-chair",
+        "type": "work",
+        "theme": "W2.2",
+        "path": "03-knowledge/units/works/tutankhamun-folding-chair.md"
+      },
+      {
+        "slug": "uruk-culture",
+        "type": "culture",
+        "theme": "W3.3",
+        "path": "03-knowledge/units/cultures/uruk-culture.md"
+      },
+      {
+        "slug": "zhou-dynasty",
+        "type": "polity",
+        "theme": "W5.6",
+        "path": "03-knowledge/units/polities/zhou-dynasty.md"
+      }
+    ],
+    "themes": [
+      {
+        "slug": "information-visualization-history-and-theory",
+        "name_zh": "信息可视化的历史与理论",
+        "dimensions": [
+          {
+            "code": "A",
+            "name_zh": "认识论与哲学基础",
+            "themes": [
+              {
+                "code": "A.1",
+                "name_zh": "视觉认知与图形知觉",
+                "cards": 0,
+                "quarantined": 0
+              },
+              {
+                "code": "A.2",
+                "name_zh": "数据到图形的转译正当性",
+                "cards": 0,
+                "quarantined": 0
+              },
+              {
+                "code": "A.3",
+                "name_zh": "客观性与统计的\"事实语言\"",
+                "cards": 0,
+                "quarantined": 0
+              },
+              {
+                "code": "A.4",
+                "name_zh": "图表修辞与说服",
+                "cards": 0,
+                "quarantined": 0
+              },
+              {
+                "code": "A.5",
+                "name_zh": "功能主义与信息美学论争",
+                "cards": 0,
+                "quarantined": 0
+              }
+            ],
+            "cards": 0,
+            "quarantined": 0
+          },
+          {
+            "code": "B",
+            "name_zh": "视觉编码技术体系",
+            "themes": [
+              {
+                "code": "B.1",
+                "name_zh": "图形语法与基础统计图形",
+                "cards": 0,
+                "quarantined": 0
+              },
+              {
+                "code": "B.2",
+                "name_zh": "围合、填充与空间分区",
+                "cards": 0,
+                "quarantined": 0
+              },
+              {
+                "code": "B.3",
+                "name_zh": "主题地图与分级统计图",
+                "cards": 0,
+                "quarantined": 0
+              },
+              {
+                "code": "B.4",
+                "name_zh": "时间序列与流量图",
+                "cards": 0,
+                "quarantined": 0
+              },
+              {
+                "code": "B.5",
+                "name_zh": "层级与树状结构",
+                "cards": 0,
+                "quarantined": 0
+              },
+              {
+                "code": "B.6",
+                "name_zh": "网络与关系图",
+                "cards": 0,
+                "quarantined": 0
+              },
+              {
+                "code": "B.7",
+                "name_zh": "象形图与等值编码",
+                "cards": 0,
+                "quarantined": 0
+              },
+              {
+                "code": "B.8",
+                "name_zh": "表格与矩阵式排布",
+                "cards": 0,
+                "quarantined": 0
+              }
+            ],
+            "cards": 0,
+            "quarantined": 0
+          },
+          {
+            "code": "C",
+            "name_zh": "历史实践谱系",
+            "themes": [
+              {
+                "code": "C.1",
+                "name_zh": "前印刷时代的图形知识",
+                "cards": 0,
+                "quarantined": 0
+              },
+              {
+                "code": "C.2",
+                "name_zh": "印刷工艺与图版复制",
+                "cards": 1,
+                "quarantined": 0
+              },
+              {
+                "code": "C.3",
+                "name_zh": "19 世纪统计图形爆发",
+                "cards": 0,
+                "quarantined": 0
+              },
+              {
+                "code": "C.4",
+                "name_zh": "国家统计机构与官方图集",
+                "cards": 2,
+                "quarantined": 0
+              },
+              {
+                "code": "C.5",
+                "name_zh": "报刊新闻图形与插图制度",
+                "cards": 0,
+                "quarantined": 0
+              },
+              {
+                "code": "C.6",
+                "name_zh": "现代主义、设计与视觉教育",
+                "cards": 0,
+                "quarantined": 0
+              },
+              {
+                "code": "C.7",
+                "name_zh": "计算与数字可视化",
+                "cards": 0,
+                "quarantined": 0
+              },
+              {
+                "code": "C.8",
+                "name_zh": "博览会、展览与视觉传播",
+                "cards": 0,
+                "quarantined": 0
+              }
+            ],
+            "cards": 3,
+            "quarantined": 0
+          },
+          {
+            "code": "D",
+            "name_zh": "批判性传统与边界探索",
+            "themes": [
+              {
+                "code": "D.1",
+                "name_zh": "图表失真与误读",
+                "cards": 0,
+                "quarantined": 0
+              },
+              {
+                "code": "D.2",
+                "name_zh": "殖民统计与帝国治理",
+                "cards": 0,
+                "quarantined": 0
+              },
+              {
+                "code": "D.3",
+                "name_zh": "分类政治：性别、种族与人口",
+                "cards": 0,
+                "quarantined": 0
+              },
+              {
+                "code": "D.4",
+                "name_zh": "劳动、工厂与身体规训",
+                "cards": 0,
+                "quarantined": 0
+              },
+              {
+                "code": "D.5",
+                "name_zh": "战争、灾害与人道主义图形",
+                "cards": 0,
+                "quarantined": 0
+              },
+              {
+                "code": "D.6",
+                "name_zh": "可视化的限度与不可见性",
+                "cards": 0,
+                "quarantined": 0
+              },
+              {
+                "code": "D.7",
+                "name_zh": "版权、复制与图像流通",
+                "cards": 0,
+                "quarantined": 0
+              },
+              {
+                "code": "D.8",
+                "name_zh": "数据伦理与隐私史",
+                "cards": 0,
+                "quarantined": 0
+              },
+              {
+                "code": "D.9",
+                "name_zh": "新闻图形作为历史记录",
+                "cards": 0,
+                "quarantined": 0
+              }
+            ],
+            "cards": 0,
+            "quarantined": 0
+          },
+          {
+            "code": "E",
+            "name_zh": "身体图像与人机关系",
+            "themes": [
+              {
+                "code": "E.1",
+                "name_zh": "人体测量与颅相学图形",
+                "cards": 0,
+                "quarantined": 0
+              },
+              {
+                "code": "E.2",
+                "name_zh": "解剖图谱与医学视觉",
+                "cards": 0,
+                "quarantined": 0
+              },
+              {
+                "code": "E.3",
+                "name_zh": "流行病、卫生与疾病地图",
+                "cards": 3,
+                "quarantined": 0
+              },
+              {
+                "code": "E.4",
+                "name_zh": "人机界面与仪表盘",
+                "cards": 0,
+                "quarantined": 0
+              },
+              {
+                "code": "E.5",
+                "name_zh": "身体作为数据源",
+                "cards": 0,
+                "quarantined": 0
+              }
+            ],
+            "cards": 3,
+            "quarantined": 0
+          }
+        ],
+        "cards": 6,
+        "quarantined": 0
+      },
+      {
+        "slug": "world-design-history",
+        "name_zh": "世界设计史",
+        "dimensions": [
+          {
+            "code": "W1",
+            "name_zh": "材料与工艺",
+            "themes": [
+              {
+                "code": "W1.1",
+                "name_zh": "石料打制技术",
+                "cards": 4,
+                "quarantined": 0
+              },
+              {
+                "code": "W1.2",
+                "name_zh": "磨制、抛光与钻孔",
+                "cards": 0,
+                "quarantined": 0
+              },
+              {
+                "code": "W1.3",
+                "name_zh": "复合工具与材料结合",
+                "cards": 2,
+                "quarantined": 0
+              },
+              {
+                "code": "W1.4",
+                "name_zh": "陶土成型与烧制",
+                "cards": 1,
+                "quarantined": 1
+              },
+              {
+                "code": "W1.5",
+                "name_zh": "木、骨、鹿角与有机材料",
+                "cards": 0,
+                "quarantined": 0
+              },
+              {
+                "code": "W1.6",
+                "name_zh": "金属冶炼与铸造",
+                "cards": 0,
+                "quarantined": 2
+              }
+            ],
+            "cards": 7,
+            "quarantined": 3
+          },
+          {
+            "code": "W2",
+            "name_zh": "形态与类型",
+            "themes": [
+              {
+                "code": "W2.1",
+                "name_zh": "器物类型学与形制分类",
+                "cards": 1,
+                "quarantined": 1
+              },
+              {
+                "code": "W2.2",
+                "name_zh": "功能—形式关系",
+                "cards": 0,
+                "quarantined": 2
+              },
+              {
+                "code": "W2.3",
+                "name_zh": "人体延伸与工具界面",
+                "cards": 0,
+                "quarantined": 0
+              }
+            ],
+            "cards": 1,
+            "quarantined": 3
+          },
+          {
+            "code": "W3",
+            "name_zh": "生产与组织",
+            "themes": [
+              {
+                "code": "W3.1",
+                "name_zh": "作坊与生产组织",
+                "cards": 0,
+                "quarantined": 0
+              },
+              {
+                "code": "W3.2",
+                "name_zh": "专业化与分工",
+                "cards": 0,
+                "quarantined": 2
+              },
+              {
+                "code": "W3.3",
+                "name_zh": "定居、农业与技术转型",
+                "cards": 0,
+                "quarantined": 3
+              }
+            ],
+            "cards": 0,
+            "quarantined": 5
+          },
+          {
+            "code": "W4",
+            "name_zh": "象征与再现",
+            "themes": [
+              {
+                "code": "W4.1",
+                "name_zh": "洞穴与岩画",
+                "cards": 0,
+                "quarantined": 0
+              },
+              {
+                "code": "W4.2",
+                "name_zh": "装饰与纹样",
+                "cards": 0,
+                "quarantined": 1
+              },
+              {
+                "code": "W4.3",
+                "name_zh": "身体装饰与身份",
+                "cards": 0,
+                "quarantined": 0
+              },
+              {
+                "code": "W4.4",
+                "name_zh": "图像与早期书写",
+                "cards": 0,
+                "quarantined": 0
+              },
+              {
+                "code": "W4.5",
+                "name_zh": "文字系统与书写技术",
+                "cards": 0,
+                "quarantined": 6
+              }
+            ],
+            "cards": 0,
+            "quarantined": 7
+          },
+          {
+            "code": "W5",
+            "name_zh": "交换、制度与史学",
+            "themes": [
+              {
+                "code": "W5.1",
+                "name_zh": "迁徙、接触与技术传播",
+                "cards": 0,
+                "quarantined": 1
+              },
+              {
+                "code": "W5.2",
+                "name_zh": "交换网络与权力",
+                "cards": 0,
+                "quarantined": 2
+              },
+              {
+                "code": "W5.3",
+                "name_zh": "考古学分期与三时代体系",
+                "cards": 2,
+                "quarantined": 0
+              },
+              {
+                "code": "W5.4",
+                "name_zh": "设计史书写与学科边界",
+                "cards": 0,
+                "quarantined": 0
+              },
+              {
+                "code": "W5.5",
+                "name_zh": "博物馆、收藏与遗产",
+                "cards": 0,
+                "quarantined": 0
+              },
+              {
+                "code": "W5.6",
+                "name_zh": "城邦、王朝与统治组织",
+                "cards": 0,
+                "quarantined": 5
+              }
+            ],
+            "cards": 2,
+            "quarantined": 8
+          }
+        ],
+        "cards": 10,
+        "quarantined": 26
+      }
+    ]
+  },
+  "cards": [
+    {
+      "slug": "acheulean",
+      "path": "03-knowledge/units/cultures/acheulean.md",
+      "type": "culture",
+      "title": "阿舍利文化（Acheulean / Mode 2）",
+      "name_en": "Acheulean",
+      "sub_type": "lithic_industry",
+      "domain": "world-design-history",
+      "dimension": "W1",
+      "theme": "W1.1",
+      "secondary_themes": [
+        "W2.1",
+        "W2.2"
+      ],
+      "role_in_theme": "primary_material",
+      "confidence": "medium",
+      "consensus": "tentative",
+      "evidence_status": "source_backed",
+      "verification_level": "L3",
+      "chapter_confirmation": "confirmed",
+      "source_count": 1,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "旧石器时代早期",
+        "手斧",
+        "两面器",
+        "工具模式"
+      ],
+      "relations": [
+        {
+          "relation_type": "successor_of",
+          "target": "../../units/cultures/oldowan.md",
+          "target_type": "culture",
+          "note": "出现于奥杜韦工具逐渐衰落之时；本章未说前者完全取代后者。",
+          "evidence": "奥杜韦工具之后的新式工具属于阿舍利工具……在奥杜韦工具制造逐渐衰落的时期（L41）",
+          "confidence": "medium",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        },
+        {
+          "relation_type": "source_of",
+          "target": "../../units/procedures/levallois-technique.md",
+          "target_type": "procedure",
+          "note": "莫斯特（Mode 3）由阿舍利石器演变，其勒瓦卢瓦技术以阿舍利为技术前提。",
+          "evidence": "Mode 3，亦即莫斯特类型，由阿舍利石器演变而来（L59）",
+          "confidence": "medium",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        },
+        {
+          "relation_type": "exemplified_by",
+          "target": "../../units/works/acheulean-handaxe.md",
+          "target_type": "work",
+          "note": "图 1.02 所载手斧是该文化的典型器物实例；单件实例不等于文化全体。",
+          "evidence": "图 1.02：阿舍利手斧，公元前 500,000 至公元前 300,000 年间（L53）",
+          "confidence": "high",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        }
+      ],
+      "body_lines": 43
+    },
+    {
+      "slug": "hallstatt-culture",
+      "path": "03-knowledge/units/cultures/hallstatt-culture.md",
+      "type": "culture",
+      "title": "哈尔斯塔特文化（Hallstatt Culture）",
+      "name_en": "Hallstatt Culture",
+      "sub_type": "archaeological_culture",
+      "domain": "world-design-history",
+      "dimension": "W1",
+      "theme": "W1.6",
+      "secondary_themes": [
+        "W5.3"
+      ],
+      "role_in_theme": "case",
+      "confidence": "medium",
+      "consensus": "tentative",
+      "evidence_status": "source_backed",
+      "verification_level": "L3",
+      "chapter_confirmation": "unconfirmed",
+      "source_count": 1,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "欧洲铁器时代",
+        "前罗马时期",
+        "铁器",
+        "陪葬器物"
+      ],
+      "relations": [],
+      "body_lines": 38
+    },
+    {
+      "slug": "indus-valley-civilization",
+      "path": "03-knowledge/units/cultures/indus-valley-civilization.md",
+      "type": "culture",
+      "title": "印度河流域文明（约公元前 2700—前 1500 年）",
+      "name_en": "Indus Valley Civilization",
+      "sub_type": "urban_civilization",
+      "domain": "world-design-history",
+      "dimension": "W3",
+      "theme": "W3.3",
+      "secondary_themes": [
+        "W4.5",
+        "W5.2"
+      ],
+      "role_in_theme": "case",
+      "confidence": "medium",
+      "consensus": "tentative",
+      "evidence_status": "source_backed",
+      "verification_level": "L3",
+      "chapter_confirmation": "unconfirmed",
+      "source_count": 1,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "南亚",
+        "青铜时代",
+        "城市规划",
+        "未破译文字",
+        "印章"
+      ],
+      "relations": [
+        {
+          "relation_type": "exemplified_by",
+          "target": "../../units/works/indus-seal.md",
+          "target_type": "work",
+          "note": "印模是该文明\"首个独一无二的工艺品\"，也是文字与图像的主要载体。",
+          "evidence": "对于印度河流域的城市而言，首个独一无二的工艺品是小型印模（L150）",
+          "confidence": "high",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        }
+      ],
+      "body_lines": 33
+    },
+    {
+      "slug": "la-tene-culture",
+      "path": "03-knowledge/units/cultures/la-tene-culture.md",
+      "type": "culture",
+      "title": "拉坦诺文化（La Tène Culture）",
+      "name_en": "La Tène Culture",
+      "sub_type": "archaeological_culture",
+      "domain": "world-design-history",
+      "dimension": "W5",
+      "theme": "W5.1",
+      "secondary_themes": [
+        "W4.2"
+      ],
+      "role_in_theme": "case",
+      "confidence": "medium",
+      "consensus": "tentative",
+      "evidence_status": "source_backed",
+      "verification_level": "L3",
+      "chapter_confirmation": "unconfirmed",
+      "source_count": 1,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "欧洲铁器时代",
+        "凯尔特",
+        "金属器",
+        "浮雕"
+      ],
+      "relations": [
+        {
+          "relation_type": "conquered_by",
+          "target": "../../units/polities/roman-empire.md",
+          "target_type": "polity",
+          "note": "拉坦诺文化在公元 1 世纪后被罗马帝国征服。",
+          "evidence": "它在公元前 450 年到公元 1 世纪间得到了蓬勃发展，之后被罗马帝国征服（L124）",
+          "confidence": "high",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        }
+      ],
+      "body_lines": 39
+    },
+    {
+      "slug": "oldowan",
+      "path": "03-knowledge/units/cultures/oldowan.md",
+      "type": "culture",
+      "title": "奥杜韦文化（Oldowan / Mode 1）",
+      "name_en": "Oldowan",
+      "sub_type": "lithic_industry",
+      "domain": "world-design-history",
+      "dimension": "W1",
+      "theme": "W1.1",
+      "secondary_themes": [
+        "W5.3"
+      ],
+      "role_in_theme": "primary_material",
+      "confidence": "medium",
+      "consensus": "tentative",
+      "evidence_status": "source_backed",
+      "verification_level": "L3",
+      "chapter_confirmation": "confirmed",
+      "source_count": 1,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "旧石器时代早期",
+        "东非",
+        "打制石器",
+        "工具模式"
+      ],
+      "relations": [
+        {
+          "relation_type": "predecessor_of",
+          "target": "../../units/cultures/acheulean.md",
+          "target_type": "culture",
+          "note": "阿舍利工具出现于奥杜韦工具逐渐衰落之时，本章表述为先后接续而非单线取代。",
+          "evidence": "奥杜韦工具之后的新式工具属于阿舍利工具……在奥杜韦工具制造逐渐衰落的时期（L41）",
+          "confidence": "medium",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        },
+        {
+          "relation_type": "named_from",
+          "target": "../../units/places/olduvai-gorge.md",
+          "target_type": "place",
+          "note": "文化名得自坦桑尼亚奥杜韦峡谷，该地出土了第一批此类工具。",
+          "evidence": "该文化得名于坦桑尼亚的奥杜韦峡谷（L37）",
+          "confidence": "high",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        }
+      ],
+      "body_lines": 36
+    },
+    {
+      "slug": "uruk-culture",
+      "path": "03-knowledge/units/cultures/uruk-culture.md",
+      "type": "culture",
+      "title": "乌鲁克文化（约公元前 4000—前 3100 年）",
+      "name_en": "Uruk Culture",
+      "sub_type": "archaeological_culture",
+      "domain": "world-design-history",
+      "dimension": "W3",
+      "theme": "W3.3",
+      "secondary_themes": [
+        "W1.4",
+        "W5.6"
+      ],
+      "role_in_theme": "case",
+      "confidence": "medium",
+      "consensus": "tentative",
+      "evidence_status": "source_backed",
+      "verification_level": "L3",
+      "chapter_confirmation": "unconfirmed",
+      "source_count": 1,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "美索不达米亚",
+        "铜石并用",
+        "城市化",
+        "快轮制陶"
+      ],
+      "relations": [
+        {
+          "relation_type": "predecessor_of",
+          "target": "../../units/polities/sumer.md",
+          "target_type": "polity",
+          "note": "乌鲁克时期确立了苏美尔的城市与政治模式；两者年代重叠，不是取代。",
+          "evidence": "它们的发展确立了苏美尔的城市和政治模式（L27）",
+          "confidence": "medium",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        },
+        {
+          "relation_type": "exemplified_by",
+          "target": "../../units/works/potters-wheel.md",
+          "target_type": "work",
+          "note": "与奥贝德物质文化的主要区别就在是否引入快轮，故快轮是判别该文化的技术标志物。",
+          "evidence": "奥贝德和乌鲁克物质文化的主要区别在于是否引入了应用变速轮原理的制陶快轮（L31）",
+          "confidence": "high",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        }
+      ],
+      "body_lines": 32
+    },
+    {
+      "slug": "crimean-war-sanitary-reform",
+      "path": "03-knowledge/units/events/crimean-war-sanitary-reform.md",
+      "type": "event",
+      "title": "克里米亚战争军队卫生改革（Crimean War Army Sanitary Reform）",
+      "name_en": "Crimean War Army Sanitary Reform",
+      "sub_type": "reform",
+      "domain": "information-visualization-history-and-theory",
+      "dimension": "E",
+      "theme": "E.3",
+      "secondary_themes": [
+        "D.5",
+        "C.3"
+      ],
+      "role_in_theme": "case",
+      "confidence": "medium",
+      "consensus": "tentative",
+      "evidence_status": "source_backed",
+      "verification_level": "L1",
+      "chapter_confirmation": "confirmed",
+      "source_count": 3,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "19世纪",
+        "英国",
+        "军队卫生",
+        "公共卫生",
+        "统计证据"
+      ],
+      "relations": [
+        {
+          "relation_type": "visualized_in",
+          "target": "../../units/works/nightingale-mortality-diagram.md",
+          "target_type": "work",
+          "note": "该事件的月度死亡构成被绘入南丁格尔 1858 年报告的两幅极区图。",
+          "evidence": "原图题为\"东方军队死亡原因\"，覆盖 1854–1856 年两个年度周期。",
+          "confidence": "medium",
+          "relation_source": "explicit",
+          "review_status": "needs_review"
+        },
+        {
+          "relation_type": "contributed_by",
+          "target": "../../units/persons/florence-nightingale.md",
+          "target_type": "person",
+          "note": "南丁格尔以护理组织、记录与游说参与改革；改革由卫生委员会与军方多部门共同推进。",
+          "evidence": "既有材料记其在 Scutari 的护理与统计工作，以及战后持续的卫生改革推动。",
+          "confidence": "medium",
+          "relation_source": "explicit",
+          "review_status": "needs_review"
+        }
+      ],
+      "body_lines": 46
+    },
+    {
+      "slug": "florence-nightingale",
+      "path": "03-knowledge/units/persons/florence-nightingale.md",
+      "type": "person",
+      "title": "弗洛伦斯·南丁格尔（Florence Nightingale）",
+      "name_en": "Florence Nightingale",
+      "sub_type": "statistician",
+      "domain": "information-visualization-history-and-theory",
+      "dimension": "E",
+      "theme": "E.3",
+      "secondary_themes": [
+        "D.5"
+      ],
+      "role_in_theme": "actor",
+      "confidence": "medium",
+      "consensus": "tentative",
+      "evidence_status": "source_backed",
+      "verification_level": "L1",
+      "chapter_confirmation": "confirmed",
+      "source_count": 2,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "19世纪",
+        "英国",
+        "统计图形",
+        "军队卫生",
+        "护理改革"
+      ],
+      "relations": [
+        {
+          "relation_type": "creator_of",
+          "target": "../../units/works/nightingale-mortality-diagram.md",
+          "target_type": "work",
+          "note": "该图出自她主持编制的 1858 年军队卫生报告；图示设计归她，制版与印刷另有人承担。",
+          "evidence": "既有示范材料把\"军队死亡原因图\"列为其代表性图形工作。",
+          "confidence": "medium",
+          "relation_source": "inferred",
+          "review_status": "needs_review"
+        },
+        {
+          "relation_type": "contributor_to",
+          "target": "../../units/events/crimean-war-sanitary-reform.md",
+          "target_type": "event",
+          "note": "她以护理组织、统计记录与政策游说参与这场卫生改革；改革由委员会与多部门共同推进，非其一人之功。",
+          "evidence": "既有示范材料记其在 Scutari 医院的护理与统计工作，以及其后推动军队卫生改革。",
+          "confidence": "medium",
+          "relation_source": "explicit",
+          "review_status": "needs_review"
+        }
+      ],
+      "body_lines": 44
+    },
+    {
+      "slug": "jurgensen-thomsen",
+      "path": "03-knowledge/units/persons/jurgensen-thomsen.md",
+      "type": "person",
+      "title": "托姆森（Jurgensen Thomsen, 1788—1865）",
+      "name_en": "Jurgensen Thomsen",
+      "sub_type": "archaeologist",
+      "domain": "world-design-history",
+      "dimension": "W5",
+      "theme": "W5.3",
+      "secondary_themes": [],
+      "role_in_theme": "actor",
+      "confidence": "medium",
+      "consensus": "tentative",
+      "evidence_status": "source_backed",
+      "verification_level": "L3",
+      "chapter_confirmation": "confirmed",
+      "source_count": 1,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "19世纪",
+        "丹麦",
+        "考古学",
+        "博物馆",
+        "分期体系"
+      ],
+      "relations": [
+        {
+          "relation_type": "introducer_of",
+          "target": "../../units/terms/three-age-system.md",
+          "target_type": "term",
+          "note": "本章将其定位为三时代体系的系统总结者；\"引入\"限于 19 世纪初的系统化，不主张此前无类似区分。",
+          "evidence": "石器时代是丹麦考古学家、克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen, 1788—1865年）于19世纪初系统总结的三个时代之一（L65）",
+          "confidence": "medium",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        }
+      ],
+      "body_lines": 33
+    },
+    {
+      "slug": "philon-of-byzantium",
+      "path": "03-knowledge/units/persons/philon-of-byzantium.md",
+      "type": "person",
+      "title": "菲隆（Philon of Byzantium，约公元前 280—前 220）",
+      "name_en": "Philon of Byzantium",
+      "sub_type": "inventor",
+      "domain": "world-design-history",
+      "dimension": "W3",
+      "theme": "W3.2",
+      "secondary_themes": [],
+      "role_in_theme": "actor",
+      "confidence": "medium",
+      "consensus": "tentative",
+      "evidence_status": "source_backed",
+      "verification_level": "L3",
+      "chapter_confirmation": "unconfirmed",
+      "source_count": 1,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "拜占庭",
+        "机械",
+        "力学理论",
+        "自动装置"
+      ],
+      "relations": [
+        {
+          "relation_type": "creator_of",
+          "target": "../../units/publications/mechanics-syntaxis.md",
+          "target_type": "publication",
+          "note": "本章称他\"编撰了大型力学著作《力学纲要》\"。",
+          "evidence": "拜占庭的早期居民希腊工程师菲隆（约公元前 280—公元前 220），编撰了大型力学著作《力学纲要》（Mechanike Syntaxis）（L138）",
+          "confidence": "high",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        }
+      ],
+      "body_lines": 34
+    },
+    {
+      "slug": "mesopotamia",
+      "path": "03-knowledge/units/places/mesopotamia.md",
+      "type": "place",
+      "title": "美索不达米亚",
+      "name_en": "Mesopotamia",
+      "sub_type": "riverine_region",
+      "domain": "world-design-history",
+      "dimension": "W3",
+      "theme": "W3.3",
+      "secondary_themes": [
+        "W1.4",
+        "W5.2"
+      ],
+      "role_in_theme": "historical_context",
+      "confidence": "medium",
+      "consensus": "tentative",
+      "evidence_status": "source_backed",
+      "verification_level": "L3",
+      "chapter_confirmation": "unconfirmed",
+      "source_count": 1,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "西亚",
+        "河谷",
+        "黏土资源",
+        "早期文明"
+      ],
+      "relations": [
+        {
+          "relation_type": "location_of",
+          "target": "../../units/polities/sumer.md",
+          "target_type": "polity",
+          "note": "文明首次出现于底格里斯河与幼发拉底河附近，苏美尔位于其南部。",
+          "evidence": "归于“文明”概念下的生活方式首次出现于底格里斯河和幼发拉底河附近的美索不达米亚（L13）",
+          "confidence": "high",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        },
+        {
+          "relation_type": "location_of",
+          "target": "../../units/works/sumerian-cylinder-seal.md",
+          "target_type": "work",
+          "note": "圆柱印章属苏美尔—美索不达米亚的器物系统。",
+          "evidence": "大约公元前3400年，神庙档案管理者用硬岩为材料，以圆柱体的形式重新设计了印模（L54）",
+          "confidence": "medium",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        }
+      ],
+      "body_lines": 27
+    },
+    {
+      "slug": "olduvai-gorge",
+      "path": "03-knowledge/units/places/olduvai-gorge.md",
+      "type": "place",
+      "title": "奥杜韦峡谷（Olduvai Gorge）",
+      "name_en": "Olduvai Gorge",
+      "sub_type": "archaeological_site",
+      "domain": "world-design-history",
+      "dimension": "W1",
+      "theme": "W1.1",
+      "secondary_themes": [
+        "W5.5"
+      ],
+      "role_in_theme": "historical_context",
+      "confidence": "medium",
+      "consensus": "tentative",
+      "evidence_status": "source_backed",
+      "verification_level": "L3",
+      "chapter_confirmation": "confirmed",
+      "source_count": 1,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "坦桑尼亚",
+        "东非",
+        "旧石器时代",
+        "命名地点"
+      ],
+      "relations": [
+        {
+          "relation_type": "name_source_for",
+          "target": "../../units/cultures/oldowan.md",
+          "target_type": "culture",
+          "note": "奥杜韦文化即以此地命名，且首批此类工具在此被发现。",
+          "evidence": "该文化得名于坦桑尼亚的奥杜韦峡谷，在那里，考古学家路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具（L37）",
+          "confidence": "high",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        }
+      ],
+      "body_lines": 29
+    },
+    {
+      "slug": "egypt-dynastic-state",
+      "path": "03-knowledge/units/polities/egypt-dynastic-state.md",
+      "type": "polity",
+      "title": "埃及王朝国家（约公元前 3100—前 1069 年）",
+      "name_en": "Egyptian Dynastic State",
+      "sub_type": "dynasty_state",
+      "domain": "world-design-history",
+      "dimension": "W5",
+      "theme": "W5.6",
+      "secondary_themes": [
+        "W3.2",
+        "W4.5"
+      ],
+      "role_in_theme": "case",
+      "confidence": "medium",
+      "consensus": "tentative",
+      "evidence_status": "source_backed",
+      "verification_level": "L3",
+      "chapter_confirmation": "unconfirmed",
+      "source_count": 1,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "尼罗河流域",
+        "王朝",
+        "法老",
+        "象形文字",
+        "皇家工坊"
+      ],
+      "relations": [
+        {
+          "relation_type": "uses_procedure",
+          "target": "../../units/procedures/papyrus-making.md",
+          "target_type": "procedure",
+          "note": "埃及以纸莎草薄条带浸湿晒干制成书写材料，取代苏美尔的泥板。",
+          "evidence": "他们创造了一种柔韧的材料来代替苏美尔人笨重的泥板。这种材料是将纸莎草植物编制成薄条带，浸湿后在阳光下晒干（L107）",
+          "confidence": "high",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        }
+      ],
+      "body_lines": 29
+    },
+    {
+      "slug": "roman-empire",
+      "path": "03-knowledge/units/polities/roman-empire.md",
+      "type": "polity",
+      "title": "罗马帝国（Roman Empire）",
+      "name_en": "Roman Empire",
+      "sub_type": "empire",
+      "domain": "world-design-history",
+      "dimension": "W5",
+      "theme": "W5.6",
+      "secondary_themes": [
+        "W3.1"
+      ],
+      "role_in_theme": "institution_carrier",
+      "confidence": "medium",
+      "consensus": "tentative",
+      "evidence_status": "source_backed",
+      "verification_level": "L3",
+      "chapter_confirmation": "unconfirmed",
+      "source_count": 1,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "地中海",
+        "帝国",
+        "法律体系",
+        "工程",
+        "军队工厂"
+      ],
+      "relations": [
+        {
+          "relation_type": "conqueror_of",
+          "target": "../../units/cultures/la-tene-culture.md",
+          "target_type": "culture",
+          "note": "拉坦诺文化在公元 1 世纪后被罗马帝国征服。",
+          "evidence": "它在公元前 450 年到公元 1 世纪间得到了蓬勃发展，之后被罗马帝国征服（L124）",
+          "confidence": "high",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        }
+      ],
+      "body_lines": 42
+    },
+    {
+      "slug": "shang-dynasty",
+      "path": "03-knowledge/units/polities/shang-dynasty.md",
+      "type": "polity",
+      "title": "商（约公元前 1600—前 1046 年）",
+      "name_en": "Shang Dynasty",
+      "sub_type": "dynasty",
+      "domain": "world-design-history",
+      "dimension": "W5",
+      "theme": "W5.6",
+      "secondary_themes": [
+        "W1.6",
+        "W4.5"
+      ],
+      "role_in_theme": "case",
+      "confidence": "medium",
+      "consensus": "tentative",
+      "evidence_status": "source_backed",
+      "verification_level": "L3",
+      "chapter_confirmation": "unconfirmed",
+      "source_count": 1,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "黄河中下游",
+        "王朝",
+        "青铜礼器",
+        "甲骨文",
+        "范铸法"
+      ],
+      "relations": [
+        {
+          "relation_type": "uses_procedure",
+          "target": "../../units/procedures/piece-mold-casting.md",
+          "target_type": "procedure",
+          "note": "商的青铜器以范铸法生产；本章把该法溯源到二里头，二里岗与商延续。",
+          "evidence": "他们极有可能利用商朝最先应用的“范铸法”生产铸造青铜器（L178）",
+          "confidence": "medium",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        },
+        {
+          "relation_type": "predecessor_of",
+          "target": "../../units/polities/zhou-dynasty.md",
+          "target_type": "polity",
+          "note": "周在战争后取代商，但初期沿用商的技术与器用传统。",
+          "evidence": "继商朝之后，周朝（公元前1046—公元前256年）统治中国800余年（L186）",
+          "confidence": "high",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        },
+        {
+          "relation_type": "introducer_of",
+          "target": "../../units/terms/oracle-bone-script.md",
+          "target_type": "term",
+          "note": "中国首个文字记载出现于商，刻于兽骨与龟甲用于占卜。",
+          "evidence": "中国首个文字记载出现在商朝。它们是刻在兽骨和龟甲上用来占卜的文辞（L202）",
+          "confidence": "high",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        }
+      ],
+      "body_lines": 31
+    },
+    {
+      "slug": "sumer",
+      "path": "03-knowledge/units/polities/sumer.md",
+      "type": "polity",
+      "title": "苏美尔（城邦网络，约公元前 3100 年起）",
+      "name_en": "Sumer",
+      "sub_type": "city_state_network",
+      "domain": "world-design-history",
+      "dimension": "W5",
+      "theme": "W5.6",
+      "secondary_themes": [
+        "W3.2",
+        "W5.2"
+      ],
+      "role_in_theme": "case",
+      "confidence": "medium",
+      "consensus": "tentative",
+      "evidence_status": "source_backed",
+      "verification_level": "L3",
+      "chapter_confirmation": "unconfirmed",
+      "source_count": 1,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "美索不达米亚",
+        "城邦",
+        "楔形文字",
+        "社会分层",
+        "早期青铜时代"
+      ],
+      "relations": [
+        {
+          "relation_type": "introducer_of",
+          "target": "../../units/terms/cuneiform.md",
+          "target_type": "term",
+          "note": "本章把楔形文字的发明归于苏美尔人，并称其为\"最早有记载的文字\"。",
+          "evidence": "苏美尔人以众多的发明而闻名，但其中最重要的还是楔形文字的发明（L35）",
+          "confidence": "high",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        },
+        {
+          "relation_type": "located_at",
+          "target": "../../units/places/mesopotamia.md",
+          "target_type": "place",
+          "note": "文明首次出现于底格里斯河与幼发拉底河附近的美索不达米亚南部。",
+          "evidence": "归于“文明”概念下的生活方式首次出现于底格里斯河和幼发拉底河附近的美索不达米亚（L13）",
+          "confidence": "high",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        },
+        {
+          "relation_type": "successor_of",
+          "target": "../../units/cultures/uruk-culture.md",
+          "target_type": "culture",
+          "note": "乌鲁克时期确立了苏美尔的城市与政治模式；两者年代有重叠，不是取代关系。",
+          "evidence": "约从公元前4000年延续至公元前3100年的乌鲁克文化与早期苏美尔文明有重叠之处……它们的发展确立了苏美尔的城市和政治模式（L27）",
+          "confidence": "medium",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        }
+      ],
+      "body_lines": 32
+    },
+    {
+      "slug": "zhou-dynasty",
+      "path": "03-knowledge/units/polities/zhou-dynasty.md",
+      "type": "polity",
+      "title": "周（公元前 1046—前 256 年）",
+      "name_en": "Zhou Dynasty",
+      "sub_type": "dynasty",
+      "domain": "world-design-history",
+      "dimension": "W5",
+      "theme": "W5.6",
+      "secondary_themes": [
+        "W1.6",
+        "W3.2"
+      ],
+      "role_in_theme": "case",
+      "confidence": "medium",
+      "consensus": "tentative",
+      "evidence_status": "source_backed",
+      "verification_level": "L3",
+      "chapter_confirmation": "unconfirmed",
+      "source_count": 1,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "黄河流域",
+        "王朝",
+        "铁器",
+        "考工记",
+        "礼器"
+      ],
+      "relations": [
+        {
+          "relation_type": "successor_of",
+          "target": "../../units/polities/shang-dynasty.md",
+          "target_type": "polity",
+          "note": "周经三年多战争取代商，但初期沿用商的技术与器用传统。",
+          "evidence": "尽管周朝在历经3年多的激烈战争后打败了商朝，确立了统治，但其最初还是沿用了许多商朝的技术（L186）",
+          "confidence": "high",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        },
+        {
+          "relation_type": "uses_procedure",
+          "target": "../../units/procedures/piece-mold-casting.md",
+          "target_type": "procedure",
+          "note": "周延续青铜铸造，且冶铁\"铸造方式和青铜一样，是倒入陶范中塑形\"。",
+          "evidence": "中国人自西周晚期就开始冶铁，并径直向铁器铸造发展，铸造方式和青铜一样，是倒入陶范中塑形的（L196）",
+          "confidence": "high",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        }
+      ],
+      "body_lines": 29
+    },
+    {
+      "slug": "levallois-technique",
+      "path": "03-knowledge/units/procedures/levallois-technique.md",
+      "type": "procedure",
+      "title": "勒瓦卢瓦技术（Levallois Technique）",
+      "name_en": "Levallois Technique",
+      "sub_type": "knapping",
+      "domain": "world-design-history",
+      "dimension": "W1",
+      "theme": "W1.1",
+      "secondary_themes": [
+        "W2.3"
+      ],
+      "role_in_theme": "procedure",
+      "confidence": "medium",
+      "consensus": "tentative",
+      "evidence_status": "source_backed",
+      "verification_level": "L3",
+      "chapter_confirmation": "confirmed",
+      "source_count": 1,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "旧石器时代中期",
+        "莫斯特文化",
+        "预制石核",
+        "剥片"
+      ],
+      "relations": [
+        {
+          "relation_type": "derived_from",
+          "target": "../../units/cultures/acheulean.md",
+          "target_type": "culture",
+          "note": "本章明确莫斯特（Mode 3）由阿舍利石器演变，勒瓦卢瓦是其工序特征。",
+          "evidence": "Mode 3，亦即莫斯特类型，由阿舍利石器演变而来，其特点是由一种被称为勒瓦卢瓦技术的复杂工序制作而成（L59）",
+          "confidence": "medium",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        }
+      ],
+      "body_lines": 36
+    },
+    {
+      "slug": "papyrus-making",
+      "path": "03-knowledge/units/procedures/papyrus-making.md",
+      "type": "procedure",
+      "title": "纸莎草纸制作（Papyrus Making，约公元前 3000 年起）",
+      "name_en": "Papyrus Making",
+      "sub_type": "writing_material",
+      "domain": "world-design-history",
+      "dimension": "W4",
+      "theme": "W4.5",
+      "secondary_themes": [
+        "W1.5"
+      ],
+      "role_in_theme": "procedure",
+      "confidence": "medium",
+      "consensus": "tentative",
+      "evidence_status": "source_backed",
+      "verification_level": "L3",
+      "chapter_confirmation": "unconfirmed",
+      "source_count": 1,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "古埃及",
+        "书写材料",
+        "植物纤维",
+        "卷轴"
+      ],
+      "relations": [
+        {
+          "relation_type": "procedure_used_by",
+          "target": "../../units/polities/egypt-dynastic-state.md",
+          "target_type": "polity",
+          "note": "埃及以纸莎草纸替代苏美尔的泥板，成为其书写体系的基础。",
+          "evidence": "他们创造了一种柔韧的材料来代替苏美尔人笨重的泥板（L107）",
+          "confidence": "high",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        }
+      ],
+      "body_lines": 31
+    },
+    {
+      "slug": "piece-mold-casting",
+      "path": "03-knowledge/units/procedures/piece-mold-casting.md",
+      "type": "procedure",
+      "title": "范铸法（Piece-Mold Casting，约公元前 2000 年起）",
+      "name_en": "Piece-Mold Casting",
+      "sub_type": "metal_casting",
+      "domain": "world-design-history",
+      "dimension": "W1",
+      "theme": "W1.6",
+      "secondary_themes": [
+        "W3.1"
+      ],
+      "role_in_theme": "procedure",
+      "confidence": "medium",
+      "consensus": "tentative",
+      "evidence_status": "source_backed",
+      "verification_level": "L3",
+      "chapter_confirmation": "unconfirmed",
+      "source_count": 1,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "中国",
+        "青铜铸造",
+        "陶范",
+        "二里头"
+      ],
+      "relations": [
+        {
+          "relation_type": "procedure_used_by",
+          "target": "../../units/polities/shang-dynasty.md",
+          "target_type": "polity",
+          "note": "商的青铜器以此法生产；本章把该法溯源到二里头，二里岗与商延续。",
+          "evidence": "他们极有可能利用商朝最先应用的“范铸法”生产铸造青铜器（L178）",
+          "confidence": "medium",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        },
+        {
+          "relation_type": "procedure_used_by",
+          "target": "../../units/polities/zhou-dynasty.md",
+          "target_type": "polity",
+          "note": "周延续青铜铸造，并把同一陶范工艺用于铁器。",
+          "evidence": "中国人自西周晚期就开始冶铁，并径直向铁器铸造发展，铸造方式和青铜一样，是倒入陶范中塑形的（L196）",
+          "confidence": "high",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        }
+      ],
+      "body_lines": 33
+    },
+    {
+      "slug": "wood-engraving",
+      "path": "03-knowledge/units/procedures/wood-engraving.md",
+      "type": "procedure",
+      "title": "木口木刻（Wood Engraving）",
+      "name_en": "Wood Engraving",
+      "sub_type": "printing",
+      "domain": "information-visualization-history-and-theory",
+      "dimension": "C",
+      "theme": "C.2",
+      "secondary_themes": [
+        "D.9"
+      ],
+      "role_in_theme": "procedure",
+      "confidence": "medium",
+      "consensus": "tentative",
+      "evidence_status": "source_backed",
+      "verification_level": "L1",
+      "chapter_confirmation": "confirmed",
+      "source_count": 3,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "19世纪",
+        "印刷技术",
+        "凸版",
+        "图像复制"
+      ],
+      "relations": [],
+      "body_lines": 62
+    },
+    {
+      "slug": "albums-statistique-graphique",
+      "path": "03-knowledge/units/publications/albums-statistique-graphique.md",
+      "type": "publication",
+      "title": "《统计图形集》出版系列（Albums de statistique graphique）",
+      "name_en": "Albums de statistique graphique",
+      "sub_type": "series",
+      "domain": "information-visualization-history-and-theory",
+      "dimension": "C",
+      "theme": "C.4",
+      "secondary_themes": [
+        "B.4"
+      ],
+      "role_in_theme": "source_publication",
+      "confidence": "medium",
+      "consensus": "tentative",
+      "evidence_status": "source_backed",
+      "verification_level": "L1",
+      "chapter_confirmation": "confirmed",
+      "source_count": 3,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "19世纪",
+        "法国",
+        "统计图形",
+        "公共工程",
+        "官方出版"
+      ],
+      "relations": [
+        {
+          "relation_type": "instantiates",
+          "target": "../../units/terms/statistical-atlas.md",
+          "target_type": "term",
+          "note": "该系列是\"统计图集\"这一出版类型的实例；实例化关系不主张它是该类型的第一个或唯一范例。",
+          "evidence": "既有示范卡把该系列归为统计图集出版系列。",
+          "confidence": "medium",
+          "relation_source": "inferred",
+          "review_status": "needs_review"
+        }
+      ],
+      "body_lines": 40
+    },
+    {
+      "slug": "mechanics-syntaxis",
+      "path": "03-knowledge/units/publications/mechanics-syntaxis.md",
+      "type": "publication",
+      "title": "《力学纲要》（Mechanike Syntaxis）",
+      "name_en": "Mechanike Syntaxis",
+      "sub_type": "monograph",
+      "domain": "world-design-history",
+      "dimension": "W3",
+      "theme": "W3.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "confidence": "low",
+      "consensus": "tentative",
+      "evidence_status": "source_backed",
+      "verification_level": "L3",
+      "chapter_confirmation": "unconfirmed",
+      "source_count": 1,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "力学",
+        "工程",
+        "军事技术",
+        "希腊化"
+      ],
+      "relations": [
+        {
+          "relation_type": "created_by",
+          "target": "../../units/persons/philon-of-byzantium.md",
+          "target_type": "person",
+          "note": "本章称菲隆\"编撰了大型力学著作《力学纲要》\"。",
+          "evidence": "拜占庭的早期居民希腊工程师菲隆（约公元前 280—公元前 220），编撰了大型力学著作《力学纲要》（Mechanike Syntaxis）（L138）",
+          "confidence": "high",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        }
+      ],
+      "body_lines": 33
+    },
+    {
+      "slug": "composite-tool",
+      "path": "03-knowledge/units/terms/composite-tool.md",
+      "type": "term",
+      "title": "复合工具（Composite Tool）",
+      "name_en": "Composite Tool",
+      "sub_type": "category",
+      "domain": "world-design-history",
+      "dimension": "W1",
+      "theme": "W1.3",
+      "secondary_themes": [
+        "W2.3"
+      ],
+      "role_in_theme": "definition",
+      "confidence": "medium",
+      "consensus": "tentative",
+      "evidence_status": "source_backed",
+      "verification_level": "L3",
+      "chapter_confirmation": "confirmed",
+      "source_count": 1,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "工具分类",
+        "材料结合",
+        "旧石器时代晚期",
+        "中石器时代"
+      ],
+      "relations": [
+        {
+          "relation_type": "exemplified_by",
+          "target": "../../units/works/holmgaard-bow.md",
+          "target_type": "work",
+          "note": "弓由木条与弦结合，是本章用于说明复合工具设计门槛的实例。",
+          "evidence": "一些学者认为弓和箭是第一种复合的抛射武器……这种弓是比削切或雕刻而成的石器更为复杂的东西（L63）",
+          "confidence": "medium",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        }
+      ],
+      "body_lines": 37
+    },
+    {
+      "slug": "cuneiform",
+      "path": "03-knowledge/units/terms/cuneiform.md",
+      "type": "term",
+      "title": "楔形文字（Cuneiform，约公元前 3000 年前）",
+      "name_en": "Cuneiform",
+      "sub_type": "writing_system",
+      "domain": "world-design-history",
+      "dimension": "W4",
+      "theme": "W4.5",
+      "secondary_themes": [
+        "W4.4"
+      ],
+      "role_in_theme": "definition",
+      "confidence": "medium",
+      "consensus": "tentative",
+      "evidence_status": "source_backed",
+      "verification_level": "L3",
+      "chapter_confirmation": "unconfirmed",
+      "source_count": 1,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "美索不达米亚",
+        "文字系统",
+        "象形到音化",
+        "泥板"
+      ],
+      "relations": [
+        {
+          "relation_type": "introduced_by",
+          "target": "../../units/polities/sumer.md",
+          "target_type": "polity",
+          "note": "本章把楔形文字的发明归于苏美尔人，并称其为\"最早有记载的文字\"。",
+          "evidence": "苏美尔人以众多的发明而闻名，但其中最重要的还是楔形文字的发明（L35）",
+          "confidence": "high",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        }
+      ],
+      "body_lines": 39
+    },
+    {
+      "slug": "folding-furniture",
+      "path": "03-knowledge/units/terms/folding-furniture.md",
+      "type": "term",
+      "title": "折叠家具（Folding Furniture，约公元前 2040 年起）",
+      "name_en": "Folding Furniture",
+      "sub_type": "artifact_type",
+      "domain": "world-design-history",
+      "dimension": "W2",
+      "theme": "W2.1",
+      "secondary_themes": [
+        "W2.2"
+      ],
+      "role_in_theme": "definition",
+      "confidence": "low",
+      "consensus": "tentative",
+      "evidence_status": "source_backed",
+      "verification_level": "L3",
+      "chapter_confirmation": "unconfirmed",
+      "source_count": 1,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "古埃及",
+        "家具类型",
+        "便携",
+        "类型学"
+      ],
+      "relations": [
+        {
+          "relation_type": "exemplified_by",
+          "target": "../../units/works/tutankhamun-folding-chair.md",
+          "target_type": "work",
+          "note": "图 2.07 是本类型的代表性实例，也是本章所述最早的可折叠家具。",
+          "evidence": "它是首个可折叠、便于携带的家具（L121）",
+          "confidence": "medium",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        }
+      ],
+      "body_lines": 32
+    },
+    {
+      "slug": "oracle-bone-script",
+      "path": "03-knowledge/units/terms/oracle-bone-script.md",
+      "type": "term",
+      "title": "甲骨文（约公元前 1200 年起）",
+      "name_en": "Oracle Bone Script",
+      "sub_type": "writing_system",
+      "domain": "world-design-history",
+      "dimension": "W4",
+      "theme": "W4.5",
+      "secondary_themes": [
+        "W4.4"
+      ],
+      "role_in_theme": "definition",
+      "confidence": "medium",
+      "consensus": "tentative",
+      "evidence_status": "source_backed",
+      "verification_level": "L3",
+      "chapter_confirmation": "unconfirmed",
+      "source_count": 1,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "商代",
+        "文字系统",
+        "占卜",
+        "汉字的早期形态"
+      ],
+      "relations": [
+        {
+          "relation_type": "introduced_by",
+          "target": "../../units/polities/shang-dynasty.md",
+          "target_type": "polity",
+          "note": "中国首个文字记载出现于商，即刻于兽骨龟甲的卜辞。",
+          "evidence": "中国首个文字记载出现在商朝。它们是刻在兽骨和龟甲上用来占卜的文辞，起源于大约公元前1200年（L202）",
+          "confidence": "high",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        }
+      ],
+      "body_lines": 37
+    },
+    {
+      "slug": "phoenician-alphabet",
+      "path": "03-knowledge/units/terms/phoenician-alphabet.md",
+      "type": "term",
+      "title": "腓尼基字母（约公元前 11 世纪）",
+      "name_en": "Phoenician Alphabet",
+      "sub_type": "writing_system",
+      "domain": "world-design-history",
+      "dimension": "W4",
+      "theme": "W4.5",
+      "secondary_themes": [
+        "W5.1"
+      ],
+      "role_in_theme": "definition",
+      "confidence": "medium",
+      "consensus": "tentative",
+      "evidence_status": "source_backed",
+      "verification_level": "L3",
+      "chapter_confirmation": "unconfirmed",
+      "source_count": 1,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "地中海东岸",
+        "文字系统",
+        "辅音字母",
+        "传播"
+      ],
+      "relations": [
+        {
+          "relation_type": "inscribed_on",
+          "target": "../../units/works/ahiram-sarcophagus.md",
+          "target_type": "work",
+          "note": "现存最早的腓尼基字母刻于比布鲁斯国王阿希雷姆的石棺上。",
+          "evidence": "现存最早的腓尼基字母雕刻在比布鲁斯（Byblos）国王阿希雷姆（Ahiram）的石棺上（L95）",
+          "confidence": "high",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        }
+      ],
+      "body_lines": 34
+    },
+    {
+      "slug": "statistical-atlas",
+      "path": "03-knowledge/units/terms/statistical-atlas.md",
+      "type": "term",
+      "title": "统计图集（Statistical Atlas）",
+      "name_en": "Statistical Atlas",
+      "sub_type": "category",
+      "domain": "information-visualization-history-and-theory",
+      "dimension": "C",
+      "theme": "C.4",
+      "secondary_themes": [
+        "B.3"
+      ],
+      "role_in_theme": "definition",
+      "confidence": "medium",
+      "consensus": "tentative",
+      "evidence_status": "source_backed",
+      "verification_level": "L1",
+      "chapter_confirmation": "confirmed",
+      "source_count": 2,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "19世纪",
+        "统计图形",
+        "出版类型",
+        "国家统计"
+      ],
+      "relations": [
+        {
+          "relation_type": "exemplified_by",
+          "target": "../../units/publications/albums-statistique-graphique.md",
+          "target_type": "publication",
+          "note": "《统计图形集》被用作统计图集这一类的典型实例；这是分类例证，不表示它是该类型的首创。",
+          "evidence": "既有示范卡将 Albums de statistique graphique 归为统计图集出版系列。",
+          "confidence": "medium",
+          "relation_source": "inferred",
+          "review_status": "needs_review"
+        }
+      ],
+      "body_lines": 46
+    },
+    {
+      "slug": "three-age-system",
+      "path": "03-knowledge/units/terms/three-age-system.md",
+      "type": "term",
+      "title": "三时代体系（Three-Age System）",
+      "name_en": "Three-Age System",
+      "sub_type": "classification_system",
+      "domain": "world-design-history",
+      "dimension": "W5",
+      "theme": "W5.3",
+      "secondary_themes": [
+        "W1.1"
+      ],
+      "role_in_theme": "definition",
+      "confidence": "medium",
+      "consensus": "tentative",
+      "evidence_status": "source_backed",
+      "verification_level": "L3",
+      "chapter_confirmation": "confirmed",
+      "source_count": 1,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "考古学分期",
+        "19世纪",
+        "分类体系",
+        "史学史"
+      ],
+      "relations": [
+        {
+          "relation_type": "introduced_by",
+          "target": "../../units/persons/jurgensen-thomsen.md",
+          "target_type": "person",
+          "note": "本章将体系的系统总结归于托姆森；\"提出\"限于 19 世纪初的系统化，不主张此前无人作类似区分。",
+          "evidence": "石器时代是丹麦考古学家、克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen, 1788—1865年）于19世纪初系统总结的三个时代之一（L65）",
+          "confidence": "medium",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        }
+      ],
+      "body_lines": 33
+    },
+    {
+      "slug": "acheulean-handaxe",
+      "path": "03-knowledge/units/works/acheulean-handaxe.md",
+      "type": "work",
+      "title": "阿舍利手斧（图 1.02，公元前 50 万—前 30 万年）",
+      "name_en": "Acheulean Handaxe (Fig. 1.02)",
+      "sub_type": "lithic_tool",
+      "domain": "world-design-history",
+      "dimension": "W2",
+      "theme": "W2.1",
+      "secondary_themes": [
+        "W1.1",
+        "W2.2"
+      ],
+      "role_in_theme": "primary_material",
+      "confidence": "medium",
+      "consensus": "tentative",
+      "evidence_status": "source_backed",
+      "verification_level": "L3",
+      "chapter_confirmation": "confirmed",
+      "source_count": 1,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "旧石器时代早期",
+        "手斧",
+        "图版"
+      ],
+      "relations": [
+        {
+          "relation_type": "instantiates",
+          "target": "../../units/cultures/acheulean.md",
+          "target_type": "culture",
+          "note": "该件是阿舍利文化的典型器物实例；本章以它示意该文化的两面器形制。",
+          "evidence": "图 1.02：阿舍利手斧，公元前 500,000 至公元前 300,000 年间（L53）",
+          "confidence": "high",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        }
+      ],
+      "body_lines": 32
+    },
+    {
+      "slug": "ahiram-sarcophagus",
+      "path": "03-knowledge/units/works/ahiram-sarcophagus.md",
+      "type": "work",
+      "title": "阿希雷姆石棺（图 2.06，公元前 11/10 世纪）",
+      "name_en": "Sarcophagus of Ahiram (Fig. 2.06)",
+      "sub_type": "funerary_monument",
+      "domain": "world-design-history",
+      "dimension": "W4",
+      "theme": "W4.5",
+      "secondary_themes": [
+        "W5.5"
+      ],
+      "role_in_theme": "case",
+      "confidence": "low",
+      "consensus": "tentative",
+      "evidence_status": "source_backed",
+      "verification_level": "L3",
+      "chapter_confirmation": "unconfirmed",
+      "source_count": 1,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "腓尼基",
+        "石棺",
+        "铭文",
+        "图版"
+      ],
+      "relations": [
+        {
+          "relation_type": "bears_inscription",
+          "target": "../../units/terms/phoenician-alphabet.md",
+          "target_type": "term",
+          "note": "现存最早的腓尼基字母即刻于此棺。",
+          "evidence": "现存最早的腓尼基字母雕刻在比布鲁斯（Byblos）国王阿希雷姆（Ahiram）的石棺上（L95）",
+          "confidence": "high",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        }
+      ],
+      "body_lines": 29
+    },
+    {
+      "slug": "holmgaard-bow",
+      "path": "03-knowledge/units/works/holmgaard-bow.md",
+      "type": "work",
+      "title": "候姆皋弓（Holmgaard Bow，约公元前 9000 年）",
+      "name_en": "Holmgaard Bow",
+      "sub_type": "composite_weapon",
+      "domain": "world-design-history",
+      "dimension": "W1",
+      "theme": "W1.3",
+      "secondary_themes": [
+        "W2.3"
+      ],
+      "role_in_theme": "primary_material",
+      "confidence": "medium",
+      "consensus": "tentative",
+      "evidence_status": "source_backed",
+      "verification_level": "L3",
+      "chapter_confirmation": "confirmed",
+      "source_count": 1,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "中石器时代",
+        "丹麦",
+        "复合工具",
+        "弓"
+      ],
+      "relations": [
+        {
+          "relation_type": "instantiates",
+          "target": "../../units/terms/composite-tool.md",
+          "target_type": "term",
+          "note": "弓由木条与弦结合而成，是复合工具概念的具体实例；本章以它说明复合工具的设计要求。",
+          "evidence": "一些学者认为弓和箭是第一种复合的抛射武器……这种弓是比削切或雕刻而成的石器更为复杂的东西（L63）",
+          "confidence": "medium",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        }
+      ],
+      "body_lines": 34
+    },
+    {
+      "slug": "indus-seal",
+      "path": "03-knowledge/units/works/indus-seal.md",
+      "type": "work",
+      "title": "印度河印模（图 2.08，约公元前 2500—前 1700 年）",
+      "name_en": "Indus Seal (Fig. 2.08)",
+      "sub_type": "seal",
+      "domain": "world-design-history",
+      "dimension": "W4",
+      "theme": "W4.5",
+      "secondary_themes": [
+        "W5.2"
+      ],
+      "role_in_theme": "case",
+      "confidence": "medium",
+      "consensus": "disputed",
+      "evidence_status": "source_backed",
+      "verification_level": "L3",
+      "chapter_confirmation": "unconfirmed",
+      "source_count": 1,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "南亚",
+        "印章",
+        "未破译文字",
+        "图版"
+      ],
+      "relations": [
+        {
+          "relation_type": "instantiates",
+          "target": "../../units/cultures/indus-valley-civilization.md",
+          "target_type": "culture",
+          "note": "本章称印模是该文明\"首个独一无二的工艺品\"，故作为该文化的标识性器物。",
+          "evidence": "对于印度河流域的城市而言，首个独一无二的工艺品是小型印模（L150）",
+          "confidence": "high",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        }
+      ],
+      "body_lines": 33
+    },
+    {
+      "slug": "jomon-cooking-vessel",
+      "path": "03-knowledge/units/works/jomon-cooking-vessel.md",
+      "type": "work",
+      "title": "绳文陶制炊具（图 1.05，约公元前 5000 年）",
+      "name_en": "Jomon Cooking Vessel (Fig. 1.05)",
+      "sub_type": "ceramic_vessel",
+      "domain": "world-design-history",
+      "dimension": "W1",
+      "theme": "W1.4",
+      "secondary_themes": [
+        "W4.2"
+      ],
+      "role_in_theme": "primary_material",
+      "confidence": "medium",
+      "consensus": "tentative",
+      "evidence_status": "source_backed",
+      "verification_level": "L3",
+      "chapter_confirmation": "confirmed",
+      "source_count": 1,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "新石器时代",
+        "绳文文化",
+        "陶器",
+        "大英博物馆"
+      ],
+      "relations": [],
+      "body_lines": 32
+    },
+    {
+      "slug": "kismos-chair",
+      "path": "03-knowledge/units/works/kismos-chair.md",
+      "type": "work",
+      "title": "克里斯莫斯椅（kismos，约公元前 5 世纪定型）",
+      "name_en": "Kismos Chair",
+      "sub_type": "furniture",
+      "domain": "world-design-history",
+      "dimension": "W2",
+      "theme": "W2.2",
+      "secondary_themes": [],
+      "role_in_theme": "case",
+      "confidence": "medium",
+      "consensus": "tentative",
+      "evidence_status": "source_backed",
+      "verification_level": "L3",
+      "chapter_confirmation": "unconfirmed",
+      "source_count": 1,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "希腊",
+        "家具",
+        "椅",
+        "比例"
+      ],
+      "relations": [],
+      "body_lines": 36
+    },
+    {
+      "slug": "lydian-coin",
+      "path": "03-knowledge/units/works/lydian-coin.md",
+      "type": "work",
+      "title": "吕底亚金币（图 2.04，公元前 560—前 546 年）",
+      "name_en": "Lydian Coin (Fig. 2.04)",
+      "sub_type": "coin",
+      "domain": "world-design-history",
+      "dimension": "W5",
+      "theme": "W5.2",
+      "secondary_themes": [
+        "W4.4"
+      ],
+      "role_in_theme": "case",
+      "confidence": "medium",
+      "consensus": "tentative",
+      "evidence_status": "source_backed",
+      "verification_level": "L3",
+      "chapter_confirmation": "unconfirmed",
+      "source_count": 1,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "安纳托利亚",
+        "货币",
+        "符号系统",
+        "图版"
+      ],
+      "relations": [
+        {
+          "relation_type": "derived_from",
+          "target": "../../units/works/sumerian-cylinder-seal.md",
+          "target_type": "work",
+          "note": "本章明言硬币\"秉承于苏美尔印章的外形\"，即货币形制取自印章。",
+          "evidence": "硬币是价值的象征，可以用来交换货物和服务，它秉承于苏美尔印章的外形（L56）",
+          "confidence": "medium",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        }
+      ],
+      "body_lines": 34
+    },
+    {
+      "slug": "nightingale-mortality-diagram",
+      "path": "03-knowledge/units/works/nightingale-mortality-diagram.md",
+      "type": "work",
+      "title": "军队死亡原因图（Diagram of the Causes of Mortality in the Army in the East）",
+      "name_en": "Diagram of the Causes of Mortality in the Army in the East",
+      "sub_type": "chart",
+      "domain": "information-visualization-history-and-theory",
+      "dimension": "E",
+      "theme": "E.3",
+      "secondary_themes": [
+        "B.1",
+        "D.5"
+      ],
+      "role_in_theme": "primary_material",
+      "confidence": "medium",
+      "consensus": "tentative",
+      "evidence_status": "source_backed",
+      "verification_level": "L1",
+      "chapter_confirmation": "confirmed",
+      "source_count": 3,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "19世纪",
+        "英国",
+        "极区图",
+        "死亡率",
+        "军队卫生",
+        "统计图形"
+      ],
+      "relations": [
+        {
+          "relation_type": "created_by",
+          "target": "../../units/persons/florence-nightingale.md",
+          "target_type": "person",
+          "note": "图示设计与其报告的统计论证归南丁格尔；铜版/石印制版与印刷由出版方完成，不并入作者。",
+          "evidence": "既有示范材料将\"军队死亡原因图\"列为南丁格尔的代表性图形工作。",
+          "confidence": "medium",
+          "relation_source": "inferred",
+          "review_status": "needs_review"
+        },
+        {
+          "relation_type": "visualizes",
+          "target": "../../units/events/crimean-war-sanitary-reform.md",
+          "target_type": "event",
+          "note": "图形再现的是克里米亚战争期间英军月度死亡原因构成，而非战役过程本身。",
+          "evidence": "原图题为\"东方军队死亡原因\"，横跨 1854–1856 年两个年度周期。",
+          "confidence": "medium",
+          "relation_source": "explicit",
+          "review_status": "needs_review"
+        }
+      ],
+      "body_lines": 43
+    },
+    {
+      "slug": "portland-vase",
+      "path": "03-knowledge/units/works/portland-vase.md",
+      "type": "work",
+      "title": "波特兰花瓶（Portland Vase，本章正文作公元前 1 世纪／图注作 5—25 年）",
+      "name_en": "Portland Vase",
+      "sub_type": "vessel",
+      "domain": "world-design-history",
+      "dimension": "W4",
+      "theme": "W4.2",
+      "secondary_themes": [],
+      "role_in_theme": "case",
+      "confidence": "medium",
+      "consensus": "tentative",
+      "evidence_status": "source_backed",
+      "verification_level": "L3",
+      "chapter_confirmation": "unconfirmed",
+      "source_count": 1,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "罗马",
+        "玻璃",
+        "浮雕",
+        "双耳瓶"
+      ],
+      "relations": [],
+      "body_lines": 33
+    },
+    {
+      "slug": "potters-wheel",
+      "path": "03-knowledge/units/works/potters-wheel.md",
+      "type": "work",
+      "title": "陶轮与快轮（约公元前 4000 年起）",
+      "name_en": "Potter's Wheel / Fast Wheel",
+      "sub_type": "machine",
+      "domain": "world-design-history",
+      "dimension": "W1",
+      "theme": "W1.4",
+      "secondary_themes": [
+        "W2.3"
+      ],
+      "role_in_theme": "case",
+      "confidence": "medium",
+      "consensus": "disputed",
+      "evidence_status": "source_backed",
+      "verification_level": "L3",
+      "chapter_confirmation": "unconfirmed",
+      "source_count": 1,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "制陶",
+        "机械装置",
+        "美索不达米亚",
+        "动能储存"
+      ],
+      "relations": [
+        {
+          "relation_type": "instantiates",
+          "target": "../../units/cultures/uruk-culture.md",
+          "target_type": "culture",
+          "note": "快轮是判别乌鲁克文化与奥贝德物质文化的技术标志。",
+          "evidence": "奥贝德和乌鲁克物质文化的主要区别在于是否引入了应用变速轮原理的制陶快轮（L31）",
+          "confidence": "high",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        }
+      ],
+      "body_lines": 30
+    },
+    {
+      "slug": "sumerian-cylinder-seal",
+      "path": "03-knowledge/units/works/sumerian-cylinder-seal.md",
+      "type": "work",
+      "title": "苏美尔圆柱印章（图 2.03，公元前 2350—前 2150 年）",
+      "name_en": "Sumerian Cylinder Seal (Fig. 2.03)",
+      "sub_type": "seal",
+      "domain": "world-design-history",
+      "dimension": "W5",
+      "theme": "W5.2",
+      "secondary_themes": [
+        "W4.4"
+      ],
+      "role_in_theme": "case",
+      "confidence": "medium",
+      "consensus": "tentative",
+      "evidence_status": "source_backed",
+      "verification_level": "L3",
+      "chapter_confirmation": "unconfirmed",
+      "source_count": 1,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "美索不达米亚",
+        "印章",
+        "所有权符号",
+        "图版"
+      ],
+      "relations": [
+        {
+          "relation_type": "located_at",
+          "target": "../../units/places/mesopotamia.md",
+          "target_type": "place",
+          "note": "印章属苏美尔—美索不达米亚的器物系统。",
+          "evidence": "大约公元前3400年，神庙档案管理者用硬岩为材料，以圆柱体的形式重新设计了印模（L54）",
+          "confidence": "medium",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        },
+        {
+          "relation_type": "source_of",
+          "target": "../../units/works/lydian-coin.md",
+          "target_type": "work",
+          "note": "本章明言硬币\"秉承于苏美尔印章的外形\"，并把印章视为价值符号系统的前身。",
+          "evidence": "硬币是价值的象征，可以用来交换货物和服务，它秉承于苏美尔印章的外形（L56）",
+          "confidence": "medium",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        }
+      ],
+      "body_lines": 33
+    },
+    {
+      "slug": "tutankhamun-folding-chair",
+      "path": "03-knowledge/units/works/tutankhamun-folding-chair.md",
+      "type": "work",
+      "title": "图坦卡蒙墓折叠椅（图 2.07，公元前 1333—前 1323 年）",
+      "name_en": "Folding Chair from Tutankhamun's Tomb (Fig. 2.07)",
+      "sub_type": "furniture",
+      "domain": "world-design-history",
+      "dimension": "W2",
+      "theme": "W2.2",
+      "secondary_themes": [
+        "W2.1"
+      ],
+      "role_in_theme": "case",
+      "confidence": "low",
+      "consensus": "disputed",
+      "evidence_status": "source_backed",
+      "verification_level": "L3",
+      "chapter_confirmation": "unconfirmed",
+      "source_count": 1,
+      "last_verified": "2026-12-07",
+      "review_due": "2027-12-07",
+      "tags": [
+        "古埃及",
+        "家具",
+        "可折叠",
+        "图版"
+      ],
+      "relations": [
+        {
+          "relation_type": "instantiates",
+          "target": "../../units/terms/folding-furniture.md",
+          "target_type": "term",
+          "note": "它是本章所记最早的可折叠家具实例，并引出同墓的折叠床。",
+          "evidence": "它是首个可折叠、便于携带的家具；第二，它是发现于图坦卡蒙墓中的折叠床，很可能首次将利用零散空间作为设计的一部分（L121）",
+          "confidence": "medium",
+          "relation_source": "explicit",
+          "review_status": "evidence_backed_relation"
+        }
+      ],
+      "body_lines": 32
+    }
+  ]
+}

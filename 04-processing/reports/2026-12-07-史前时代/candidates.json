@@ -1,0 +1,364 @@
+{
+ "source": "02-sources/margolin-world-design-history/ch01/original.md",
+ "generated": "2026-12-07",
+ "rules_version": "1.3.1",
+ "domain": "world-design-history",
+ "candidates": [
+  {
+   "surface": "《人类进化过程》",
+   "section": "简介",
+   "first_line": 15,
+   "hint": "著作/文献",
+   "type": "publication",
+   "type_zh": "出版物",
+   "sub_type": "monograph",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 10,
+   "margin": 7,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "《[^》]{1,40}》"
+    ],
+    "medium": [
+     "(论著|著作|一书|全书|书中|手稿|抄本|文献|图集|年鉴)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    15
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "10/3",
+   "runner_up": "procedure",
+   "context_len": 307
+  },
+  {
+   "surface": "任何文化",
+   "section": "石器时代的迁徙",
+   "first_line": 31,
+   "hint": "文化/文明",
+   "type": "culture",
+   "type_zh": "考古学文化",
+   "sub_type": "archaeological",
+   "decision": "hold",
+   "confidence": "high",
+   "score": 8,
+   "margin": 5,
+   "reason": "命中信号但关键要件缺失：culture_named_site、culture_assemblage",
+   "evidence": {
+    "strong": [],
+    "medium": [],
+    "veto": [],
+    "missing": [
+     "culture_named_site",
+     "culture_assemblage"
+    ]
+   },
+   "card_gaps": [
+    "type_site",
+    "dating"
+   ],
+   "occurrences": 1,
+   "lines": [
+    31
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "8/3",
+   "runner_up": "procedure",
+   "context_len": 204
+  },
+  {
+   "surface": "奥杜韦文化",
+   "section": "最早的工具",
+   "first_line": 37,
+   "hint": "文化/文明",
+   "type": "culture",
+   "type_zh": "考古学文化",
+   "sub_type": "archaeological",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 11,
+   "margin": 9,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(器物组合|石器|陶器|青铜器|铁器)"
+    ],
+    "medium": [
+     "(出土|陪葬|遗址|分布|类型|工业)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [
+    "type_site",
+    "dating"
+   ],
+   "occurrences": 4,
+   "lines": [
+    37,
+    39,
+    49
+   ],
+   "density": 0,
+   "has_figure": true,
+   "figures": [
+    "图1.01"
+   ],
+   "has_latin": false,
+   "buildable": true,
+   "ratio": "11/2",
+   "runner_up": "term",
+   "context_len": 117
+  },
+  {
+   "surface": "克里斯蒂安斯泰恩森·托姆森",
+   "section": "最早的工具",
+   "first_line": 65,
+   "hint": "人物（带生卒）",
+   "type": null,
+   "type_zh": null,
+   "sub_type": "technological",
+   "decision": "reject",
+   "confidence": "low",
+   "score": 2,
+   "margin": 0,
+   "reason": "最高分 2 < 门槛 4，证据不足以成类",
+   "evidence": {
+    "strong": [
+     "(器物组合|石器|陶器|青铜器|铁器)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": [
+     "culture_named_site"
+    ]
+   },
+   "card_gaps": [
+    "type_site",
+    "dating"
+   ],
+   "occurrences": 1,
+   "lines": [
+    65
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "2/2",
+   "runner_up": "person",
+   "context_len": 327
+  },
+  {
+   "surface": "丹麦国家博物馆",
+   "section": "最早的工具",
+   "first_line": 65,
+   "hint": "机构",
+   "type": "institution",
+   "type_zh": "机构/组织",
+   "sub_type": "museum",
+   "decision": "hold",
+   "confidence": "high",
+   "score": 10,
+   "margin": 5,
+   "reason": "命中信号但关键要件缺失：institution_persist",
+   "evidence": {
+    "strong": [
+     "(工厂|工坊|作坊|学校|学院|博物馆|图书馆|档案馆|行会|公会|修道院)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": [
+     "institution_persist"
+    ]
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    65
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "10/5",
+   "runner_up": "person",
+   "context_len": 327
+  },
+  {
+   "surface": "东南亚文化",
+   "section": "最早的工具",
+   "first_line": 75,
+   "hint": "文化/文明",
+   "type": "culture",
+   "type_zh": "考古学文化",
+   "sub_type": "archaeological",
+   "decision": "hold",
+   "confidence": "high",
+   "score": 10,
+   "margin": 7,
+   "reason": "命中信号但关键要件缺失：culture_named_site",
+   "evidence": {
+    "strong": [
+     "(器物组合|石器|陶器|青铜器|铁器)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": [
+     "culture_named_site"
+    ]
+   },
+   "card_gaps": [
+    "type_site",
+    "dating"
+   ],
+   "occurrences": 1,
+   "lines": [
+    75
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "10/3",
+   "runner_up": "procedure",
+   "context_len": 259
+  },
+  {
+   "surface": "绳文文化",
+   "section": "最早的工具",
+   "first_line": 80,
+   "hint": "文化/文明",
+   "type": "culture",
+   "type_zh": "考古学文化",
+   "sub_type": "archaeological",
+   "decision": "hold",
+   "confidence": "high",
+   "score": 8,
+   "margin": 6,
+   "reason": "命中信号但关键要件缺失：culture_named_site、culture_assemblage",
+   "evidence": {
+    "strong": [],
+    "medium": [],
+    "veto": [],
+    "missing": [
+     "culture_named_site",
+     "culture_assemblage"
+    ]
+   },
+   "card_gaps": [
+    "type_site",
+    "dating"
+   ],
+   "occurrences": 1,
+   "lines": [
+    80
+   ],
+   "density": 1,
+   "has_figure": true,
+   "figures": [
+    "图1.05"
+   ],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "8/2",
+   "runner_up": "work",
+   "context_len": 32
+  },
+  {
+   "surface": "各个文化",
+   "section": "最早的工具",
+   "first_line": 83,
+   "hint": "文化/文明",
+   "type": "culture",
+   "type_zh": "考古学文化",
+   "sub_type": "archaeological",
+   "decision": "hold",
+   "confidence": "high",
+   "score": 10,
+   "margin": 7,
+   "reason": "命中信号但关键要件缺失：culture_named_site",
+   "evidence": {
+    "strong": [
+     "(器物组合|石器|陶器|青铜器|铁器)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": [
+     "culture_named_site"
+    ]
+   },
+   "card_gaps": [
+    "type_site",
+    "dating"
+   ],
+   "occurrences": 1,
+   "lines": [
+    83
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "10/3",
+   "runner_up": "procedure",
+   "context_len": 487
+  },
+  {
+   "surface": "岩石文化",
+   "section": "洞穴和岩石绘画",
+   "first_line": 87,
+   "hint": "文化/文明",
+   "type": "culture",
+   "type_zh": "考古学文化",
+   "sub_type": "archaeological",
+   "decision": "hold",
+   "confidence": "high",
+   "score": 8,
+   "margin": 6,
+   "reason": "命中信号但关键要件缺失：culture_assemblage",
+   "evidence": {
+    "strong": [],
+    "medium": [],
+    "veto": [],
+    "missing": [
+     "culture_assemblage"
+    ]
+   },
+   "card_gaps": [
+    "type_site",
+    "dating"
+   ],
+   "occurrences": 1,
+   "lines": [
+    87
+   ],
+   "density": 1,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "8/2",
+   "runner_up": "procedure",
+   "context_len": 403
+  }
+ ]
+}

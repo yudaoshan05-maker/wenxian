@@ -1,0 +1,58 @@
+doc_id: margolin-world-design-history
+title: 世界设计史（中译本，第 I 卷）
+creator: 马格林（Victor Margolin）
+year: unknown
+publisher: unknown
+kind: monograph
+language: zh
+original_language: en
+local_copy: 02-sources/margolin-world-design-history/
+bibliographic_status: incomplete
+bibliographic_note: >-
+  本机材料（正文与作者序）可确认作者为马格林、书名为《世界设计史》，但中译本的
+  译者、出版社、出版年未出现在已解析文本中。不据推测填写，待补版权页。
+chapters:
+  - id: ch04
+    title: 中世纪欧洲和伊斯兰世界
+    file: ch04/original.md
+    lines: 250
+    chars: 20841
+  - id: ch05
+    title: 亚洲、非洲和美洲
+    file: ch05/original.md
+    lines: 269
+    chars: 18918
+  - id: ch06
+    title: 欧洲文艺复兴与奥斯曼帝国
+    file: ch06/original.md
+    lines: 760
+    chars: 60841
+    ocr_note: 原始 OCR 照录，未经 optimize_md.py；图版页书影文字不作正文取证。
+  - id: ch07
+    title: 文化的交汇
+    file: ch07/original.md
+    lines: 571
+    chars: 38708
+    ocr_note: >-
+      原始 OCR 照录。图版页书影 OCR（L75-L135、L161-L171、L216-L237、
+      L253-L327、L458-L469）不是正文、不作取证；跨图注断句照录不拼接；
+      L414 有缺字占位 $^{2}$，L426 串入页码「165」，均照录。
+  - id: ch01
+    title: 史前时代
+    file: ch01/original.md
+    lines: 113
+    chars: 24722
+    ocr_issues:
+      - 第11行 "就像我" 后断句，标为〔原文此处缺字〕
+      - 第25行 段首缺字，标为〔原文此处缺字〕
+      - 第93行 "它们是根" 后缺字
+      - 第99行 "据" 后疑有讹误
+    figures:
+      - {id: "1.01", caption: 玛卡龚杜雷出土的奥杜韦文化砍斫器，埃塞俄比亚, line: 49, image: images/c27ed73127f7fc6e92dac37dff0cbdfe39cd030d6a2012291aa6eaa5c956574d.jpg}
+      - {id: "1.02", caption: 阿舍利手斧，公元前500,000至公元前300,000年间, line: 53, image: images/b56b17399b9d1cc8265926975bc72b1b0a6121424357c8170859813fb7ebd598.jpg}
+      - {id: "1.03", caption: 奥瑞纳 Mode 4 工具，公元前37,000至公元前28,000年间, line: 56, image: images/5e918fd0b320121cc10929d2749f87c2cab91b328eba954e94f6fe8e0f6d8bfc.jpg}
+      - {id: "1.04", caption: 绿岩斧，兰代尔派克斧头工场产品，新石器时代 前3500—前2100, line: 70, image: images/37bc99d435ca44ebff064542ff9a0729bebfc9c852c01d8978abca5ba07dcefa.jpg}
+      - {id: "1.05", caption: 陶制炊具，早期绳文文化时期，约公元前5000年，大英博物馆, line: 80, image: images/74decb87948dde8d37d90f5f65ea924deae0c8f9c7f412fde1431b003f27d3b1.jpg}
+acquired: 2026-12-07
+acquisition: user-provided (桌面既有 OCR 成果，非本次重新扫描)
+rights_note: 仅作研究引用与内部知识组织，不重新发布原文

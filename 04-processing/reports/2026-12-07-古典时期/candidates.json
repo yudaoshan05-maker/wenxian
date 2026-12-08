@@ -1,0 +1,2990 @@
+{
+ "source": "02-sources/margolin-world-design-history/ch03/original.md",
+ "generated": "2026-12-07",
+ "rules_version": "1.3.0",
+ "domain": "world-design-history",
+ "candidates": [
+  {
+   "surface": "希腊罗马文明",
+   "section": "简介",
+   "first_line": 6,
+   "hint": "文化/文明",
+   "type": "culture",
+   "type_zh": "考古学文化",
+   "sub_type": null,
+   "decision": "accept",
+   "confidence": "medium",
+   "score": 11,
+   "margin": 3,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(器物组合|石器|陶器|青铜器|铁器)"
+    ],
+    "medium": [
+     "(出土|陪葬|遗址|分布|类型|工业)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [
+    "type_site",
+    "dating"
+   ],
+   "occurrences": 1,
+   "lines": [
+    6
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "11/8",
+   "runner_up": "civilization",
+   "context_len": 223
+  },
+  {
+   "surface": "青铜器铸造",
+   "section": "简介",
+   "first_line": 6,
+   "hint": "工艺",
+   "type": "procedure",
+   "type_zh": "工艺/操作序列",
+   "sub_type": "metal_casting",
+   "decision": "hold",
+   "confidence": "high",
+   "score": 9,
+   "margin": 4,
+   "reason": "命中信号但关键要件缺失：procedure_steps",
+   "evidence": {
+    "strong": [
+     "(铸造|锻造|吹制|雕刻|烧制|模制|压制|编织)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": [
+     "procedure_steps"
+    ]
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    6
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/5",
+   "runner_up": "person",
+   "context_len": 223
+  },
+  {
+   "surface": "《理想国》",
+   "section": "简介",
+   "first_line": 8,
+   "hint": "著作/文献",
+   "type": "publication",
+   "type_zh": "出版物",
+   "sub_type": "monograph",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 10,
+   "margin": 9,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "《[^》]{1,40}》"
+    ],
+    "medium": [
+     "(论著|著作|一书|全书|书中|手稿|抄本|文献|图集|年鉴)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    8
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "10/1",
+   "runner_up": "person",
+   "context_len": 134
+  },
+  {
+   "surface": "希腊文化",
+   "section": "简介",
+   "first_line": 10,
+   "hint": "文化/文明",
+   "type": "culture",
+   "type_zh": "考古学文化",
+   "sub_type": "archaeological_culture",
+   "decision": "hold",
+   "confidence": "high",
+   "score": 8,
+   "margin": 6,
+   "reason": "命中信号但关键要件缺失：culture_named_site",
+   "evidence": {
+    "strong": [],
+    "medium": [],
+    "veto": [],
+    "missing": [
+     "culture_named_site"
+    ]
+   },
+   "card_gaps": [
+    "type_site",
+    "dating"
+   ],
+   "occurrences": 5,
+   "lines": [
+    10,
+    14,
+    26,
+    36,
+    64
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "8/2",
+   "runner_up": "procedure",
+   "context_len": 261
+  },
+  {
+   "surface": "罗马帝国",
+   "section": "简介",
+   "first_line": 14,
+   "hint": "政治体",
+   "type": "polity",
+   "type_zh": "政治体",
+   "sub_type": "empire",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 11,
+   "margin": 9,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(王朝|帝国|王国|城邦|法老|皇帝|大帝)"
+    ],
+    "medium": [
+     "(疆域|领土|首都|都城|臣民|行政|法律体系|税收|分封)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [
+    "polity_form",
+    "period"
+   ],
+   "occurrences": 10,
+   "lines": [
+    14,
+    16,
+    74,
+    118,
+    124,
+    126,
+    134
+   ],
+   "density": 1,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": true,
+   "ratio": "11/2",
+   "runner_up": "term",
+   "context_len": 305
+  },
+  {
+   "surface": "征战军队并维护帝国",
+   "section": "简介",
+   "first_line": 16,
+   "hint": "政治体",
+   "type": "polity",
+   "type_zh": "政治体",
+   "sub_type": "empire",
+   "decision": "hold",
+   "confidence": "high",
+   "score": 11,
+   "margin": 9,
+   "reason": "命中信号但关键要件缺失：polity_period",
+   "evidence": {
+    "strong": [
+     "(王朝|帝国|王国|城邦|法老|皇帝|大帝)"
+    ],
+    "medium": [
+     "(疆域|领土|首都|都城|臣民|行政|法律体系|税收|分封)"
+    ],
+    "veto": [],
+    "missing": [
+     "polity_period"
+    ]
+   },
+   "card_gaps": [
+    "polity_form",
+    "period"
+   ],
+   "occurrences": 1,
+   "lines": [
+    16
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "11/2",
+   "runner_up": "term",
+   "context_len": 237
+  },
+  {
+   "surface": "罗马文明",
+   "section": "简介",
+   "first_line": 20,
+   "hint": "文化/文明",
+   "type": "civilization",
+   "type_zh": "文明",
+   "sub_type": "classical",
+   "decision": "hold",
+   "confidence": "medium",
+   "score": 8,
+   "margin": 2,
+   "reason": "命中信号但关键要件缺失：culture_named_site",
+   "evidence": {
+    "strong": [
+     "(文明)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    20
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "8/8",
+   "runner_up": "civilization",
+   "context_len": 179
+  },
+  {
+   "surface": "陶土花瓶",
+   "section": "希腊手工艺品及发明",
+   "first_line": 26,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "vessel",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 11,
+   "margin": 9,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)",
+     "(彩图|图\\s?\\d+\\.\\d+)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    26
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "11/2",
+   "runner_up": "procedure",
+   "context_len": 231
+  },
+  {
+   "surface": "水壶",
+   "section": "希腊手工艺品及发明",
+   "first_line": 26,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "vessel",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 11,
+   "margin": 9,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)",
+     "(彩图|图\\s?\\d+\\.\\d+)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    26
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "11/2",
+   "runner_up": "procedure",
+   "context_len": 231
+  },
+  {
+   "surface": "希腊雅典赤陶基里克斯",
+   "section": "希腊手工艺品及发明",
+   "first_line": 31,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "vessel",
+   "decision": "accept",
+   "confidence": "low",
+   "score": 4,
+   "margin": 0,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)",
+     "(彩图|图\\s?\\d+\\.\\d+)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    31
+   ],
+   "density": 1,
+   "has_figure": true,
+   "figures": [
+    "图3.01"
+   ],
+   "has_latin": false,
+   "buildable": true,
+   "ratio": "4/4",
+   "runner_up": "work",
+   "context_len": 78
+  },
+  {
+   "surface": "陶器烧制",
+   "section": "希腊手工艺品及发明",
+   "first_line": 34,
+   "hint": "工艺",
+   "type": "procedure",
+   "type_zh": "工艺/操作序列",
+   "sub_type": "ceramic_forming",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 11,
+   "margin": 6,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(技术|工艺|工序|流程|制法)",
+     "(铸造|锻造|吹制|雕刻|烧制|模制|压制|编织)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    34
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "11/5",
+   "runner_up": "person",
+   "context_len": 363
+  },
+  {
+   "surface": "工厂铸造",
+   "section": "希腊手工艺品及发明",
+   "first_line": 34,
+   "hint": "工艺",
+   "type": "procedure",
+   "type_zh": "工艺/操作序列",
+   "sub_type": "metal_casting",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 11,
+   "margin": 6,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(技术|工艺|工序|流程|制法)",
+     "(铸造|锻造|吹制|雕刻|烧制|模制|压制|编织)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    34
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "11/5",
+   "runner_up": "person",
+   "context_len": 363
+  },
+  {
+   "surface": "克里斯莫斯椅",
+   "section": "希腊手工艺品及发明",
+   "first_line": 36,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "furniture",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 11,
+   "margin": 7,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)",
+     "(彩图|图\\s?\\d+\\.\\d+)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 5,
+   "lines": [
+    36,
+    38,
+    43,
+    46
+   ],
+   "density": 0,
+   "has_figure": true,
+   "figures": [
+    "图3.02"
+   ],
+   "has_latin": false,
+   "buildable": true,
+   "ratio": "11/4",
+   "runner_up": "polity",
+   "context_len": 130
+  },
+  {
+   "surface": "座椅",
+   "section": "希腊手工艺品及发明",
+   "first_line": 38,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "furniture",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 11,
+   "margin": 8,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)",
+     "(彩图|图\\s?\\d+\\.\\d+)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    38
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "11/3",
+   "runner_up": "building",
+   "context_len": 133
+  },
+  {
+   "surface": "曲形椅",
+   "section": "希腊手工艺品及发明",
+   "first_line": 38,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "furniture",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 11,
+   "margin": 8,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)",
+     "(彩图|图\\s?\\d+\\.\\d+)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    38
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "11/3",
+   "runner_up": "building",
+   "context_len": 133
+  },
+  {
+   "surface": "赫格索（Hegeso）石碑",
+   "section": "希腊手工艺品及发明",
+   "first_line": 43,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "sculpture",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 11,
+   "margin": 10,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)",
+     "(彩图|图\\s?\\d+\\.\\d+)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    43
+   ],
+   "density": 1,
+   "has_figure": true,
+   "figures": [
+    "图3.02"
+   ],
+   "has_latin": true,
+   "buildable": true,
+   "ratio": "11/1",
+   "runner_up": "event",
+   "context_len": 41
+  },
+  {
+   "surface": "折叠椅",
+   "section": "希腊手工艺品及发明",
+   "first_line": 46,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "furniture",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 7,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    46
+   ],
+   "density": 2,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": true,
+   "ratio": "9/2",
+   "runner_up": "concept",
+   "context_len": 282
+  },
+  {
+   "surface": "X型折叠椅",
+   "section": "希腊手工艺品及发明",
+   "first_line": 46,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "furniture",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 7,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 2,
+   "lines": [
+    46,
+    82
+   ],
+   "density": 1,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": true,
+   "ratio": "9/2",
+   "runner_up": "concept",
+   "context_len": 282
+  },
+  {
+   "surface": "《气体力学》",
+   "section": "希腊手工艺品及发明",
+   "first_line": 48,
+   "hint": "著作/文献",
+   "type": "publication",
+   "type_zh": "出版物",
+   "sub_type": "monograph",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 10,
+   "margin": 6,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "《[^》]{1,40}》"
+    ],
+    "medium": [
+     "(论著|著作|一书|全书|书中|手稿|抄本|文献|图集|年鉴)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 2,
+   "lines": [
+    48,
+    140
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": true,
+   "ratio": "10/4",
+   "runner_up": "work",
+   "context_len": 593
+  },
+  {
+   "surface": "《折光仪》",
+   "section": "希腊手工艺品及发明",
+   "first_line": 48,
+   "hint": "著作/文献",
+   "type": "publication",
+   "type_zh": "出版物",
+   "sub_type": "monograph",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 10,
+   "margin": 6,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "《[^》]{1,40}》"
+    ],
+    "medium": [
+     "(论著|著作|一书|全书|书中|手稿|抄本|文献|图集|年鉴)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    48
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "10/4",
+   "runner_up": "work",
+   "context_len": 593
+  },
+  {
+   "surface": "《弹弩》",
+   "section": "希腊手工艺品及发明",
+   "first_line": 48,
+   "hint": "著作/文献",
+   "type": "publication",
+   "type_zh": "出版物",
+   "sub_type": "monograph",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 10,
+   "margin": 6,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "《[^》]{1,40}》"
+    ],
+    "medium": [
+     "(论著|著作|一书|全书|书中|手稿|抄本|文献|图集|年鉴)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    48
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "10/4",
+   "runner_up": "work",
+   "context_len": 593
+  },
+  {
+   "surface": "《力学》",
+   "section": "希腊手工艺品及发明",
+   "first_line": 48,
+   "hint": "著作/文献",
+   "type": "publication",
+   "type_zh": "出版物",
+   "sub_type": "monograph",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 10,
+   "margin": 6,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "《[^》]{1,40}》"
+    ],
+    "medium": [
+     "(论著|著作|一书|全书|书中|手稿|抄本|文献|图集|年鉴)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 2,
+   "lines": [
+    48
+   ],
+   "density": 1,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": true,
+   "ratio": "10/4",
+   "runner_up": "work",
+   "context_len": 593
+  },
+  {
+   "surface": "菲隆",
+   "section": "希腊手工艺品及发明",
+   "first_line": 48,
+   "hint": "人物（带生卒）",
+   "type": "person",
+   "type_zh": "人物",
+   "sub_type": "inventor",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 8,
+   "margin": 4,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [],
+    "medium": [
+     "(发明家|建筑师|雕刻家|画家|陶艺家|工程师|学者|作家|国王|法老|皇帝|大帝|哲学家|抄写员|石匠|护士|统计学家|考古学家)",
+     "(设计|发明|撰写|著|创作|绘制|提出)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 2,
+   "lines": [
+    48,
+    138
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": true,
+   "ratio": "8/4",
+   "runner_up": "work",
+   "context_len": 593
+  },
+  {
+   "surface": "特西比乌斯",
+   "section": "希腊手工艺品及发明",
+   "first_line": 48,
+   "hint": "人物（带生卒）",
+   "type": "person",
+   "type_zh": "人物",
+   "sub_type": "inventor",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 8,
+   "margin": 4,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [],
+    "medium": [
+     "(发明家|建筑师|雕刻家|画家|陶艺家|工程师|学者|作家|国王|法老|皇帝|大帝|哲学家|抄写员|石匠|护士|统计学家|考古学家)",
+     "(设计|发明|撰写|著|创作|绘制|提出)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    48
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "8/4",
+   "runner_up": "work",
+   "context_len": 593
+  },
+  {
+   "surface": "阿基米德",
+   "section": "希腊手工艺品及发明",
+   "first_line": 48,
+   "hint": "人物（带生卒）",
+   "type": "person",
+   "type_zh": "人物",
+   "sub_type": "inventor",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 8,
+   "margin": 4,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [],
+    "medium": [
+     "(发明家|建筑师|雕刻家|画家|陶艺家|工程师|学者|作家|国王|法老|皇帝|大帝|哲学家|抄写员|石匠|护士|统计学家|考古学家)",
+     "(设计|发明|撰写|著|创作|绘制|提出)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    48
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "8/4",
+   "runner_up": "work",
+   "context_len": 593
+  },
+  {
+   "surface": "希罗",
+   "section": "希腊手工艺品及发明",
+   "first_line": 48,
+   "hint": "人物（带生卒）",
+   "type": "person",
+   "type_zh": "人物",
+   "sub_type": "inventor",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 8,
+   "margin": 4,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [],
+    "medium": [
+     "(发明家|建筑师|雕刻家|画家|陶艺家|工程师|学者|作家|国王|法老|皇帝|大帝|哲学家|抄写员|石匠|护士|统计学家|考古学家)",
+     "(设计|发明|撰写|著|创作|绘制|提出)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    48
+   ],
+   "density": 2,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": true,
+   "ratio": "8/4",
+   "runner_up": "work",
+   "context_len": 593
+  },
+  {
+   "surface": "汽转球",
+   "section": "希腊手工艺品及发明",
+   "first_line": 48,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "machine",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 11,
+   "margin": 6,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)",
+     "(彩图|图\\s?\\d+\\.\\d+)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 2,
+   "lines": [
+    48
+   ],
+   "density": 1,
+   "has_figure": true,
+   "figures": [
+    "图3.03"
+   ],
+   "has_latin": false,
+   "buildable": true,
+   "ratio": "11/5",
+   "runner_up": "person",
+   "context_len": 593
+  },
+  {
+   "surface": "古代中东文明",
+   "section": "希腊手工艺品及发明",
+   "first_line": 58,
+   "hint": "文化/文明",
+   "type": "civilization",
+   "type_zh": "文明",
+   "sub_type": "classical",
+   "decision": "hold",
+   "confidence": "medium",
+   "score": 8,
+   "margin": 2,
+   "reason": "命中信号但关键要件缺失：culture_named_site",
+   "evidence": {
+    "strong": [
+     "(文明)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    58
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "8/8",
+   "runner_up": "civilization",
+   "context_len": 166
+  },
+  {
+   "surface": "龟盾",
+   "section": "希腊手工艺品及发明",
+   "first_line": 58,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "armor",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 5,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    58
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/4",
+   "runner_up": "person",
+   "context_len": 166
+  },
+  {
+   "surface": "音标字母",
+   "section": "希腊文字",
+   "first_line": 64,
+   "hint": "文字/术语",
+   "type": "term",
+   "type_zh": "术语/概念/系统",
+   "sub_type": "writing_system",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 8,
+   "margin": 6,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(字母表|字母|文字|字体|文字系统)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    64
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "8/2",
+   "runner_up": "polity",
+   "context_len": 174
+  },
+  {
+   "surface": "腓尼基字母",
+   "section": "希腊文字",
+   "first_line": 64,
+   "hint": "文字/术语",
+   "type": "term",
+   "type_zh": "术语/概念/系统",
+   "sub_type": "writing_system",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 8,
+   "margin": 6,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(字母表|字母|文字|字体|文字系统)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    64
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "8/2",
+   "runner_up": "polity",
+   "context_len": 174
+  },
+  {
+   "surface": "安色尔字体",
+   "section": "希腊文字",
+   "first_line": 66,
+   "hint": "文字/术语",
+   "type": "term",
+   "type_zh": "术语/概念/系统",
+   "sub_type": "writing_system",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 6,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(字母表|字母|文字|字体|文字系统)"
+    ],
+    "medium": [
+     "(称为|被称为|指的是|定义为)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    66
+   ],
+   "density": 0,
+   "has_figure": true,
+   "figures": [
+    "图3.04"
+   ],
+   "has_latin": false,
+   "buildable": true,
+   "ratio": "9/3",
+   "runner_up": "archive",
+   "context_len": 255
+  },
+  {
+   "surface": "圆形文字",
+   "section": "希腊文字",
+   "first_line": 66,
+   "hint": "文字/术语",
+   "type": "term",
+   "type_zh": "术语/概念/系统",
+   "sub_type": "writing_system",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 6,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(字母表|字母|文字|字体|文字系统)"
+    ],
+    "medium": [
+     "(称为|被称为|指的是|定义为)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    66
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/3",
+   "runner_up": "archive",
+   "context_len": 255
+  },
+  {
+   "surface": "拉丁字母",
+   "section": "希腊文字",
+   "first_line": 66,
+   "hint": "文字/术语",
+   "type": "term",
+   "type_zh": "术语/概念/系统",
+   "sub_type": "writing_system",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 6,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(字母表|字母|文字|字体|文字系统)"
+    ],
+    "medium": [
+     "(称为|被称为|指的是|定义为)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    66
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/3",
+   "runner_up": "archive",
+   "context_len": 255
+  },
+  {
+   "surface": "门楣上雕刻",
+   "section": "希腊文字",
+   "first_line": 69,
+   "hint": "工艺",
+   "type": "person",
+   "type_zh": "人物",
+   "sub_type": "ruler",
+   "decision": "hold",
+   "confidence": "medium",
+   "score": 4,
+   "margin": 2,
+   "reason": "命中信号但关键要件缺失：person_identity",
+   "evidence": {
+    "strong": [],
+    "medium": [
+     "(发明家|建筑师|雕刻家|画家|陶艺家|工程师|学者|作家|国王|法老|皇帝|大帝|哲学家|抄写员|石匠|护士|统计学家|考古学家)"
+    ],
+    "veto": [],
+    "missing": [
+     "person_identity"
+    ]
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    69
+   ],
+   "density": 1,
+   "has_figure": true,
+   "figures": [
+    "图3.04"
+   ],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "4/2",
+   "runner_up": "polity",
+   "context_len": 36
+  },
+  {
+   "surface": "锻造",
+   "section": "罗马工艺品及工程建造",
+   "first_line": 74,
+   "hint": "工艺",
+   "type": "procedure",
+   "type_zh": "工艺/操作序列",
+   "sub_type": "metal_casting",
+   "decision": "hold",
+   "confidence": "high",
+   "score": 12,
+   "margin": 9,
+   "reason": "命中信号但关键要件缺失：procedure_steps",
+   "evidence": {
+    "strong": [
+     "(技术|工艺|工序|流程|制法)",
+     "(铸造|锻造|吹制|雕刻|烧制|模制|压制|编织)"
+    ],
+    "medium": [
+     "(材料|温度|模具|工具)"
+    ],
+    "veto": [],
+    "missing": [
+     "procedure_steps"
+    ]
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    74
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "12/3",
+   "runner_up": "person",
+   "context_len": 157
+  },
+  {
+   "surface": "直轮水磨",
+   "section": "罗马工艺品及工程建造",
+   "first_line": 74,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "machine",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 4,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    74
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/5",
+   "runner_up": "procedure",
+   "context_len": 157
+  },
+  {
+   "surface": "克罗斯比·加勒特头盔",
+   "section": "罗马工艺品及工程建造",
+   "first_line": 76,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "armor",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 5,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    76
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/4",
+   "runner_up": "event",
+   "context_len": 263
+  },
+  {
+   "surface": "青铜阅兵头盔",
+   "section": "罗马工艺品及工程建造",
+   "first_line": 76,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "armor",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 5,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    76
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/4",
+   "runner_up": "event",
+   "context_len": 263
+  },
+  {
+   "surface": "装甲工厂",
+   "section": "罗马工艺品及工程建造",
+   "first_line": 76,
+   "hint": "机构",
+   "type": "institution",
+   "type_zh": "机构/组织",
+   "sub_type": "workshop",
+   "decision": "hold",
+   "confidence": "high",
+   "score": 10,
+   "margin": 6,
+   "reason": "命中信号但关键要件缺失：institution_persist",
+   "evidence": {
+    "strong": [
+     "(工厂|工坊|作坊|学校|学院|博物馆|图书馆|档案馆|行会|公会|修道院)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": [
+     "institution_persist"
+    ]
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    76
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "10/4",
+   "runner_up": "event",
+   "context_len": 263
+  },
+  {
+   "surface": "投射工具床",
+   "section": "罗马工艺品及工程建造",
+   "first_line": 78,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "furniture",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 8,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    78
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/1",
+   "runner_up": "procedure",
+   "context_len": 184
+  },
+  {
+   "surface": "战剑",
+   "section": "罗马工艺品及工程建造",
+   "first_line": 80,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "weapon",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 4,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    80
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/5",
+   "runner_up": "procedure",
+   "context_len": 230
+  },
+  {
+   "surface": "金属器件还需经过车床",
+   "section": "罗马工艺品及工程建造",
+   "first_line": 80,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "furniture",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 4,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    80
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/5",
+   "runner_up": "procedure",
+   "context_len": 230
+  },
+  {
+   "surface": "青铜雕刻",
+   "section": "罗马工艺品及工程建造",
+   "first_line": 82,
+   "hint": "工艺",
+   "type": "person",
+   "type_zh": "人物",
+   "sub_type": null,
+   "decision": "hold",
+   "confidence": "medium",
+   "score": 4,
+   "margin": 2,
+   "reason": "命中信号但关键要件缺失：person_identity",
+   "evidence": {
+    "strong": [],
+    "medium": [
+     "(设计|发明|撰写|著|创作|绘制|提出)"
+    ],
+    "veto": [],
+    "missing": [
+     "person_identity"
+    ]
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    82
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "4/2",
+   "runner_up": "culture",
+   "context_len": 330
+  },
+  {
+   "surface": "如克里斯莫斯椅",
+   "section": "罗马工艺品及工程建造",
+   "first_line": 82,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "furniture",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 7,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    82
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/2",
+   "runner_up": "culture",
+   "context_len": 330
+  },
+  {
+   "surface": "克尔利斯椅",
+   "section": "罗马工艺品及工程建造",
+   "first_line": 82,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "furniture",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 7,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    82
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/2",
+   "runner_up": "culture",
+   "context_len": 330
+  },
+  {
+   "surface": "玻璃吹制",
+   "section": "罗马工艺品及工程建造",
+   "first_line": 84,
+   "hint": "工艺",
+   "type": "procedure",
+   "type_zh": "工艺/操作序列",
+   "sub_type": "glassblowing",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 12,
+   "margin": 8,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(技术|工艺|工序|流程|制法)",
+     "(铸造|锻造|吹制|雕刻|烧制|模制|压制|编织)"
+    ],
+    "medium": [
+     "(将|把).{0,16}(放|置|加热|浇|吹|锤|磨|切|压)",
+     "(材料|温度|模具|工具)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    84
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "12/4",
+   "runner_up": "person",
+   "context_len": 219
+  },
+  {
+   "surface": "玻璃上雕刻",
+   "section": "罗马工艺品及工程建造",
+   "first_line": 84,
+   "hint": "工艺",
+   "type": "procedure",
+   "type_zh": "工艺/操作序列",
+   "sub_type": "glassblowing",
+   "decision": "hold",
+   "confidence": "low",
+   "score": 5,
+   "margin": 1,
+   "reason": "与「作品/器物」同分或分差 1 < 2，需人工裁定边界",
+   "evidence": {
+    "strong": [
+     "(技术|工艺|工序|流程|制法)",
+     "(铸造|锻造|吹制|雕刻|烧制|模制|压制|编织)"
+    ],
+    "medium": [
+     "(将|把).{0,16}(放|置|加热|浇|吹|锤|磨|切|压)",
+     "(材料|温度|模具|工具)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    84
+   ],
+   "density": 0,
+   "has_figure": true,
+   "figures": [
+    "图3.05"
+   ],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "5/4",
+   "runner_up": "person",
+   "context_len": 219
+  },
+  {
+   "surface": "波特兰花瓶",
+   "section": "罗马工艺品及工程建造",
+   "first_line": 84,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "vessel",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 11,
+   "margin": 6,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)",
+     "(彩图|图\\s?\\d+\\.\\d+)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 3,
+   "lines": [
+    84,
+    88,
+    92
+   ],
+   "density": 0,
+   "has_figure": true,
+   "figures": [
+    "图3.05"
+   ],
+   "has_latin": false,
+   "buildable": true,
+   "ratio": "11/5",
+   "runner_up": "procedure",
+   "context_len": 219
+  },
+  {
+   "surface": "紫罗兰双耳瓶",
+   "section": "罗马工艺品及工程建造",
+   "first_line": 84,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "vessel",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 11,
+   "margin": 6,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)",
+     "(彩图|图\\s?\\d+\\.\\d+)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    84
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "11/5",
+   "runner_up": "procedure",
+   "context_len": 219
+  },
+  {
+   "surface": "庞贝（Pompeii）古城",
+   "section": "罗马标识、海报及字体",
+   "first_line": 98,
+   "hint": "地点",
+   "type": "place",
+   "type_zh": "地点",
+   "sub_type": "city",
+   "decision": "accept",
+   "confidence": "medium",
+   "score": 6,
+   "margin": 4,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    98
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": true,
+   "buildable": false,
+   "ratio": "6/2",
+   "runner_up": "work",
+   "context_len": 256
+  },
+  {
+   "surface": "赫库兰尼姆古城",
+   "section": "罗马标识、海报及字体",
+   "first_line": 98,
+   "hint": "地点",
+   "type": "place",
+   "type_zh": "地点",
+   "sub_type": "city",
+   "decision": "accept",
+   "confidence": "medium",
+   "score": 6,
+   "margin": 4,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 2,
+   "lines": [
+    98,
+    118
+   ],
+   "density": 0,
+   "has_figure": true,
+   "figures": [
+    "图3.07"
+   ],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "6/2",
+   "runner_up": "work",
+   "context_len": 256
+  },
+  {
+   "surface": "斗剑",
+   "section": "罗马标识、海报及字体",
+   "first_line": 102,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "weapon",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 5,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    102
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/4",
+   "runner_up": "person",
+   "context_len": 239
+  },
+  {
+   "surface": "方形大写字母",
+   "section": "罗马标识、海报及字体",
+   "first_line": 104,
+   "hint": "文字/术语",
+   "type": "term",
+   "type_zh": "术语/概念/系统",
+   "sub_type": "writing_system",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 7,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(字母表|字母|文字|字体|文字系统)"
+    ],
+    "medium": [
+     "(称为|被称为|指的是|定义为)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    104
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/2",
+   "runner_up": "procedure",
+   "context_len": 191
+  },
+  {
+   "surface": "罗马字母",
+   "section": "罗马标识、海报及字体",
+   "first_line": 104,
+   "hint": "文字/术语",
+   "type": "term",
+   "type_zh": "术语/概念/系统",
+   "sub_type": "writing_system",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 7,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(字母表|字母|文字|字体|文字系统)"
+    ],
+    "medium": [
+     "(称为|被称为|指的是|定义为)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    104
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/2",
+   "runner_up": "procedure",
+   "context_len": 191
+  },
+  {
+   "surface": "字母雕刻",
+   "section": "罗马标识、海报及字体",
+   "first_line": 104,
+   "hint": "工艺",
+   "type": "person",
+   "type_zh": "人物",
+   "sub_type": "architect",
+   "decision": "hold",
+   "confidence": "medium",
+   "score": 5,
+   "margin": 2,
+   "reason": "命中信号但关键要件缺失：person_identity",
+   "evidence": {
+    "strong": [],
+    "medium": [
+     "(发明家|建筑师|雕刻家|画家|陶艺家|工程师|学者|作家|国王|法老|皇帝|大帝|哲学家|抄写员|石匠|护士|统计学家|考古学家)",
+     "(设计|发明|撰写|著|创作|绘制|提出)"
+    ],
+    "veto": [],
+    "missing": [
+     "person_identity"
+    ]
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    104
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "5/3",
+   "runner_up": "term",
+   "context_len": 191
+  },
+  {
+   "surface": "库迈字母",
+   "section": "罗马标识、海报及字体",
+   "first_line": 106,
+   "hint": "文字/术语",
+   "type": "term",
+   "type_zh": "术语/概念/系统",
+   "sub_type": "writing_system",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 10,
+   "margin": 8,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(字母表|字母|文字|字体|文字系统)"
+    ],
+    "medium": [
+     "(称为|被称为|指的是|定义为)",
+     "(风格|样式|类型|制度)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    106
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "10/2",
+   "runner_up": "polity",
+   "context_len": 153
+  },
+  {
+   "surface": "希腊文字",
+   "section": "罗马标识、海报及字体",
+   "first_line": 106,
+   "hint": "文字/术语",
+   "type": "term",
+   "type_zh": "术语/概念/系统",
+   "sub_type": "writing_system",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 10,
+   "margin": 8,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(字母表|字母|文字|字体|文字系统)"
+    ],
+    "medium": [
+     "(称为|被称为|指的是|定义为)",
+     "(风格|样式|类型|制度)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    106
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "10/2",
+   "runner_up": "polity",
+   "context_len": 153
+  },
+  {
+   "surface": "圣十字博物馆",
+   "section": "罗马标识、海报及字体",
+   "first_line": 109,
+   "hint": "机构",
+   "type": "institution",
+   "type_zh": "机构/组织",
+   "sub_type": "museum",
+   "decision": "hold",
+   "confidence": "high",
+   "score": 10,
+   "margin": 7,
+   "reason": "命中信号但关键要件缺失：institution_persist",
+   "evidence": {
+    "strong": [
+     "(工厂|工坊|作坊|学校|学院|博物馆|图书馆|档案馆|行会|公会|修道院)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": [
+     "institution_persist"
+    ]
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    109
+   ],
+   "density": 1,
+   "has_figure": true,
+   "figures": [
+    "图3.06"
+   ],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "10/3",
+   "runner_up": "person",
+   "context_len": 30
+  },
+  {
+   "surface": "简写大写字体",
+   "section": "罗马标识、海报及字体",
+   "first_line": 113,
+   "hint": "文字/术语",
+   "type": "term",
+   "type_zh": "术语/概念/系统",
+   "sub_type": "writing_system",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 8,
+   "margin": 6,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(字母表|字母|文字|字体|文字系统)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 2,
+   "lines": [
+    113,
+    118
+   ],
+   "density": 1,
+   "has_figure": true,
+   "figures": [
+    "图3.07"
+   ],
+   "has_latin": false,
+   "buildable": true,
+   "ratio": "8/2",
+   "runner_up": "work",
+   "context_len": 35
+  },
+  {
+   "surface": "罗马字母表",
+   "section": "罗马标识、海报及字体",
+   "first_line": 116,
+   "hint": "文字/术语",
+   "type": "term",
+   "type_zh": "术语/概念/系统",
+   "sub_type": "writing_system",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 8,
+   "margin": 5,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(字母表|字母|文字|字体|文字系统)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    116
+   ],
+   "density": 1,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "8/3",
+   "runner_up": "person",
+   "context_len": 33
+  },
+  {
+   "surface": "古罗马方块大写字母",
+   "section": "罗马标识、海报及字体",
+   "first_line": 118,
+   "hint": "文字/术语",
+   "type": "term",
+   "type_zh": "术语/概念/系统",
+   "sub_type": "writing_system",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 8,
+   "margin": 4,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(字母表|字母|文字|字体|文字系统)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    118
+   ],
+   "density": 0,
+   "has_figure": true,
+   "figures": [
+    "图3.06"
+   ],
+   "has_latin": false,
+   "buildable": true,
+   "ratio": "8/4",
+   "runner_up": "polity",
+   "context_len": 276
+  },
+  {
+   "surface": "书面文字",
+   "section": "罗马标识、海报及字体",
+   "first_line": 118,
+   "hint": "文字/术语",
+   "type": "term",
+   "type_zh": "术语/概念/系统",
+   "sub_type": "writing_system",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 8,
+   "margin": 4,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(字母表|字母|文字|字体|文字系统)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    118
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "8/4",
+   "runner_up": "polity",
+   "context_len": 276
+  },
+  {
+   "surface": "简略字体",
+   "section": "罗马标识、海报及字体",
+   "first_line": 118,
+   "hint": "文字/术语",
+   "type": "term",
+   "type_zh": "术语/概念/系统",
+   "sub_type": "writing_system",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 8,
+   "margin": 4,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(字母表|字母|文字|字体|文字系统)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    118
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "8/4",
+   "runner_up": "polity",
+   "context_len": 276
+  },
+  {
+   "surface": "方形大写字体",
+   "section": "罗马标识、海报及字体",
+   "first_line": 118,
+   "hint": "文字/术语",
+   "type": "term",
+   "type_zh": "术语/概念/系统",
+   "sub_type": "writing_system",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 8,
+   "margin": 4,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(字母表|字母|文字|字体|文字系统)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    118
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "8/4",
+   "runner_up": "polity",
+   "context_len": 276
+  },
+  {
+   "surface": "哈尔斯塔特文化",
+   "section": "欧洲铁器时代及大迁徙时期",
+   "first_line": 122,
+   "hint": "文化/文明",
+   "type": "culture",
+   "type_zh": "考古学文化",
+   "sub_type": "archaeological_culture",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 11,
+   "margin": 8,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(器物组合|石器|陶器|青铜器|铁器)"
+    ],
+    "medium": [
+     "(出土|陪葬|遗址|分布|类型|工业)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [
+    "type_site",
+    "dating"
+   ],
+   "occurrences": 2,
+   "lines": [
+    122,
+    124
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": true,
+   "ratio": "11/3",
+   "runner_up": "work",
+   "context_len": 193
+  },
+  {
+   "surface": "匕首",
+   "section": "欧洲铁器时代及大迁徙时期",
+   "first_line": 122,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "weapon",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 10,
+   "margin": 6,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)"
+    ],
+    "medium": [
+     "(收藏|馆藏|出土|现存)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    122
+   ],
+   "density": 1,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "10/4",
+   "runner_up": "person",
+   "context_len": 193
+  },
+  {
+   "surface": "拉坦诺（La Tène）文化",
+   "section": "欧洲铁器时代及大迁徙时期",
+   "first_line": 124,
+   "hint": "文化/文明",
+   "type": "culture",
+   "type_zh": "考古学文化",
+   "sub_type": "archaeological_culture",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 6,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [],
+    "medium": [
+     "(出土|陪葬|遗址|分布|类型|工业)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [
+    "type_site",
+    "dating"
+   ],
+   "occurrences": 3,
+   "lines": [
+    124
+   ],
+   "density": 1,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": true,
+   "buildable": true,
+   "ratio": "9/3",
+   "runner_up": "work",
+   "context_len": 338
+  },
+  {
+   "surface": "金属制品古讷斯楚普大锅",
+   "section": "欧洲铁器时代及大迁徙时期",
+   "first_line": 124,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "sculpture",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 10,
+   "margin": 7,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)"
+    ],
+    "medium": [
+     "(收藏|馆藏|出土|现存)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    124
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "10/3",
+   "runner_up": "person",
+   "context_len": 338
+  },
+  {
+   "surface": "丹麦希默兰半岛",
+   "section": "欧洲铁器时代及大迁徙时期",
+   "first_line": 124,
+   "hint": "地点",
+   "type": "place",
+   "type_zh": "地点",
+   "sub_type": "region",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 7,
+   "margin": 4,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(遗址|半岛|河谷|流域|平原|岛屿|港口|行省)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    124
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "7/3",
+   "runner_up": "person",
+   "context_len": 338
+  },
+  {
+   "surface": "斯堪的纳维亚半岛",
+   "section": "欧洲铁器时代及大迁徙时期",
+   "first_line": 126,
+   "hint": "地点",
+   "type": "place",
+   "type_zh": "地点",
+   "sub_type": "region",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 7,
+   "margin": 4,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(遗址|半岛|河谷|流域|平原|岛屿|港口|行省)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    126
+   ],
+   "density": 2,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": true,
+   "ratio": "7/3",
+   "runner_up": "person",
+   "context_len": 173
+  },
+  {
+   "surface": "中世纪中期",
+   "section": "欧洲铁器时代及大迁徙时期",
+   "first_line": 128,
+   "hint": "人物（带生卒）",
+   "type": null,
+   "type_zh": null,
+   "sub_type": null,
+   "decision": "reject",
+   "confidence": "low",
+   "score": 3,
+   "margin": 0,
+   "reason": "最高分 3 < 门槛 4，证据不足以成类",
+   "evidence": {
+    "strong": [],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    128
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "3/3",
+   "runner_up": "term",
+   "context_len": 416
+  },
+  {
+   "surface": "中世纪后期",
+   "section": "欧洲铁器时代及大迁徙时期",
+   "first_line": 128,
+   "hint": "人物（带生卒）",
+   "type": null,
+   "type_zh": null,
+   "sub_type": null,
+   "decision": "reject",
+   "confidence": "low",
+   "score": 3,
+   "margin": 0,
+   "reason": "最高分 3 < 门槛 4，证据不足以成类",
+   "evidence": {
+    "strong": [],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    128
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "3/3",
+   "runner_up": "term",
+   "context_len": 416
+  },
+  {
+   "surface": "宝剑",
+   "section": "欧洲铁器时代及大迁徙时期",
+   "first_line": 130,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "weapon",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 6,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    130
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/3",
+   "runner_up": "person",
+   "context_len": 129
+  },
+  {
+   "surface": "拜占庭帝国",
+   "section": "拜占庭",
+   "first_line": 134,
+   "hint": "政治体",
+   "type": "polity",
+   "type_zh": "政治体",
+   "sub_type": "empire",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 11,
+   "margin": 10,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(王朝|帝国|王国|城邦|法老|皇帝|大帝)"
+    ],
+    "medium": [
+     "(疆域|领土|首都|都城|臣民|行政|法律体系|税收|分封)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [
+    "polity_form",
+    "period"
+   ],
+   "occurrences": 1,
+   "lines": [
+    134
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "11/1",
+   "runner_up": "event",
+   "context_len": 237
+  },
+  {
+   "surface": "波斯萨珊王朝",
+   "section": "拜占庭",
+   "first_line": 136,
+   "hint": "政治体",
+   "type": "polity",
+   "type_zh": "政治体",
+   "sub_type": "dynasty",
+   "decision": "hold",
+   "confidence": "high",
+   "score": 10,
+   "margin": 9,
+   "reason": "命中信号但关键要件缺失：polity_period",
+   "evidence": {
+    "strong": [
+     "(王朝|帝国|王国|城邦|法老|皇帝|大帝)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": [
+     "polity_period"
+    ]
+   },
+   "card_gaps": [
+    "polity_form",
+    "period"
+   ],
+   "occurrences": 1,
+   "lines": [
+    136
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "10/1",
+   "runner_up": "civilization",
+   "context_len": 101
+  },
+  {
+   "surface": "硬币",
+   "section": "拜占庭",
+   "first_line": 136,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "coin",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 7,
+   "margin": 4,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    136
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "7/3",
+   "runner_up": "person",
+   "context_len": 101
+  },
+  {
+   "surface": "《力学纲要》",
+   "section": "拜占庭",
+   "first_line": 138,
+   "hint": "著作/文献",
+   "type": "publication",
+   "type_zh": "出版物",
+   "sub_type": "monograph",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 10,
+   "margin": 6,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "《[^》]{1,40}》"
+    ],
+    "medium": [
+     "(论著|著作|一书|全书|书中|手稿|抄本|文献|图集|年鉴)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    138
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "10/4",
+   "runner_up": "person",
+   "context_len": 157
+  },
+  {
+   "surface": "水磨",
+   "section": "拜占庭",
+   "first_line": 140,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "machine",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 5,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    140
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/4",
+   "runner_up": "person",
+   "context_len": 271
+  },
+  {
+   "surface": "酒壶",
+   "section": "拜占庭",
+   "first_line": 140,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "vessel",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 6,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    140
+   ],
+   "density": 1,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/3",
+   "runner_up": "publication",
+   "context_len": 271
+  },
+  {
+   "surface": "可激发酒壶",
+   "section": "拜占庭",
+   "first_line": 140,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "vessel",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 6,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    140
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/3",
+   "runner_up": "publication",
+   "context_len": 271
+  }
+ ]
+}

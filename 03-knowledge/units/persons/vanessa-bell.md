@@ -1,0 +1,39 @@
+---
+title: "瓦妮莎·贝尔"
+name_en: "Vanessa Bell"
+type: person
+sub_type: artist
+sources:
+- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 I 卷）第 17 章〈欧美现代设计〉.
+  location: L338
+  doc_id: margolin-world-design-history
+created: '2026-12-07'
+updated:
+- date: '2026-12-07'
+  note: 精读小节提取知识元（1.3.18 第 17 章；字段全用受控组）（台账 C2757）
+status: active
+evidence_status: unverified
+confidence: low
+---
+
+## 描述
+
+英国艺术家（1879—1961），与邓肯·格兰特共同指导欧米茄工坊，布鲁姆斯伯里文学圈成员。
+
+**English:** British artist (1879–1961) co-directing Omega, a member of the Bloomsbury group.
+
+## 知识主体
+
+**birth_death**: 瓦妮·莎贝尔（Vanessa Bell, 1879—1961年） [S1 L338]
+
+**associated_institutions**: 包括小说家弗吉尼亚·伍尔夫（Virginia Woolf）和批评家克莱夫·贝尔（Clive Bell）在内的布鲁姆斯伯里文学社（Bloomsbury literary group） [S1 L338]
+
+## 来源语境
+
+**已核范围**：L338 引文逐字比对 ch17/original.md，同一行内片段互不重叠。
+
+**范围限制**：原书译名作「瓦妮·莎贝尔」，照录。
+
+## 关系
+
+- （本章无可立边的关系：证据不足者见下，未进边表。）

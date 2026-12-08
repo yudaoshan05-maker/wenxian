@@ -1,0 +1,172 @@
+# 人工复核台账
+#
+# 这张表是「机器判定 → 人工裁定 → 建卡」的唯一纽带。人工只在表上改三个字段：
+# status / reason / merged_into。其余字段由 05-scripts/adapt.py 维护，重跑 run 后会刷新，
+# 但不会覆盖这三列。
+#
+# status 取值：
+#   hold          未裁定（默认）。不进建卡队列，可以一直挂着，但 check 会一直报。
+#   build         建卡。进 build-queue.md，可用 skeleton 批量出骨架。
+#   defer         可建待排。材料够、这批不做。记下来是为了不遗忘，不是为了忘记。
+#   reject        不建。通名、片段、重复、非对象。**必须写 reason**，否则下次还会提同一条。
+#   insufficient  证据不足。缺要件，等更多材料；看 machine 旁边的 missing。
+#   merge         并入已有卡。必须填 merged_into，否则视为未处置。
+#
+# machine 是机器结论（accept/hold/reject），suggested 是机器建议的处置。
+# 两者都不是结论：第 3 章实测，机器 30 条建议建档，人工只留 7 条。
+
+meta:
+  workdir: 2026-12-07-史前时代-复核
+  source: 02-sources/margolin-world-design-history/ch01/original.md
+  generated: '2026-12-07'
+  rules_version: 1.3.0
+  total: 9
+items:
+- id: C001
+  surface: 《人类进化过程》
+  type: publication
+  sub_type: monograph
+  proposal: accept
+  suggested: defer
+  score: 10
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 15
+  section: 简介
+  status: hold
+  reason: ''
+  merged_into: ''
+- id: C002
+  surface: 东南亚文化
+  type: culture
+  sub_type: archaeological_culture
+  proposal: hold
+  suggested: insufficient
+  score: 10
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 75
+  section: 最早的工具
+  status: hold
+  reason: ''
+  merged_into: ''
+- id: C003
+  surface: 丹麦国家博物馆
+  type: institution
+  sub_type: museum
+  proposal: hold
+  suggested: insufficient
+  score: 10
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 65
+  section: 最早的工具
+  status: hold
+  reason: ''
+  merged_into: ''
+- id: C004
+  surface: 任何文化
+  type: culture
+  sub_type: archaeological_culture
+  proposal: hold
+  suggested: insufficient
+  score: 8
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 31
+  section: 石器时代的迁徙
+  status: hold
+  reason: ''
+  merged_into: ''
+- id: C005
+  surface: 克里斯蒂安斯泰恩森·托姆森
+  type: ''
+  sub_type: lithic_industry
+  proposal: reject
+  suggested: reject
+  score: 2
+  confidence: low
+  density: 0
+  figures: []
+  lines:
+  - 65
+  section: 最早的工具
+  status: hold
+  reason: ''
+  merged_into: ''
+- id: C006
+  surface: 各个文化
+  type: culture
+  sub_type: archaeological_culture
+  proposal: hold
+  suggested: insufficient
+  score: 10
+  confidence: high
+  density: 0
+  figures: []
+  lines:
+  - 83
+  section: 最早的工具
+  status: hold
+  reason: ''
+  merged_into: ''
+- id: C007
+  surface: 奥杜韦文化
+  type: culture
+  sub_type: archaeological_culture
+  proposal: accept
+  suggested: build
+  score: 11
+  confidence: high
+  density: 0
+  figures:
+  - 图1.01
+  lines:
+  - 37
+  - 39
+  - 49
+  section: 最早的工具
+  status: hold
+  reason: ''
+  merged_into: ''
+- id: C008
+  surface: 岩石文化
+  type: culture
+  sub_type: archaeological_culture
+  proposal: hold
+  suggested: insufficient
+  score: 8
+  confidence: high
+  density: 1
+  figures: []
+  lines:
+  - 87
+  section: 洞穴和岩石绘画
+  status: hold
+  reason: ''
+  merged_into: ''
+- id: C009
+  surface: 绳文文化
+  type: culture
+  sub_type: archaeological_culture
+  proposal: hold
+  suggested: insufficient
+  score: 8
+  confidence: high
+  density: 1
+  figures:
+  - 图1.05
+  lines:
+  - 80
+  section: 最早的工具
+  status: hold
+  reason: ''
+  merged_into: ''

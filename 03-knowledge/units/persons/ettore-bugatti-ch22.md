@@ -1,0 +1,37 @@
+---
+title: "埃托雷·布加蒂（第 22 章）"
+name_en: "Ettore Bugatti (ch22)"
+type: person
+sub_type: engineer
+sources:
+- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 22 章〈法国〉.
+  location: L144
+  doc_id: margolin-world-design-history
+created: '2026-12-07'
+updated:
+- date: '2026-12-07'
+  note: 精读小节提取知识元（1.3.18 第 22 章；字段全用受控组）（台账 C3734）
+status: active
+evidence_status: unverified
+confidence: low
+---
+
+## 描述
+
+意大利设计师（1881—1947），标致最早聘请的外部设计师之一；其“宝贝”汽车第一版 1905 年完成，为小型两座车，帆布顶棚配优雅弧线车身。
+
+**English:** Italian designer (1881–1947), among the first outside designers Peugeot employed; his first Bébé of 1905 was a small two-seater with canvas roof and curved body.
+
+## 知识主体
+
+**representative_works**: 其中意大利的埃托雷·布加蒂（Ettore Bugatti, 1881—1947）是最早的设计师之一。布加蒂的设计的“宝贝”汽车的第一版在1905年完成。 [S1 L144]
+
+## 来源语境
+
+**已核范围**：L144 引文逐字比对 ch22/original.md，同一行内片段互不重叠。
+
+**范围限制**：与既有 ettore-bugatti 卡为同一人，另立 -ch22 后缀卡。
+
+## 关系
+
+- （本章无可立边的关系：证据不足者见下，未进边表。）

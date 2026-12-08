@@ -1,0 +1,2127 @@
+meta:
+  workdir: 2026-12-07-亚洲非洲和美洲
+  source: 02-sources/margolin-world-design-history/ch05/original.md
+  generated: '2026-12-07'
+  rules_version: 1.3.11
+  total: 95
+  note: 亚洲、非洲和美洲：1.3.11 逐小节精读，人工裁定建卡，脚本只排版落盘。
+items:
+- id: C229
+  surface: 兵马俑模块化生产
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 19
+  - 25
+  section: 中国·早期系列生产和发明
+  status: build
+  reason: 人工精读补录：1.3.11 第 5 章，L19/L25 兵马俑模块化生产
+  merged_into: ''
+  card: terracotta-army-modular
+  admission:
+    assertion: L19/L25 给出材质、工序、组织、组合逻辑、历史先例、管理性质六处独立陈述
+    endpoint: work 类端点：可制作、可观看的具体陶俑群
+    distinction: 与 ch02 单体陶器卡不同指：这是模块化批量生产的组织方式，不是单件器物
+    role_gate: subject，可建卡
+- id: C230
+  surface: 汉代漆器工厂分工
+  type: procedure
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 27
+  section: 中国·早期系列生产和发明
+  status: build
+  reason: 人工精读补录：1.3.11 第 5 章，L27 汉代漆器工厂分工
+  merged_into: ''
+  card: han-lacquer-workshop
+  admission:
+    assertion: L27 给出工种分工、监管、产品用途、制度延续四处独立陈述
+    endpoint: procedure 类端点：可重复的制造工序，有明确角色分工
+    distinction: 与 piece-mold-casting（青铜铸造）不同指：这是漆器生产的劳动组织，铸造仅作类比
+    role_gate: subject，可建卡
+- id: C231
+  surface: 中国瓷器技术序列
+  type: concept
+  sub_type: periodization
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 29
+  - 53
+  - 55
+  - 57
+  section: 中国·早期系列生产和发明
+  status: build
+  reason: 人工精读补录：1.3.11 第 5 章，L29/L53/L55/L57 中国瓷器技术序列
+  merged_into: ''
+  card: chinese-ceramic-sequence
+  admission:
+    assertion: L29/L53/L55/L57 给出技术序列、青花、窑系、装烧发明多处独立陈述
+    endpoint: concept 类端点：分期观念，串起多窑口的技术演进
+    distinction: 与 chinese-ceramic-technical 等无卡不同：本卡是本章给出的技术序列论点，非单件器物
+    role_gate: subject，可建卡
+- id: C232
+  surface: 中式帆船（舢板）
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 31
+  section: 中国·早期系列生产和发明
+  status: build
+  reason: 人工精读补录：1.3.11 第 5 章，L31 中式帆船
+  merged_into: ''
+  card: chinese-junk
+  admission:
+    assertion: L31 给出形制、帆装、用途、性能评价、舰队规模五处独立陈述
+    endpoint: work 类端点：可制作、可观看的船舶
+    distinction: 与 bireme/trireme/viking-longship 不同指：这是中式方尾平底纵帆船
+    role_gate: subject，可建卡
+- id: C233
+  surface: 宋代商业与市场体系
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 43
+  - 45
+  - 51
+  section: 中国·早期系列生产和发明
+  status: build
+  reason: 人工精读补录：1.3.11 第 5 章，L43/L45/L51 宋代商业与市场体系
+  merged_into: ''
+  card: song-commerce
+  admission:
+    assertion: L43/L45/L51 给出商业组织、定价、市场体系、小企业家、纸币五处独立陈述
+    endpoint: concept 类端点：经济组织方式的论点
+    distinction: 与 medieval-urban-merchants（欧洲）不同指：这是宋代股份公司与纸币，地域与制度不同
+    role_gate: subject，可建卡
+- id: C234
+  surface: 宋代农业与钢铁：未转化的工业革命
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 59
+  - 61
+  section: 中国·早期系列生产和发明
+  status: build
+  reason: 人工精读补录：1.3.11 第 5 章，L59/L61 宋代农业与钢铁
+  merged_into: ''
+  card: song-agriculture-steel
+  admission:
+    assertion: L59/L61 给出农业工具、钢铁产量判断、未转化论点、产品清单四处独立陈述
+    endpoint: concept 类端点：史学解释的论点
+    distinction: 与 medieval-water-mill-debate 不同指：那是欧洲水磨定性，这是中国钢铁未转化命题
+    role_gate: subject，可建卡
+- id: C235
+  surface: 《武经总要》
+  type: publication
+  sub_type: manuscript
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 63
+  section: 中国·早期系列生产和发明
+  status: build
+  reason: 人工精读补录：1.3.11 第 5 章，L63 《武经总要》
+  merged_into: ''
+  card: wujing-zongyao
+  admission:
+    assertion: L63 给出书名年代、内容、与欧洲领先对比、印刷价值四处独立陈述
+    endpoint: publication 类端点：有书名与刊行年的著述
+    distinction: 与 bellifortis-standardization 不同指：这是中国火药专著，非欧洲枪支手册
+    role_gate: subject，可建卡
+- id: C236
+  surface: 宋代火药兵器
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 63
+  - 65
+  section: 中国·早期系列生产和发明
+  status: build
+  reason: 人工精读补录：1.3.11 第 5 章，L63/L65 宋代火药兵器
+  merged_into: ''
+  card: song-gunpowder-weapons
+  admission:
+    assertion: L63/L65 给出时序论点、先例、火器工厂、装备谱系四处独立陈述
+    endpoint: concept 类端点：兵器体系的论点
+    distinction: 与 wujing-zongyao（专著）不同指：那是文献，这是火药兵器谱系
+    role_gate: subject，可建卡
+- id: C237
+  surface: 宋代明轮战船
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 67
+  section: 中国·早期系列生产和发明
+  status: build
+  reason: 人工精读补录：1.3.11 第 5 章，L67 宋代明轮战船
+  merged_into: ''
+  card: song-paddle-warships
+  admission:
+    assertion: L67 给出船型、武备、海军动因、桨轮参数、港口背景五处独立陈述
+    endpoint: work 类端点：可制作、可观看的战船
+    distinction: 与 chinese-junk（商船/纵帆）不同指：这是明轮驱动的军用快船
+    role_gate: subject，可建卡
+- id: C238
+  surface: 蔡伦
+  type: person
+  sub_type: scholar
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 71
+  section: 印刷和书法
+  status: build
+  reason: 人工精读补录：1.3.11 第 5 章，L71 蔡伦
+  merged_into: ''
+  card: cai-lun-papermaking
+  admission:
+    assertion: L71 给出身份、年代、工序、与纸莎草对比四处独立陈述
+    endpoint: person 类端点：有名有生卒的历史人物
+    distinction: 与 papyrus-making（埃及工艺）不同指：这是蔡伦与纸张发明，非莎草纸
+    role_gate: subject，可建卡
+- id: C239
+  surface: 中国雕版印刷
+  type: procedure
+  sub_type: printing
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 73
+  - 79
+  section: 印刷和书法
+  status: build
+  reason: 人工精读补录：1.3.11 第 5 章，L73/L79 中国雕版印刷
+  merged_into: ''
+  card: woodblock-printing-china
+  admission:
+    assertion: L73 给出工序、产品、年代、欧洲对比四处独立陈述
+    endpoint: procedure 类端点：可重复的印刷工序，有步骤与产品
+    distinction: 与 wood-engraving（信息图表史木口木刻）不同指：这是中国雕版印刷术
+    role_gate: subject，可建卡
+- id: C240
+  surface: 唐代草书
+  type: concept
+  sub_type: style_concept
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 81
+  section: 印刷和书法
+  status: build
+  reason: 人工精读补录：1.3.11 第 5 章，L81 唐代草书
+  merged_into: ''
+  card: tang-cursive-calligraphy
+  admission:
+    assertion: L81 给出书法地位、两位代表、风格来源三处独立陈述
+    endpoint: concept 类端点：风格观念，需多个术语说清
+    distinction: 与 carolingian-minuscule（拉丁字体）不同指：这是中国唐代草书审美
+    role_gate: subject，可建卡
+- id: C241
+  surface: 毕昇
+  type: person
+  sub_type: inventor
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 83
+  - 85
+  section: 印刷和书法
+  status: build
+  reason: 人工精读补录：1.3.11 第 5 章，L83/L85 毕昇
+  merged_into: ''
+  card: bi-sheng-movable-type
+  admission:
+    assertion: L83/L85 给出身份、发明、工艺、动因、文献记载五处独立陈述
+    endpoint: person 类端点：有名有生卒的发明家
+    distinction: 与 woodblock-printing-china（雕版工序）不同指：这是发明者与活字技术
+    role_gate: subject，可建卡
+- id: C242
+  surface: 王祯与转轮排字盘
+  type: person
+  sub_type: inventor
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 87
+  - 90
+  section: 印刷和书法
+  status: build
+  reason: 人工精读补录：1.3.11 第 5 章，L87/L90 王祯
+  merged_into: ''
+  card: wang-zhen-type-disc
+  admission:
+    assertion: L87/L90 给出身份、木活字、字盘、检索系统、锡字失败五处独立陈述
+    endpoint: person 类端点：有名有生卒的发明家
+    distinction: 与 bi-sheng-movable-type 不同指：这是木活字与转轮储字，非胶泥活字
+    role_gate: subject，可建卡
+- id: C243
+  surface: 黄庭坚
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 92
+  section: 印刷和书法
+  status: build
+  reason: 人工精读补录：1.3.11 第 5 章，L92 黄庭坚
+  merged_into: ''
+  card: huang-tingjian-calligraphy
+  admission:
+    assertion: L92 给出身份、代表作、书法观、政治解读四处独立陈述
+    endpoint: person 类端点：有名有生卒的历史人物
+    distinction: 与 tang-cursive-calligraphy（唐代草书）不同指：这是宋代书家与政治诠释
+    role_gate: subject，可建卡
+- id: C244
+  surface: 日本吸收中国技术
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 96
+  - 100
+  - 104
+  section: 日本
+  status: build
+  reason: 人工精读补录：1.3.11 第 5 章，L96/L100/L104 日本吸收中国技术
+  merged_into: ''
+  card: japan-chinese-technology-adoption
+  admission:
+    assertion: L96/L100/L104 给出传播路径、象征输入、移民思想、奈良平安、模仿模式多处独立陈述
+    endpoint: concept 类端点：文化技术转移的论点
+    distinction: 与 paper-making-westward（造纸西传）不同指：那是工艺西传，这是日本整体吸收中国技术
+    role_gate: subject，可建卡
+- id: C245
+  surface: 日本刀
+  type: work
+  sub_type: weapon
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 104
+  section: 日本
+  status: build
+  reason: 人工精读补录：1.3.11 第 5 章，L104 日本刀
+  merged_into: ''
+  card: japanese-sword
+  admission:
+    assertion: L104 给出形制、功能、技术来源、工艺保密四处独立陈述
+    endpoint: work 类端点：可制作、可观看的器物
+    distinction: 与 chainmail-to-plate-armor（欧洲甲胄）不同指：这是日本双手弯刀
+    role_gate: subject，可建卡
+- id: C246
+  surface: 镰仓幕府
+  type: polity
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 106
+  section: 日本
+  status: build
+  reason: 人工精读补录：1.3.11 第 5 章，L106 镰仓幕府
+  merged_into: ''
+  card: kamakura-shogunate
+  admission:
+    assertion: L106 给出政体形式、起止、武士背景、与朝廷关系四处独立陈述
+    endpoint: polity 类端点：可立法征税司法的统治单元（本章称军事政府）
+    distinction: 与 byzantine-empire 等帝国卡不同指：这是日本军事政府，非帝制
+    role_gate: subject，可建卡
+- id: C247
+  surface: 假名文字
+  type: term
+  sub_type: writing_system
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 114
+  - 116
+  section: 日本·写作和书法
+  status: build
+  reason: 人工精读补录：1.3.11 第 5 章，L114/L116 假名文字
+  merged_into: ''
+  card: kana-writing-system
+  admission:
+    assertion: L114/L116 给出定义、来源、性别分工、汉字背景、混合标准五处独立陈述
+    endpoint: term 类端点：可下定义的文字系统名称
+    distinction: 与 jinwen/kaishu 等汉字字体卡不同指：这是日语假名音节表
+    role_gate: subject，可建卡
+- id: C248
+  surface: 《源氏物语》
+  type: publication
+  sub_type: manuscript
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 118
+  section: 日本·写作和书法
+  status: build
+  reason: 人工精读补录：1.3.11 第 5 章，L118 《源氏物语》
+  merged_into: ''
+  card: tale-of-genji
+  admission:
+    assertion: L118 给出书名作者、载体形式、女性文学背景、印刷转化四处独立陈述
+    endpoint: publication 类端点：有书名与著者的文学作品
+    distinction: 与 book-of-kells（宗教手抄本）不同指：这是日文世俗小说
+    role_gate: subject，可建卡
+- id: C249
+  surface: 日本书法三迹
+  type: concept
+  sub_type: style_concept
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 120
+  section: 日本·写作和书法
+  status: build
+  reason: 人工精读补录：1.3.11 第 5 章，L120 日本书法三迹
+  merged_into: ''
+  card: japanese-calligraphy-three-traces
+  admission:
+    assertion: L120 给出风格起源、创始人、三迹成员、宫廷背景、王羲之影响五处独立陈述
+    endpoint: concept 类端点：风格观念，需多个术语说清
+    distinction: 与 tang-cursive-calligraphy 不同指：这是日本本土书风的形成与三个代表
+    role_gate: subject，可建卡
+- id: C250
+  surface: 种姓制度与印度工艺
+  type: concept
+  sub_type: ideology
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 124
+  - 134
+  section: 印度
+  status: build
+  reason: 人工精读补录：1.3.11 第 5 章，L124/L134 种姓制度与印度工艺
+  merged_into: ''
+  card: caste-and-indian-craft
+  admission:
+    assertion: L124/L134 给出种姓限制、社会等级、薄纱、贸易、优质钢多处独立陈述
+    endpoint: concept 类端点：需多术语说清的制度—经济论题
+    distinction: 与 african-iron-debate 不同指：那是冶铁起源争论，这是种姓对生产的制约
+    role_gate: subject，可建卡
+- id: C251
+  surface: 克久拉霍寺庙群
+  type: building
+  sub_type: temple
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 126
+  section: 印度
+  status: build
+  reason: 人工精读补录：1.3.11 第 5 章，L126 克久拉霍寺庙群
+  merged_into: ''
+  card: khajuraho-temples
+  admission:
+    assertion: L126 给出地点王朝、寺庙数量与雕饰、分期争议三处独立陈述
+    endpoint: building 类端点：被建造、不可移动、可进入的寺庙群
+    distinction: 与 gothic-cathedral（欧洲教堂）不同指：这是印度教与耆那教寺庙
+    role_gate: subject，可建卡
+- id: C252
+  surface: 德里苏丹国
+  type: polity
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 128
+  section: 印度
+  status: build
+  reason: 人工精读补录：1.3.11 第 5 章，L128 德里苏丹国
+  merged_into: ''
+  card: delhi-sultanate
+  admission:
+    assertion: L128 给出建国年代、入侵背景、北方王朝、南方朱罗四处独立陈述
+    endpoint: polity 类端点：有起止与统治范围的政治单元
+    distinction: 与 shang-dynasty 等王朝卡不同指：这是印度德里苏丹国与南方朱罗对照
+    role_gate: subject，可建卡
+- id: C253
+  surface: 印度纺车
+  type: work
+  sub_type: tool
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 130
+  section: 印度
+  status: build
+  reason: 人工精读补录：1.3.11 第 5 章，L130 印度纺车
+  merged_into: ''
+  card: indian-spinning-wheel
+  admission:
+    assertion: L130 给出纺车效能、工匠谱系、玻璃转向、镀锡四处独立陈述
+    endpoint: work 类端点：可制作、可观看的工具
+    distinction: 与 fast-wheel（制陶快轮）不同指：这是纺织纺车，非陶轮
+    role_gate: subject，可建卡
+- id: C254
+  surface: 维什瓦卡玛工匠共同体
+  type: concept
+  sub_type: ideology
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 136
+  - 138
+  section: 印度
+  status: build
+  reason: 人工精读补录：1.3.11 第 5 章，L136/L138 维什瓦卡玛工匠共同体
+  merged_into: ''
+  card: vishwakarma-craftsmen
+  admission:
+    assertion: L136/L138 给出共同体定义、五群体、铭文术语、寺庙经济、凝聚力下降多处独立陈述
+    endpoint: concept 类端点：工匠社会组织的论题
+    distinction: 与 guild-system（欧洲行会）不同指：这是印度寺庙经济下的工艺群体，非城市自治行会
+    role_gate: subject，可建卡
+- id: C255
+  surface: 婆罗米文
+  type: term
+  sub_type: writing_system
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 140
+  section: 印度
+  status: build
+  reason: 人工精读补录：1.3.11 第 5 章，L140 婆罗米文
+  merged_into: ''
+  card: brahmi-script
+  admission:
+    assertion: L140 给出定义、阿育王法令、权力象征、传播路径、佉卢文对照五处独立陈述
+    endpoint: term 类端点：可下定义的文字系统名称
+    distinction: 与 hieroglyphic-writing 等文字卡不同指：这是印度婆罗米文及其权力用途
+    role_gate: subject，可建卡
+- id: C256
+  surface: 诺克文化
+  type: culture
+  sub_type: archaeological
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 149
+  section: 非洲
+  status: build
+  reason: 人工精读补录：1.3.11 第 5 章，L149 诺克文化
+  merged_into: ''
+  card: nok-culture
+  admission:
+    assertion: L149 给出年代、铁器与陶俑专长、区域物质文化三处独立陈述
+    endpoint: culture 类端点：命名地点+年代+可辨识器物组合（E016）
+    distinction: 与 acheulean 等史前文化不同指：这是西非铁器时代文化，且有陶俑
+    role_gate: subject，可建卡
+- id: C257
+  surface: 伊博乌科渥青铜
+  type: culture
+  sub_type: archaeological
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 151
+  section: 非洲
+  status: build
+  reason: 人工精读补录：1.3.11 第 5 章，L151 伊博乌科渥青铜
+  merged_into: ''
+  card: igbo-ukwu-bronzes
+  admission:
+    assertion: L151 给出年代、器物组合、技术首创、产品用途四处独立陈述
+    endpoint: culture 类端点：命名遗址+年代+可辨识器物组合（E016）
+    distinction: 与 nok-culture 不同指：那是铁器陶俑，这是9世纪青铜铸造
+    role_gate: subject，可建卡
+- id: C258
+  surface: 提非纳文
+  type: term
+  sub_type: writing_system
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 157
+  section: 非洲
+  status: build
+  reason: 人工精读补录：1.3.11 第 5 章，L157 提非纳文
+  merged_into: ''
+  card: tifinagh-script
+  admission:
+    assertion: L157 给出谱系、年代、现行使用、其他文字四处独立陈述
+    endpoint: term 类端点：可下定义的文字系统名称
+    distinction: 与 greek-alphabet 等字母卡不同指：这是非洲本土文字传统
+    role_gate: subject，可建卡
+- id: C259
+  surface: 倭马亚王朝与北非伊斯兰化
+  type: polity
+  sub_type: empire
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 159
+  - 163
+  section: 非洲
+  status: build
+  reason: 人工精读补录：1.3.11 第 5 章，L159/L163 倭马亚王朝
+  merged_into: ''
+  card: umayyad-north-africa
+  admission:
+    assertion: L159/L163 给出政体年代、传播、疆域、皈依、建筑代表多处独立陈述
+    endpoint: polity 类端点：可立法征税的帝国（本章称世界最大帝国之一）
+    distinction: 与 byzantine-empire 不同指：这是阿拉伯倭马亚王朝在北非的统治
+    role_gate: subject，可建卡
+- id: C260
+  surface: 加纳帝国（贸易立国）
+  type: polity
+  sub_type: kingdom
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 169
+  - 171
+  section: 非洲
+  status: build
+  reason: 人工精读补录：1.3.11 第 5 章，L169/L171 加纳帝国
+  merged_into: ''
+  card: ghana-empire-trade
+  admission:
+    assertion: L169/L171 给出建国、贸易中心、治理、经济性质、衰落、后继六处独立陈述
+    endpoint: polity 类端点：有都城与治理结构的王国
+    distinction: 与 umayyad-north-africa 不同指：这是西非索宁克王国，非阿拉伯帝国
+    role_gate: subject，可建卡
+- id: C261
+  surface: 萨巴特克文化
+  type: culture
+  sub_type: archaeological
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 179
+  section: 拉丁美洲
+  status: build
+  reason: 人工精读补录：1.3.11 第 5 章，L179 萨巴特克文化
+  merged_into: ''
+  card: zapotec-culture
+  admission:
+    assertion: L179 给出年代、器物、信仰、文字四处独立陈述
+    endpoint: culture 类端点：命名地点+年代+器物组合（E016）
+    distinction: 与 olmec-culture（已建卡）不同指：这是瓦哈卡山谷萨巴特克，非奥尔梅克
+    role_gate: subject，可建卡
+- id: C262
+  surface: 特奥蒂瓦坎
+  type: civilization
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 181
+  - 187
+  section: 拉丁美洲
+  status: build
+  reason: 人工精读补录：1.3.11 第 5 章，L181/L187 特奥蒂瓦坎
+  merged_into: ''
+  card: teotihuacan-civilization
+  admission:
+    assertion: L181/L187 给出年代、人口、作坊、模具、分工、贸易六处独立陈述
+    endpoint: civilization 类端点：已进入国家阶段的最大单位
+    distinction: 与 sumer 等文明卡不同指：这是中美洲特奥蒂瓦坎，且其证据集中于陶器生产
+    role_gate: subject，可建卡
+- id: C263
+  surface: 莫希文化
+  type: culture
+  sub_type: archaeological
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 189
+  section: 拉丁美洲
+  status: build
+  reason: 人工精读补录：1.3.11 第 5 章，L189 莫希文化
+  merged_into: ''
+  card: moche-culture
+  admission:
+    assertion: L189 给出年代、模具生产、壶嘴改良、人形器、与玛雅比较五处独立陈述
+    endpoint: culture 类端点：命名地点+年代+器物组合（E016）
+    distinction: 与 zapotec-culture 不同指：这是秘鲁北海岸莫希，非瓦哈卡萨巴特克
+    role_gate: subject，可建卡
+- id: C264
+  surface: 玛雅文明
+  type: civilization
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 191
+  section: 拉丁美洲
+  status: build
+  reason: 人工精读补录：1.3.11 第 5 章，L191 玛雅文明
+  merged_into: ''
+  card: maya-civilization
+  admission:
+    assertion: L191 给出年代、外部影响、日历文字、载体、记录者身份五处独立陈述
+    endpoint: civilization 类端点：已进入国家阶段的最大单位
+    distinction: 与 teotihuacan-civilization 不同指：本章明言玛雅受其影响，非同一文明
+    role_gate: subject，可建卡
+- id: C265
+  surface: 北美林地文化
+  type: culture
+  sub_type: archaeological
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 203
+  section: 北美洲
+  status: build
+  reason: 人工精读补录：1.3.11 第 5 章，L203 北美林地文化
+  merged_into: ''
+  card: woodland-culture
+  admission:
+    assertion: L203 给出年代、定居、贸易、工具、发展评价五处独立陈述
+    endpoint: culture 类端点：命名时期+器物组合（E016，此处为时期型文化）
+    distinction: 与 nok-culture 等不同指：这是北美林地时期，非具体命名遗址文化
+    role_gate: context，发展缓慢的对照卡
+- id: C266
+  surface: 图勒文化
+  type: culture
+  sub_type: archaeological
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 205
+  - 213
+  section: 北美洲
+  status: build
+  reason: 人工精读补录：1.3.11 第 5 章，L205/L213 图勒文化
+  merged_into: ''
+  card: thule-culture
+  admission:
+    assertion: L205/L213 给出前身文化、年代、冰屋、鱼叉、油灯雪橇多处独立陈述
+    endpoint: culture 类端点：命名文化+器物组合（E016）
+    distinction: 与 woodland-culture 不同指：这是北极图勒文化，非温带林地
+    role_gate: subject，可建卡
+- id: C267
+  surface: 《一万件中国艺术品：模具与大批量生产》
+  type: publication
+  sub_type: monograph
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 211
+  - 229
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.11 第 5 章文献综述，L211/L229 雷德侯著作
+  merged_into: ''
+  card: ledderose-ten-thousand
+  admission:
+    assertion: L211 给出书名、著者与用途两处独立陈述
+    endpoint: publication 类端点：有书名与著者的文献
+    distinction: 与 hang-guo-crafts（已建卡）不同指：那是工艺通论，这是模块化生产专著
+    role_gate: context，文献来源卡
+- id: C701
+  surface: 罗马陨落后的非欧世界自主发展
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 7
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L7 罗马陨落后的非欧世界自主发展
+  merged_into: ''
+  card: post-roman-non-european-arc
+  admission:
+    assertion: L7 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C702
+  surface: 组装线生产技术（早期尝试）
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 9
+  - 13
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L9/L13 组装线生产技术（早期尝试）
+  merged_into: ''
+  card: assembly-line-production
+  admission:
+    assertion: L9/L13 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C703
+  surface: 中国在印刷机械化与文字记载上的领先
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 9
+  - 13
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L9/L13 中国在印刷机械化与文字记载上的领先
+  merged_into: ''
+  card: chinese-technical-priority
+  admission:
+    assertion: L9/L13 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C704
+  surface: 种姓制度对印度生产力的抑制
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 9
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L9 种姓制度对印度生产力的抑制
+  merged_into: ''
+  card: indian-productivity-caste
+  admission:
+    assertion: L9 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C705
+  surface: 班图（Bantu）
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 11
+  - 175
+  section: 简介 · 非洲
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L11/L175 班图（Bantu）
+  merged_into: ''
+  card: bantu
+  admission:
+    assertion: L11/L175 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C706
+  surface: 宋朝
+  type: polity
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 41
+  - 51
+  section: 中国 · 早期系列生产和发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L41/L51 宋朝
+  merged_into: ''
+  card: song-dynasty
+  admission:
+    assertion: L41/L51 给出 5 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: polity 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C707
+  surface: 五代十国
+  type: polity
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 35
+  - 41
+  section: 中国 · 早期系列生产和发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L35/L41 五代十国
+  merged_into: ''
+  card: five-dynasties-ten-kingdoms
+  admission:
+    assertion: L35/L41 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: polity 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C708
+  surface: 忽必烈
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 41
+  section: 中国 · 早期系列生产和发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L41 忽必烈
+  merged_into: ''
+  card: kublai-khan
+  admission:
+    assertion: L41 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C709
+  surface: 宋代城市扩张与工匠组织
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 45
+  - 51
+  section: 中国 · 早期系列生产和发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L45/L51 宋代城市扩张与工匠组织
+  merged_into: ''
+  card: song-urbanization
+  admission:
+    assertion: L45/L51 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C710
+  surface: 宋代窑口的彩绘分工与用度分层
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 53
+  - 57
+  section: 中国 · 早期系列生产和发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L53/L57 宋代窑口的彩绘分工与用度分层
+  merged_into: ''
+  card: song-porcelain-specialization
+  admission:
+    assertion: L53/L57 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C711
+  surface: 定窑牙白釉莲花纹瓷盘
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 53
+  - 55
+  section: 中国 · 早期系列生产和发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L53/L55 定窑牙白釉莲花纹瓷盘
+  merged_into: ''
+  card: ding-ware-lotus-dish
+  admission:
+    assertion: L53/L55 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C712
+  surface: 磁州窑瓷枕
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 57
+  section: 中国 · 早期系列生产和发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L57 磁州窑瓷枕
+  merged_into: ''
+  card: cizhou-pillow
+  admission:
+    assertion: L57 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C713
+  surface: 青花瓷
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 29
+  section: 中国 · 早期系列生产和发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L29 青花瓷
+  merged_into: ''
+  card: blue-and-white-porcelain
+  admission:
+    assertion: L29 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C714
+  surface: 平安京
+  type: place
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 100
+  section: 日本
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L100 平安京
+  merged_into: ''
+  card: heian-kyo
+  admission:
+    assertion: L100 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: place 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C715
+  surface: 平安宫廷的高雅审美文化
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 100
+  section: 日本
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L100 平安宫廷的高雅审美文化
+  merged_into: ''
+  card: heian-court-aesthetic
+  admission:
+    assertion: L100 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C716
+  surface: 孝谦天皇
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 102
+  section: 日本
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L102 孝谦天皇
+  merged_into: ''
+  card: shotoku-empress
+  admission:
+    assertion: L102 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C717
+  surface: 佛教经文微型卷轴
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 102
+  section: 日本
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L102 佛教经文微型卷轴
+  merged_into: ''
+  card: miniature-sutra-scrolls
+  admission:
+    assertion: L102 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C718
+  surface: 朝廷对工艺的垄断与农村技术的停滞
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 104
+  section: 日本
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L104 朝廷对工艺的垄断与农村技术的停滞
+  merged_into: ''
+  card: court-craft-monopoly
+  admission:
+    assertion: L104 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C719
+  surface: 源赖朝
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 106
+  section: 日本
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L106 源赖朝
+  merged_into: ''
+  card: minamoto-yoritomo
+  admission:
+    assertion: L106 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C720
+  surface: 日本本土文化的萌发
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 114
+  section: 日本 · 写作和书法
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L114 日本本土文化的萌发
+  merged_into: ''
+  card: japan-cultural-independence
+  admission:
+    assertion: L114 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C721
+  surface: 女手（onnade）
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 116
+  section: 日本 · 写作和书法
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L116 女手（onnade）
+  merged_into: ''
+  card: onnade
+  admission:
+    assertion: L116 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C722
+  surface: 清少纳言
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 118
+  section: 日本 · 写作和书法
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L118 清少纳言
+  merged_into: ''
+  card: sei-shonagon
+  admission:
+    assertion: L118 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C723
+  surface: 《枕草子》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 118
+  section: 日本 · 写作和书法
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L118 《枕草子》
+  merged_into: ''
+  card: pillow-book
+  admission:
+    assertion: L118 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C724
+  surface: 罗湿陀罗拘陀王朝
+  type: polity
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 132
+  section: 印度
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L132 罗湿陀罗拘陀王朝
+  merged_into: ''
+  card: rashtrakuta-dynasty
+  admission:
+    assertion: L132 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: polity 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C725
+  surface: 印度白色棉布
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 132
+  section: 印度
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L132 印度白色棉布
+  merged_into: ''
+  card: indian-cotton-cloth
+  admission:
+    assertion: L132 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C726
+  surface: 印度行会的特权与放贷职能
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 132
+  section: 印度
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L132 印度行会的特权与放贷职能
+  merged_into: ''
+  card: indian-guild-banking
+  admission:
+    assertion: L132 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C727
+  surface: 印度大马士革钢剑
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 134
+  section: 印度
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L134 印度大马士革钢剑
+  merged_into: ''
+  card: indian-damascus-sword
+  admission:
+    assertion: L134 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C728
+  surface: 印度金属工匠的军工生产
+  type: procedure
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 138
+  section: 印度
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L138 印度金属工匠的军工生产
+  merged_into: ''
+  card: indian-military-metalwork
+  admission:
+    assertion: L138 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: procedure 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C729
+  surface: 寺庙战车
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 138
+  section: 印度
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L138 寺庙战车
+  merged_into: ''
+  card: temple-chariot
+  admission:
+    assertion: L138 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C730
+  surface: 笈多文
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 142
+  section: 印度
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L142 笈多文
+  merged_into: ''
+  card: gupta-script
+  admission:
+    assertion: L142 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C731
+  surface: 梵文字母（Devanagari）
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 142
+  section: 印度
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L142 梵文字母（Devanagari）
+  merged_into: ''
+  card: devanagari
+  admission:
+    assertion: L142 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C732
+  surface: 朱罗王朝
+  type: polity
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 128
+  section: 印度
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L128 朱罗王朝
+  merged_into: ''
+  card: chola-dynasty
+  admission:
+    assertion: L128 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: polity 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C733
+  surface: 阿拉伯人的日历
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 163
+  section: 非洲
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L163 阿拉伯人的日历
+  merged_into: ''
+  card: arabic-calendar
+  admission:
+    assertion: L163 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C734
+  surface: 奥卡巴清真寺
+  type: building
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 163
+  section: 非洲
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L163 奥卡巴清真寺
+  merged_into: ''
+  card: uqba-mosque
+  admission:
+    assertion: L163 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: building 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C735
+  surface: 柏柏尔人
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 165
+  section: 非洲
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L165 柏柏尔人
+  merged_into: ''
+  card: berber
+  admission:
+    assertion: L165 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C736
+  surface: 骆驼运输传统
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 165
+  section: 非洲
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L165 骆驼运输传统
+  merged_into: ''
+  card: camel-caravan
+  admission:
+    assertion: L165 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C737
+  surface: 法蒂玛王朝
+  type: polity
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 167
+  section: 非洲
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L167 法蒂玛王朝
+  merged_into: ''
+  card: fatimid-caliphate
+  admission:
+    assertion: L167 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: polity 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C738
+  surface: 法蒂玛金币
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 167
+  section: 非洲
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L167 法蒂玛金币
+  merged_into: ''
+  card: fatimid-gold-dinar
+  admission:
+    assertion: L167 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C739
+  surface: 穆拉比特王朝
+  type: polity
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 169
+  section: 非洲
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L169 穆拉比特王朝
+  merged_into: ''
+  card: almoravid-dynasty
+  admission:
+    assertion: L169 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: polity 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C740
+  surface: 昆比撒勒城
+  type: place
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 169
+  section: 非洲
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L169 昆比撒勒城
+  merged_into: ''
+  card: kumbi-saleh
+  admission:
+    assertion: L169 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: place 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C741
+  surface: 台克鲁尔
+  type: polity
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 171
+  section: 非洲
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L171 台克鲁尔
+  merged_into: ''
+  card: takrur
+  admission:
+    assertion: L171 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: polity 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C742
+  surface: 加涅姆王国
+  type: polity
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 173
+  section: 非洲
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L173 加涅姆王国
+  merged_into: ''
+  card: kanem-kingdom
+  admission:
+    assertion: L173 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: polity 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C743
+  surface: 非洲诸王国以贸易而非制造为本
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 173
+  section: 非洲
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L173 非洲诸王国以贸易而非制造为本
+  merged_into: ''
+  card: african-trade-not-manufacture
+  admission:
+    assertion: L173 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C744
+  surface: 伊斯兰教传播与非洲识字率
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 173
+  section: 非洲
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L173 伊斯兰教传播与非洲识字率
+  merged_into: ''
+  card: islam-literacy-africa
+  admission:
+    assertion: L173 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C745
+  surface: 玛雅细线描绘容器
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 189
+  section: 拉丁美洲
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L189 玛雅细线描绘容器
+  merged_into: ''
+  card: maya-fine-line-vessel
+  admission:
+    assertion: L189 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C746
+  surface: 玛雅多色花瓶
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 191
+  section: 拉丁美洲
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L191 玛雅多色花瓶
+  merged_into: ''
+  card: maya-polychrome-vase
+  admission:
+    assertion: L191 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C747
+  surface: 特奥蒂瓦坎陶土模具
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 187
+  section: 拉丁美洲
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L187 特奥蒂瓦坎陶土模具
+  merged_into: ''
+  card: teotihuacan-pottery-molds
+  admission:
+    assertion: L187 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C748
+  surface: 木质狗拉雪橇
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 213
+  section: 北美洲
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L213 木质狗拉雪橇
+  merged_into: ''
+  card: dog-sled
+  admission:
+    assertion: L213 给出制造者、动力来源与材质三项要素的单句陈述，实体可指称；证面仅 1 句，按最低门槛只作单条证据收
+    endpoint: work 类可指称端点：可制造、可使用的具体雪橇
+    distinction: 与本章其他器物不同指；与既有库卡无同名重复
+    role_gate: subject，可建卡但证据单薄，判读按 partial 处理
+- id: C749
+  surface: 《中国工艺：历史、技艺与形式》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 211
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L211 《中国工艺：历史、技艺与形式》
+  merged_into: ''
+  card: chinese-arts-and-crafts
+  admission:
+    assertion: L211 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C750
+  surface: 《中世纪印度科技 650—1750》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 215
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L215 《中世纪印度科技 650—1750》
+  merged_into: ''
+  card: habib-medieval-india-technology
+  admission:
+    assertion: L215 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C751
+  surface: 《中世纪印度的城市手工业和工匠》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 215
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L215 《中世纪印度的城市手工业和工匠》
+  merged_into: ''
+  card: vanina-urban-crafts
+  admission:
+    assertion: L215 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C752
+  surface: 《非洲皇家艺术：形式的威严》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 215
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L215 《非洲皇家艺术：形式的威严》
+  merged_into: ''
+  card: blier-royal-arts-africa
+  admission:
+    assertion: L215 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C753
+  surface: 《非洲视觉艺术：性别、权力和生命轮回仪式》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 215
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L215 《非洲视觉艺术：性别、权力和生命轮回仪式》
+  merged_into: ''
+  card: perani-smith-visual-arts-africa
+  admission:
+    assertion: L215 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C754
+  surface: 《中美洲艺术——从奥尔梅克文明到阿兹特克文明》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 217
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L217 《中美洲艺术——从奥尔梅克文明到阿兹特克文明》
+  merged_into: ''
+  card: miller-art-of-mesoamerica
+  admission:
+    assertion: L217 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C755
+  surface: 《安第斯艺术——从查文文化到印加文化》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 217
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L217 《安第斯艺术——从查文文化到印加文化》
+  merged_into: ''
+  card: stone-miller-art-of-andes
+  admission:
+    assertion: L217 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C756
+  surface: 《前哥伦布时期的墨西哥科技与设计》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 217
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.16 第 5 章，L217 《前哥伦布时期的墨西哥科技与设计》
+  merged_into: ''
+  card: salinas-flores-tecnologia
+  admission:
+    assertion: L217 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡

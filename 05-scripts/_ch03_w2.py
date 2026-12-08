@@ -1,0 +1,128 @@
+# -*- coding: utf-8 -*-
+"""1.3.10 第 3 章逐节精读 · 第 2 批（4 张文献卡）。
+
+裁定与文本由人逐节精读文献综述后写定；render_batch.py 只排版落盘。
+引文逐字比对 ch03/original.md L146/L152/L160/L174/L184。内容字符串一律用中文引号。
+"""
+ITEMS = [
+    dict(
+        id="C093", slug="hopper-trade-industry", type="publication", sub_type="monograph",
+        title="《希腊古典时期贸易和工业》", name_en="Trade and Industry in Classical Greece",
+        aliases=["Trade and Industry in Classical Greece"],
+        lines="L146（功能句）/L160（书目行）",
+        desc="R.J.霍伯著《希腊古典时期贸易和工业》，本章文献综述列为了解希腊罗马文化中匠人专业信息的参考书。伦敦 Thames and Hudson 1979 年出版。[S1 L146, L160]",
+        desc_en="R. J. Hopper's Trade and Industry in Classical Greece is listed in the chapter's review as a reference for professional information on craftsmen in Greek and Roman culture.",
+        fields=[
+            ("title_original", "《希腊古典时期贸易和工业》（Trade and Industry in Classical Greece）。[S1 L146, L160]"),
+            ("author", "R.J.霍伯（R. J. Hopper）。[S1 L146, L160]"),
+            ("publisher", "Thames and Hudson，伦敦。[S1 L160]"),
+            ("publication_year", "1979。[S1 L160]"),
+            ("contents", "本章未给具体内容，只列为了解希腊罗马匠人专业信息的参考。[S1 L146]"),
+            ("bibliographic_boundary", "二手专著；与 burford-craftsmen 同为本章匠人节的信息源，不逐句引用。[S1 L146]"),
+        ],
+        checked="L146/L160 引文逐字比对。",
+        limits="本章未给引用页码或具体论点；不据书名推断内容。",
+        relations=[], pending=[],
+        evidence=[
+            ("contents", "L146", "为了解希腊及罗马文化中有关匠人的专业信息，我参考了R.J.霍伯（R.J.Hopper）的《希腊古典时期贸易和工业》", "source_claim"),
+            ("publisher", "L160", "Hopper, R. J. Trade and Industry in Classical Greece. London: Thames and Hudson, 1979.", "source_claim"),
+        ],
+        admission=dict(
+            assertion="L146 给出功能定位，L160 给出完整书目",
+            endpoint="publication 类端点：本章匠人节二手信息源",
+            distinction="与 burford-craftsmen 区分：那本讲社会中的手工艺人，本书讲贸易与工业",
+            role_gate="source_document，可建卡"),
+        reason="人工精读补录：1.3.10 第 3 章文献综述，L146/L160 新列著作",
+        line_nums=[146, 160], section="文献综述", surface="《希腊古典时期贸易和工业》",
+    ),
+    dict(
+        id="C094", slug="burford-craftsmen", type="publication", sub_type="monograph",
+        title="《希腊和罗马社会中的手工艺人》", name_en="Craftsmen in Greek and Roman Society",
+        aliases=["Craftsmen in Greek and Roman Society"],
+        lines="L146（功能句）/L152（书目行）",
+        desc="埃立森·伯福德著《希腊和罗马社会中的手工艺人》，本章文献综述列为了解希腊罗马文化中匠人专业信息的参考书。康奈尔大学出版社 1972 年出版。[S1 L146, L152]",
+        desc_en="Alison Burford's Craftsmen in Greek and Roman Society is listed as a reference for craftsmen in Greek and Roman culture; Cornell University Press, 1972.",
+        fields=[
+            ("title_original", "《希腊和罗马社会中的手工艺人》（Craftsmen in Greek and Roman Society）。[S1 L146, L152]"),
+            ("author", "埃立森·伯福德（Alison Burford）。[S1 L146, L152]"),
+            ("publisher", "Cornell University Press，Ithaca。[S1 L152]"),
+            ("publication_year", "1972。[S1 L152]"),
+            ("contents", "本章未给具体内容，只列为了解希腊罗马匠人专业信息的参考。[S1 L146]"),
+            ("bibliographic_boundary", "二手专著；与 artisan-class 概念卡对应，本章未逐句引用。[S1 L146]"),
+        ],
+        checked="L146/L152 引文逐字比对。",
+        limits="本章未给引用页码；L146 把两本书并列一句，本卡只取属于本书的部分。",
+        relations=[], pending=[],
+        evidence=[
+            ("contents", "L146", "及埃立森·伯福德（Alison Burford）的《希腊和罗马社会中的手工艺人》（Craftsmen in Greek and Roman Society）", "source_claim"),
+            ("publisher", "L152", "Burford, Alison. Craftsmen in Greek and Roman Society. Ithaca, NY: Cornell University Press, 1972.", "source_claim"),
+        ],
+        admission=dict(
+            assertion="L146 给出功能定位，L152 给出完整书目",
+            endpoint="publication 类端点：本章手艺人阶层概念的文献来源",
+            distinction="与 hopper-trade-industry 区分：那是贸易工业史，这是社会史",
+            role_gate="source_document，可建卡"),
+        reason="人工精读补录：1.3.10 第 3 章文献综述，L146/L152 新列著作",
+        line_nums=[146, 152], section="文献综述", surface="《希腊和罗马社会中的手工艺人》",
+    ),
+    dict(
+        id="C095", slug="sampson-advertising", type="publication", sub_type="monograph",
+        title="《广告通史》", name_en="A History of Advertising from Earliest Times",
+        aliases=["A History of Advertising from Earliest Times"],
+        lines="L146（功能句）/L174（书目行）",
+        desc="亨利·桑普森著《广告通史》，本章文献综述列为希腊罗马宣传单、海报及商店标识信息的来源。该书19世纪出版，1974年再版。[S1 L146, L174]",
+        desc_en="Henry Sampson's A History of Advertising from Earliest Times is listed as a source on Greek and Roman handbills, posters and shop signs; published in the 19th century and reprinted in 1974.",
+        fields=[
+            ("title_original", "《广告通史》（A History of Advertising from Earliest Times）。[S1 L146, L174]"),
+            ("author", "亨利·桑普森（Henry Sampson）。[S1 L146, L174]"),
+            ("publisher", "Chatto and Windus，伦敦；1974 年 Gale Research Company 底特律重印。[S1 L174]"),
+            ("publication_year", "1874（1974 重印）。[S1 L174]"),
+            ("contents", "本章未给具体内容，只列为希腊罗马宣传单、海报及商店标识信息来源。[S1 L146]"),
+            ("bibliographic_boundary", "二手专著；与 roman-visual-signs 概念卡对应，本章未逐句引用。[S1 L146]"),
+        ],
+        checked="L146/L174 引文逐字比对。",
+        limits="本章未给引用页码；出版年与重印年照录书目行。",
+        relations=[], pending=[],
+        evidence=[
+            ("contents", "L146", "对于希腊和罗马宣传单、海报及商店标识的信息，我查阅了亨利·桑普森（Henry Sampson）《广告通史》（A History of Advertising from Earliest Times）一书", "source_claim"),
+            ("publisher", "L174", "Sampson, Henry. A History of Advertising from Earliest Times. London: Chatto and Windus, 1874 (reprinted by Gale Research Company, Detroit, 1974).", "source_claim"),
+        ],
+        admission=dict(
+            assertion="L146 给出功能定位，L174 给出完整书目与重印信息",
+            endpoint="publication 类端点：本章标识海报节的文献来源",
+            distinction="与 roman-visual-signs 区分：那是本章论点，这是文献来源",
+            role_gate="source_document，可建卡"),
+        reason="人工精读补录：1.3.10 第 3 章文献综述，L146/L174 新列著作",
+        line_nums=[146, 174], section="文献综述", surface="《广告通史》",
+    ),
+    dict(
+        id="C096", slug="wilson-machines-paper", type="publication", sub_type="periodical",
+        title="《机器、力量及古代经济》", name_en="Machines, Power and the Ancient Economy",
+        aliases=["Machines, Power and the Ancient Economy"],
+        lines="L146（功能句）/L184（书目行）",
+        desc="安德鲁·威尔森论文《机器、力量及古代经济》，发表于《罗马研究期刊》第 92 期（2002 年），本章文献综述列为罗马战争装备信息的参考。[S1 L146, L184]",
+        desc_en="Andrew Wilson's article Machines, Power and the Ancient Economy, Journal of Roman Studies 92 (2002), is listed as a reference on Roman war equipment.",
+        fields=[
+            ("title_original", "《机器、力量及古代经济》（“Machines, Power and the Ancient Economy”）。[S1 L146, L184]"),
+            ("author", "安德鲁·威尔森（Andrew Wilson）。[S1 L146, L184]"),
+            ("publisher", "《罗马研究期刊》（Journal of Roman Studies）第 92 期。[S1 L146, L184]"),
+            ("publication_year", "2002。[S1 L146, L184]"),
+            ("contents", "本章未给论文论点，只列为罗马战争装备信息的参考。[S1 L146]"),
+            ("bibliographic_boundary", "二手期刊论文；本章攻城器械与战争装备段落的文献来源，未逐句引用。[S1 L146]"),
+        ],
+        checked="L146/L184 引文逐字比对。",
+        limits="本章未给论文页码或论点；不据标题推断结论。",
+        relations=[], pending=[],
+        evidence=[
+            ("contents", "L146", "安德鲁·威尔森（Andrew Wilson）《罗马研究期刊92(2002)》（Journal of Roman Studies）中关于罗马战争装备的文章", "source_claim"),
+            ("publisher", "L184", "Wilson, Andrew, “Machines, Power and the Ancient Economy,” Journal of Roman Studies 92 (2002).", "source_claim"),
+        ],
+        admission=dict(
+            assertion="L146 给出功能定位与期刊信息，L184 给出完整书目",
+            endpoint="publication 类端点：本章罗马战争装备的文献来源",
+            distinction="与 hodge-technology 等通论区分：这是专论古代经济的期刊论文",
+            role_gate="source_document，可建卡"),
+        reason="人工精读补录：1.3.10 第 3 章文献综述，L146/L184 新列论文",
+        line_nums=[146, 184], section="文献综述", surface="《机器、力量及古代经济》",
+    ),
+]

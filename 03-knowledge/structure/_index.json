@@ -1,0 +1,167 @@
+{
+  "generated": "2026-12-07T23:53:53",
+  "topics": {
+    "count": 0,
+    "nodes": [],
+    "status_breakdown": {}
+  },
+  "themes": {
+    "count": 0,
+    "nodes": [],
+    "status_breakdown": {}
+  },
+  "dimensions": {
+    "count": 0,
+    "nodes": [],
+    "status_breakdown": {}
+  },
+  "domains": {
+    "count": 0,
+    "nodes": [],
+    "status_breakdown": {}
+  },
+  "axes": {
+    "count": 17,
+    "nodes": [
+      {
+        "file": "axes/c-2.md",
+        "code": "C.2",
+        "kind": "preset_axis",
+        "status": "active",
+        "members": 1,
+        "title": "C.2"
+      },
+      {
+        "file": "axes/c-4.md",
+        "code": "C.4",
+        "kind": "preset_axis",
+        "status": "active",
+        "members": 2,
+        "title": "C.4"
+      },
+      {
+        "file": "axes/e-3.md",
+        "code": "E.3",
+        "kind": "preset_axis",
+        "status": "active",
+        "members": 3,
+        "title": "E.3"
+      },
+      {
+        "file": "axes/w1-1.md",
+        "code": "W1.1",
+        "kind": "preset_axis",
+        "status": "active",
+        "members": 4,
+        "title": "W1.1"
+      },
+      {
+        "file": "axes/w1-3.md",
+        "code": "W1.3",
+        "kind": "preset_axis",
+        "status": "active",
+        "members": 2,
+        "title": "W1.3"
+      },
+      {
+        "file": "axes/w1-4.md",
+        "code": "W1.4",
+        "kind": "preset_axis",
+        "status": "active",
+        "members": 2,
+        "title": "W1.4"
+      },
+      {
+        "file": "axes/w1-6.md",
+        "code": "W1.6",
+        "kind": "preset_axis",
+        "status": "active",
+        "members": 2,
+        "title": "W1.6"
+      },
+      {
+        "file": "axes/w2-1.md",
+        "code": "W2.1",
+        "kind": "preset_axis",
+        "status": "active",
+        "members": 2,
+        "title": "W2.1"
+      },
+      {
+        "file": "axes/w2-2.md",
+        "code": "W2.2",
+        "kind": "preset_axis",
+        "status": "active",
+        "members": 2,
+        "title": "W2.2"
+      },
+      {
+        "file": "axes/w3-2.md",
+        "code": "W3.2",
+        "kind": "preset_axis",
+        "status": "active",
+        "members": 2,
+        "title": "W3.2"
+      },
+      {
+        "file": "axes/w3-3.md",
+        "code": "W3.3",
+        "kind": "preset_axis",
+        "status": "active",
+        "members": 3,
+        "title": "W3.3"
+      },
+      {
+        "file": "axes/w4-2.md",
+        "code": "W4.2",
+        "kind": "preset_axis",
+        "status": "active",
+        "members": 1,
+        "title": "W4.2"
+      },
+      {
+        "file": "axes/w4-5.md",
+        "code": "W4.5",
+        "kind": "preset_axis",
+        "status": "active",
+        "members": 6,
+        "title": "W4.5"
+      },
+      {
+        "file": "axes/w5-1.md",
+        "code": "W5.1",
+        "kind": "preset_axis",
+        "status": "active",
+        "members": 1,
+        "title": "W5.1"
+      },
+      {
+        "file": "axes/w5-2.md",
+        "code": "W5.2",
+        "kind": "preset_axis",
+        "status": "active",
+        "members": 2,
+        "title": "W5.2"
+      },
+      {
+        "file": "axes/w5-3.md",
+        "code": "W5.3",
+        "kind": "preset_axis",
+        "status": "active",
+        "members": 2,
+        "title": "W5.3"
+      },
+      {
+        "file": "axes/w5-6.md",
+        "code": "W5.6",
+        "kind": "preset_axis",
+        "status": "active",
+        "members": 5,
+        "title": "W5.6"
+      }
+    ],
+    "status_breakdown": {
+      "active": 17
+    }
+  }
+}

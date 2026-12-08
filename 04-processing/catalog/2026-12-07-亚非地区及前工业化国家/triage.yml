@@ -1,0 +1,2648 @@
+meta:
+  workdir: 2026-12-07-亚非地区及前工业化国家
+  source: 02-sources/margolin-world-design-history/ch16/original.md
+  generated: '2026-12-07'
+  rules_version: 1.3.18
+  total: 120
+  note: 亚非地区及前工业化国家：1.3.18 逐小节精读，人工裁定建卡，脚本只排版落盘。原始 OCR 照录，书影 OCR、跨页断句、缺字占位一律排除取证。
+items:
+- id: C2457
+  surface: 西方经济霸权的形成
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 7
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L7 西方经济霸权的形成
+  merged_into: ''
+  card: western-economic-hegemony
+  admission:
+    assertion: L7 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2458
+  surface: 对原材料的殖民争夺
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 7
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L7 对原材料的殖民争夺
+  merged_into: ''
+  card: colonial-resource-competition
+  admission:
+    assertion: L7 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2459
+  surface: 1900 年的世界两极分化
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 9
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L9 1900 年的世界两极分化
+  merged_into: ''
+  card: bipolar-world-1900
+  admission:
+    assertion: L9 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2460
+  surface: 殖民地劳役与「文明使命」
+  type: concept
+  sub_type: ideology
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 11
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L11 殖民地劳役与「文明使命」
+  merged_into: ''
+  card: colonial-labour-and-civilising-claim
+  admission:
+    assertion: L11 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2461
+  surface: 博览会强化文明与「蒙昧」的拟制差异
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 13
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L13 博览会强化文明与「蒙昧」的拟制差异
+  merged_into: ''
+  card: expositions-and-racial-hierarchy
+  admission:
+    assertion: L13 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2462
+  surface: 工业制造系统之外的生产
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 15
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L15 工业制造系统之外的生产
+  merged_into: ''
+  card: production-outside-industrial-design
+  admission:
+    assertion: L15 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2463
+  surface: 水晶宫的殖民地展区
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 19
+  section: 印度
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L19 水晶宫的殖民地展区
+  merged_into: ''
+  card: crystal-palace-colonial-display
+  admission:
+    assertion: L19 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2464
+  surface: 亨利·科尔
+  type: person
+  sub_type: scholar
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 19
+  section: 印度
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L19 亨利·科尔
+  merged_into: ''
+  card: henry-cole
+  admission:
+    assertion: L19 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2465
+  surface: 约瑟夫·帕克斯顿
+  type: person
+  sub_type: architect
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 19
+  section: 印度
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L19 约瑟夫·帕克斯顿
+  merged_into: ''
+  card: joseph-paxton
+  admission:
+    assertion: L19 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2466
+  surface: 殖民地展品的平庸
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 21
+  section: 印度
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L21 殖民地展品的平庸
+  merged_into: ''
+  card: colonial-court-mediocrity
+  admission:
+    assertion: L21 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2467
+  surface: 1851 年印度会场
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 23
+  section: 印度
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L23 1851 年印度会场
+  merged_into: ''
+  card: india-court-1851
+  admission:
+    assertion: L23 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2468
+  surface: 约翰·福布斯·罗耶尔
+  type: person
+  sub_type: scholar
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 23
+  section: 印度
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L23 约翰·福布斯·罗耶尔
+  merged_into: ''
+  card: john-forbes-royle
+  admission:
+    assertion: L23 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2469
+  surface: 印度献给维多利亚女王的厚礼
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 23
+  section: 印度
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L23 印度献给维多利亚女王的厚礼
+  merged_into: ''
+  card: indian-gift-to-victoria
+  admission:
+    assertion: L23 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2470
+  surface: 东印度公司侵占孟加拉
+  type: event
+  sub_type: conquest
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 25
+  section: 印度
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L25 东印度公司侵占孟加拉
+  merged_into: ''
+  card: east-india-company-bengal
+  admission:
+    assertion: L25 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2471
+  surface: 印度铁路的建设
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 27
+  section: 印度
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L27 印度铁路的建设
+  merged_into: ''
+  card: indian-railways
+  admission:
+    assertion: L27 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2472
+  surface: 达尔豪西勋爵
+  type: person
+  sub_type: ruler
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 27
+  section: 印度
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L27 达尔豪西勋爵
+  merged_into: ''
+  card: lord-dalhousie
+  admission:
+    assertion: L27 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2473
+  surface: 印度铁路里程的增长
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 29
+  section: 印度
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L29 印度铁路里程的增长
+  merged_into: ''
+  card: indian-railway-mileage
+  admission:
+    assertion: L29 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2474
+  surface: 印度机车生产与英国垄断
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 29
+  section: 印度
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L29 印度机车生产与英国垄断
+  merged_into: ''
+  card: indian-locomotive-production
+  admission:
+    assertion: L29 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2475
+  surface: 印度双层三等车厢
+  type: work
+  sub_type: vessel
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 31
+  section: 印度
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L31 印度双层三等车厢
+  merged_into: ''
+  card: double-decker-carriage
+  admission:
+    assertion: L31 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2476
+  surface: 车厢等级与颜色标识
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 33
+  section: 印度
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L33 车厢等级与颜色标识
+  merged_into: ''
+  card: railway-carriage-classes
+  admission:
+    assertion: L33 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2477
+  surface: 印度的去工业化
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 45
+  section: 印度
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L45 印度的去工业化
+  merged_into: ''
+  card: indian-deindustrialization
+  admission:
+    assertion: L45 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2478
+  surface: 印度装饰美学的国际化推广
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 47
+  section: 印度
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L47 印度装饰美学的国际化推广
+  merged_into: ''
+  card: indian-ornament-internationalised
+  admission:
+    assertion: L47 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2479
+  surface: 加尔各答力学研究所和艺术学校
+  type: institution
+  sub_type: school
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 61
+  section: 印度的设计教育
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L61 加尔各答力学研究所和艺术学校
+  merged_into: ''
+  card: calcutta-mechanics-institution
+  admission:
+    assertion: L61 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2480
+  surface: 亚历山大·亨特
+  type: person
+  sub_type: scholar
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 61
+  section: 印度的设计教育
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L61 亚历山大·亨特
+  merged_into: ''
+  card: alexander-hunter
+  admission:
+    assertion: L61 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2481
+  surface: 马德拉斯艺术学校与工业学校
+  type: institution
+  sub_type: school
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 61
+  section: 印度的设计教育
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L61 马德拉斯艺术学校与工业学校
+  merged_into: ''
+  card: madras-school-of-art
+  admission:
+    assertion: L61 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2482
+  surface: 那格浦尔艺术、制造和生产作品展
+  type: event
+  sub_type: founding
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 61
+  section: 印度的设计教育
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L61 那格浦尔艺术、制造和生产作品展
+  merged_into: ''
+  card: nagpore-exhibition-1865
+  admission:
+    assertion: L61 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2483
+  surface: 吉吉先生艺术与工业学校
+  type: institution
+  sub_type: school
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 63
+  section: 印度的设计教育
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L63 吉吉先生艺术与工业学校
+  merged_into: ''
+  card: jj-school-of-art
+  admission:
+    assertion: L63 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2484
+  surface: 贾舍吉·吉吉拜
+  type: person
+  sub_type: merchant
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 63
+  section: 印度的设计教育
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L63 贾舍吉·吉吉拜
+  merged_into: ''
+  card: jamshedji-jijibhai
+  admission:
+    assertion: L63 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2485
+  surface: 约翰·洛克伍德·吉卜林
+  type: person
+  sub_type: scholar
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 65
+  section: 印度的设计教育
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L65 约翰·洛克伍德·吉卜林
+  merged_into: ''
+  card: john-lockwood-kipling
+  admission:
+    assertion: L65 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2486
+  surface: 拉合尔梅奥艺术学院
+  type: institution
+  sub_type: school
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 65
+  section: 印度的设计教育
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L65 拉合尔梅奥艺术学院
+  merged_into: ''
+  card: mayo-school-of-arts
+  admission:
+    assertion: L65 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2487
+  surface: 拜·朗姆·孙
+  type: person
+  sub_type: craftsman
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 67
+  section: 印度的设计教育
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L67 拜·朗姆·孙
+  merged_into: ''
+  card: bhai-ram-singh
+  admission:
+    assertion: L67 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2488
+  surface: 《印度艺术与工业周刊》
+  type: publication
+  sub_type: periodical
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 69
+  section: 印度的设计教育
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L69 《印度艺术与工业周刊》
+  merged_into: ''
+  card: journal-of-indian-art-and-industry
+  admission:
+    assertion: L69 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2489
+  surface: 英国对印度设计教育的目标
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 69
+  section: 印度的设计教育
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L69 英国对印度设计教育的目标
+  merged_into: ''
+  card: british-aims-for-indian-design-education
+  admission:
+    assertion: L69 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2490
+  surface: 乔治·伯德伍德
+  type: person
+  sub_type: scholar
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 71
+  section: 印度的设计教育
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L71 乔治·伯德伍德
+  merged_into: ''
+  card: george-birdwood
+  admission:
+    assertion: L71 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2491
+  surface: 伯德伍德的工艺村社观
+  type: concept
+  sub_type: ideology
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 73
+  section: 印度的设计教育
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L73 伯德伍德的工艺村社观
+  merged_into: ''
+  card: birdwood-on-craft-villages
+  admission:
+    assertion: L73 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2492
+  surface: 塔塔的帝国磨坊
+  type: institution
+  sub_type: firm
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 73
+  section: 印度的设计教育
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L73 塔塔的帝国磨坊
+  merged_into: ''
+  card: tata-empress-mills
+  admission:
+    assertion: L73 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2493
+  surface: 拉斯金与莫里斯对印度的态度
+  type: concept
+  sub_type: ideology
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 75
+  section: 印度的设计教育
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L75 拉斯金与莫里斯对印度的态度
+  merged_into: ''
+  card: ruskin-morris-on-india
+  admission:
+    assertion: L75 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2494
+  surface: 斋浦尔艺术学校
+  type: institution
+  sub_type: school
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 77
+  section: 印度的设计教育
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L77 斋浦尔艺术学校
+  merged_into: ''
+  card: jaipur-art-school
+  admission:
+    assertion: L77 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2495
+  surface: 柯夫塔加莉
+  type: term
+  sub_type: technique_term
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 77
+  section: 印度的设计教育
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L77 柯夫塔加莉
+  merged_into: ''
+  card: koft-gari
+  admission:
+    assertion: L77 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2496
+  surface: 库尔加蓝陶
+  type: term
+  sub_type: style_term
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 77
+  section: 印度的设计教育
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L77 库尔加蓝陶
+  merged_into: ''
+  card: khurja-blue-pottery
+  admission:
+    assertion: L77 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2497
+  surface: 斋浦尔展览
+  type: event
+  sub_type: founding
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 84
+  section: 会展
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L84 斋浦尔展览
+  merged_into: ''
+  card: jaipur-exhibition-1883
+  admission:
+    assertion: L84 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2498
+  surface: 托马斯·霍尔本·亨得利
+  type: person
+  sub_type: scholar
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 84
+  section: 会展
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L84 托马斯·霍尔本·亨得利
+  merged_into: ''
+  card: thomas-holbein-hendley
+  admission:
+    assertion: L84 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2499
+  surface: 斋浦尔博物馆
+  type: institution
+  sub_type: museum
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 84
+  section: 会展
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L84 斋浦尔博物馆
+  merged_into: ''
+  card: jaipur-museum
+  admission:
+    assertion: L84 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2500
+  surface: 吉而斯·提洛森
+  type: person
+  sub_type: scholar
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 84
+  section: 会展
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L84 吉而斯·提洛森
+  merged_into: ''
+  card: giles-tillotson
+  admission:
+    assertion: L84 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2501
+  surface: 殖民文化与印度文明展会
+  type: event
+  sub_type: founding
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 86
+  section: 会展
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L86 殖民文化与印度文明展会
+  merged_into: ''
+  card: colonial-and-indian-exhibition-1886
+  admission:
+    assertion: L86 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2502
+  surface: 瓜廖尔大门石刻
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 86
+  section: 会展
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L86 瓜廖尔大门石刻
+  merged_into: ''
+  card: gwalior-gateway
+  admission:
+    assertion: L86 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2503
+  surface: 杰弗瑞·L. 斯皮尔
+  type: person
+  sub_type: scholar
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 88
+  section: 会展
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L88 杰弗瑞·L. 斯皮尔
+  merged_into: ''
+  card: jeffrey-spear
+  admission:
+    assertion: L88 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2504
+  surface: 1886 年印度展区的布展
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 88
+  section: 会展
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L88 1886 年印度展区的布展
+  merged_into: ''
+  card: indian-court-display-1886
+  admission:
+    assertion: L88 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2505
+  surface: 展会作为帝国宣传
+  type: concept
+  sub_type: ideology
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 88
+  section: 会展
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L88 展会作为帝国宣传
+  merged_into: ''
+  card: exhibition-as-imperial-publicity
+  admission:
+    assertion: L88 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2506
+  surface: 印度中产阶级的兴起与工业化诉求
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 97
+  section: 对工业化的兴趣
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L97 印度中产阶级的兴起与工业化诉求
+  merged_into: ''
+  card: indian-middle-class
+  admission:
+    assertion: L97 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2507
+  surface: 斯瓦黛西
+  type: term
+  sub_type: classification
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 99
+  section: 对工业化的兴趣
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L99 斯瓦黛西
+  merged_into: ''
+  card: swadeshi
+  admission:
+    assertion: L99 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2508
+  surface: 马哈德夫·戈文德·拉内德
+  type: person
+  sub_type: reformer
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 99
+  section: 对工业化的兴趣
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L99 马哈德夫·戈文德·拉内德
+  merged_into: ''
+  card: mahadev-govind-ranade
+  admission:
+    assertion: L99 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2509
+  surface: G. V. 乔什
+  type: person
+  sub_type: reformer
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 99
+  section: 对工业化的兴趣
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L99 G. V. 乔什
+  merged_into: ''
+  card: g-v-joshi
+  admission:
+    assertion: L99 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2510
+  surface: 德希提拉
+  type: institution
+  sub_type: guild
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 99
+  section: 对工业化的兴趣
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L99 德希提拉
+  merged_into: ''
+  card: deshi-tirjat
+  admission:
+    assertion: L99 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2511
+  surface: 帕拉马森纳·博斯
+  type: person
+  sub_type: scholar
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 101
+  section: 对工业化的兴趣
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L101 帕拉马森纳·博斯
+  merged_into: ''
+  card: pramathanath-bose
+  admission:
+    assertion: L101 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2512
+  surface: 印度工业协会
+  type: institution
+  sub_type: guild
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 101
+  section: 对工业化的兴趣
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L101 印度工业协会
+  merged_into: ''
+  card: indian-industrial-association
+  admission:
+    assertion: L101 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2513
+  surface: 印度国民大会党
+  type: institution
+  sub_type: guild
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 103
+  section: 对工业化的兴趣
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L103 印度国民大会党
+  merged_into: ''
+  card: indian-national-congress
+  admission:
+    assertion: L103 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2514
+  surface: 达达拜·那鲁吉
+  type: person
+  sub_type: scholar
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 103
+  section: 对工业化的兴趣
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L103 达达拜·那鲁吉
+  merged_into: ''
+  card: dadabhai-naoroji
+  admission:
+    assertion: L103 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2515
+  surface: 工业化与印度独立运动
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 105
+  section: 对工业化的兴趣
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L105 工业化与印度独立运动
+  merged_into: ''
+  card: industrialisation-and-independence
+  admission:
+    assertion: L105 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2516
+  surface: 印度多语种金属活字的产生
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 111
+  section: 出版和广告
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L111 印度多语种金属活字的产生
+  merged_into: ''
+  card: indian-metal-types
+  admission:
+    assertion: L111 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2517
+  surface: 《孟加拉公报》
+  type: publication
+  sub_type: periodical
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 111
+  section: 出版和广告
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L111 《孟加拉公报》
+  merged_into: ''
+  card: bengal-gazette
+  admission:
+    assertion: L111 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2518
+  surface: 查理斯·威尔肯
+  type: person
+  sub_type: craftsman
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 113
+  section: 出版和广告
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L113 查理斯·威尔肯
+  merged_into: ''
+  card: charles-wilkins
+  admission:
+    assertion: L113 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2519
+  surface: 潘产南·卡玛卡
+  type: person
+  sub_type: craftsman
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 113
+  section: 出版和广告
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L113 潘产南·卡玛卡
+  merged_into: ''
+  card: panchanan-karmakar
+  admission:
+    assertion: L113 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2520
+  surface: 《孟加拉语语法》
+  type: publication
+  sub_type: monograph
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 113
+  section: 出版和广告
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L113 《孟加拉语语法》
+  merged_into: ''
+  card: grammar-of-bengali
+  admission:
+    assertion: L113 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2521
+  surface: 赛兰普·米申出版社
+  type: institution
+  sub_type: publisher
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 115
+  section: 出版和广告
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L115 赛兰普·米申出版社
+  merged_into: ''
+  card: serampore-mission-press
+  admission:
+    assertion: L115 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2522
+  surface: 威廉·克里
+  type: person
+  sub_type: scholar
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 115
+  section: 出版和广告
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L115 威廉·克里
+  merged_into: ''
+  card: william-carey
+  admission:
+    assertion: L115 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2523
+  surface: 孟加拉成为出版中心
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 119
+  section: 出版和广告
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L119 孟加拉成为出版中心
+  merged_into: ''
+  card: bengal-as-print-centre
+  admission:
+    assertion: L119 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2524
+  surface: 克斯纳什·米斯特里
+  type: person
+  sub_type: craftsman
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 121
+  section: 出版和广告
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L121 克斯纳什·米斯特里
+  merged_into: ''
+  card: kashinash-mistry
+  admission:
+    assertion: L121 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2525
+  surface: 加尔各答艺术学校
+  type: institution
+  sub_type: school
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 123
+  section: 出版和广告
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L123 加尔各答艺术学校
+  merged_into: ''
+  card: calcutta-school-of-art
+  admission:
+    assertion: L123 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2526
+  surface: 英属印度的幽默杂志
+  type: publication
+  sub_type: periodical
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 125
+  section: 出版和广告
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L125 英属印度的幽默杂志
+  merged_into: ''
+  card: anglo-indian-humour-magazines
+  admission:
+    assertion: L125 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2527
+  surface: 安纳达·普拉萨·巴各吉
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 131
+  section: 出版和广告
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L131 安纳达·普拉萨·巴各吉
+  merged_into: ''
+  card: annada-prasad-bagchi
+  admission:
+    assertion: L131 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2528
+  surface: 加尔各答艺术工作室
+  type: institution
+  sub_type: firm
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 135
+  section: 出版和广告
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L135 加尔各答艺术工作室
+  merged_into: ''
+  card: calcutta-art-studio
+  admission:
+    assertion: L135 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2529
+  surface: 拉亚·拉维·瓦尔玛
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 137
+  section: 出版和广告
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L137 拉亚·拉维·瓦尔玛
+  merged_into: ''
+  card: raja-ravi-varma
+  admission:
+    assertion: L137 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2530
+  surface: 拉维·瓦尔玛出版社
+  type: institution
+  sub_type: publisher
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 137
+  section: 出版和广告
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L137 拉维·瓦尔玛出版社
+  merged_into: ''
+  card: ravi-varma-press
+  admission:
+    assertion: L137 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2531
+  surface: 《沙坤塔拉的诞生》
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 137
+  section: 出版和广告
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L137 《沙坤塔拉的诞生》
+  merged_into: ''
+  card: birth-of-shakuntala
+  admission:
+    assertion: L137 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2532
+  surface: 梅林牌婴儿食品海报
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 137
+  section: 出版和广告
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L137 梅林牌婴儿食品海报
+  merged_into: ''
+  card: mellin-food-ad
+  admission:
+    assertion: L137 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2533
+  surface: 皮尔斯肥皂购用米莱斯画作
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 137
+  section: 出版和广告
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L137 皮尔斯肥皂购用米莱斯画作
+  merged_into: ''
+  card: pears-soap-millais
+  admission:
+    assertion: L137 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2534
+  surface: 商业日历成为广告定式
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 137
+  section: 出版和广告
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L137 商业日历成为广告定式
+  merged_into: ''
+  card: calendar-art-advertising
+  admission:
+    assertion: L137 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2535
+  surface: 瓜分非洲
+  type: event
+  sub_type: conquest
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 158
+  section: 非洲
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L158 瓜分非洲
+  merged_into: ''
+  card: scramble-for-africa
+  admission:
+    assertion: L158 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2536
+  surface: 加特林机枪
+  type: work
+  sub_type: weapon
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 160
+  section: 非洲
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L160 加特林机枪
+  merged_into: ''
+  card: gatling-gun
+  admission:
+    assertion: L160 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2537
+  surface: 马克沁机枪
+  type: work
+  sub_type: weapon
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 160
+  section: 非洲
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L160 马克沁机枪
+  merged_into: ''
+  card: maxim-gun
+  admission:
+    assertion: L160 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2538
+  surface: 1898 年英军占领苏丹之役
+  type: event
+  sub_type: war
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 162
+  section: 非洲
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L162 1898 年英军占领苏丹之役
+  merged_into: ''
+  card: battle-of-omdurman-1898
+  admission:
+    assertion: L162 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2539
+  surface: 非洲方面的枪械
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 162
+  section: 非洲
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L162 非洲方面的枪械
+  merged_into: ''
+  card: african-firearms
+  admission:
+    assertion: L162 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2540
+  surface: 非洲铁路与运输
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 164
+  section: 非洲
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L164 非洲铁路与运输
+  merged_into: ''
+  card: african-railways
+  admission:
+    assertion: L164 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2541
+  surface: 向非洲输出制成品
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 166
+  section: 非洲
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L166 向非洲输出制成品
+  merged_into: ''
+  card: export-of-manufactures-to-africa
+  admission:
+    assertion: L166 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2542
+  surface: 非洲家庭用品工艺的延续
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 168
+  section: 非洲
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L168 非洲家庭用品工艺的延续
+  merged_into: ''
+  card: african-household-craft
+  admission:
+    assertion: L168 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2543
+  surface: 殖民政权引入的手工艺训练
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 168
+  section: 非洲
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L168 殖民政权引入的手工艺训练
+  merged_into: ''
+  card: colonial-craft-training
+  admission:
+    assertion: L168 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2544
+  surface: 非洲家庭用品的品类
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 170
+  section: 非洲
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L170 非洲家庭用品的品类
+  merged_into: ''
+  card: african-product-range
+  admission:
+    assertion: L170 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2545
+  surface: 跋涉的波尔人
+  type: term
+  sub_type: classification
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 177
+  section: 南非
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L177 跋涉的波尔人
+  merged_into: ''
+  card: trekboers
+  admission:
+    assertion: L177 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2546
+  surface: 英国占领开普敦殖民地
+  type: event
+  sub_type: conquest
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 177
+  section: 南非
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L177 英国占领开普敦殖民地
+  merged_into: ''
+  card: british-cape-colony
+  admission:
+    assertion: L177 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2547
+  surface: 南非未发展制造工业
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 177
+  section: 南非
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L177 南非未发展制造工业
+  merged_into: ''
+  card: south-africa-without-industry
+  admission:
+    assertion: L177 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2548
+  surface: 南非的象牙、钻石与黄金
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 179
+  section: 南非
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L179 南非的象牙、钻石与黄金
+  merged_into: ''
+  card: south-african-minerals
+  admission:
+    assertion: L179 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2549
+  surface: 塞西尔·罗兹
+  type: person
+  sub_type: merchant
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 181
+  section: 南非
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L181 塞西尔·罗兹
+  merged_into: ''
+  card: cecil-rhodes
+  admission:
+    assertion: L181 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2550
+  surface: 非洲作为广告背景
+  type: concept
+  sub_type: ideology
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 183
+  section: 殖民地图形
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L183 非洲作为广告背景
+  merged_into: ''
+  card: africa-as-advertising-backdrop
+  admission:
+    assertion: L183 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2551
+  surface: 皮尔斯肥皂苏丹广告
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 183
+  section: 殖民地图形
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L183 皮尔斯肥皂苏丹广告
+  merged_into: ''
+  card: pears-soap-sudan-ad
+  admission:
+    assertion: L183 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2552
+  surface: 托马斯·理查德斯
+  type: person
+  sub_type: scholar
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 183
+  section: 殖民地图形
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L183 托马斯·理查德斯
+  merged_into: ''
+  card: thomas-richards
+  admission:
+    assertion: L183 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2553
+  surface: 法国殖民广告中的当地人
+  type: concept
+  sub_type: ideology
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 185
+  section: 殖民地图形
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L185 法国殖民广告中的当地人
+  merged_into: ''
+  card: french-colonial-advertising
+  admission:
+    assertion: L185 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2554
+  surface: 谢雷特的女神游乐厅海报
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 185
+  section: 殖民地图形
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L185 谢雷特的女神游乐厅海报
+  merged_into: ''
+  card: cheret-folies-bergere-poster
+  admission:
+    assertion: L185 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2555
+  surface: 法国侵占越南与印度支那联邦
+  type: event
+  sub_type: conquest
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 207
+  section: 越南
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L207 法国侵占越南与印度支那联邦
+  merged_into: ''
+  card: french-indochina
+  admission:
+    assertion: L207 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2556
+  surface: 保罗·杜梅
+  type: person
+  sub_type: ruler
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 209
+  section: 越南
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L209 保罗·杜梅
+  merged_into: ''
+  card: paul-doumer
+  admission:
+    assertion: L209 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2557
+  surface: 法资在越南的工厂
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 209
+  section: 越南
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L209 法资在越南的工厂
+  merged_into: ''
+  card: french-factories-indochina
+  admission:
+    assertion: L209 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2558
+  surface: 1902 年河内博览会
+  type: event
+  sub_type: founding
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 211
+  section: 越南
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L211 1902 年河内博览会
+  merged_into: ''
+  card: hanoi-exposition-1902
+  admission:
+    assertion: L211 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2559
+  surface: 克莱芒蒂娜-埃莱娜·杜芙
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 211
+  section: 越南
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L211 克莱芒蒂娜-埃莱娜·杜芙
+  merged_into: ''
+  card: clementine-helene-dufau
+  admission:
+    assertion: L211 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2560
+  surface: 荷兰重获东印度群岛
+  type: event
+  sub_type: conquest
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 215
+  section: 荷属东印度群岛
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L215 荷兰重获东印度群岛
+  merged_into: ''
+  card: dutch-east-indies-1815
+  admission:
+    assertion: L215 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2561
+  surface: 耕作制度
+  type: term
+  sub_type: classification
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 217
+  section: 荷属东印度群岛
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L217 耕作制度
+  merged_into: ''
+  card: cultivation-system
+  admission:
+    assertion: L217 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2562
+  surface: 私营种植园经济的形成
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 217
+  section: 荷属东印度群岛
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L217 私营种植园经济的形成
+  merged_into: ''
+  card: private-plantation-economy
+  admission:
+    assertion: L217 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2563
+  surface: 爪哇宫廷手工艺
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 219
+  section: 荷属东印度群岛
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L219 爪哇宫廷手工艺
+  merged_into: ''
+  card: java-court-crafts
+  admission:
+    assertion: L219 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2564
+  surface: 1914 年三宝垄殖民地博览会
+  type: event
+  sub_type: founding
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 223
+  section: 荷属东印度群岛
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L223 1914 年三宝垄殖民地博览会
+  merged_into: ''
+  card: semarang-colonial-exposition-1914
+  admission:
+    assertion: L223 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2565
+  surface: 乔斯特·科特
+  type: person
+  sub_type: scholar
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 223
+  section: 荷属东印度群岛
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L223 乔斯特·科特
+  merged_into: ''
+  card: joost-cote
+  admission:
+    assertion: L223 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2566
+  surface: 艾伯特·彼特·哈恩
+  type: person
+  sub_type: artist
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 223
+  section: 荷属东印度群岛
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L223 艾伯特·彼特·哈恩
+  merged_into: ''
+  card: albert-pieter-hahn
+  admission:
+    assertion: L223 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2567
+  surface: 暹罗未被殖民
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 228
+  section: 暹罗
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L228 暹罗未被殖民
+  merged_into: ''
+  card: siam-not-colonised
+  admission:
+    assertion: L228 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2568
+  surface: 曼谷与中国商人
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 228
+  section: 暹罗
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L228 曼谷与中国商人
+  merged_into: ''
+  card: bangkok-chinese-trade
+  admission:
+    assertion: L228 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2569
+  surface: 暹罗印刷术的传入
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 230
+  section: 暹罗
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L230 暹罗印刷术的传入
+  merged_into: ''
+  card: thai-printing-introduction
+  admission:
+    assertion: L230 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2570
+  surface: 丹·比奇·布莱德利
+  type: person
+  sub_type: craftsman
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 230
+  section: 暹罗
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L230 丹·比奇·布莱德利
+  merged_into: ''
+  card: dan-beach-bradley
+  admission:
+    assertion: L230 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2571
+  surface: 《曼谷记录者》
+  type: publication
+  sub_type: periodical
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 230
+  section: 暹罗
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L230 《曼谷记录者》
+  merged_into: ''
+  card: bangkok-recorder
+  admission:
+    assertion: L230 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2572
+  surface: 蒙固王（拉玛四世）
+  type: person
+  sub_type: ruler
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 232
+  section: 暹罗
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L232 蒙固王（拉玛四世）
+  merged_into: ''
+  card: king-mongkut
+  admission:
+    assertion: L232 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2573
+  surface: 《皇家公报》
+  type: publication
+  sub_type: periodical
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 232
+  section: 暹罗
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L232 《皇家公报》
+  merged_into: ''
+  card: royal-gazette-siam
+  admission:
+    assertion: L232 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2574
+  surface: 暹罗书籍的版式与装帧
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 232
+  section: 暹罗
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L232 暹罗书籍的版式与装帧
+  merged_into: ''
+  card: siamese-book-design
+  admission:
+    assertion: L232 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2575
+  surface: 暹罗佛像彩色平版画
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 234
+  section: 暹罗
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L234 暹罗佛像彩色平版画
+  merged_into: ''
+  card: thai-buddhist-lithographs
+  admission:
+    assertion: L234 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C2576
+  surface: 普兰巧克力交易卡
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 234
+  section: 暹罗
+  status: build
+  reason: 人工精读补录：1.3.18 第 16 章，L234 普兰巧克力交易卡
+  merged_into: ''
+  card: chocolat-poulain-cards
+  admission:
+    assertion: L234 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡

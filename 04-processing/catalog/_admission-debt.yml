@@ -1,0 +1,191 @@
+# 准入记录欠账（棘轮：只许缩短）
+#
+# 手册 619 行检查点：有卡必须有 admit 记录（四问逐条）。
+# 1.3.0 迁移前的两批台账没有 admission 列，补卡时也没补裁定，所以这些 build 条目
+# 在台账上只有结论、没有理由。第 2 章五卡试点（1.3.4）起，新建的 build 条目一律带四问。
+#
+# 规则：本清单 + 已写 admission 的四问条目 = 全部 status=build 条目。
+#   漏一条 → test_triage 报「build 缺准入记录」
+#   某条已补上而清单未删 → 报「清单过期」
+# 只许缩短，不许新增。补一条就删一条。
+items:
+- batch: 2026-12-07-古典时期
+  id: C003
+  surface: 《力学纲要》
+  card: （无）
+  why: 1.3.0 前建卡，未留四问记录
+- batch: 2026-12-07-古典时期
+  id: C014
+  surface: 克里斯莫斯椅
+  card: （无）
+  why: 1.3.0 前建卡，未留四问记录
+- batch: 2026-12-07-古典时期
+  id: C019
+  surface: 哈尔斯塔特文化
+  card: （无）
+  why: 1.3.0 前建卡，未留四问记录
+- batch: 2026-12-07-古典时期
+  id: C039
+  surface: 拉坦诺（La Tène）文化
+  card: （无）
+  why: 1.3.0 前建卡，未留四问记录
+- batch: 2026-12-07-古典时期
+  id: C048
+  surface: 波特兰花瓶
+  card: （无）
+  why: 1.3.0 前建卡，未留四问记录
+- batch: 2026-12-07-古典时期
+  id: C059
+  surface: 罗马帝国
+  card: （无）
+  why: 1.3.0 前建卡，未留四问记录
+- batch: 2026-12-07-古典时期
+  id: C062
+  surface: 菲隆
+  card: （无）
+  why: 1.3.0 前建卡，未留四问记录
+- batch: 2026-12-07-史前时代
+  id: C004
+  surface: 克里斯蒂安斯泰恩森·托姆森
+  card: jurgensen-thomsen
+  why: 1.3.0 前建卡，未留四问记录
+- batch: 2026-12-07-史前时代
+  id: C001
+  surface: 奥杜韦文化
+  card: oldowan
+  why: 1.3.0 前建卡，未留四问记录
+- batch: 2026-12-07-史前时代
+  id: C002
+  surface: 阿舍利文化
+  card: acheulean
+  why: 1.3.0 前建卡，未留四问记录
+- batch: 2026-12-07-史前时代
+  id: C003
+  surface: 三时代体系
+  card: three-age-system
+  why: 1.3.0 前建卡，未留四问记录
+- batch: 2026-12-07-史前时代
+  id: C005
+  surface: 奥杜韦峡谷
+  card: olduvai-gorge
+  why: 1.3.0 前建卡，未留四问记录
+- batch: 2026-12-07-史前时代
+  id: C006
+  surface: 勒瓦卢瓦技术
+  card: levallois-technique
+  why: 1.3.0 前建卡，未留四问记录
+- batch: 2026-12-07-史前时代
+  id: C007
+  surface: 复合工具
+  card: composite-tool
+  why: 1.3.0 前建卡，未留四问记录
+- batch: 2026-12-07-史前时代
+  id: C008
+  surface: 阿舍利手斧
+  card: acheulean-handaxe
+  why: 1.3.0 前建卡，未留四问记录
+- batch: 2026-12-07-史前时代
+  id: C009
+  surface: 候姆皋弓
+  card: holmgaard-bow
+  why: 1.3.0 前建卡，未留四问记录
+- batch: 2026-12-07-史前时代
+  id: C010
+  surface: 绳文陶制炊具
+  card: jomon-cooking-vessel
+  why: 1.3.0 前建卡，未留四问记录
+- batch: 2026-12-07-早期文明
+  id: C007
+  surface: 乌鲁克文化
+  card: uruk-culture
+  why: 1.3.0 前建卡，未留四问记录
+- batch: 2026-12-07-早期文明
+  id: C022
+  surface: 印度河流域文明
+  card: indus-valley-civilization
+  why: 1.3.0 前建卡，未留四问记录
+- batch: 2026-12-07-早期文明
+  id: C028
+  surface: 周朝
+  card: zhou-dynasty
+  why: 1.3.0 前建卡，未留四问记录
+- batch: 2026-12-07-早期文明
+  id: C049
+  surface: 木质折椅
+  card: tutankhamun-folding-chair
+  why: 1.3.0 前建卡，未留四问记录
+- batch: 2026-12-07-早期文明
+  id: C051
+  surface: 楔形文字
+  card: cuneiform
+  why: 1.3.0 前建卡，未留四问记录
+- batch: 2026-12-07-早期文明
+  id: C081
+  surface: 腓尼基字母
+  card: phoenician-alphabet
+  why: 1.3.0 前建卡，未留四问记录
+- batch: 2026-12-07-早期文明
+  id: C085
+  surface: 苏美尔圆柱印章
+  card: sumerian-cylinder-seal
+  why: 1.3.0 前建卡，未留四问记录
+- batch: 2026-12-07-早期文明
+  id: C087
+  surface: 苏美尔文明
+  card: sumer
+  why: 1.3.0 前建卡，未留四问记录
+- batch: 2026-12-07-早期文明
+  id: C115
+  surface: 陶轮
+  card: potters-wheel
+  why: 1.3.0 前建卡，未留四问记录
+- batch: 2026-12-07-早期文明
+  id: C120
+  surface: 吕底亚钱币
+  card: lydian-coin
+  why: 1.3.0 前建卡，未留四问记录
+- batch: 2026-12-07-早期文明
+  id: C127
+  surface: 阿希拉姆石棺
+  card: ahiram-sarcophagus
+  why: 1.3.0 前建卡，未留四问记录
+- batch: 2026-12-07-早期文明
+  id: C130
+  surface: 纸莎草纸
+  card: papyrus-making
+  why: 1.3.0 前建卡，未留四问记录
+- batch: 2026-12-07-早期文明
+  id: C143
+  surface: 印度河流域印模
+  card: indus-seal
+  why: 1.3.0 前建卡，未留四问记录
+- batch: 2026-12-07-早期文明
+  id: C149
+  surface: 范铸法
+  card: piece-mold-casting
+  why: 1.3.0 前建卡，未留四问记录
+- batch: 2026-12-07-早期文明
+  id: C153
+  surface: 甲骨文
+  card: oracle-bone-script
+  why: 1.3.0 前建卡，未留四问记录
+- batch: 2026-12-07-早期文明
+  id: C166
+  surface: 美索不达米亚
+  card: mesopotamia
+  why: 1.3.0 前建卡，未留四问记录
+- batch: 2026-12-07-早期文明
+  id: C167
+  surface: 埃及王朝
+  card: egypt-dynastic-state
+  why: 1.3.0 前建卡，未留四问记录
+- batch: 2026-12-07-早期文明
+  id: C168
+  surface: 商朝
+  card: shang-dynasty
+  why: 1.3.0 前建卡，未留四问记录
+- batch: 2026-12-07-早期文明
+  id: C169
+  surface: 折叠家具
+  card: folding-furniture
+  why: 1.3.0 前建卡，未留四问记录

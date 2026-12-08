@@ -1,0 +1,9 @@
+# 证据表 · 路易斯·苏
+
+- `ku_id`: `units/persons/louis-sue`
+- `source_id`: `margolin-world-design-history`
+- `independence_group`: `book_margolin-world-design-history`
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-louis-sue-001 | units/persons/louis-sue | contribution_scope | margolin-world-design-history | ch22 L15 | 其中就有路易斯·苏（Louis Süe, 1875—1968）的团队和安德烈·米尔（André Mare, 1885—1932）的团队，他们设计了喷漆灰杨木制作的廉价的家具系列。 | source_claim | book_margolin-world-design-history | — |

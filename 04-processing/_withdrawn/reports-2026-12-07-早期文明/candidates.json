@@ -1,0 +1,4106 @@
+{
+ "source": "02-sources/margolin-world-design-history/ch02/original.md",
+ "generated": "2026-12-07",
+ "rules_version": "1.3.1",
+ "domain": "world-design-history",
+ "candidates": [
+  {
+   "surface": "定居文明",
+   "section": "简介",
+   "first_line": 7,
+   "hint": "文化/文明",
+   "type": "civilization",
+   "type_zh": "文明",
+   "sub_type": null,
+   "decision": "hold",
+   "confidence": "medium",
+   "score": 8,
+   "margin": 2,
+   "reason": "命中信号但关键要件缺失：culture_named_site",
+   "evidence": {
+    "strong": [
+     "(文明)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    7
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "8/8",
+   "runner_up": "civilization",
+   "context_len": 211
+  },
+  {
+   "surface": "首个文明",
+   "section": "美索不达米亚",
+   "first_line": 11,
+   "hint": "文化/文明",
+   "type": "civilization",
+   "type_zh": "文明",
+   "sub_type": null,
+   "decision": "hold",
+   "confidence": "low",
+   "score": 8,
+   "margin": 0,
+   "reason": "命中信号但关键要件缺失：culture_named_site、culture_assemblage",
+   "evidence": {
+    "strong": [
+     "(文明)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    11
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "8/8",
+   "runner_up": "civilization",
+   "context_len": 207
+  },
+  {
+   "surface": "之前出现过奥贝德文明",
+   "section": "美索不达米亚",
+   "first_line": 13,
+   "hint": "文化/文明",
+   "type": "civilization",
+   "type_zh": "文明",
+   "sub_type": "river_valley",
+   "decision": "hold",
+   "confidence": "low",
+   "score": 9,
+   "margin": 1,
+   "reason": "名字形态更像别的类型，但本类型要件缺失：—",
+   "evidence": {
+    "strong": [
+     "(文明)"
+    ],
+    "medium": [
+     "(城邦|王国|帝国|王朝|文字|聚落)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    13
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/8",
+   "runner_up": "culture",
+   "context_len": 172
+  },
+  {
+   "surface": "首个出现文字",
+   "section": "美索不达米亚",
+   "first_line": 13,
+   "hint": "文字/术语",
+   "type": "term",
+   "type_zh": "术语/概念/系统",
+   "sub_type": "writing_system",
+   "decision": "hold",
+   "confidence": "high",
+   "score": 10,
+   "margin": 7,
+   "reason": "命中信号但关键要件缺失：term_defined",
+   "evidence": {
+    "strong": [
+     "(字母表|字母|文字|字体|文字系统)",
+     "(概念|术语|分类|体系|原则|理论)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": [
+     "term_defined"
+    ]
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    13
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "10/3",
+   "runner_up": "civilization",
+   "context_len": 172
+  },
+  {
+   "surface": "印度河流域",
+   "section": "美索不达米亚",
+   "first_line": 13,
+   "hint": "地点",
+   "type": "place",
+   "type_zh": "地点",
+   "sub_type": "region",
+   "decision": "accept",
+   "confidence": "medium",
+   "score": 7,
+   "margin": 3,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(遗址|半岛|河谷|流域|平原|岛屿|港口|行省)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 12,
+   "lines": [
+    13,
+    48,
+    146,
+    150,
+    153,
+    158,
+    161,
+    164
+   ],
+   "density": 0,
+   "has_figure": true,
+   "figures": [
+    "图2.08",
+    "图2.09"
+   ],
+   "has_latin": false,
+   "buildable": true,
+   "ratio": "7/4",
+   "runner_up": "term",
+   "context_len": 172
+  },
+  {
+   "surface": "《Tell Abr》",
+   "section": "美索不达米亚",
+   "first_line": 18,
+   "hint": "著作/文献",
+   "type": "publication",
+   "type_zh": "出版物",
+   "sub_type": null,
+   "decision": "hold",
+   "confidence": "high",
+   "score": 9,
+   "margin": 5,
+   "reason": "命中信号但关键要件缺失：biblio_identity",
+   "evidence": {
+    "strong": [
+     "《[^》]{1,40}》"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": [
+     "biblio_identity"
+    ]
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    18
+   ],
+   "density": 1,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/4",
+   "runner_up": "work",
+   "context_len": 44
+  },
+  {
+   "surface": "图 2.01: 奥贝德碗",
+   "section": "美索不达米亚",
+   "first_line": 18,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "vessel",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 11,
+   "margin": 9,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)",
+     "(彩图|图\\s?\\d+\\.\\d+)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    18
+   ],
+   "density": 1,
+   "has_figure": true,
+   "figures": [
+    "图2.01"
+   ],
+   "has_latin": false,
+   "buildable": true,
+   "ratio": "11/2",
+   "runner_up": "publication",
+   "context_len": 44
+  },
+  {
+   "surface": "泥条盘筑陶泥制壶",
+   "section": "美索不达米亚",
+   "first_line": 23,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "vessel",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 8,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    23
+   ],
+   "density": 1,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/1",
+   "runner_up": "procedure",
+   "context_len": 98
+  },
+  {
+   "surface": "乌鲁克文化",
+   "section": "美索不达米亚",
+   "first_line": 27,
+   "hint": "文化/文明",
+   "type": "culture",
+   "type_zh": "考古学文化",
+   "sub_type": "archaeological",
+   "decision": "hold",
+   "confidence": "high",
+   "score": 8,
+   "margin": 5,
+   "reason": "命中信号但关键要件缺失：culture_named_site、culture_assemblage",
+   "evidence": {
+    "strong": [],
+    "medium": [],
+    "veto": [],
+    "missing": [
+     "culture_named_site",
+     "culture_assemblage"
+    ]
+   },
+   "card_gaps": [
+    "type_site",
+    "dating"
+   ],
+   "occurrences": 1,
+   "lines": [
+    27
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "8/3",
+   "runner_up": "event",
+   "context_len": 234
+  },
+  {
+   "surface": "苏美尔文明",
+   "section": "美索不达米亚",
+   "first_line": 27,
+   "hint": "文化/文明",
+   "type": "civilization",
+   "type_zh": "文明",
+   "sub_type": null,
+   "decision": "hold",
+   "confidence": "low",
+   "score": 9,
+   "margin": 1,
+   "reason": "名字形态更像别的类型，但本类型要件缺失：—",
+   "evidence": {
+    "strong": [
+     "(文明)"
+    ],
+    "medium": [
+     "(城邦|王国|帝国|王朝|文字|聚落)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 2,
+   "lines": [
+    27
+   ],
+   "density": 1,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/8",
+   "runner_up": "culture",
+   "context_len": 234
+  },
+  {
+   "surface": "每个城邦",
+   "section": "美索不达米亚",
+   "first_line": 27,
+   "hint": "政治体",
+   "type": "polity",
+   "type_zh": "政治体",
+   "sub_type": "city_state",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 10,
+   "margin": 7,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(王朝|帝国|王国|城邦|法老|皇帝|大帝)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [
+    "polity_form",
+    "period"
+   ],
+   "occurrences": 1,
+   "lines": [
+    27
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "10/3",
+   "runner_up": "event",
+   "context_len": 234
+  },
+  {
+   "surface": "以供奉城邦",
+   "section": "美索不达米亚",
+   "first_line": 27,
+   "hint": "政治体",
+   "type": "polity",
+   "type_zh": "政治体",
+   "sub_type": "city_state",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 10,
+   "margin": 7,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(王朝|帝国|王国|城邦|法老|皇帝|大帝)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [
+    "polity_form",
+    "period"
+   ],
+   "occurrences": 1,
+   "lines": [
+    27
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "10/3",
+   "runner_up": "event",
+   "context_len": 234
+  },
+  {
+   "surface": "乌鲁克物质文化",
+   "section": "美索不达米亚",
+   "first_line": 31,
+   "hint": "文化/文明",
+   "type": "culture",
+   "type_zh": "考古学文化",
+   "sub_type": "archaeological",
+   "decision": "hold",
+   "confidence": "high",
+   "score": 8,
+   "margin": 6,
+   "reason": "命中信号但关键要件缺失：culture_named_site、culture_assemblage",
+   "evidence": {
+    "strong": [],
+    "medium": [],
+    "veto": [],
+    "missing": [
+     "culture_named_site",
+     "culture_assemblage"
+    ]
+   },
+   "card_gaps": [
+    "type_site",
+    "dating"
+   ],
+   "occurrences": 1,
+   "lines": [
+    31
+   ],
+   "density": 1,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "8/2",
+   "runner_up": "procedure",
+   "context_len": 111
+  },
+  {
+   "surface": "楔形文字",
+   "section": "美索不达米亚",
+   "first_line": 35,
+   "hint": "文字/术语",
+   "type": "term",
+   "type_zh": "术语/概念/系统",
+   "sub_type": "writing_system",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 10,
+   "margin": 8,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(字母表|字母|文字|字体|文字系统)",
+     "(概念|术语|分类|体系|原则|理论)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 5,
+   "lines": [
+    35,
+    48,
+    105
+   ],
+   "density": 3,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": true,
+   "ratio": "10/2",
+   "runner_up": "work",
+   "context_len": 204
+  },
+  {
+   "surface": "虽然之前类文字",
+   "section": "美索不达米亚",
+   "first_line": 35,
+   "hint": "文字/术语",
+   "type": "term",
+   "type_zh": "术语/概念/系统",
+   "sub_type": "writing_system",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 10,
+   "margin": 8,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(字母表|字母|文字|字体|文字系统)",
+     "(概念|术语|分类|体系|原则|理论)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    35
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "10/2",
+   "runner_up": "work",
+   "context_len": 204
+  },
+  {
+   "surface": "象形文字",
+   "section": "美索不达米亚",
+   "first_line": 35,
+   "hint": "文字/术语",
+   "type": "term",
+   "type_zh": "术语/概念/系统",
+   "sub_type": "writing_system",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 10,
+   "margin": 8,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(字母表|字母|文字|字体|文字系统)",
+     "(概念|术语|分类|体系|原则|理论)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 12,
+   "lines": [
+    35,
+    37,
+    105,
+    109,
+    119,
+    156
+   ],
+   "density": 1,
+   "has_figure": true,
+   "figures": [
+    "图2.02"
+   ],
+   "has_latin": false,
+   "buildable": true,
+   "ratio": "10/2",
+   "runner_up": "work",
+   "context_len": 204
+  },
+  {
+   "surface": "湿黏土上刻写楔形文字",
+   "section": "美索不达米亚",
+   "first_line": 37,
+   "hint": "文字/术语",
+   "type": "term",
+   "type_zh": "术语/概念/系统",
+   "sub_type": "writing_system",
+   "decision": "hold",
+   "confidence": "high",
+   "score": 8,
+   "margin": 7,
+   "reason": "命中信号但关键要件缺失：term_defined",
+   "evidence": {
+    "strong": [
+     "(字母表|字母|文字|字体|文字系统)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": [
+     "term_defined"
+    ]
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    37
+   ],
+   "density": 1,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "8/1",
+   "runner_up": "procedure",
+   "context_len": 124
+  },
+  {
+   "surface": "印度河流域文明",
+   "section": "美索不达米亚",
+   "first_line": 48,
+   "hint": "文化/文明",
+   "type": "civilization",
+   "type_zh": "文明",
+   "sub_type": "river_valley",
+   "decision": "hold",
+   "confidence": "low",
+   "score": 9,
+   "margin": 0,
+   "reason": "命中信号但关键要件缺失：culture_named_site、culture_assemblage",
+   "evidence": {
+    "strong": [
+     "(文明)"
+    ],
+    "medium": [
+     "(城邦|王国|帝国|王朝|文字|聚落)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 4,
+   "lines": [
+    48,
+    146,
+    153,
+    161
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/9",
+   "runner_up": "civilization",
+   "context_len": 127
+  },
+  {
+   "surface": "第一批印章",
+   "section": "美索不达米亚",
+   "first_line": 50,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "seal",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 6,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    50
+   ],
+   "density": 1,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/3",
+   "runner_up": "term",
+   "context_len": 117
+  },
+  {
+   "surface": "苏美尔印章",
+   "section": "美索不达米亚",
+   "first_line": 56,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "seal",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 7,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 2,
+   "lines": [
+    56
+   ],
+   "density": 1,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": true,
+   "ratio": "9/2",
+   "runner_up": "term",
+   "context_len": 336
+  },
+  {
+   "surface": "硬币",
+   "section": "美索不达米亚",
+   "first_line": 56,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "coin",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 6,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 2,
+   "lines": [
+    56,
+    58
+   ],
+   "density": 2,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/3",
+   "runner_up": "person",
+   "context_len": 336
+  },
+  {
+   "surface": "钱币",
+   "section": "美索不达米亚",
+   "first_line": 56,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "coin",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 7,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 2,
+   "lines": [
+    56,
+    224
+   ],
+   "density": 1,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/2",
+   "runner_up": "term",
+   "context_len": 336
+  },
+  {
+   "surface": "硬币之一铸造",
+   "section": "美索不达米亚",
+   "first_line": 58,
+   "hint": "工艺",
+   "type": "procedure",
+   "type_zh": "工艺/操作序列",
+   "sub_type": "metalworking",
+   "decision": "hold",
+   "confidence": "high",
+   "score": 9,
+   "margin": 5,
+   "reason": "命中信号但关键要件缺失：procedure_steps",
+   "evidence": {
+    "strong": [
+     "(铸造|锻造|吹制|雕刻|烧制|模制|压制|编织)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": [
+     "procedure_steps"
+    ]
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    58
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/4",
+   "runner_up": "person",
+   "context_len": 148
+  },
+  {
+   "surface": "苏美尔圆柱印章",
+   "section": "美索不达米亚",
+   "first_line": 63,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "seal",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 11,
+   "margin": 10,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)",
+     "(彩图|图\\s?\\d+\\.\\d+)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    63
+   ],
+   "density": 1,
+   "has_figure": true,
+   "figures": [
+    "图2.03"
+   ],
+   "has_latin": false,
+   "buildable": true,
+   "ratio": "11/1",
+   "runner_up": "event",
+   "context_len": 38
+  },
+  {
+   "surface": "较软材料铜制作盾",
+   "section": "美索不达米亚",
+   "first_line": 70,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "armor",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 6,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    70
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/3",
+   "runner_up": "person",
+   "context_len": 354
+  },
+  {
+   "surface": "等相关文明",
+   "section": "美索不达米亚",
+   "first_line": 72,
+   "hint": "文化/文明",
+   "type": "civilization",
+   "type_zh": "文明",
+   "sub_type": null,
+   "decision": "hold",
+   "confidence": "low",
+   "score": 9,
+   "margin": 1,
+   "reason": "名字形态更像别的类型，但本类型要件缺失：—",
+   "evidence": {
+    "strong": [
+     "(文明)"
+    ],
+    "medium": [
+     "(城邦|王国|帝国|王朝|文字|聚落)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    72
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/8",
+   "runner_up": "culture",
+   "context_len": 181
+  },
+  {
+   "surface": "以钱币",
+   "section": "美索不达米亚",
+   "first_line": 72,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "coin",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 5,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    72
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/4",
+   "runner_up": "term",
+   "context_len": 181
+  },
+  {
+   "surface": "腓尼基文化",
+   "section": "腓尼基",
+   "first_line": 76,
+   "hint": "文化/文明",
+   "type": "culture",
+   "type_zh": "考古学文化",
+   "sub_type": "archaeological",
+   "decision": "hold",
+   "confidence": "high",
+   "score": 8,
+   "margin": 4,
+   "reason": "命中信号但关键要件缺失：culture_named_site",
+   "evidence": {
+    "strong": [],
+    "medium": [],
+    "veto": [],
+    "missing": [
+     "culture_named_site"
+    ]
+   },
+   "card_gaps": [
+    "type_site",
+    "dating"
+   ],
+   "occurrences": 1,
+   "lines": [
+    76
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "8/4",
+   "runner_up": "procedure",
+   "context_len": 364
+  },
+  {
+   "surface": "吹制",
+   "section": "腓尼基",
+   "first_line": 76,
+   "hint": "工艺",
+   "type": "procedure",
+   "type_zh": "工艺/操作序列",
+   "sub_type": "glassmaking",
+   "decision": "hold",
+   "confidence": "high",
+   "score": 11,
+   "margin": 6,
+   "reason": "命中信号但关键要件缺失：procedure_steps",
+   "evidence": {
+    "strong": [
+     "(技术|工艺|工序|流程|制法)",
+     "(铸造|锻造|吹制|雕刻|烧制|模制|压制|编织)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": [
+     "procedure_steps"
+    ]
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    76
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "11/5",
+   "runner_up": "person",
+   "context_len": 364
+  },
+  {
+   "surface": "第一艘战船",
+   "section": "腓尼基",
+   "first_line": 78,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": null,
+   "decision": "accept",
+   "confidence": "medium",
+   "score": 7,
+   "margin": 3,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    78
+   ],
+   "density": 1,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "7/4",
+   "runner_up": "person",
+   "context_len": 182
+  },
+  {
+   "surface": "腓尼基三排桨座战船",
+   "section": "腓尼基",
+   "first_line": 80,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": null,
+   "decision": "accept",
+   "confidence": "medium",
+   "score": 7,
+   "margin": 3,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    80
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "7/4",
+   "runner_up": "person",
+   "context_len": 163
+  },
+  {
+   "surface": "雅典三排桨座战船",
+   "section": "腓尼基",
+   "first_line": 84,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": null,
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 6,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(彩图|图\\s?\\d+\\.\\d+)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    84
+   ],
+   "density": 1,
+   "has_figure": true,
+   "figures": [
+    "图2.05"
+   ],
+   "has_latin": false,
+   "buildable": true,
+   "ratio": "9/3",
+   "runner_up": "person",
+   "context_len": 32
+  },
+  {
+   "surface": "导致战船",
+   "section": "腓尼基",
+   "first_line": 88,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": null,
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 5,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(彩图|图\\s?\\d+\\.\\d+)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    88
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/4",
+   "runner_up": "person",
+   "context_len": 261
+  },
+  {
+   "surface": "陶壶",
+   "section": "腓尼基",
+   "first_line": 90,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "vessel",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 6,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 2,
+   "lines": [
+    90,
+    111
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/3",
+   "runner_up": "term",
+   "context_len": 196
+  },
+  {
+   "surface": "首个字母",
+   "section": "腓尼基",
+   "first_line": 95,
+   "hint": "文字/术语",
+   "type": "term",
+   "type_zh": "术语/概念/系统",
+   "sub_type": "writing_system",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 8,
+   "margin": 5,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(字母表|字母|文字|字体|文字系统)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    95
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "8/3",
+   "runner_up": "work",
+   "context_len": 273
+  },
+  {
+   "surface": "音标字母",
+   "section": "腓尼基",
+   "first_line": 95,
+   "hint": "文字/术语",
+   "type": "term",
+   "type_zh": "术语/概念/系统",
+   "sub_type": "writing_system",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 8,
+   "margin": 5,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(字母表|字母|文字|字体|文字系统)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    95
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "8/3",
+   "runner_up": "work",
+   "context_len": 273
+  },
+  {
+   "surface": "腓尼基字母",
+   "section": "腓尼基",
+   "first_line": 95,
+   "hint": "文字/术语",
+   "type": "term",
+   "type_zh": "术语/概念/系统",
+   "sub_type": "writing_system",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 8,
+   "margin": 5,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(字母表|字母|文字|字体|文字系统)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 2,
+   "lines": [
+    95
+   ],
+   "density": 3,
+   "has_figure": true,
+   "figures": [
+    "图2.06"
+   ],
+   "has_latin": false,
+   "buildable": true,
+   "ratio": "8/3",
+   "runner_up": "work",
+   "context_len": 273
+  },
+  {
+   "surface": "罗马字母",
+   "section": "腓尼基",
+   "first_line": 95,
+   "hint": "文字/术语",
+   "type": "term",
+   "type_zh": "术语/概念/系统",
+   "sub_type": "writing_system",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 8,
+   "margin": 5,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(字母表|字母|文字|字体|文字系统)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    95
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "8/3",
+   "runner_up": "work",
+   "context_len": 273
+  },
+  {
+   "surface": "希伯来字母",
+   "section": "腓尼基",
+   "first_line": 95,
+   "hint": "文字/术语",
+   "type": "term",
+   "type_zh": "术语/概念/系统",
+   "sub_type": "writing_system",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 8,
+   "margin": 5,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(字母表|字母|文字|字体|文字系统)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    95
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "8/3",
+   "runner_up": "work",
+   "context_len": 273
+  },
+  {
+   "surface": "腓尼基字母雕刻",
+   "section": "腓尼基",
+   "first_line": 95,
+   "hint": "工艺",
+   "type": "person",
+   "type_zh": "人物",
+   "sub_type": "inventor",
+   "decision": "hold",
+   "confidence": "medium",
+   "score": 5,
+   "margin": 2,
+   "reason": "命中信号但关键要件缺失：person_identity",
+   "evidence": {
+    "strong": [],
+    "medium": [
+     "(发明家|建筑师|雕刻家|画家|陶艺家|工程师|学者|作家|国王|法老|皇帝|大帝|哲学家|抄写员|石匠|护士|统计学家|考古学家)",
+     "(设计|发明|撰写|著|创作|绘制|提出)"
+    ],
+    "veto": [],
+    "missing": [
+     "person_identity"
+    ]
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    95
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "5/3",
+   "runner_up": "work",
+   "context_len": 273
+  },
+  {
+   "surface": "北非尼罗河流域",
+   "section": "埃及",
+   "first_line": 99,
+   "hint": "地点",
+   "type": "place",
+   "type_zh": "地点",
+   "sub_type": "region",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 7,
+   "margin": 4,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(遗址|半岛|河谷|流域|平原|岛屿|港口|行省)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    99
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "7/3",
+   "runner_up": "civilization",
+   "context_len": 228
+  },
+  {
+   "surface": "工艺工坊",
+   "section": "埃及",
+   "first_line": 101,
+   "hint": "机构",
+   "type": "institution",
+   "type_zh": "机构/组织",
+   "sub_type": "workshop",
+   "decision": "hold",
+   "confidence": "high",
+   "score": 10,
+   "margin": 5,
+   "reason": "命中信号但关键要件缺失：institution_persist",
+   "evidence": {
+    "strong": [
+     "(工厂|工坊|作坊|学校|学院|博物馆|图书馆|档案馆|行会|公会|修道院)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": [
+     "institution_persist"
+    ]
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    101
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "10/5",
+   "runner_up": "polity",
+   "context_len": 79
+  },
+  {
+   "surface": "第一王朝",
+   "section": "埃及",
+   "first_line": 105,
+   "hint": "政治体",
+   "type": "polity",
+   "type_zh": "政治体",
+   "sub_type": "dynasty_state",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 10,
+   "margin": 8,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(王朝|帝国|王国|城邦|法老|皇帝|大帝)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [
+    "polity_form",
+    "period"
+   ],
+   "occurrences": 1,
+   "lines": [
+    105
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "10/2",
+   "runner_up": "procedure",
+   "context_len": 284
+  },
+  {
+   "surface": "象形文字雕刻",
+   "section": "埃及",
+   "first_line": 105,
+   "hint": "工艺",
+   "type": "person",
+   "type_zh": "人物",
+   "sub_type": null,
+   "decision": "hold",
+   "confidence": "medium",
+   "score": 4,
+   "margin": 2,
+   "reason": "命中信号但关键要件缺失：person_identity",
+   "evidence": {
+    "strong": [],
+    "medium": [
+     "(设计|发明|撰写|著|创作|绘制|提出)"
+    ],
+    "veto": [],
+    "missing": [
+     "person_identity"
+    ]
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    105
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "4/2",
+   "runner_up": "polity",
+   "context_len": 284
+  },
+  {
+   "surface": "流线型象形文字",
+   "section": "埃及",
+   "first_line": 107,
+   "hint": "文字/术语",
+   "type": "term",
+   "type_zh": "术语/概念/系统",
+   "sub_type": "writing_system",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 7,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(字母表|字母|文字|字体|文字系统)"
+    ],
+    "medium": [
+     "(称为|被称为|指的是|定义为)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    107
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/2",
+   "runner_up": "publication",
+   "context_len": 274
+  },
+  {
+   "surface": "《死亡之书》",
+   "section": "埃及",
+   "first_line": 109,
+   "hint": "著作/文献",
+   "type": "publication",
+   "type_zh": "出版物",
+   "sub_type": "manuscript",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 12,
+   "margin": 10,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "《[^》]{1,40}》",
+     "(出版|出版社|初版|再版|印次|卷|册)"
+    ],
+    "medium": [
+     "(论著|著作|一书|全书|书中|手稿|抄本|文献|图集|年鉴)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 2,
+   "lines": [
+    109
+   ],
+   "density": 2,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": true,
+   "ratio": "12/2",
+   "runner_up": "person",
+   "context_len": 189
+  },
+  {
+   "surface": "记录象形文字",
+   "section": "埃及",
+   "first_line": 109,
+   "hint": "文字/术语",
+   "type": "term",
+   "type_zh": "术语/概念/系统",
+   "sub_type": "writing_system",
+   "decision": "hold",
+   "confidence": "medium",
+   "score": 8,
+   "margin": 3,
+   "reason": "命中信号但关键要件缺失：term_defined",
+   "evidence": {
+    "strong": [
+     "(字母表|字母|文字|字体|文字系统)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": [
+     "term_defined"
+    ]
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    109
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "8/5",
+   "runner_up": "publication",
+   "context_len": 189
+  },
+  {
+   "surface": "们雕刻",
+   "section": "埃及",
+   "first_line": 111,
+   "hint": "工艺",
+   "type": "person",
+   "type_zh": "人物",
+   "sub_type": "craftsman",
+   "decision": "hold",
+   "confidence": "low",
+   "score": 4,
+   "margin": 0,
+   "reason": "命中信号但关键要件缺失：person_identity",
+   "evidence": {
+    "strong": [],
+    "medium": [
+     "(设计|发明|撰写|著|创作|绘制|提出)"
+    ],
+    "veto": [],
+    "missing": [
+     "person_identity"
+    ]
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    111
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "4/4",
+   "runner_up": "procedure",
+   "context_len": 131
+  },
+  {
+   "surface": "玻璃花瓶",
+   "section": "埃及",
+   "first_line": 113,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "vessel",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 11,
+   "margin": 9,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)",
+     "(彩图|图\\s?\\d+\\.\\d+)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    113
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "11/2",
+   "runner_up": "polity",
+   "context_len": 259
+  },
+  {
+   "surface": "生产玻璃壶",
+   "section": "埃及",
+   "first_line": 113,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "vessel",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 11,
+   "margin": 9,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)",
+     "(彩图|图\\s?\\d+\\.\\d+)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    113
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "11/2",
+   "runner_up": "polity",
+   "context_len": 259
+  },
+  {
+   "surface": "皇家工坊",
+   "section": "埃及",
+   "first_line": 113,
+   "hint": "机构",
+   "type": "institution",
+   "type_zh": "机构/组织",
+   "sub_type": "workshop",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 10,
+   "margin": 6,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(工厂|工坊|作坊|学校|学院|博物馆|图书馆|档案馆|行会|公会|修道院)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    113
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "10/4",
+   "runner_up": "person",
+   "context_len": 259
+  },
+  {
+   "surface": "第四王朝",
+   "section": "埃及",
+   "first_line": 119,
+   "hint": "政治体",
+   "type": "polity",
+   "type_zh": "政治体",
+   "sub_type": "dynasty_state",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 10,
+   "margin": 6,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(王朝|帝国|王国|城邦|法老|皇帝|大帝)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [
+    "polity_form",
+    "period"
+   ],
+   "occurrences": 2,
+   "lines": [
+    119
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": true,
+   "ratio": "10/4",
+   "runner_up": "work",
+   "context_len": 356
+  },
+  {
+   "surface": "镂空雕刻",
+   "section": "埃及",
+   "first_line": 119,
+   "hint": "工艺",
+   "type": "person",
+   "type_zh": "人物",
+   "sub_type": "ruler",
+   "decision": "accept",
+   "confidence": "medium",
+   "score": 6,
+   "margin": 2,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "（\\s?约?\\s?公元前\\s?\\d+\\s*[—–-]\\s*公元前\\s?\\d+\\s?年?\\s?）"
+    ],
+    "medium": [
+     "(发明家|建筑师|雕刻家|画家|陶艺家|工程师|学者|作家|国王|法老|皇帝|大帝|哲学家|抄写员|石匠|护士|统计学家|考古学家)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    119
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "6/4",
+   "runner_up": "work",
+   "context_len": 356
+  },
+  {
+   "surface": "木质折椅",
+   "section": "埃及",
+   "first_line": 121,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "furniture",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 11,
+   "margin": 9,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)",
+     "(彩图|图\\s?\\d+\\.\\d+)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    121
+   ],
+   "density": 0,
+   "has_figure": true,
+   "figures": [
+    "图2.07"
+   ],
+   "has_latin": false,
+   "buildable": true,
+   "ratio": "11/2",
+   "runner_up": "polity",
+   "context_len": 208
+  },
+  {
+   "surface": "便椅",
+   "section": "埃及",
+   "first_line": 121,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "furniture",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 11,
+   "margin": 9,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)",
+     "(彩图|图\\s?\\d+\\.\\d+)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    121
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "11/2",
+   "runner_up": "polity",
+   "context_len": 208
+  },
+  {
+   "surface": "折叠床",
+   "section": "埃及",
+   "first_line": 121,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "furniture",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 11,
+   "margin": 9,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)",
+     "(彩图|图\\s?\\d+\\.\\d+)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    121
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "11/2",
+   "runner_up": "polity",
+   "context_len": 208
+  },
+  {
+   "surface": "折叠椅",
+   "section": "埃及",
+   "first_line": 130,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "furniture",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 12,
+   "margin": 11,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)",
+     "(彩图|图\\s?\\d+\\.\\d+)"
+    ],
+    "medium": [
+     "(收藏|馆藏|出土|现存)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    130
+   ],
+   "density": 0,
+   "has_figure": true,
+   "figures": [
+    "图2.07"
+   ],
+   "has_latin": false,
+   "buildable": true,
+   "ratio": "12/1",
+   "runner_up": "culture",
+   "context_len": 40
+  },
+  {
+   "surface": "爱琴海文明",
+   "section": "爱琴海文明",
+   "first_line": 136,
+   "hint": "文化/文明",
+   "type": "civilization",
+   "type_zh": "文明",
+   "sub_type": null,
+   "decision": "hold",
+   "confidence": "low",
+   "score": 8,
+   "margin": 0,
+   "reason": "命中信号但关键要件缺失：culture_assemblage",
+   "evidence": {
+    "strong": [
+     "(文明)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 3,
+   "lines": [
+    136,
+    142
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "8/8",
+   "runner_up": "civilization",
+   "context_len": 225
+  },
+  {
+   "surface": "克里特文明",
+   "section": "爱琴海文明",
+   "first_line": 136,
+   "hint": "文化/文明",
+   "type": "civilization",
+   "type_zh": "文明",
+   "sub_type": null,
+   "decision": "hold",
+   "confidence": "low",
+   "score": 8,
+   "margin": 0,
+   "reason": "命中信号但关键要件缺失：culture_assemblage",
+   "evidence": {
+    "strong": [
+     "(文明)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 3,
+   "lines": [
+    136
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "8/8",
+   "runner_up": "civilization",
+   "context_len": 225
+  },
+  {
+   "surface": "尼（Mycenaean）文明",
+   "section": "爱琴海文明",
+   "first_line": 136,
+   "hint": "人物（带生卒）",
+   "type": "culture",
+   "type_zh": "考古学文化",
+   "sub_type": "archaeological",
+   "decision": "hold",
+   "confidence": "high",
+   "score": 8,
+   "margin": 5,
+   "reason": "命中信号但关键要件缺失：culture_assemblage",
+   "evidence": {
+    "strong": [],
+    "medium": [],
+    "veto": [],
+    "missing": [
+     "culture_assemblage"
+    ]
+   },
+   "card_gaps": [
+    "type_site",
+    "dating"
+   ],
+   "occurrences": 1,
+   "lines": [
+    136
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": true,
+   "buildable": false,
+   "ratio": "8/3",
+   "runner_up": "place",
+   "context_len": 225
+  },
+  {
+   "surface": "米诺斯文明",
+   "section": "爱琴海文明",
+   "first_line": 138,
+   "hint": "文化/文明",
+   "type": "civilization",
+   "type_zh": "文明",
+   "sub_type": null,
+   "decision": "hold",
+   "confidence": "medium",
+   "score": 8,
+   "margin": 2,
+   "reason": "命中信号但关键要件缺失：culture_named_site",
+   "evidence": {
+    "strong": [
+     "(文明)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    138
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "8/8",
+   "runner_up": "civilization",
+   "context_len": 453
+  },
+  {
+   "surface": "印章雕刻",
+   "section": "爱琴海文明",
+   "first_line": 138,
+   "hint": "工艺",
+   "type": "person",
+   "type_zh": "人物",
+   "sub_type": "artist",
+   "decision": "hold",
+   "confidence": "medium",
+   "score": 5,
+   "margin": 2,
+   "reason": "命中信号但关键要件缺失：person_identity",
+   "evidence": {
+    "strong": [],
+    "medium": [
+     "(发明家|建筑师|雕刻家|画家|陶艺家|工程师|学者|作家|国王|法老|皇帝|大帝|哲学家|抄写员|石匠|护士|统计学家|考古学家)",
+     "(设计|发明|撰写|著|创作|绘制|提出)"
+    ],
+    "veto": [],
+    "missing": [
+     "person_identity"
+    ]
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    138
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "5/3",
+   "runner_up": "procedure",
+   "context_len": 453
+  },
+  {
+   "surface": "古希腊角状杯",
+   "section": "爱琴海文明",
+   "first_line": 138,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "vessel",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 6,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    138
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/3",
+   "runner_up": "procedure",
+   "context_len": 453
+  },
+  {
+   "surface": "水晶等硬石来制作印章",
+   "section": "爱琴海文明",
+   "first_line": 138,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "seal",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 6,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    138
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/3",
+   "runner_up": "procedure",
+   "context_len": 453
+  },
+  {
+   "surface": "匕首",
+   "section": "爱琴海文明",
+   "first_line": 140,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "weapon",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 5,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 2,
+   "lines": [
+    140
+   ],
+   "density": 1,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/4",
+   "runner_up": "person",
+   "context_len": 232
+  },
+  {
+   "surface": "如宝剑工坊制造刀剑",
+   "section": "爱琴海文明",
+   "first_line": 140,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "weapon",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 5,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    140
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/4",
+   "runner_up": "person",
+   "context_len": 232
+  },
+  {
+   "surface": "如宝剑工坊",
+   "section": "爱琴海文明",
+   "first_line": 140,
+   "hint": "机构",
+   "type": "institution",
+   "type_zh": "机构/组织",
+   "sub_type": "workshop",
+   "decision": "hold",
+   "confidence": "high",
+   "score": 10,
+   "margin": 6,
+   "reason": "命中信号但关键要件缺失：institution_persist",
+   "evidence": {
+    "strong": [
+     "(工厂|工坊|作坊|学校|学院|博物馆|图书馆|档案馆|行会|公会|修道院)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": [
+     "institution_persist"
+    ]
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    140
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "10/4",
+   "runner_up": "person",
+   "context_len": 232
+  },
+  {
+   "surface": "即克里特线形文字",
+   "section": "爱琴海文明",
+   "first_line": 142,
+   "hint": "文字/术语",
+   "type": "term",
+   "type_zh": "术语/概念/系统",
+   "sub_type": "writing_system",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 8,
+   "margin": 5,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(字母表|字母|文字|字体|文字系统)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    142
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "8/3",
+   "runner_up": "civilization",
+   "context_len": 312
+  },
+  {
+   "surface": "线形文字",
+   "section": "爱琴海文明",
+   "first_line": 142,
+   "hint": "文字/术语",
+   "type": "term",
+   "type_zh": "术语/概念/系统",
+   "sub_type": "writing_system",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 8,
+   "margin": 5,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(字母表|字母|文字|字体|文字系统)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 3,
+   "lines": [
+    142
+   ],
+   "density": 2,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": true,
+   "ratio": "8/3",
+   "runner_up": "civilization",
+   "context_len": 312
+  },
+  {
+   "surface": "连续音节文字",
+   "section": "爱琴海文明",
+   "first_line": 142,
+   "hint": "文字/术语",
+   "type": "term",
+   "type_zh": "术语/概念/系统",
+   "sub_type": "writing_system",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 8,
+   "margin": 5,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(字母表|字母|文字|字体|文字系统)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    142
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "8/3",
+   "runner_up": "civilization",
+   "context_len": 312
+  },
+  {
+   "surface": "继美索不达米亚文明",
+   "section": "印度河流域文明",
+   "first_line": 146,
+   "hint": "文化/文明",
+   "type": "civilization",
+   "type_zh": "文明",
+   "sub_type": "river_valley",
+   "decision": "hold",
+   "confidence": "low",
+   "score": 9,
+   "margin": 1,
+   "reason": "名字形态更像别的类型，但本类型要件缺失：—",
+   "evidence": {
+    "strong": [
+     "(文明)"
+    ],
+    "medium": [
+     "(城邦|王国|帝国|王朝|文字|聚落)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    146
+   ],
+   "density": 1,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/8",
+   "runner_up": "culture",
+   "context_len": 125
+  },
+  {
+   "surface": "皂石雕刻",
+   "section": "印度河流域文明",
+   "first_line": 150,
+   "hint": "工艺",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "seal",
+   "decision": "accept",
+   "confidence": "low",
+   "score": 4,
+   "margin": 0,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)",
+     "(彩图|图\\s?\\d+\\.\\d+)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    150
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "4/4",
+   "runner_up": "procedure",
+   "context_len": 236
+  },
+  {
+   "surface": "许多印章",
+   "section": "印度河流域文明",
+   "first_line": 156,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "seal",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 11,
+   "margin": 8,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)",
+     "(彩图|图\\s?\\d+\\.\\d+)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    156
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "11/3",
+   "runner_up": "term",
+   "context_len": 190
+  },
+  {
+   "surface": "座椅",
+   "section": "印度河流域文明",
+   "first_line": 156,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "furniture",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 11,
+   "margin": 8,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)",
+     "(彩图|图\\s?\\d+\\.\\d+)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    156
+   ],
+   "density": 0,
+   "has_figure": true,
+   "figures": [
+    "图2.09"
+   ],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "11/3",
+   "runner_up": "term",
+   "context_len": 190
+  },
+  {
+   "surface": "证明印度河流域",
+   "section": "印度河流域文明",
+   "first_line": 156,
+   "hint": "地点",
+   "type": "place",
+   "type_zh": "地点",
+   "sub_type": "region",
+   "decision": "accept",
+   "confidence": "medium",
+   "score": 7,
+   "margin": 3,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(遗址|半岛|河谷|流域|平原|岛屿|港口|行省)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    156
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "7/4",
+   "runner_up": "work",
+   "context_len": 190
+  },
+  {
+   "surface": "美索不达米亚文化",
+   "section": "印度河流域文明",
+   "first_line": 158,
+   "hint": "文化/文明",
+   "type": "culture",
+   "type_zh": "考古学文化",
+   "sub_type": "archaeological",
+   "decision": "hold",
+   "confidence": "high",
+   "score": 10,
+   "margin": 8,
+   "reason": "命中信号但关键要件缺失：culture_named_site",
+   "evidence": {
+    "strong": [
+     "(器物组合|石器|陶器|青铜器|铁器)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": [
+     "culture_named_site"
+    ]
+   },
+   "card_gaps": [
+    "type_site",
+    "dating"
+   ],
+   "occurrences": 1,
+   "lines": [
+    158
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "10/2",
+   "runner_up": "place",
+   "context_len": 284
+  },
+  {
+   "surface": "手工艺工坊",
+   "section": "印度河流域文明",
+   "first_line": 158,
+   "hint": "机构",
+   "type": "institution",
+   "type_zh": "机构/组织",
+   "sub_type": "workshop",
+   "decision": "hold",
+   "confidence": "high",
+   "score": 10,
+   "margin": 6,
+   "reason": "命中信号但关键要件缺失：institution_persist",
+   "evidence": {
+    "strong": [
+     "(工厂|工坊|作坊|学校|学院|博物馆|图书馆|档案馆|行会|公会|修道院)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": [
+     "institution_persist"
+    ]
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    158
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "10/4",
+   "runner_up": "person",
+   "context_len": 284
+  },
+  {
+   "surface": "裴李岗文化",
+   "section": "中国",
+   "first_line": 168,
+   "hint": "文化/文明",
+   "type": "culture",
+   "type_zh": "考古学文化",
+   "sub_type": "archaeological",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 11,
+   "margin": 9,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(器物组合|石器|陶器|青铜器|铁器)"
+    ],
+    "medium": [
+     "(出土|陪葬|遗址|分布|类型|工业)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [
+    "type_site",
+    "dating"
+   ],
+   "occurrences": 1,
+   "lines": [
+    168
+   ],
+   "density": 2,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": true,
+   "ratio": "11/2",
+   "runner_up": "place",
+   "context_len": 222
+  },
+  {
+   "surface": "定居农耕文化",
+   "section": "中国",
+   "first_line": 168,
+   "hint": "文化/文明",
+   "type": "culture",
+   "type_zh": "考古学文化",
+   "sub_type": "archaeological",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 11,
+   "margin": 9,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(器物组合|石器|陶器|青铜器|铁器)"
+    ],
+    "medium": [
+     "(出土|陪葬|遗址|分布|类型|工业)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [
+    "type_site",
+    "dating"
+   ],
+   "occurrences": 1,
+   "lines": [
+    168
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "11/2",
+   "runner_up": "place",
+   "context_len": 222
+  },
+  {
+   "surface": "仰韶文化",
+   "section": "中国",
+   "first_line": 168,
+   "hint": "文化/文明",
+   "type": "culture",
+   "type_zh": "考古学文化",
+   "sub_type": "archaeological",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 11,
+   "margin": 9,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(器物组合|石器|陶器|青铜器|铁器)"
+    ],
+    "medium": [
+     "(出土|陪葬|遗址|分布|类型|工业)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [
+    "type_site",
+    "dating"
+   ],
+   "occurrences": 5,
+   "lines": [
+    168,
+    170,
+    172
+   ],
+   "density": 1,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": true,
+   "ratio": "11/2",
+   "runner_up": "place",
+   "context_len": 222
+  },
+  {
+   "surface": "朴素红陶壶",
+   "section": "中国",
+   "first_line": 168,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "vessel",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 6,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    168
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/3",
+   "runner_up": "culture",
+   "context_len": 222
+  },
+  {
+   "surface": "西安东部半坡文化",
+   "section": "中国",
+   "first_line": 170,
+   "hint": "文化/文明",
+   "type": "culture",
+   "type_zh": "考古学文化",
+   "sub_type": "archaeological",
+   "decision": "hold",
+   "confidence": "high",
+   "score": 10,
+   "margin": 6,
+   "reason": "命中信号但关键要件缺失：culture_named_site",
+   "evidence": {
+    "strong": [
+     "(器物组合|石器|陶器|青铜器|铁器)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": [
+     "culture_named_site"
+    ]
+   },
+   "card_gaps": [
+    "type_site",
+    "dating"
+   ],
+   "occurrences": 1,
+   "lines": [
+    170
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "10/4",
+   "runner_up": "procedure",
+   "context_len": 290
+  },
+  {
+   "surface": "半坡文化",
+   "section": "中国",
+   "first_line": 170,
+   "hint": "文化/文明",
+   "type": "culture",
+   "type_zh": "考古学文化",
+   "sub_type": "archaeological",
+   "decision": "hold",
+   "confidence": "high",
+   "score": 10,
+   "margin": 6,
+   "reason": "命中信号但关键要件缺失：culture_named_site",
+   "evidence": {
+    "strong": [
+     "(器物组合|石器|陶器|青铜器|铁器)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": [
+     "culture_named_site"
+    ]
+   },
+   "card_gaps": [
+    "type_site",
+    "dating"
+   ],
+   "occurrences": 1,
+   "lines": [
+    170
+   ],
+   "density": 1,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "10/4",
+   "runner_up": "procedure",
+   "context_len": 290
+  },
+  {
+   "surface": "模制",
+   "section": "中国",
+   "first_line": 170,
+   "hint": "工艺",
+   "type": "procedure",
+   "type_zh": "工艺/操作序列",
+   "sub_type": "ceramic",
+   "decision": "hold",
+   "confidence": "high",
+   "score": 11,
+   "margin": 7,
+   "reason": "命中信号但关键要件缺失：procedure_steps",
+   "evidence": {
+    "strong": [
+     "(技术|工艺|工序|流程|制法)",
+     "(铸造|锻造|吹制|雕刻|烧制|模制|压制|编织)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": [
+     "procedure_steps"
+    ]
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    170
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "11/4",
+   "runner_up": "person",
+   "context_len": 290
+  },
+  {
+   "surface": "浅碗",
+   "section": "中国",
+   "first_line": 170,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "vessel",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 5,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    170
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/4",
+   "runner_up": "procedure",
+   "context_len": 290
+  },
+  {
+   "surface": "些碗",
+   "section": "中国",
+   "first_line": 170,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "vessel",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 5,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    170
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/4",
+   "runner_up": "procedure",
+   "context_len": 290
+  },
+  {
+   "surface": "龙山文化",
+   "section": "中国",
+   "first_line": 172,
+   "hint": "文化/文明",
+   "type": "culture",
+   "type_zh": "考古学文化",
+   "sub_type": "archaeological",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 11,
+   "margin": 9,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(器物组合|石器|陶器|青铜器|铁器)"
+    ],
+    "medium": [
+     "(出土|陪葬|遗址|分布|类型|工业)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [
+    "type_site",
+    "dating"
+   ],
+   "occurrences": 4,
+   "lines": [
+    172,
+    174
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": true,
+   "ratio": "11/2",
+   "runner_up": "place",
+   "context_len": 238
+  },
+  {
+   "surface": "黄河流域",
+   "section": "中国",
+   "first_line": 172,
+   "hint": "地点",
+   "type": "place",
+   "type_zh": "地点",
+   "sub_type": "region",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 7,
+   "margin": 4,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(遗址|半岛|河谷|流域|平原|岛屿|港口|行省)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 2,
+   "lines": [
+    172,
+    174
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": true,
+   "ratio": "7/3",
+   "runner_up": "culture",
+   "context_len": 238
+  },
+  {
+   "surface": "漆碗",
+   "section": "中国",
+   "first_line": 176,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "vessel",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 5,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    176
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/4",
+   "runner_up": "building",
+   "context_len": 178
+  },
+  {
+   "surface": "生产铸造",
+   "section": "中国",
+   "first_line": 178,
+   "hint": "工艺",
+   "type": "procedure",
+   "type_zh": "工艺/操作序列",
+   "sub_type": "metalworking",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 10,
+   "margin": 6,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(铸造|锻造|吹制|雕刻|烧制|模制|压制|编织)"
+    ],
+    "medium": [
+     "(将|把).{0,16}(放|置|加热|浇|吹|锤|磨|切|压)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    178
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "10/4",
+   "runner_up": "person",
+   "context_len": 205
+  },
+  {
+   "surface": "青铜工坊",
+   "section": "中国",
+   "first_line": 178,
+   "hint": "机构",
+   "type": "institution",
+   "type_zh": "机构/组织",
+   "sub_type": "workshop",
+   "decision": "hold",
+   "confidence": "high",
+   "score": 10,
+   "margin": 6,
+   "reason": "命中信号但关键要件缺失：institution_persist",
+   "evidence": {
+    "strong": [
+     "(工厂|工坊|作坊|学校|学院|博物馆|图书馆|档案馆|行会|公会|修道院)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": [
+     "institution_persist"
+    ]
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    178
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "10/4",
+   "runner_up": "person",
+   "context_len": 205
+  },
+  {
+   "surface": "工艺作坊",
+   "section": "中国",
+   "first_line": 180,
+   "hint": "机构",
+   "type": "institution",
+   "type_zh": "机构/组织",
+   "sub_type": "workshop",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 10,
+   "margin": 5,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(工厂|工坊|作坊|学校|学院|博物馆|图书馆|档案馆|行会|公会|修道院)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    180
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "10/5",
+   "runner_up": "person",
+   "context_len": 199
+  },
+  {
+   "surface": "陶器工坊",
+   "section": "中国",
+   "first_line": 180,
+   "hint": "机构",
+   "type": "institution",
+   "type_zh": "机构/组织",
+   "sub_type": "workshop",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 10,
+   "margin": 5,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(工厂|工坊|作坊|学校|学院|博物馆|图书馆|档案馆|行会|公会|修道院)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    180
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "10/5",
+   "runner_up": "person",
+   "context_len": 199
+  },
+  {
+   "surface": "商朝文化",
+   "section": "中国",
+   "first_line": 182,
+   "hint": "文化/文明",
+   "type": "culture",
+   "type_zh": "考古学文化",
+   "sub_type": "archaeological",
+   "decision": "hold",
+   "confidence": "high",
+   "score": 11,
+   "margin": 9,
+   "reason": "命中信号但关键要件缺失：culture_named_site",
+   "evidence": {
+    "strong": [
+     "(器物组合|石器|陶器|青铜器|铁器)"
+    ],
+    "medium": [
+     "(出土|陪葬|遗址|分布|类型|工业)"
+    ],
+    "veto": [],
+    "missing": [
+     "culture_named_site"
+    ]
+   },
+   "card_gaps": [
+    "type_site",
+    "dating"
+   ],
+   "occurrences": 1,
+   "lines": [
+    182
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "11/2",
+   "runner_up": "procedure",
+   "context_len": 167
+  },
+  {
+   "surface": "周朝",
+   "section": "中国",
+   "first_line": 186,
+   "hint": "人物（带生卒）",
+   "type": "polity",
+   "type_zh": "政治体",
+   "sub_type": null,
+   "decision": "hold",
+   "confidence": "high",
+   "score": 8,
+   "margin": 4,
+   "reason": "命中信号但关键要件缺失：polity_structure",
+   "evidence": {
+    "strong": [],
+    "medium": [],
+    "veto": [],
+    "missing": [
+     "polity_structure"
+    ]
+   },
+   "card_gaps": [
+    "polity_form",
+    "period"
+   ],
+   "occurrences": 1,
+   "lines": [
+    186
+   ],
+   "density": 2,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "8/4",
+   "runner_up": "event",
+   "context_len": 146
+  },
+  {
+   "surface": "并径直向铁器铸造",
+   "section": "中国",
+   "first_line": 196,
+   "hint": "工艺",
+   "type": "procedure",
+   "type_zh": "工艺/操作序列",
+   "sub_type": "metalworking",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 11,
+   "margin": 8,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(技术|工艺|工序|流程|制法)",
+     "(铸造|锻造|吹制|雕刻|烧制|模制|压制|编织)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    196
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "11/3",
+   "runner_up": "person",
+   "context_len": 171
+  },
+  {
+   "surface": "《考工记》",
+   "section": "中国",
+   "first_line": 198,
+   "hint": "著作/文献",
+   "type": "publication",
+   "type_zh": "出版物",
+   "sub_type": null,
+   "decision": "hold",
+   "confidence": "high",
+   "score": 9,
+   "margin": 4,
+   "reason": "命中信号但关键要件缺失：biblio_identity",
+   "evidence": {
+    "strong": [
+     "《[^》]{1,40}》"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": [
+     "biblio_identity"
+    ]
+   },
+   "card_gaps": [],
+   "occurrences": 2,
+   "lines": [
+    198
+   ],
+   "density": 2,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/5",
+   "runner_up": "procedure",
+   "context_len": 205
+  },
+  {
+   "surface": "知识文化",
+   "section": "中国",
+   "first_line": 200,
+   "hint": "文化/文明",
+   "type": "culture",
+   "type_zh": "考古学文化",
+   "sub_type": "archaeological",
+   "decision": "hold",
+   "confidence": "high",
+   "score": 8,
+   "margin": 6,
+   "reason": "命中信号但关键要件缺失：culture_named_site、culture_assemblage",
+   "evidence": {
+    "strong": [],
+    "medium": [],
+    "veto": [],
+    "missing": [
+     "culture_named_site",
+     "culture_assemblage"
+    ]
+   },
+   "card_gaps": [
+    "type_site",
+    "dating"
+   ],
+   "occurrences": 1,
+   "lines": [
+    200
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "8/2",
+   "runner_up": "polity",
+   "context_len": 201
+  },
+  {
+   "surface": "中国首个文字",
+   "section": "中国",
+   "first_line": 202,
+   "hint": "文字/术语",
+   "type": "term",
+   "type_zh": "术语/概念/系统",
+   "sub_type": "writing_system",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 5,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(字母表|字母|文字|字体|文字系统)"
+    ],
+    "medium": [
+     "(称为|被称为|指的是|定义为)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    202
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/4",
+   "runner_up": "work",
+   "context_len": 223
+  },
+  {
+   "surface": "古文",
+   "section": "中国",
+   "first_line": 204,
+   "hint": "文字/术语",
+   "type": "term",
+   "type_zh": "术语/概念/系统",
+   "sub_type": "writing_system",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 8,
+   "margin": 5,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(字母表|字母|文字|字体|文字系统)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    204
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "8/3",
+   "runner_up": "person",
+   "context_len": 186
+  },
+  {
+   "surface": "印刻文字",
+   "section": "中国",
+   "first_line": 204,
+   "hint": "文字/术语",
+   "type": "term",
+   "type_zh": "术语/概念/系统",
+   "sub_type": "writing_system",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 8,
+   "margin": 6,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(字母表|字母|文字|字体|文字系统)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    204
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "8/2",
+   "runner_up": "work",
+   "context_len": 186
+  },
+  {
+   "surface": "多种书法字体",
+   "section": "中国",
+   "first_line": 204,
+   "hint": "文字/术语",
+   "type": "term",
+   "type_zh": "术语/概念/系统",
+   "sub_type": "script",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 8,
+   "margin": 6,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(字母表|字母|文字|字体|文字系统)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    204
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "8/2",
+   "runner_up": "work",
+   "context_len": 186
+  },
+  {
+   "surface": "中文印章",
+   "section": "中国",
+   "first_line": 204,
+   "hint": "器物/作品",
+   "type": "work",
+   "type_zh": "作品/器物",
+   "sub_type": "seal",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 9,
+   "margin": 7,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(瓶|杯|碗|壶|椅|桌|床|雕像|石碑|头盔|盾|剑|匕首|大锅|钱币|印章|水磨|汽转球)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    204
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "9/2",
+   "runner_up": "term",
+   "context_len": 186
+  },
+  {
+   "surface": "语标文字",
+   "section": "中国汉字",
+   "first_line": 212,
+   "hint": "文字/术语",
+   "type": "term",
+   "type_zh": "术语/概念/系统",
+   "sub_type": "writing_system",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 10,
+   "margin": 9,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(字母表|字母|文字|字体|文字系统)"
+    ],
+    "medium": [
+     "(称为|被称为|指的是|定义为)",
+     "(风格|样式|类型|制度)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    212
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "10/1",
+   "runner_up": "event",
+   "context_len": 350
+  },
+  {
+   "surface": "意味着每个文字",
+   "section": "中国汉字",
+   "first_line": 212,
+   "hint": "文字/术语",
+   "type": "term",
+   "type_zh": "术语/概念/系统",
+   "sub_type": "writing_system",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 10,
+   "margin": 9,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(字母表|字母|文字|字体|文字系统)"
+    ],
+    "medium": [
+     "(称为|被称为|指的是|定义为)",
+     "(风格|样式|类型|制度)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    212
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "10/1",
+   "runner_up": "event",
+   "context_len": 350
+  },
+  {
+   "surface": "公元前2世纪秦始皇统一文字",
+   "section": "中国汉字",
+   "first_line": 212,
+   "hint": "文字/术语",
+   "type": "term",
+   "type_zh": "术语/概念/系统",
+   "sub_type": "writing_system",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 10,
+   "margin": 9,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(字母表|字母|文字|字体|文字系统)"
+    ],
+    "medium": [
+     "(称为|被称为|指的是|定义为)",
+     "(风格|样式|类型|制度)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    212
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "10/1",
+   "runner_up": "event",
+   "context_len": 350
+  },
+  {
+   "surface": "最后一阶段字体",
+   "section": "中国汉字",
+   "first_line": 212,
+   "hint": "文字/术语",
+   "type": "term",
+   "type_zh": "术语/概念/系统",
+   "sub_type": "script",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 10,
+   "margin": 9,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(字母表|字母|文字|字体|文字系统)"
+    ],
+    "medium": [
+     "(称为|被称为|指的是|定义为)",
+     "(风格|样式|类型|制度)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    212
+   ],
+   "density": 1,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "10/1",
+   "runner_up": "event",
+   "context_len": 350
+  },
+  {
+   "surface": "苏美尔文字",
+   "section": "中国汉字",
+   "first_line": 212,
+   "hint": "文字/术语",
+   "type": "term",
+   "type_zh": "术语/概念/系统",
+   "sub_type": "writing_system",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 10,
+   "margin": 9,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(字母表|字母|文字|字体|文字系统)"
+    ],
+    "medium": [
+     "(称为|被称为|指的是|定义为)",
+     "(风格|样式|类型|制度)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    212
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "10/1",
+   "runner_up": "event",
+   "context_len": 350
+  },
+  {
+   "surface": "奥尔梅克（Olmec）文化",
+   "section": "其他早期文化",
+   "first_line": 218,
+   "hint": "文化/文明",
+   "type": "culture",
+   "type_zh": "考古学文化",
+   "sub_type": "archaeological",
+   "decision": "hold",
+   "confidence": "high",
+   "score": 8,
+   "margin": 6,
+   "reason": "命中信号但关键要件缺失：culture_named_site",
+   "evidence": {
+    "strong": [],
+    "medium": [],
+    "veto": [],
+    "missing": [
+     "culture_named_site"
+    ]
+   },
+   "card_gaps": [
+    "type_site",
+    "dating"
+   ],
+   "occurrences": 1,
+   "lines": [
+    218
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": true,
+   "buildable": false,
+   "ratio": "8/2",
+   "runner_up": "procedure",
+   "context_len": 172
+  },
+  {
+   "surface": "西半球首个发明文字",
+   "section": "其他早期文化",
+   "first_line": 218,
+   "hint": "文字/术语",
+   "type": "term",
+   "type_zh": "术语/概念/系统",
+   "sub_type": "writing_system",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 8,
+   "margin": 6,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(字母表|字母|文字|字体|文字系统)"
+    ],
+    "medium": [],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [],
+   "occurrences": 1,
+   "lines": [
+    218
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": false,
+   "buildable": false,
+   "ratio": "8/2",
+   "runner_up": "procedure",
+   "context_len": 172
+  },
+  {
+   "surface": "瓮棺（Umfield）文化",
+   "section": "其他早期文化",
+   "first_line": 230,
+   "hint": "文化/文明",
+   "type": "culture",
+   "type_zh": "考古学文化",
+   "sub_type": "archaeological",
+   "decision": "accept",
+   "confidence": "high",
+   "score": 11,
+   "margin": 10,
+   "reason": "名字形态与要件一致，分差足够",
+   "evidence": {
+    "strong": [
+     "(器物组合|石器|陶器|青铜器|铁器)"
+    ],
+    "medium": [
+     "(出土|陪葬|遗址|分布|类型|工业)"
+    ],
+    "veto": [],
+    "missing": []
+   },
+   "card_gaps": [
+    "type_site",
+    "dating"
+   ],
+   "occurrences": 3,
+   "lines": [
+    230
+   ],
+   "density": 0,
+   "has_figure": false,
+   "figures": [],
+   "has_latin": true,
+   "buildable": true,
+   "ratio": "11/1",
+   "runner_up": "event",
+   "context_len": 128
+  }
+ ]
+}

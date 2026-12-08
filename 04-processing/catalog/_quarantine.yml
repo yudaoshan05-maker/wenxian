@@ -1,0 +1,106 @@
+note: 隔离区：不计入主库。第 2 章 19 张已获确认、待逐张重判；第 3 章 7 张仍未获确认。
+cards:
+- slug: hallstatt-culture
+  type: culture
+  dir: cultures
+  note: 第 3 章原文未获用户确认
+- slug: indus-valley-civilization
+  type: civilization
+  dir: civilizations
+  note: 第 2 章原文已获用户确认（2026-12-07）；待逐张重判后放行
+- slug: la-tene-culture
+  type: culture
+  dir: cultures
+  note: 第 3 章原文未获用户确认
+- slug: uruk-culture
+  type: culture
+  dir: cultures
+  note: 第 2 章原文已获用户确认（2026-12-07）；待逐张重判后放行
+- slug: philon-of-byzantium
+  type: person
+  dir: persons
+  note: 第 3 章原文未获用户确认
+- slug: mesopotamia
+  type: place
+  dir: places
+  note: 第 2 章原文已获用户确认（2026-12-07）；待逐张重判后放行
+- slug: egypt-dynastic-state
+  type: polity
+  dir: polities
+  note: 第 2 章原文已获用户确认（2026-12-07）；待逐张重判后放行
+- slug: roman-empire
+  type: polity
+  dir: polities
+  note: 第 3 章原文未获用户确认
+- slug: shang-dynasty
+  type: polity
+  dir: polities
+  note: 第 2 章原文已获用户确认（2026-12-07）；待逐张重判后放行
+- slug: sumer
+  type: civilization
+  dir: civilizations
+  note: 第 2 章原文已获用户确认（2026-12-07）；待逐张重判后放行
+- slug: zhou-dynasty
+  type: polity
+  dir: polities
+  note: 第 2 章原文已获用户确认（2026-12-07）；待逐张重判后放行
+- slug: papyrus-making
+  type: procedure
+  dir: procedures
+  note: 第 2 章原文已获用户确认（2026-12-07）；待逐张重判后放行
+- slug: piece-mold-casting
+  type: procedure
+  dir: procedures
+  note: 第 2 章原文已获用户确认（2026-12-07）；待逐张重判后放行
+- slug: mechanics-syntaxis
+  type: publication
+  dir: publications
+  note: 第 3 章原文未获用户确认
+- slug: cuneiform
+  type: term
+  dir: terms
+  note: 第 2 章原文已获用户确认（2026-12-07）；待逐张重判后放行
+- slug: folding-furniture
+  type: term
+  dir: terms
+  note: 第 2 章原文已获用户确认（2026-12-07）；待逐张重判后放行
+- slug: oracle-bone-script
+  type: term
+  dir: terms
+  note: 第 2 章原文已获用户确认（2026-12-07）；待逐张重判后放行
+- slug: phoenician-alphabet
+  type: term
+  dir: terms
+  note: 第 2 章原文已获用户确认（2026-12-07）；待逐张重判后放行
+- slug: ahiram-sarcophagus
+  type: work
+  dir: works
+  note: 第 2 章原文已获用户确认（2026-12-07）；待逐张重判后放行
+- slug: indus-seal
+  type: work
+  dir: works
+  note: 第 2 章原文已获用户确认（2026-12-07）；待逐张重判后放行
+- slug: kismos-chair
+  type: work
+  dir: works
+  note: 第 3 章原文未获用户确认
+- slug: lydian-coin
+  type: work
+  dir: works
+  note: 第 2 章原文已获用户确认（2026-12-07）；待逐张重判后放行
+- slug: portland-vase
+  type: work
+  dir: works
+  note: 第 3 章原文未获用户确认
+- slug: potters-wheel
+  type: work
+  dir: works
+  note: 第 2 章原文已获用户确认（2026-12-07）；待逐张重判后放行
+- slug: sumerian-cylinder-seal
+  type: work
+  dir: works
+  note: 第 2 章原文已获用户确认（2026-12-07）；待逐张重判后放行
+- slug: tutankhamun-folding-chair
+  type: work
+  dir: works
+  note: 第 2 章原文已获用户确认（2026-12-07）；待逐张重判后放行

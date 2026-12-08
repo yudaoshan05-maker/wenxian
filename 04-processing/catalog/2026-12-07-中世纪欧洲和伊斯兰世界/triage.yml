@@ -1,0 +1,2434 @@
+meta:
+  workdir: 2026-12-07-中世纪欧洲和伊斯兰世界
+  source: 02-sources/margolin-world-design-history/ch04/original.md
+  generated: '2026-12-07'
+  rules_version: 1.3.11
+  total: 107
+  note: 中世纪欧洲和伊斯兰世界：1.3.11 逐小节精读，人工裁定建卡，脚本只排版落盘。
+items:
+- id: C197
+  surface: 中世纪全球格局
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 7
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.11 第 4 章简介，L7 中世纪全球格局
+  merged_into: ''
+  card: medieval-global-framing
+  admission:
+    assertion: L7 一段内五处独立陈述：欧洲非最先进、各地均有进步、文明有保守与进取之别、差距加大、权力集中
+    endpoint: concept 类端点：本章全球史 framing 论点
+    distinction: 与 nonlinear-development（ch01 分期非线性）不同指：那是史前分期，这是中世纪全球权力分布
+    role_gate: subject，可建卡
+- id: C198
+  surface: 维京长船
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 15
+  section: 中世纪欧洲·手工艺与科技
+  status: build
+  reason: 人工精读补录：1.3.11 第 4 章手工艺与科技，L15 维京长船
+  merged_into: ''
+  card: viking-longship
+  admission:
+    assertion: L15 给出形制（桅杆方帆/船首弯曲/雕刻）、用途（征服非贸易）、经济地位三处独立陈述
+    endpoint: work 类端点：一件可制作、可观看的具体器物
+    distinction: 与 trireme（地中海桨帆战船）不同指：本章明言「类似」但用途为劫掠，且装饰风格迥异
+    role_gate: subject，可建卡
+- id: C199
+  surface: 修道院工坊（缮写室）
+  type: institution
+  sub_type: monastery
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 17
+  - 19
+  - 112
+  section: 中世纪欧洲·手工艺与科技
+  status: build
+  reason: 人工精读补录：1.3.11 第 4 章，L17/L19 修道院工坊
+  merged_into: ''
+  card: monastic-workshop
+  admission:
+    assertion: L17/L19 给出性质、职能、成员与两种修会的态度差异，多处独立
+    endpoint: institution 类端点：有成员资格与职能的生产单位
+    distinction: 与 royal-workshop（宫廷作坊）不同指：这是宗教机构内的生产，且以手稿为核心产品
+    role_gate: subject，可建卡
+- id: C200
+  surface: 机械计时与劳动商品化
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 21
+  section: 中世纪欧洲·手工艺与科技
+  status: build
+  reason: 人工精读补录：1.3.11 第 4 章，L21 机械计时与劳动商品化
+  merged_into: ''
+  card: mechanical-timekeeping
+  admission:
+    assertion: L21 给出发明判定、年代、劳动商品化机制三处独立陈述
+    endpoint: concept 类端点：时间量化作为资本主义条件的论点
+    distinction: 与 design-as-toolmaking（ch01 设计起源）不同指：这是计时技术与经济制度的因果论点
+    role_gate: subject，可建卡
+- id: C201
+  surface: 城市复兴与商人阶级
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 23
+  - 37
+  section: 中世纪欧洲·手工艺与科技
+  status: build
+  reason: 人工精读补录：1.3.11 第 4 章，L23/L37 城市复兴与商人阶级
+  merged_into: ''
+  card: medieval-urban-merchants
+  admission:
+    assertion: L23/L37 给出阶级崛起、成员来源、皮雷纳判断、城市复兴四处独立陈述
+    endpoint: concept 类端点：社会经济结构变迁的论点
+    distinction: 与 artisan-class（ch03 希腊手艺人阶层）不同指：那是身份认同，这是中世纪城市阶级与劳动分工
+    role_gate: subject，可建卡
+- id: C202
+  surface: 中世纪重轮犁与马具革新
+  type: procedure
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 25
+  - 27
+  - 33
+  section: 中世纪欧洲·手工艺与科技
+  status: build
+  reason: 人工精读补录：1.3.11 第 4 章，L25/L27/L33 重轮犁与马具革新
+  merged_into: ''
+  card: medieval-horse-gear
+  admission:
+    assertion: L25/L27/L33 给出犁具、动力、颈圈、马蹄铁、马镫多处独立陈述
+    endpoint: procedure 类端点：可重复的耕作工序，有步骤、工具、材料、参数
+    distinction: 与 plow（ch02 通用犁）不同指：这是 8—13 世纪的动力与马具组合革新
+    role_gate: subject，可建卡
+- id: C203
+  surface: 锁子甲与板甲
+  type: work
+  sub_type: armor
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 29
+  section: 中世纪欧洲·手工艺与科技
+  status: build
+  reason: 人工精读补录：1.3.11 第 4 章，L29 锁子甲与板甲
+  merged_into: ''
+  card: chainmail-to-plate-armor
+  admission:
+    assertion: L29 给出材质、结构演变、制作者、功能失效四处独立陈述
+    endpoint: work 类端点：可制作、可穿戴的具体器物
+    distinction: 与 ch01 器物卡不同指：这是中世纪护身甲胄的形制演变链
+    role_gate: subject，可建卡
+- id: C204
+  surface: 《战争防御工事》与枪支标准化
+  type: publication
+  sub_type: monograph
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 31
+  section: 中世纪欧洲·手工艺与科技
+  status: build
+  reason: 人工精读补录：1.3.11 第 4 章，L31 《战争防御工事》
+  merged_into: ''
+  card: bellifortis-standardization
+  admission:
+    assertion: L31 给出书名、内容、标准化主张、后世应用四处独立陈述
+    endpoint: publication 类端点：有书名与著者的刊行物
+    distinction: 与 ch02 器物卡不同指：这是军事技术专著及标准化概念，非单一武器
+    role_gate: subject，可建卡
+- id: C205
+  surface: 中世纪手工业行会
+  type: institution
+  sub_type: guild
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 35
+  - 37
+  - 39
+  - 41
+  - 43
+  - 51
+  section: 中世纪欧洲·手工艺与科技
+  status: build
+  reason: 人工精读补录：1.3.11 第 4 章，L35-L51 行会制度
+  merged_into: ''
+  card: guild-system
+  admission:
+    assertion: L35/L37/L39/L41/L43/L51 给出性质、等级、规则、年代、评价多处独立陈述
+    endpoint: institution 类端点：有成员资格（大师/雇佣工/学徒）与章程规则的组织
+    distinction: 与 royal-workshop、monastic-workshop 不同指：行会是城市生产者自治组织，非宫廷或修道院附属
+    role_gate: subject，可建卡
+- id: C206
+  surface: 墨洛温折叠椅
+  type: work
+  sub_type: furniture
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 53
+  section: 中世纪欧洲·手工艺与科技
+  status: build
+  reason: 人工精读补录：1.3.11 第 4 章，L53 墨洛温折叠椅
+  merged_into: ''
+  card: medieval-folding-chair
+  admission:
+    assertion: L53 给出材质、纹饰、用途定位、谱系、年代五处独立陈述
+    endpoint: work 类端点：可制作、可观看的具体器物
+    distinction: 与 kismos-chair（希腊克里斯莫斯椅）、tutankhamun-folding-chair（埃及折叠椅）不同指：这是墨洛温铁质过渡型
+    role_gate: subject，可建卡
+- id: C207
+  surface: 橡木床头柜
+  type: work
+  sub_type: furniture
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 59
+  - 61
+  section: 中世纪欧洲·手工艺与科技
+  status: build
+  reason: 人工精读补录：1.3.11 第 4 章，L59/L61 橡木床头柜
+  merged_into: ''
+  card: oak-chest
+  admission:
+    assertion: L59/L61 给出材质、结构两型、用途、与内嵌家具对比、锁具五处独立陈述
+    endpoint: work 类端点：可制作、可移动的具体器物
+    distinction: 与折叠椅不同指：这是储物运输家具，非坐具
+    role_gate: subject，可建卡
+- id: C208
+  surface: 抛石机
+  type: work
+  sub_type: machine
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 68
+  - 70
+  section: 中世纪欧洲·手工艺与科技
+  status: build
+  reason: 人工精读补录：1.3.11 第 4 章，L68/L70 抛石机
+  merged_into: ''
+  card: trebuchet
+  admission:
+    assertion: L68/L70 给出结构、发射物、变种、起源、匠人身份多处独立陈述
+    endpoint: work 类端点：可制作的攻城机械
+    distinction: 与 ch03 ballista（床弩炮）不同指：本章把弩炮作为抛石机的对照器型，且强调中世纪匠人身份
+    role_gate: subject，可建卡
+- id: C209
+  surface: 中世纪水磨与工业革命之争
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 72
+  - 76
+  section: 中世纪欧洲·手工艺与科技
+  status: build
+  reason: 人工精读补录：1.3.11 第 4 章，L72/L76 水磨与工业革命之争
+  merged_into: ''
+  card: medieval-water-mill-debate
+  admission:
+    assertion: L72/L76 给出争论命题、质疑依据、中世纪特性、机械改良、蒸汽机类比五处独立陈述
+    endpoint: concept 类端点：史学争论的论点
+    distinction: 与 african-iron-debate 同族但不同指：那是冶铁起源争论，这是水磨与工业革命定性争论
+    role_gate: subject，可建卡
+- id: C210
+  surface: 哥特式大教堂
+  type: building
+  sub_type: church
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 90
+  section: 艺术集大成之作——大教堂
+  status: build
+  reason: 人工精读补录：1.3.11 第 4 章，L90 哥特式大教堂
+  merged_into: ''
+  card: gothic-cathedral
+  admission:
+    assertion: L90 给出类型、美学结构、时代框架、实例四处独立陈述
+    endpoint: building 类端点：被建造、不可移动、可进入的教堂
+    distinction: 与 ch02 建筑零卡不同：本章给出哥特教堂的美学与时代框架，够格但无工程细节
+    role_gate: subject，可建卡
+- id: C211
+  surface: 大教堂设计团队
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 92
+  - 94
+  - 96
+  section: 艺术集大成之作——大教堂
+  status: build
+  reason: 人工精读补录：1.3.11 第 4 章，L92/L96 大教堂设计团队
+  merged_into: ''
+  card: cathedral-design-team
+  admission:
+    assertion: L92/L96 给出等级构成、绘图、模板、后世管理影响、使命感五处独立陈述
+    endpoint: concept 类端点：设计组织方式的论点
+    distinction: 与 gothic-cathedral（建筑本体）不同指：本卡是团队组织方法，非建筑物
+    role_gate: subject，可建卡
+- id: C212
+  surface: 卡洛林小草书体
+  type: term
+  sub_type: script
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 125
+  section: 泥金手抄本
+  status: build
+  reason: 人工精读补录：1.3.11 第 4 章，L125 卡洛林小草书体
+  merged_into: ''
+  card: carolingian-minuscule
+  admission:
+    assertion: L125 给出定义、先驱字体、字形特征、改革动因、传播结局五处独立陈述
+    endpoint: term 类端点：可下定义的字体名称
+    distinction: 与 roman-scripts（罗马字体）、greek-alphabet（希腊字母）不同指：这是加洛林时期的小写体规范
+    role_gate: subject，可建卡
+- id: C213
+  surface: 纹章与公共标志
+  type: concept
+  sub_type: ideology
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 133
+  - 135
+  section: 公共标志和徽章
+  status: build
+  reason: 人工精读补录：1.3.11 第 4 章，L133/L135 纹章与公共标志
+  merged_into: ''
+  card: heraldry-public-signs
+  admission:
+    assertion: L133/L135 给出功能、身份、载体、机构化、商业化五处独立陈述
+    endpoint: concept 类端点：需多个术语才能说清的符号制度
+    distinction: 与 roman-visual-signs（罗马商业标识）不同指：这是身份/等级认证与公司公章，非商业招牌
+    role_gate: subject，可建卡
+- id: C214
+  surface: 伊斯兰非具象装饰
+  type: concept
+  sub_type: doctrine
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 141
+  - 143
+  - 145
+  - 147
+  section: 伊斯兰书写艺术、手工艺品和发明
+  status: build
+  reason: 人工精读补录：1.3.11 第 4 章，L141-L147 伊斯兰非具象装饰
+  merged_into: ''
+  card: islamic-aniconic-decoration
+  admission:
+    assertion: L141/L143/L145/L147 给出教义立场、替代语汇、书法双功能、硬币法令、传承多处独立陈述
+    endpoint: concept 类端点：宗教—视觉制度的论题
+    distinction: 与 visual-authority（ch02 图像权威）不同指：那是图像权力，这是非具象化的教义与书写替代
+    role_gate: subject，可建卡
+- id: C215
+  surface: 阿拉伯书法标准化
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 151
+  - 153
+  - 162
+  section: 伊斯兰书写艺术、手工艺品和发明
+  status: build
+  reason: 人工精读补录：1.3.11 第 4 章，L151/L153 阿拉伯书法标准化
+  merged_into: ''
+  card: arabic-calligraphy-standardization
+  admission:
+    assertion: L151/L153/L162 给出库法体、六种笔法、几何标准、历代传承、铭文应用多处独立陈述
+    endpoint: concept 类端点：书写标准化的论点
+    distinction: 与 carolingian-minuscule（拉丁小写体）不同指：这是阿拉伯书法的几何比例规范
+    role_gate: subject，可建卡
+- id: C216
+  surface: 造纸术西传
+  type: procedure
+  sub_type: writing_material
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 149
+  section: 伊斯兰书写艺术、手工艺品和发明
+  status: build
+  reason: 人工精读补录：1.3.11 第 4 章，L149 造纸术西传
+  merged_into: ''
+  card: paper-making-westward
+  admission:
+    assertion: L149 给出进口、本地化生产、材料优势三处独立陈述
+    endpoint: procedure 类端点：可重复的书写材料制作工序
+    distinction: 与 papyrus-making（埃及莎草纸）不同指：这是中国纸张经阿拉伯地区西传
+    role_gate: subject，可建卡
+- id: C217
+  surface: 伊斯兰金属镶嵌工艺
+  type: procedure
+  sub_type: metalworking
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 166
+  - 168
+  section: 伊斯兰手工艺品
+  status: build
+  reason: 人工精读补录：1.3.11 第 4 章，L166/L168 伊斯兰金属镶嵌
+  merged_into: ''
+  card: islamic-metal-inlay
+  admission:
+    assertion: L166/L168 给出铸造、材质、镶嵌、署名、黄金时代、家族传统多处独立陈述
+    endpoint: procedure 类端点：可重复的金属加工工序，有角色（庇护人/匠人）与材料
+    distinction: 与 iron-smelting、piece-mold-casting 不同指：这是伊斯兰镶嵌装饰传统
+    role_gate: subject，可建卡
+- id: C218
+  surface: 伊斯兰釉陶
+  type: procedure
+  sub_type: ceramic
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 170
+  - 172
+  - 174
+  - 176
+  section: 伊斯兰手工艺品
+  status: build
+  reason: 人工精读补录：1.3.11 第 4 章，L172-L176 伊斯兰釉陶
+  merged_into: ''
+  card: islamic-glazed-ceramics
+  admission:
+    assertion: L170/L172/L174/L176 给出釉料演进、材料、器型、传播多处独立陈述
+    endpoint: procedure 类端点：可重复的陶瓷工艺，有材料与产物
+    distinction: 与 fast-wheel（制陶快轮，成形工序）不同指：这是釉料与装饰工艺
+    role_gate: subject，可建卡
+- id: C219
+  surface: 《精巧装置之书》
+  type: publication
+  sub_type: manuscript
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 180
+  - 182
+  section: 伊斯兰的工程建造
+  status: build
+  reason: 人工精读补录：1.3.11 第 4 章，L180/L182 《精巧装置之书》
+  merged_into: ''
+  card: book-of-ingenious-devices
+  admission:
+    assertion: L180/L182 给出书名、委任、取材方式、与前辈比较四处独立陈述
+    endpoint: publication 类端点：有书名与委任背景的著述
+    distinction: 与 mechanics-syntaxis（菲隆《力学纲要》）不同指：这是阿拉伯黄金时代的装置全书
+    role_gate: subject，可建卡
+- id: C220
+  surface: 伊斯兰自动控制装置
+  type: concept
+  sub_type: theory
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 184
+  - 186
+  - 188
+  - 196
+  - 202
+  section: 伊斯兰的工程建造
+  status: build
+  reason: 人工精读补录：1.3.11 第 4 章，L184-L196 伊斯兰自动控制
+  merged_into: ''
+  card: islamic-automatic-control
+  admission:
+    assertion: L184/L186/L188/L196 给出控制论定位、锥形阀、故障保险、装置谱系、社会条件多处独立陈述
+    endpoint: concept 类端点：控制工程的观念史论点
+    distinction: 与 philon-of-byzantium（个人卡）不同指：这是阿拉伯自动装置群及其控制原理
+    role_gate: subject，可建卡
+- id: C221
+  surface: 艾尔·加扎利
+  type: person
+  sub_type: engineer
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 198
+  - 200
+  - 202
+  section: 伊斯兰的工程建造
+  status: build
+  reason: 人工精读补录：1.3.11 第 4 章，L198/L200/L202 艾尔·加扎利
+  merged_into: ''
+  card: al-jazari
+  admission:
+    assertion: L198/L200/L202 给出身份、履历、代表作、贡献、评价五处独立陈述
+    endpoint: person 类端点：有名有姓有生卒的历史人物
+    distinction: 与 philon-of-byzantium 不同指：这是 12 世纪阿拉伯工程师，非 3 世纪希腊理论家
+    role_gate: subject，可建卡
+- id: C222
+  surface: 《精巧机械装置知识》
+  type: publication
+  sub_type: monograph
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 198
+  - 200
+  - 202
+  section: 伊斯兰的工程建造
+  status: build
+  reason: 人工精读补录：1.3.11 第 4 章，L198/L202 《精巧机械装置知识》
+  merged_into: ''
+  card: book-of-knowledge-mechanical-devices
+  admission:
+    assertion: L198/L200/L202 给出书名年代、六类装置、可复制性、水钟结构多处独立陈述
+    endpoint: publication 类端点：有书名与刊行年的著述
+    distinction: 与《精巧装置之书》（巴努·穆萨，850年）不同指：这是 1206 年加扎利的另一本书
+    role_gate: subject，可建卡
+- id: C223
+  surface: 《中世纪科技和社会变革》
+  type: publication
+  sub_type: monograph
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 27
+  - 208
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.11 第 4 章文献综述，L27/L208 怀特著作
+  merged_into: ''
+  card: white-medieval-technology
+  admission:
+    assertion: L208 给出书名与标准文本地位，L27 给出具体引用观点
+    endpoint: publication 类端点：有书名与著者的文献
+    distinction: 与 mumford-transformations-of-man 等文献卡同类不同书，按 ch03 文献卡先例建
+    role_gate: context，文献来源卡
+- id: C224
+  surface: 《中世纪机器：中世纪工业革命》
+  type: publication
+  sub_type: monograph
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 78
+  - 80
+  - 208
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.11 第 4 章文献综述，L78/L208 佩尔著作
+  merged_into: ''
+  card: gimpel-medieval-machine
+  admission:
+    assertion: L208 给出两书名与用途，L78 给出具体引用观点
+    endpoint: publication 类端点：有书名与著者的文献
+    distinction: 与 medieval-water-mill-debate 不同指：那是论点卡，这是文献来源卡
+    role_gate: context，文献来源卡
+- id: C225
+  surface: 《工业轧机：中世纪欧洲工业革命调查》
+  type: publication
+  sub_type: periodical
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 72
+  - 76
+  - 208
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.11 第 4 章文献综述，L72/L208 卢卡斯论文
+  merged_into: ''
+  card: lucas-industrial-milling
+  admission:
+    assertion: L208 给出题名、期刊、月份与主题，L72 给出具体引用观点
+    endpoint: publication 类端点：有题名与刊期的期刊论文
+    distinction: 与 gimpel-medieval-machine 不同指：那是专著，这是期刊论文且立场相反
+    role_gate: context，文献来源卡
+- id: C226
+  surface: 《中世纪城市》
+  type: publication
+  sub_type: monograph
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 23
+  - 208
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.11 第 4 章文献综述，L23/L208 皮雷纳著作
+  merged_into: ''
+  card: pirenne-medieval-cities
+  admission:
+    assertion: L208 给出两书名与用途，L23 给出具体引用观点
+    endpoint: publication 类端点：有书名与著者的文献
+    distinction: 与 medieval-urban-merchants 不同指：那是论点卡，这是文献来源卡
+    role_gate: context，文献来源卡
+- id: C227
+  surface: 《伊斯兰金工》
+  type: publication
+  sub_type: periodical
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 168
+  - 208
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.11 第 4 章文献综述，L168/L208 鲁宾文章
+  merged_into: ''
+  card: rubin-islamic-metalwork
+  admission:
+    assertion: L208 给出题名与用途，L168 给出具体引用观点
+    endpoint: publication 类端点：有题名与著者的网络文章，按 ch03 网络文献先例建
+    distinction: 与 islamic-metal-inlay 不同指：那是工艺卡，这是文献来源卡
+    role_gate: context，文献来源卡
+- id: C228
+  surface: 《穆斯林世界的书法艺术》
+  type: publication
+  sub_type: monograph
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 208
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.11 第 4 章文献综述，L208 韦尔奇著作
+  merged_into: ''
+  card: welch-muslim-calligraphy
+  admission:
+    assertion: L208 给出书名与用途两处独立陈述
+    endpoint: publication 类端点：有书名与著者的文献
+    distinction: 与 arabic-calligraphy-standardization 不同指：那是论点卡，这是文献来源卡
+    role_gate: context，文献来源卡
+- id: C626
+  surface: 修道会对体力劳动与技术的态度
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 17
+  - 19
+  section: 中世纪欧洲 · 手工艺与科技
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L17/L19 修道会对体力劳动与技术的态度
+  merged_into: ''
+  card: monastic-labor-stance
+  admission:
+    assertion: L17/L19 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C627
+  surface: 刘易斯·芒福德
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 21
+  section: 中世纪欧洲 · 手工艺与科技
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L21 刘易斯·芒福德
+  merged_into: ''
+  card: lewis-mumford
+  admission:
+    assertion: L21 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C628
+  surface: 《技术与文明》
+  type: publication
+  sub_type: monograph
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 21
+  section: 中世纪欧洲 · 手工艺与科技
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L21 《技术与文明》
+  merged_into: ''
+  card: technology-and-civilization
+  admission:
+    assertion: L21 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C629
+  surface: 亨利·皮雷纳
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 23
+  - 208
+  section: 中世纪欧洲 · 手工艺与科技
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L23/L208 亨利·皮雷纳
+  merged_into: ''
+  card: henri-pirenne
+  admission:
+    assertion: L23/L208 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C630
+  surface: 马匹颈圈
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 25
+  section: 中世纪欧洲 · 手工艺与科技
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L25 马匹颈圈
+  merged_into: ''
+  card: horse-collar
+  admission:
+    assertion: L25 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C631
+  surface: 马蹄铁
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 27
+  section: 中世纪欧洲 · 手工艺与科技
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L27 马蹄铁
+  merged_into: ''
+  card: horseshoe
+  admission:
+    assertion: L27 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C632
+  surface: 马镫
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 27
+  section: 中世纪欧洲 · 手工艺与科技
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L27 马镫
+  merged_into: ''
+  card: stirrup
+  admission:
+    assertion: L27 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C633
+  surface: 小林恩·怀特
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 27
+  - 208
+  section: 中世纪欧洲 · 手工艺与科技
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L27/L208 小林恩·怀特
+  merged_into: ''
+  card: lynn-white
+  admission:
+    assertion: L27/L208 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C634
+  surface: 亚当·卢卡斯
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 72
+  - 76
+  - 180
+  - 208
+  section: 中世纪欧洲 · 手工艺与科技
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L72/L76/L180/L208 亚当·卢卡斯
+  merged_into: ''
+  card: adam-lucas
+  admission:
+    assertion: L72/L76/L180/L208 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C635
+  surface: 吉姆·佩尔
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 78
+  - 80
+  - 86
+  - 208
+  section: 中世纪欧洲 · 手工艺与科技
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L78/L80/L86/L208 吉姆·佩尔
+  merged_into: ''
+  card: jean-gimpel
+  admission:
+    assertion: L78/L80/L86/L208 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C636
+  surface: 维拉尔·德·奥内库尔
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 82
+  - 98
+  - 100
+  section: 中世纪欧洲 · 手工艺与科技
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L82/L98/L100 维拉尔·德·奥内库尔
+  merged_into: ''
+  card: villard-de-honnecourt
+  admission:
+    assertion: L82/L98/L100 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C637
+  surface: 维拉尔绘画集
+  type: publication
+  sub_type: manuscript
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 98
+  - 100
+  - 108
+  section: 中世纪欧洲 · 手工艺与科技
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L98/L100/L108 维拉尔绘画集
+  merged_into: ''
+  card: villard-sketchbook
+  admission:
+    assertion: L98/L100/L108 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C638
+  surface: 罗吉尔·培根
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 82
+  - 84
+  section: 中世纪欧洲 · 手工艺与科技
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L82/L84 罗吉尔·培根
+  merged_into: ''
+  card: roger-bacon
+  admission:
+    assertion: L82/L84 给出 5 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C639
+  surface: 《论艺术和自然界的秘密以及论魔法荒诞的信》
+  type: publication
+  sub_type: monograph
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 82
+  section: 中世纪欧洲 · 手工艺与科技
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L82 《论艺术和自然界的秘密以及论魔法荒诞的信》
+  merged_into: ''
+  card: epistola-de-secretis
+  admission:
+    assertion: L82 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C640
+  surface: 罗伯特·格罗斯泰斯特
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 84
+  section: 中世纪欧洲 · 手工艺与科技
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L84 罗伯特·格罗斯泰斯特
+  merged_into: ''
+  card: robert-grosseteste
+  admission:
+    assertion: L84 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C641
+  surface: 中世纪眼镜
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 84
+  section: 中世纪欧洲 · 手工艺与科技
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L84 中世纪眼镜
+  merged_into: ''
+  card: medieval-eyeglasses
+  admission:
+    assertion: L84 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C642
+  surface: 踏板梭织机
+  type: work
+  sub_type: machine
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 49
+  section: 中世纪欧洲 · 手工艺与科技
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L49 踏板梭织机
+  merged_into: ''
+  card: treadle-loom
+  admission:
+    assertion: L49 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C643
+  surface: 纺轮
+  type: work
+  sub_type: machine
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 49
+  section: 中世纪欧洲 · 手工艺与科技
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L49 纺轮
+  merged_into: ''
+  card: spinning-wheel
+  admission:
+    assertion: L49 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C644
+  surface: 伦敦早期人为大气污染
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 78
+  - 80
+  section: 中世纪欧洲 · 手工艺与科技
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L78/L80 伦敦早期人为大气污染
+  merged_into: ''
+  card: london-air-pollution
+  admission:
+    assertion: L78/L80 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C645
+  surface: 1388 年英国反污染法案
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 80
+  section: 中世纪欧洲 · 手工艺与科技
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L80 1388 年英国反污染法案
+  merged_into: ''
+  card: pollution-act-1388
+  admission:
+    assertion: L80 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C646
+  surface: 行会学徒晋升阶梯
+  type: procedure
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 39
+  - 41
+  - 43
+  section: 中世纪欧洲 · 手工艺与科技
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L39/L41/L43 行会学徒晋升阶梯
+  merged_into: ''
+  card: guild-apprentice-ladder
+  admission:
+    assertion: L39/L41/L43 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: procedure 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C647
+  surface: 铁制农具
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 33
+  section: 中世纪欧洲 · 手工艺与科技
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L33 铁制农具
+  merged_into: ''
+  card: iron-farm-tools
+  admission:
+    assertion: L33 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C648
+  surface: 可移动橱柜与衣橱
+  type: work
+  sub_type: furniture
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 61
+  - 63
+  section: 中世纪欧洲 · 手工艺与科技
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L61/L63 可移动橱柜与衣橱
+  merged_into: ''
+  card: portable-cupboard
+  admission:
+    assertion: L61/L63 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C649
+  surface: 重型投石机
+  type: work
+  sub_type: machine
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 68
+  - 70
+  section: 中世纪欧洲 · 手工艺与科技
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L68/L70 重型投石机
+  merged_into: ''
+  card: heavy-trebuchet
+  admission:
+    assertion: L68/L70 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C650
+  surface: 弩炮
+  type: work
+  sub_type: machine
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 68
+  - 70
+  section: 中世纪欧洲 · 手工艺与科技
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L68/L70 弩炮
+  merged_into: ''
+  card: ballista-medieval
+  admission:
+    assertion: L68/L70 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C651
+  surface: 水磨的工业碾磨用途
+  type: procedure
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 76
+  section: 中世纪欧洲 · 手工艺与科技
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L76 水磨的工业碾磨用途
+  merged_into: ''
+  card: watermill-industrial-milling
+  admission:
+    assertion: L76 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: procedure 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C652
+  surface: 「教堂的十字军东征」
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 90
+  section: 艺术集大成之作——大教堂
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L90 「教堂的十字军东征」
+  merged_into: ''
+  card: cathedral-crusade
+  admission:
+    assertion: L90 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C653
+  surface: 大教堂绘图室放样流程
+  type: procedure
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 92
+  - 98
+  section: 艺术集大成之作——大教堂
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L92/L98 大教堂绘图室放样流程
+  merged_into: ''
+  card: cathedral-drawing-room
+  admission:
+    assertion: L92/L98 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: procedure 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C654
+  surface: 《凯尔经》
+  type: publication
+  sub_type: manuscript
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 114
+  section: 泥金手抄本
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L114 《凯尔经》
+  merged_into: ''
+  card: kells-book
+  admission:
+    assertion: L114 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C655
+  surface: 凯尔特福音书饰稿传统
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 114
+  section: 泥金手抄本
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L114 凯尔特福音书饰稿传统
+  merged_into: ''
+  card: celtic-gospel-illumination
+  admission:
+    assertion: L114 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C656
+  surface: 《祈祷书》
+  type: publication
+  sub_type: manuscript
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 118
+  section: 泥金手抄本
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L118 《祈祷书》
+  merged_into: ''
+  card: books-of-hours
+  admission:
+    assertion: L118 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C657
+  surface: 《贝里公爵的豪华时祷书》
+  type: publication
+  sub_type: manuscript
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 123
+  section: 泥金手抄本
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L123 《贝里公爵的豪华时祷书》
+  merged_into: ''
+  card: tres-riches-heures
+  admission:
+    assertion: L123 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C658
+  surface: 林堡兄弟
+  type: family
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 123
+  section: 泥金手抄本
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L123 林堡兄弟
+  merged_into: ''
+  card: limbourg-brothers
+  admission:
+    assertion: L123 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: family 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C659
+  surface: 贝里公爵书写室
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 118
+  - 123
+  section: 泥金手抄本
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L118/L123 贝里公爵书写室
+  merged_into: ''
+  card: duc-de-berry-scriptorium
+  admission:
+    assertion: L118/L123 给出 5 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C660
+  surface: 半安色尔字体
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 125
+  section: 泥金手抄本
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L125 半安色尔字体
+  merged_into: ''
+  card: half-uncial
+  admission:
+    assertion: L125 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C661
+  surface: 查理曼大帝
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 125
+  section: 泥金手抄本
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L125 查理曼大帝
+  merged_into: ''
+  card: charlemagne
+  admission:
+    assertion: L125 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C662
+  surface: 凯姆斯科特出版社
+  type: institution
+  sub_type: publisher
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 123
+  section: 泥金手抄本
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L123 凯姆斯科特出版社
+  merged_into: ''
+  card: kelmscott-press
+  admission:
+    assertion: L123 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C663
+  surface: 威廉·莫里斯
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 123
+  section: 泥金手抄本
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L123 威廉·莫里斯
+  merged_into: ''
+  card: william-morris
+  admission:
+    assertion: L123 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C664
+  surface: 泥金写本对后世书籍设计的启示
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 123
+  section: 泥金手抄本
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L123 泥金写本对后世书籍设计的启示
+  merged_into: ''
+  card: illuminated-manuscript-legacy
+  admission:
+    assertion: L123 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C665
+  surface: 缮写室工种分工
+  type: procedure
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 112
+  section: 泥金手抄本
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L112 缮写室工种分工
+  merged_into: ''
+  card: scriptorium-division
+  admission:
+    assertion: L112 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: procedure 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C666
+  surface: 大教堂营造对现代设计的影响
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 96
+  section: 艺术集大成之作——大教堂
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L96 大教堂营造对现代设计的影响
+  merged_into: ''
+  card: gothic-inspiration-modern
+  admission:
+    assertion: L96 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C667
+  surface: 客栈招牌
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 135
+  section: 公共标志和徽章
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L135 客栈招牌
+  merged_into: ''
+  card: inn-signs
+  admission:
+    assertion: L135 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C668
+  surface: 穆罕默德
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 141
+  section: 伊斯兰书写艺术、手工艺品和发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L141 穆罕默德
+  merged_into: ''
+  card: muhammad
+  admission:
+    assertion: L141 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C669
+  surface: 《古兰经》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 141
+  - 149
+  section: 伊斯兰书写艺术、手工艺品和发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L141/L149 《古兰经》
+  merged_into: ''
+  card: koran
+  admission:
+    assertion: L141/L149 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C670
+  surface: 库法体
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 151
+  section: 伊斯兰书写艺术、手工艺品和发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L151 库法体
+  merged_into: ''
+  card: kufic
+  admission:
+    assertion: L151 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C671
+  surface: 伊本·穆格莱
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 151
+  section: 伊斯兰书写艺术、手工艺品和发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L151 伊本·穆格莱
+  merged_into: ''
+  card: ibn-muqlah
+  admission:
+    assertion: L151 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C672
+  surface: 六种笔法
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 151
+  section: 伊斯兰书写艺术、手工艺品和发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L151 六种笔法
+  merged_into: ''
+  card: six-pens
+  admission:
+    assertion: L151 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C673
+  surface: 伊本·巴瓦卜
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 153
+  section: 伊斯兰书写艺术、手工艺品和发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L153 伊本·巴瓦卜
+  merged_into: ''
+  card: ibn-al-bawwab
+  admission:
+    assertion: L153 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C674
+  surface: 雅古特·穆斯泰阿绥米
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 153
+  section: 伊斯兰书写艺术、手工艺品和发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L153 雅古特·穆斯泰阿绥米
+  merged_into: ''
+  card: yaqut-al-mustasimi
+  admission:
+    assertion: L153 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C675
+  surface: 本特·艾巴瑞
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 153
+  section: 伊斯兰书写艺术、手工艺品和发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L153 本特·艾巴瑞
+  merged_into: ''
+  card: bint-al-ibari
+  admission:
+    assertion: L153 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C676
+  surface: 学者体与雷哈尼体
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 153
+  section: 伊斯兰书写艺术、手工艺品和发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L153 学者体与雷哈尼体
+  merged_into: ''
+  card: muhaqqaq-rayhan
+  admission:
+    assertion: L153 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C677
+  surface: 艾布·伯克尔（萨迪克）
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 155
+  section: 伊斯兰书写艺术、手工艺品和发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L155 艾布·伯克尔（萨迪克）
+  merged_into: ''
+  card: abu-bakr-sadiq
+  admission:
+    assertion: L155 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C678
+  surface: 卡马尔·博扎德
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 155
+  - 160
+  section: 伊斯兰书写艺术、手工艺品和发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L155/L160 卡马尔·博扎德
+  merged_into: ''
+  card: kamal-behzad
+  admission:
+    assertion: L155/L160 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C679
+  surface: 赫拉特书法与袖珍画学院
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 155
+  section: 伊斯兰书写艺术、手工艺品和发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L155 赫拉特书法与袖珍画学院
+  merged_into: ''
+  card: herat-academy
+  admission:
+    assertion: L155 给出 5 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C680
+  surface: 阿拉伯语书写体系
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 141
+  section: 伊斯兰书写艺术、手工艺品和发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L141 阿拉伯语书写体系
+  merged_into: ''
+  card: arabic-script-system
+  admission:
+    assertion: L141 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C681
+  surface: 书法家的宗教地位
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 145
+  section: 伊斯兰书写艺术、手工艺品和发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L145 书法家的宗教地位
+  merged_into: ''
+  card: islamic-calligraphy-status
+  admission:
+    assertion: L145 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C682
+  surface: 书法学徒训练
+  type: procedure
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 147
+  section: 伊斯兰书写艺术、手工艺品和发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L147 书法学徒训练
+  merged_into: ''
+  card: calligrapher-training
+  admission:
+    assertion: L147 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: procedure 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C683
+  surface: 建筑与器物上的书法铭文
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 162
+  section: 伊斯兰书写艺术、手工艺品和发明
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L162 建筑与器物上的书法铭文
+  merged_into: ''
+  card: calligraphy-on-objects
+  admission:
+    assertion: L162 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C684
+  surface: 沙兹
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 166
+  section: 伊斯兰手工艺品
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L166 沙兹
+  merged_into: ''
+  card: shazi
+  admission:
+    assertion: L166 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C685
+  surface: 伊斯兰金属笔盒
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 166
+  - 168
+  section: 伊斯兰手工艺品
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L166/L168 伊斯兰金属笔盒
+  merged_into: ''
+  card: islamic-metal-pen-box
+  admission:
+    assertion: L166/L168 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C686
+  surface: 阿尔巴雷洛罐
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 176
+  section: 伊斯兰手工艺品
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L176 阿尔巴雷洛罐
+  merged_into: ''
+  card: albarello
+  admission:
+    assertion: L176 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C687
+  surface: 光瓷
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 172
+  section: 伊斯兰手工艺品
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L172 光瓷
+  merged_into: ''
+  card: lustreware
+  admission:
+    assertion: L172 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C688
+  surface: 铭文器
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 172
+  section: 伊斯兰手工艺品
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L172 铭文器
+  merged_into: ''
+  card: epigraphic-ware
+  admission:
+    assertion: L172 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C689
+  surface: 彩釉
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 174
+  section: 伊斯兰手工艺品
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L174 彩釉
+  merged_into: ''
+  card: fritware
+  admission:
+    assertion: L174 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C690
+  surface: 塞尔柱王朝
+  type: polity
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 166
+  - 172
+  - 174
+  section: 伊斯兰手工艺品
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L166/L172/L174 塞尔柱王朝
+  merged_into: ''
+  card: seljuk-dynasty
+  admission:
+    assertion: L166/L172/L174 给出 5 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: polity 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C691
+  surface: 阿拔斯王朝
+  type: polity
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 172
+  - 180
+  section: 伊斯兰手工艺品
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L172/L180 阿拔斯王朝
+  merged_into: ''
+  card: abbasid-dynasty
+  admission:
+    assertion: L172/L180 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: polity 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C692
+  surface: 巴努·穆萨兄弟
+  type: family
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 180
+  - 182
+  section: 伊斯兰的工程建造
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L180/L182 巴努·穆萨兄弟
+  merged_into: ''
+  card: banu-musa
+  admission:
+    assertion: L180/L182 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: family 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C693
+  surface: 锥形阀
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 184
+  section: 伊斯兰的工程建造
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L184 锥形阀
+  merged_into: ''
+  card: conical-valve
+  admission:
+    assertion: L184 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C694
+  surface: 自动喷水器
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 186
+  section: 伊斯兰的工程建造
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L186 自动喷水器
+  merged_into: ''
+  card: automatic-fountain
+  admission:
+    assertion: L186 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C695
+  surface: 水力风琴
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 188
+  section: 伊斯兰的工程建造
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L188 水力风琴
+  merged_into: ''
+  card: hydraulic-organ
+  admission:
+    assertion: L188 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C696
+  surface: 自动长笛
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 188
+  section: 伊斯兰的工程建造
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L188 自动长笛
+  merged_into: ''
+  card: automatic-flute
+  admission:
+    assertion: L188 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C697
+  surface: 城堡水钟
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 198
+  - 202
+  section: 伊斯兰的工程建造
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L198/L202 城堡水钟
+  merged_into: ''
+  card: castle-clock
+  admission:
+    assertion: L198/L202 给出 5 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C698
+  surface: 诺曼·鲁宾
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 168
+  - 208
+  section: 伊斯兰手工艺品
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L168/L208 诺曼·鲁宾
+  merged_into: ''
+  card: norman-rubin
+  admission:
+    assertion: L168/L208 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C699
+  surface: 《精巧机械装置知识》的六大类装置
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 202
+  section: 伊斯兰的工程建造
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L202 《精巧机械装置知识》的六大类装置
+  merged_into: ''
+  card: jazari-device-classes
+  admission:
+    assertion: L202 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C700
+  surface: 加扎利的匠人身份与其装置观
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 202
+  section: 伊斯兰的工程建造
+  status: build
+  reason: 人工精读补录：1.3.16 第 4 章，L202 加扎利的匠人身份与其装置观
+  merged_into: ''
+  card: jazari-craft-identity
+  admission:
+    assertion: L202 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡

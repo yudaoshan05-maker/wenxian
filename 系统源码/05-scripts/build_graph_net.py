@@ -134,6 +134,74 @@ def esc(v):
             .replace('>', '&gt;').replace('"', '&quot;'))
 
 
+# ---- 连通分量淡色轮廓：把同簇轻轻圈起来，既降噪又像参考图的色块分组 ----
+adj = {}
+for e in E:
+    if e['s'] in deg and e['t'] in deg:
+        adj.setdefault(e['s'], set()).add(e['t'])
+        adj.setdefault(e['t'], set()).add(e['s'])
+seen = set()
+comps = []
+for i in connected:
+    if i in seen:
+        continue
+    stack, comp = [i], []
+    seen.add(i)
+    while stack:
+        u = stack.pop()
+        comp.append(u)
+        for v in adj.get(u, ()):
+            if v not in seen:
+                seen.add(v)
+                stack.append(v)
+    comps.append(comp)
+
+
+def convex_hull(points):
+    pts = sorted(set(points))
+    if len(pts) <= 2:
+        return pts
+
+    def cross(o, a, b):
+        return (a[0] - o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0])
+
+    lo, up = [], []
+    for p in pts:
+        while len(lo) >= 2 and cross(lo[-2], lo[-1], p) <= 0:
+            lo.pop()
+        lo.append(p)
+    for p in reversed(pts):
+        while len(up) >= 2 and cross(up[-2], up[-1], p) <= 0:
+            up.pop()
+        up.append(p)
+    return lo[:-1] + up[:-1]
+
+
+HULLS = []
+for comp in comps:
+    if len(comp) < 4:
+        continue
+    pts = [(px(i), py(i)) for i in comp]
+    if len(set(pts)) < 3:
+        continue
+    hull = convex_hull(pts)
+    cx = sum(p[0] for p in hull) / len(hull)
+    cy = sum(p[1] for p in hull) / len(hull)
+    spread = 1.17
+    pts2 = [[round(cx + (x - cx) * spread, 1), round(cy + (y - cy) * spread, 1)] for x, y in hull]
+    counts = {}
+    for i in comp:
+        ty = NODES.get(i, {}).get('ty', '')
+        counts[ty] = counts.get(ty, 0) + 1
+    dom = max(counts, key=counts.get) if counts else ''
+    dom_color = TY.get(dom, {}).get('color', '#37474f')
+    HULLS.append({'pts': pts2, 'c': pastel(dom_color, 0.80), 'n': len(comp)})
+
+HULL_SVG = '\n'.join(
+    '<polygon class="hull" points="%s" fill="%s"/>'
+    % (' '.join('%.1f,%.1f' % tuple(p) for p in h['pts']), h['c']) for h in HULLS)
+
+
 # ---- 预渲染：边 + 节点 + 中文标签（脚本禁用时仍是一张完整大网）----
 edge_svg = []
 for e in E:
@@ -144,7 +212,7 @@ node_svg = []
 for i in connected:
     r = radius(i)
     x, y = px(i), py(i)
-    show = deg.get(i, 0) >= 2  # 高连接度节点才显示标签，避免一片糊
+    show = deg.get(i, 0) >= 3  # 只给枢纽节点常驻标签，其余靠悬停/点击显示，避免一片糊
     node_svg.append(
         '<g class="nd" data-id="%s" transform="translate(%.1f,%.1f)">'
         '<circle r="%.1f" fill="%s"/>'
@@ -161,6 +229,7 @@ payload = {
               for i in G['layout'] if i in NODES],
     'edges': [{'s': e['s'], 't': e['t'], 'p': e.get('l') or e.get('p', ''), 'c': edge_color(e)}
               for e in E if e['s'] in deg and e['t'] in deg],
+    'hulls': HULLS,
     'types': {k: v['zh'] for k, v in TY.items()},
     'meta': G['meta'], 'site': SITE,
 }
@@ -191,17 +260,21 @@ input{font:inherit;font-size:12.5px;padding:5px 10px;border:1px solid #c2d2e2;bo
 .lg.off{opacity:.35;text-decoration:line-through}
 .spacer{flex:1}
 .wrap{display:flex;gap:10px;padding:10px;height:calc(100vh - 150px);min-height:520px}
-.canvas{flex:1;min-width:0;background:#fff;border:1px solid #dbe4ee;border-radius:9px;overflow:hidden}
-#g{width:100%;height:100%;display:block;background:#fcfdff;cursor:grab;touch-action:none}
+.canvas{flex:1;min-width:0;background:radial-gradient(circle at 48% 42%,#ffffff 0%,#f5f9fd 55%,#e8f0f8 100%);border:1px solid #dbe4ee;border-radius:12px;overflow:hidden;position:relative;box-shadow:inset 0 1px 24px rgba(30,80,130,.05)}
+#g{width:100%;height:100%;display:block;background:transparent;cursor:grab;touch-action:none}
 #g.drag{cursor:grabbing}
-.lnk{stroke-width:.95;stroke-opacity:.62;stroke-linecap:round}
-.lnk.hot{stroke:#e2603f;stroke-width:2;stroke-opacity:1}
-.nd{cursor:pointer}.nd circle{stroke:#fff;stroke-width:1}
-.nd:hover circle{stroke:#16456e;stroke-width:2}
-.nd.dim{opacity:.12}.nd.nb circle{stroke:#e2603f;stroke-width:2.2}
-.nd.sel circle{stroke:#c0392b;stroke-width:2.6}
-.lab{font-size:8.5px;fill:#31465c;pointer-events:none;user-select:none;paint-order:stroke;stroke:#fff;stroke-width:2px}
+.hull{stroke:none;opacity:.30}
+.lnk{stroke-width:.75;stroke-opacity:.42;stroke-linecap:round}
+.lnk.hot{stroke:#e2603f;stroke-width:2.1;stroke-opacity:1}
+.nd{cursor:pointer}
+.nd circle{stroke:#fff;stroke-width:1.3;filter:drop-shadow(0 1px 1.8px rgba(28,62,92,.22));transition:stroke-width .12s}
+.nd:hover circle{stroke:#16456e;stroke-width:2.2}
+.nd.dim{opacity:.10}.nd.nb circle{stroke:#e2603f;stroke-width:2.3}
+.nd.sel circle{stroke:#c0392b;stroke-width:2.8}
+.lab{font-size:8px;fill:#41566b;pointer-events:none;user-select:none;paint-order:stroke;stroke:#fff;stroke-width:2.4px;letter-spacing:.2px}
 .lab.dim{opacity:.08}
+.tipfloat{display:none;position:fixed;z-index:20;pointer-events:none;background:rgba(255,255,255,.97);border:1px solid #d7e3ef;border-radius:7px;padding:5px 9px;font-size:12px;color:#2d4359;box-shadow:0 5px 18px rgba(25,60,95,.16)}
+.tipfloat b{font-weight:650}
 aside{width:320px;flex:none;background:#fff;border:1px solid #dbe4ee;border-radius:9px;padding:12px;overflow:auto}
 aside h3{margin:0 0 7px;font-size:15px;color:#16456e}
 .kv{font-size:12.5px;color:#5b6e84;margin:3px 0}
@@ -219,7 +292,7 @@ aside h3{margin:0 0 7px;font-size:15px;color:#16456e}
   <h1>知识图谱与关联可视化 · 世界设计史（力导向大网）</h1>
   <p>__NODES__ 条知识元 · __EDGES__ 条知识关系 · __TYPES__ 类 · __CH__ 章　默认铺开 __CN__ 个有关系节点（全部节点可一键切换）</p>
 </header>
-<div class="tip"><b>操作：</b>按住<b>节点</b>拖动它（连线跟随，<b>松手会弹性弹回原位</b>）· 按住<b>空白处</b>拖动画布 · <b>滚轮</b>缩放 · <b>点击节点</b>高亮关系邻居并在右侧看详情 · 连线按关联节点类型分成同色系浅彩线 · 点类型标签可筛选。预览面板点不动时，用浏览器打开或点在线版。</div>
+<div class="tip"><b>操作：</b><b>悬停节点</b>即预览名称与邻居 · 按住<b>节点</b>拖动它，<b>松手会「咚咚」几下弹回原位</b> · 按住<b>空白处</b>拖动画布 · <b>滚轮</b>缩放 · <b>点击节点</b>锁定高亮并在右侧看详情 · 淡色底块为关联簇，连线按类型分成同色系浅彩线 · 点类型标签可筛选。预览面板点不动时，用浏览器打开或点在线版。</div>
 <div class="bar">
   <button id="m-net" class="on">关系网络（__CN__）</button>
   <button id="m-all">全部节点（__NODES__）</button>
@@ -231,10 +304,12 @@ aside h3{margin:0 0 7px;font-size:15px;color:#16456e}
 <div class="wrap">
   <div class="canvas"><svg id="g" viewBox="0 0 1000 760" preserveAspectRatio="xMidYMid meet">
     <g id="viewport">
+      <g id="hulls">__STATIC_HULLS__</g>
       <g id="edges">__STATIC_EDGES__</g>
       <g id="nodes">__STATIC_NODES__</g>
     </g>
-  </svg></div>
+  </svg>
+  <div class="tipfloat" id="tipfloat"></div></div>
   <aside id="detail">
     <h3>节点详情</h3>
     <p class="hint" id="hint">点击任意节点：中心高亮、关系邻居标红、右侧显示该知识元的标题／类型／章节／证据行数与全部关系谓词。邻居可继续点击。</p>
@@ -246,12 +321,13 @@ aside h3{margin:0 0 7px;font-size:15px;color:#16456e}
 (function(){
 'use strict';
 var D=window.DATA, ND={}, BY={}, TYPE=D.types, svg=document.getElementById('g'),
-    vp=document.getElementById('viewport'), ge=document.getElementById('edges'),
-    gn=document.getElementById('nodes'), detail=document.getElementById('detail'),
+    vp=document.getElementById('viewport'), gh=document.getElementById('hulls'),
+    ge=document.getElementById('edges'), gn=document.getElementById('nodes'),
+    detail=document.getElementById('detail'), tip=document.getElementById('tipfloat'),
     q=document.getElementById('q'), legend=document.getElementById('legend');
 D.nodes.forEach(function(n){ND[n.id]=n;});
 D.edges.forEach(function(e){(BY[e.s]=BY[e.s]||[]).push(e);(BY[e.t]=BY[e.t]||[]).push(e);});
-var view={x:0,y:0,w:1000,h:760}, mode='net', hidden={}, sel=null;
+var view={x:0,y:0,w:1000,h:760}, mode='net', hidden={}, sel=null, hover=null;
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
 function zh(ty){return TYPE[ty]||ty;}
 function apply(){svg.setAttribute('viewBox',[view.x,view.y,view.w,view.h].join(' '));
@@ -264,8 +340,9 @@ function draw(){
   Object.keys(SPRING).forEach(stopSpring);
   var ns=D.nodes.filter(visible);
   var es=D.edges.filter(function(e){return ND[e.s]&&ND[e.t]&&visible(ND[e.s])&&visible(ND[e.t]);});
+  gh.innerHTML=(D.hulls||[]).map(function(h){return '<polygon class="hull" fill="'+h.c+'" points="'+h.pts.map(function(p){return p[0]+','+p[1];}).join(' ')+'"/>';}).join('');
   ge.innerHTML=es.map(function(e){return '<line class="lnk" stroke="'+e.c+'" data-s="'+esc(e.s)+'" data-t="'+esc(e.t)+'" x1="'+ND[e.s].x+'" y1="'+ND[e.s].y+'" x2="'+ND[e.t].x+'" y2="'+ND[e.t].y+'"/>';}).join('');
-  gn.innerHTML=ns.map(function(n){var show=n.d>=2&&(mode==='net'||n.d>=3);
+  gn.innerHTML=ns.map(function(n){var show=n.d>=3;
     return '<g class="nd" data-id="'+esc(n.id)+'" transform="translate('+n.x+','+n.y+')">'+
       '<circle r="'+n.r+'" fill="'+n.c+'"/>'+(show?'<text class="lab" x="'+(n.r+2.5)+'" y="3.2">'+esc(n.t.length>11?n.t.slice(0,10)+'…':n.t)+'</text>':'')+'</g>';}).join('');
   bind();
@@ -279,39 +356,53 @@ function moveNodeLines(n){
     if(t===n){el.setAttribute('x2',n.x);el.setAttribute('y2',n.y);}
   });
 }
-// 松手后弹性回到力导向原位：easeOutElastic 会有轻微过冲，像被橡皮筋拉回去
+// 松手后弹簧物理回弹：带 5—6 次可见余振，像「咚咚咚」弹回原位；甩动会给初速度
 function springBack(dn){
-  var n=dn.n,el=dn.el,sx=dn.sx,sy=dn.sy,hx=n.hx,hy=n.hy,t0=null,DUR=720;
-  if(hx===undefined||hy===undefined){n.x=sx;n.y=sy;return;}
-  function step(ts){
-    if(t0===null)t0=ts;
-    var p=Math.min(1,(ts-t0)/DUR);
-    var e=p===0?0:p===1?1:Math.pow(2,-9*p)*Math.sin((p*9-0.65)*(2*Math.PI)/3)+1;
-    n.x=+(sx+(hx-sx)*e).toFixed(1);n.y=+(sy+(hy-sy)*e).toFixed(1);
+  var n=dn.n,el=dn.el,hx=n.hx,hy=n.hy;
+  if(hx===undefined||hy===undefined)return;
+  var clamp=function(v){return Math.max(-16,Math.min(16,v||0));};
+  var vx=clamp(dn.vx)*0.72, vy=clamp(dn.vy)*0.72, k=0.19, damp=0.83;
+  function step(){
+    vx=(vx+(hx-n.x)*k)*damp;vy=(vy+(hy-n.y)*k)*damp;
+    n.x=+(n.x+vx).toFixed(1);n.y=+(n.y+vy).toFixed(1);
     el.setAttribute('transform','translate('+n.x+','+n.y+')');moveNodeLines(n);
-    if(p<1){SPRING[n.id]=requestAnimationFrame(step);}
-    else{n.x=hx;n.y=hy;el.setAttribute('transform','translate('+hx+','+hy+')');moveNodeLines(n);delete SPRING[n.id];}
+    if(Math.abs(hx-n.x)<0.35&&Math.abs(hy-n.y)<0.35&&Math.abs(vx)<0.35&&Math.abs(vy)<0.35){
+      n.x=hx;n.y=hy;el.setAttribute('transform','translate('+hx+','+hy+')');moveNodeLines(n);delete SPRING[n.id];
+    }else{SPRING[n.id]=requestAnimationFrame(step);}
   }
   SPRING[n.id]=requestAnimationFrame(step);
 }
 function bind(){
   Array.prototype.forEach.call(gn.querySelectorAll('.nd'),function(el){
-    el.onmousedown=function(e){e.stopPropagation();var id=el.getAttribute('data-id'),n=ND[id];
-      stopSpring(id);var p=toSvg(e);
-      dragNode={el:el,n:n,dx:p.x-n.x,dy:p.y-n.y,sx:n.x,sy:n.y};svg.classList.add('drag');};
-    el.onclick=function(e){e.stopPropagation();if(moved>4)return;clickNode(el.getAttribute('data-id'));};
+    var id=el.getAttribute('data-id'),n=ND[id];
+    el.onmousedown=function(e){e.stopPropagation();stopSpring(id);var p=toSvg(e);
+      dragNode={el:el,n:n,dx:p.x-n.x,dy:p.y-n.y,sx:n.x,sy:n.y,vx:0,vy:0};
+      svg.classList.add('drag');tip.style.display='none';};
+    el.onmouseenter=function(e){if(dragNode)return;hover=id;focusNode(id);showTip(e,n);};
+    el.onmousemove=function(e){if(tip.style.display==='block')placeTip(e);};
+    el.onmouseleave=function(){if(hover===id){hover=null;focusNode(sel);}tip.style.display='none';};
+    el.onclick=function(e){e.stopPropagation();if(moved>4)return;clickNode(id);};
   });
 }
 function toSvg(e){var t=svg.getBoundingClientRect();return{x:view.x+(e.clientX-t.left)/t.width*view.w,y:view.y+(e.clientY-t.top)/t.height*view.h};}
-function clickNode(id){
-  sel=id;var n=ND[id];if(!n)return;
-  var links=(BY[id]||[]);
+function placeTip(e){tip.style.left=Math.min(window.innerWidth-200,e.clientX+14)+'px';tip.style.top=Math.min(window.innerHeight-80,e.clientY+14)+'px';}
+function showTip(e,n){tip.innerHTML='<b>'+esc(n.t)+'</b><br><span style="color:'+n.c+'">●</span> '+esc(zh(n.ty))+' · '+n.d+' 条关系';tip.style.display='block';placeTip(e);}
+function clearFocus(){
   Array.prototype.forEach.call(gn.querySelectorAll('.nd'),function(el){el.classList.remove('sel','nb','dim');});
   Array.prototype.forEach.call(ge.querySelectorAll('.lnk'),function(el){el.classList.remove('hot','dim');});
-  var others={};links.forEach(function(e){var o=e.s===id?e.t:e.s;others[o]=1;});
+}
+function focusNode(id){
+  clearFocus();if(!id)return;
+  var links=(BY[id]||[]),others={};
+  links.forEach(function(e){var o=e.s===id?e.t:e.s;others[o]=1;});
   var sEl=gn.querySelector('.nd[data-id="'+css(id)+'"]');if(sEl)sEl.classList.add('sel');
   Object.keys(others).forEach(function(o){var el=gn.querySelector('.nd[data-id="'+css(o)+'"]');if(el)el.classList.add('nb');});
   links.forEach(function(e){var el=ge.querySelector('.lnk[data-s="'+css(e.s)+'"][data-t="'+css(e.t)+'"]');if(el)el.classList.add('hot');});
+}
+function clickNode(id){
+  sel=id;var n=ND[id];if(!n)return;
+  var links=(BY[id]||[]);
+  focusNode(id);
   var chs=(n.ch||[]).map(function(c){return c.replace('ch','第')+'章';}).join('、')||'—';
   detail.innerHTML='<h3>'+esc(n.t)+'</h3>'+
    '<div class="kv">类型：<span class="badge" style="background:'+n.c+'">'+esc(zh(n.ty))+'</span></div>'+
@@ -338,9 +429,11 @@ q.addEventListener('keydown',function(e){if(e.keyCode!==13)return;var v=q.value.
 // 画布拖拽 / 节点拖拽 / 缩放
 var drag=null,dragNode=null,moved=0;
 svg.addEventListener('mousedown',function(e){if(e.button!==0||dragNode)return;drag={x:e.clientX,y:e.clientY,v:{x:view.x,y:view.y}};moved=0;svg.classList.add('drag');});
+svg.addEventListener('click',function(){if(moved>4)return;sel=null;focusNode(null);});
 function dragMove(e){
-  var p=toSvg(e),n=dragNode.n;
+  var p=toSvg(e),n=dragNode.n,ox=n.x,oy=n.y;
   n.x=Math.round((p.x-dragNode.dx)*10)/10;n.y=Math.round((p.y-dragNode.dy)*10)/10;
+  dragNode.vx=n.x-ox;dragNode.vy=n.y-oy;
   if(Math.abs(n.x-dragNode.sx)+Math.abs(n.y-dragNode.sy)>1.5)moved=1;
   dragNode.el.setAttribute('transform','translate('+n.x+','+n.y+')');moveNodeLines(n);
 }
@@ -361,7 +454,7 @@ svg.addEventListener('touchstart',function(e){
   if(e.touches.length!==1)return;
   var t=e.touches[0],hit=document.elementFromPoint(t.clientX,t.clientY),el=hit&&hit.closest?hit.closest('.nd'):null;
   if(el&&gn.contains(el)){var id=el.getAttribute('data-id'),n=ND[id];stopSpring(id);var p=toSvg(t);
-    dragNode={el:el,n:n,dx:p.x-n.x,dy:p.y-n.y,sx:n.x,sy:n.y};moved=0;svg.classList.add('drag');}
+    dragNode={el:el,n:n,dx:p.x-n.x,dy:p.y-n.y,sx:n.x,sy:n.y,vx:0,vy:0};moved=0;svg.classList.add('drag');tip.style.display='none';}
   else{drag={x:t.clientX,y:t.clientY,v:{x:view.x,y:view.y}};moved=0;}
 },{passive:true});
 svg.addEventListener('touchmove',function(e){
@@ -382,6 +475,7 @@ draw();
 '''
 
 html = (TPL.replace('__DATA__', data_js)
+        .replace('__STATIC_HULLS__', HULL_SVG)
         .replace('__STATIC_EDGES__', STATIC_EDGES)
         .replace('__STATIC_NODES__', STATIC_NODES)
         .replace('__NODES__', str(G['meta']['nodes']))

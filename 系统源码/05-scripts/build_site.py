@@ -310,7 +310,7 @@ fig_files = sorted(p.name for p in (DOCS / 'figures').glob('*.png'))
 def entry_table():
     rows = [
         ('知识库首页', '', '规模看板、在线入口、3 张统计图与复现命令'),
-        ('知识图谱', 'knowledge-graph.html', '4018 节点 / 262 边的交互式力导向图，节点与连线按类型分彩、拖动松手回弹、搜索、点击查看关系'),
+        ('知识图谱', 'knowledge-graph.html', '4018 节点 / 262 边的交互式力导向图，节点与连线按类型分彩、悬停预览、拖动松手多次回弹、搜索、点击查看关系'),
         ('统计图表', 'charts.html', '3 张 300 dpi 图 + 类型分布、章节密度条形图'),
         ('知识元索引', 'knowledge/', '4018 个知识元，按类型 / 章节 / 子类型筛选'),
         ('概念表', 'concept-table.html', 'concept 类知识元专表'),

@@ -340,7 +340,7 @@ home = ('<div class="hero"><h1>《设计史论》专题知识库 · my-agent</h1
         '全部 4018 个知识元均有独立单元页，含描述、逐字证据表与关联关系。</p></div>'
         '<div class="card"><h2>核心结构可视化</h2>' + ''.join(
             '<h3>%s</h3><p><a href="%s"><img class="chart-img" src="%s" alt="%s"></a></p>'
-            % (esc(n), 'knowledge-graph.html' if i == 2 else 'charts.html', quote(f), esc(n))
+            % (esc(n), 'knowledge-graph.html' if i == 2 else 'charts.html', 'figures/' + quote(f), esc(n))
             for i, (n, f) in enumerate(zip(['图 1　15 类知识元分布', '图 2　ch01—ch23 密度', '图 3　最大连通分量局部关系网络'], fig_files))
         ) + '<p><a class="badge" href="knowledge-graph.html">打开交互式知识图谱 →</a></p></div>'
         '<div class="card"><h2>数据与口径</h2><div class="callout">本库为单来源知识库：同书不同章不算独立第二来源。'

@@ -58,6 +58,6 @@
 |---|---|---|
 | `build_graph3.py` | 历史方案 | 三层递进图（章节→类型→元），已弃用 |
 | `build_graph_standalone.py` | 历史方案 | 单文件核心关系网（28 节点），已被取代 |
-| **`build_graph_net.py`** | ✅ **当前使用** | 不规则星图云大网，产出根 `知识图谱.html` 与 `docs/knowledge-graph.html` |
+| **`build_graph_net.py`** | ✅ **当前使用** | 银白星云交互图谱，从权威模板 `_graph_template.html` 复制到根 `知识图谱.html` 与 `docs/knowledge-graph.html` |
 
 `build_site.py` 只调用 `build_graph_net.py`。前两个保留作迭代留痕，日常不要运行——运行会覆盖当前图谱为旧版。

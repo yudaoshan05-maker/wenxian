@@ -1,5 +1,13 @@
 # -*- coding: utf-8 -*-
-"""力导向大网式知识图谱：降噪配色 + 分簇淡底 + 悬停预览 + 多次弹簧回弹。
+"""知识图谱构建器。
+
+【当前权威源】_graph_template.html —— 用户提供的「银白清晰交互版」星云图谱，
+自包含单文件（内嵌 4018 节点 / 262 边 / 384 有边节点），深色银白主题、中文标签、
+按类型分彩连线、悬停预览、拖动节点、松手弹簧回弹、拖画布、滚轮缩放、搜索、点击详情。
+只要该模板存在，脚本直接把它复制到两个输出位置，下面的旧生成逻辑不再执行——
+这样重建站点时不会把新版图谱覆盖回去。
+
+（旧逻辑）力导向大网式知识图谱：降噪配色 + 分簇淡底 + 悬停预览 + 多次弹簧回弹。
 
 产物：
   知识图谱.html              （仓库根目录）
@@ -20,9 +28,23 @@
 """
 import json
 import math
+import shutil
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
+
+# —— 权威模板优先：存在则直接复制到两个输出位置并退出，旧生成逻辑不执行 ——
+TEMPLATE = Path(__file__).resolve().parent / '_graph_template.html'
+if TEMPLATE.exists():
+    # 二进制复制，避免 Windows 下换行符被改写（\n → \r\n）
+    for target in (ROOT / '知识图谱.html', ROOT / 'docs' / 'knowledge-graph.html'):
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(TEMPLATE, target)
+    print('知识图谱：已从权威模板 _graph_template.html 生成（4018 节点 / 262 边）')
+    sys.exit(0)
+# ——————————————————————————————————————————————————————————
+
 SRC = ROOT / 'docs' / 'data' / 'graph-data.js'
 SITE = 'https://yudaoshan05-maker.github.io/world-design-history/'
 

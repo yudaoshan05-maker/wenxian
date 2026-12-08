@@ -1,0 +1,972 @@
+
+########## colonial-trade-expansion (殖民主义与贸易扩张同步发展) [concept] ##########
+  [字段 thesis] 因此，殖民主义和贸易扩张同步发展 [S1 L7]
+  [字段 context] 16世纪，欧洲的主要国家派遣船只到遥远的世界各地寻找可供交易的香料和商品，国际贸易网络在此时活跃起来 [S1 L7]
+  [字段 evolution] 在巴西成为葡萄牙殖民地的同时，西班牙征服了南美洲和中美洲的其他地区 [S1 L7]
+  [limit] 本章只作开篇因果陈述，未给殖民公司、航线与贸易额的任何数据；三句同出 L7。
+  --- evd-colonial-trade-expansion-001 [thesis @ L7] 引文: 因此，殖民主义和贸易扩张同步发展
+  --- evd-colonial-trade-expansion-002 [context @ L7] 引文: 16世纪，欧洲的主要国家派遣船只到遥远的世界各地寻找可供交易的香料和商品，国际贸易网络在此时活跃起来
+  --- evd-colonial-trade-expansion-003 [evolution @ L7] 引文: 在巴西成为葡萄牙殖民地的同时，西班牙征服了南美洲和中美洲的其他地区
+
+########## atlantic-slave-trade (大西洋奴隶贸易的形成与流向) [concept] ##########
+  [字段 thesis] 这一时期，奴隶贸易开始在国家间进行 [S1 L7]
+  [字段 context] 19世纪之前，奴隶是西非各王国的主要出口商品 [S1 L15]
+  [字段 evolution] 在17世纪，奴隶被卖到荷兰、英国、法国和其他欧洲国家 [S1 L15]
+  [limit] 本章未给贸易量、航次与废奴时间表；只述流向与买家国别。
+  --- evd-atlantic-slave-trade-001 [thesis @ L7] 引文: 这一时期，奴隶贸易开始在国家间进行
+  --- evd-atlantic-slave-trade-002 [context @ L15] 引文: 19世纪之前，奴隶是西非各王国的主要出口商品
+  --- evd-atlantic-slave-trade-003 [evolution @ L15] 引文: 在17世纪，奴隶被卖到荷兰、英国、法国和其他欧洲国家
+
+########## slave-trade-african-impact (奴隶贸易对非洲工业的双向损害) [concept] ##########
+  [字段 thesis] 但这些东西对于非洲加入18世纪萌芽于欧洲的制造业没有任何帮助 [S1 L15]
+  [字段 context] 奴隶贸易为非洲海岸王国输入了大量的奢华物件，像布匹、五金器具、烈酒和火器 [S1 L15]
+  [字段 critique] 在欧洲国家从其殖民地获得奴隶劳动力的同时，非洲国家损失了无数原本能为自身工业发展所用的人口 [S1 L15]
+  [limit] 本章为概述性论断，未给人口损失数量与各王国个案；「没有帮助」是本章判断。
+  --- evd-slave-trade-african-impact-001 [thesis @ L15] 引文: 但这些东西对于非洲加入18世纪萌芽于欧洲的制造业没有任何帮助
+  --- evd-slave-trade-african-impact-002 [context @ L15] 引文: 奴隶贸易为非洲海岸王国输入了大量的奢华物件，像布匹、五金器具、烈酒和火器
+  --- evd-slave-trade-african-impact-003 [critique @ L15] 引文: 在欧洲国家从其殖民地获得奴隶劳动力的同时，非洲国家损失了无数原本能为自身工业发展所用的人口
+
+########## portuguese-congo-contact (葡萄牙人抵刚果与开贸的时间差) [event] ##########
+  [字段 date] 葡萄牙人在1472年率先来到刚果王国 [S1 L15]
+  [字段 participants] 探险至西非贝宁（Benin）的葡萄牙人 [S1 L15]
+  [字段 result] 但直到1553年才开始在非洲进行贸易 [S1 L15]
+  [limit] 本章未给 1472 至 1553 年间的关系性质与中断原因；「贝宁」在此作葡萄牙人探险指向，与 L17 的贝宁王国非同一对象。
+  --- evd-portuguese-congo-contact-001 [date @ L15] 引文: 葡萄牙人在1472年率先来到刚果王国
+  --- evd-portuguese-congo-contact-002 [participants @ L15] 引文: 探险至西非贝宁（Benin）的葡萄牙人
+  --- evd-portuguese-congo-contact-003 [result @ L15] 引文: 但直到1553年才开始在非洲进行贸易
+
+########## mughal-empire (莫卧儿王朝) [polity] ##########
+  [字段 polity_name] 莫卧儿王朝（Mughal, 1526—1857年）的统治者 [S1 L9]
+  [字段 historiographic_note] 让英国东印度公司掌控了国家的大部分权力，这导致印度后来沦为英国殖民地 [S1 L9]
+  [limit] 本章两处年段并存：L9 作 1526—1857 年，L352 作 1556—1707 年；两说照录不校，不代为统一。
+  --- evd-mughal-empire-001 [polity_name @ L9] 引文: 莫卧儿王朝（Mughal, 1526—1857年）的统治者
+  --- evd-mughal-empire-002 [historiographic_note @ L9] 引文: 让英国东印度公司掌控了国家的大部分权力，这导致印度后来沦为英国殖民地
+
+########## east-india-company-india (英国东印度公司在印度) [institution] ##########
+  [字段 official_name] 英国东印度公司 [S1 L9]
+  [limit] 本章未给公司特许状年份、股本与在印据点；印度节造船句已归旧卡 surat-shipbuilding-limits，本卡只存简介一句。
+  --- evd-east-india-company-india-001 [official_name @ L9] 引文: 英国东印度公司
+
+########## british-north-american-colonies (英国北美殖民地) [polity] ##########
+  [字段 polity_name] 英国还在北美洲建立了殖民地 [S1 L9]
+  [字段 period] 并且一直统治到18世纪后期 [S1 L9]
+  [limit] 本章只此一句，未给殖民地数量、建立年序与政制；仅 2 条证据，不另立各殖民地卡。
+  --- evd-british-north-american-colonies-001 [polity_name @ L9] 引文: 英国还在北美洲建立了殖民地
+  --- evd-british-north-american-colonies-002 [period @ L9] 引文: 并且一直统治到18世纪后期
+
+########## british-hegemony-17c (17 世纪后期英国成为世界霸主) [concept] ##########
+  [字段 thesis] 到了 17 世纪后期，英国成为世界霸主 [S1 L13]
+  [字段 context] 这主要是因为科技、企业家和新兴中产阶级市场的影响 [S1 L13]
+  [字段 influence] 此外，在工业革命加快发展之时，英国已经开始建立起一个跨越数个大陆并且不断扩张的全球性帝国 [S1 L13]
+  [limit] 本章未给「霸主」的衡量口径（贸易额、海军、殖民地面积）与具体年份。
+  --- evd-british-hegemony-17c-001 [thesis @ L13] 引文: 到了 17 世纪后期，英国成为世界霸主
+  --- evd-british-hegemony-17c-002 [context @ L13] 引文: 这主要是因为科技、企业家和新兴中产阶级市场的影响
+  --- evd-british-hegemony-17c-003 [influence @ L13] 引文: 此外，在工业革命加快发展之时，英国已经开始建立起一个跨越数个大陆并且不断扩张的全球性帝国
+
+########## chinese-maritime-trade-without-conquest (中国重贸易而不取领土) [concept] ##########
+  [字段 thesis] 中国人同样热衷贸易，并将瓷器销往全世界。然而，他们没有表现出攫取外国领土的意愿 [S1 L11]
+  [limit] 本章未给具体朝代、港口与贸易机构；仅 1 句（含转折），判读按 partial。
+  --- evd-chinese-maritime-trade-without-conquest-001 [thesis @ L11] 引文: 中国人同样热衷贸易，并将瓷器销往全世界。然而，他们没有表现出攫取外国领土的意愿
+
+########## japan-warring-states-attrition (日本幕府战乱对工艺与外贸的损耗) [concept] ##########
+  [字段 thesis] 日本精于武器和船舶制造，但疲于应对幕府时代近200年的战乱所造成的损耗 [S1 L11]
+  [字段 context] 同时也几乎失去了与西方贸易商的联系 [S1 L11]
+  [limit] 本章未给「近200年」的起讫年份与所指幕府；与 L476 锁国政策分属两处论述，不合并。
+  --- evd-japan-warring-states-attrition-001 [thesis @ L11] 引文: 日本精于武器和船舶制造，但疲于应对幕府时代近200年的战乱所造成的损耗
+  --- evd-japan-warring-states-attrition-002 [context @ L11] 引文: 同时也几乎失去了与西方贸易商的联系
+
+########## benin-oba-ritual-state (贝宁奥巴的神化王权与宫殿) [concept] ##########
+  [字段 thesis] 在这期间，贝宁变成了一个高度组织化和仪式化的国家 [S1 L17]
+  [字段 context] 奥巴的特殊地位从其奢华的宫殿就可窥出一二 [S1 L17]
+  [limit] 本章未给宫殿布局、规模与遗存；「这期间」指 L17 前文的伊瓦尔—奥佐拉—埃希基三代。
+  --- evd-benin-oba-ritual-state-001 [thesis @ L17] 引文: 在这期间，贝宁变成了一个高度组织化和仪式化的国家
+  --- evd-benin-oba-ritual-state-002 [context @ L17] 引文: 奥巴的特殊地位从其奢华的宫殿就可窥出一二
+
+########## african-bronze-iron-craft (非洲铸铜与铁艺的工艺分工) [concept] ##########
+  [字段 thesis] 非洲工匠同样精于铸铜工艺，铁匠则制出了华丽的铁艺品 [S1 L21]
+  [字段 context] 除了其他贸易，欧洲探险家早期的报告中也提到了织工、独木舟工匠和铁匠 [S1 L21]
+  [limit] 本章未给具体族群、器物与合金成分；「铸铜」与「铁艺」为本章并称的两类工种。
+  --- evd-african-bronze-iron-craft-001 [thesis @ L21] 引文: 非洲工匠同样精于铸铜工艺，铁匠则制出了华丽的铁艺品
+  --- evd-african-bronze-iron-craft-002 [context @ L21] 引文: 除了其他贸易，欧洲探险家早期的报告中也提到了织工、独木舟工匠和铁匠
+
+########## congo-terracotta-before-portuguese (葡萄牙人到访前刚果已有赤陶) [concept] ##########
+  [字段 thesis] 在葡萄牙人到访之前，刚果王国已经出现了赤土陶器 [S1 L21]
+  [limit] 本章只此一句，未给器形、年代与窑址；仅 1 条证据，判读按 partial。
+  --- evd-congo-terracotta-before-portuguese-001 [thesis @ L21] 引文: 在葡萄牙人到访之前，刚果王国已经出现了赤土陶器
+
+########## african-iron-tool-repertoire (非洲铁匠的农具与武器品类) [work] ##########
+  [字段 title_original] 铁匠为农民、猎人和士兵制造了锄、斧、刀和武器 [S1 L21]
+  [limit] 本章以品类列举成句，未给单件器物形制、尺寸与出处；本卡按「品类集合」收，不作单件器物卡。仅 1 条证据。
+  --- evd-african-iron-tool-repertoire-001 [title_original @ L21] 引文: 铁匠为农民、猎人和士兵制造了锄、斧、刀和武器
+
+########## african-wood-iron-cooperation (非洲木工与铁匠的协作造物) [concept] ##########
+  [字段 thesis] 木工和铁匠合作，造出锄头的木柄、勺子和其他家具物品，如碗、床、椅子和凳子 [S1 L21]
+  [字段 context] 还有面具和雕像等宗教仪式用器 [S1 L21]
+  [limit] 本章未给分工比例与具体工艺；「合作」为本章对工序关系的陈述。
+  --- evd-african-wood-iron-cooperation-001 [thesis @ L21] 引文: 木工和铁匠合作，造出锄头的木柄、勺子和其他家具物品，如碗、床、椅子和凳子
+  --- evd-african-wood-iron-cooperation-002 [context @ L21] 引文: 还有面具和雕像等宗教仪式用器
+
+########## african-ritual-object-licensing (非洲宗教用器须经授权制造) [concept] ##########
+  [字段 thesis] 宗教用品经授权方可制造 [S1 L21]
+  [字段 context] 而工匠们会囤积一些实用的物件，如奶罐和其他木制容器 [S1 L21]
+  [字段 evolution] 他们通过售卖或交换来获取所需货物 [S1 L21]
+  [limit] 本章未给授权主体（奥巴、行会或祭司）与违规后果。
+  --- evd-african-ritual-object-licensing-001 [thesis @ L21] 引文: 宗教用品经授权方可制造
+  --- evd-african-ritual-object-licensing-002 [context @ L21] 引文: 而工匠们会囤积一些实用的物件，如奶罐和其他木制容器
+  --- evd-african-ritual-object-licensing-003 [evolution @ L21] 引文: 他们通过售卖或交换来获取所需货物
+
+########## african-craft-conservatism (非洲工匠对形制创新的保守) [concept] ##########
+  [字段 thesis] 工匠会遵从传统，而且也并不愿意在工艺品的形制或装饰上有所创新 [S1 L27]
+  [limit] 本章为概括判断，未给反例与地域差异；仅 1 条证据，判读按 partial。
+  --- evd-african-craft-conservatism-001 [thesis @ L27] 引文: 工匠会遵从传统，而且也并不愿意在工艺品的形制或装饰上有所创新
+
+########## asante-kingdom (阿桑特王国) [polity] ##########
+  [字段 polity_name] 17 世纪的阿桑特王国（the Asenta kingdom） [S1 L29]
+  [字段 territory] 控制着如今西非加纳的中、南部大部分地区 [S1 L29]
+  [字段 economic_basis] 王国在当时是工艺品生产的一大中心 [S1 L29]
+  [limit] 本章英文名作 the Asenta kingdom（通作 Asante/Ashanti），照录不改；未给王朝世系与政制。
+  --- evd-asante-kingdom-001 [polity_name @ L29] 引文: 17 世纪的阿桑特王国（the Asenta kingdom）
+  --- evd-asante-kingdom-002 [territory @ L29] 引文: 控制着如今西非加纳的中、南部大部分地区
+  --- evd-asante-kingdom-003 [economic_basis @ L29] 引文: 王国在当时是工艺品生产的一大中心
+
+########## kumasi (库马西) [place] ##########
+  [字段 modern_name] 首都库马西（Kumasi） [S1 L29]
+  [字段 spatial_scope] 被分成若干城区，其中有部分即作为专门的工艺作坊区 [S1 L29]
+  [limit] 本章未给城区数目、名称与作坊种类分布。
+  --- evd-kumasi-001 [modern_name @ L29] 引文: 首都库马西（Kumasi）
+  --- evd-kumasi-002 [spatial_scope @ L29] 引文: 被分成若干城区，其中有部分即作为专门的工艺作坊区
+
+########## african-woven-mat-furniture (非洲编织垫) [work] ##########
+  [字段 title_original] 其他的家居品还有用于在其上用餐、安坐和睡眠的编织垫 [S1 L37]
+  [limit] 本章未给尺寸、编法与地域类型；本卡按品类收，不作单件器物卡。
+  --- evd-african-woven-mat-furniture-001 [title_original @ L37] 引文: 其他的家居品还有用于在其上用餐、安坐和睡眠的编织垫
+
+########## african-stool-ritual-seat (非洲凳椅的仪式专用) [concept] ##########
+  [字段 thesis] 家具亦可用于仪式。凳子或椅子通常供给统治者使用，并且只被用在礼仪仪式中 [S1 L39]
+  [字段 context] 尽管凳子的起源可能在非洲，而将椅子用作皇室宝座则确实始于欧洲 [S1 L39]
+  [limit] 本章未给具体族群的即位礼与凳制；「可能」「确实」为原文的或然与断定，照录不改。
+  --- evd-african-stool-ritual-seat-001 [thesis @ L39] 引文: 家具亦可用于仪式。凳子或椅子通常供给统治者使用，并且只被用在礼仪仪式中
+  --- evd-african-stool-ritual-seat-002 [context @ L39] 引文: 尽管凳子的起源可能在非洲，而将椅子用作皇室宝座则确实始于欧洲
+
+########## african-chair-european-diffusion (非洲仿制椅向葡西意的扩散) [concept] ##########
+  [字段 thesis] 许多非洲椅子流行于葡萄牙与西班牙，并且在意大利也有其影响 [S1 L39]
+  [limit] 本章未给年代、数量与具体器例；仅 1 条证据，判读按 partial。
+  --- evd-african-chair-european-diffusion-001 [thesis @ L39] 引文: 许多非洲椅子流行于葡萄牙与西班牙，并且在意大利也有其影响
+
+########## conquest-replacing-exploration (发现转为征服) [concept] ##########
+  [字段 thesis] 探索新世界的征程便转变成了征服 [S1 L43]
+  [字段 context] 追逐财富的欲望激励着葡萄牙和西班牙的探险家 [S1 L43]
+  [字段 evolution] 而当他们发现在数百年间与外界隔绝的环境中发展壮大的土著人后 [S1 L43]
+  [limit] 本章未给「征服」的法律形式与阶段划分；三句同出 L43 首句群。
+  --- evd-conquest-replacing-exploration-001 [thesis @ L43] 引文: 探索新世界的征程便转变成了征服
+  --- evd-conquest-replacing-exploration-002 [context @ L43] 引文: 追逐财富的欲望激励着葡萄牙和西班牙的探险家
+  --- evd-conquest-replacing-exploration-003 [evolution @ L43] 引文: 而当他们发现在数百年间与外界隔绝的环境中发展壮大的土著人后
+
+########## maya-oldest-and-900-peak (玛雅为墨西哥诸族中最古、公元 900 年顷最盛) [concept] ##########
+  [字段 thesis] 其中，玛雅最为古老，并在公元900年左右达到帝国的鼎盛时期 [S1 L43]
+  [limit] 玛雅文明本体卡已于第 5 章立于 civilizations/maya-civilization，本章此句只作年代与位次的比较陈述，故按观念卡收而不重复立文明卡；仅 1 条证据。
+  --- evd-maya-oldest-and-900-peak-001 [thesis @ L43] 引文: 其中，玛雅最为古老，并在公元900年左右达到帝国的鼎盛时期
+
+########## aztec-empire (阿兹特克) [polity] ##########
+  [字段 polity_name] 阿兹特克（Aztecs） [S1 L43]
+  [字段 period] 它在14到16世纪统治了墨西哥中部的大部分地区 [S1 L43]
+  [limit] 本章未给王朝世系、属邦数目与贡赋制度；首都名一句兼用于本卡与陷落事件卡的不同片段。
+  --- evd-aztec-empire-001 [polity_name @ L43] 引文: 阿兹特克（Aztecs）
+  --- evd-aztec-empire-002 [period @ L43] 引文: 它在14到16世纪统治了墨西哥中部的大部分地区
+
+########## nahuatl (纳瓦特尔语) [term] ##########
+  [字段 term_original] 阿兹特克使用的语言是纳瓦特尔语（Nahuatl） [S1 L43]
+  [limit] 本章两处拼写并存：L43 作 Nahuatl，L71 作 Nahautl；照录不校，不代为统一。
+  --- evd-nahuatl-001 [term_original @ L43] 引文: 阿兹特克使用的语言是纳瓦特尔语（Nahuatl）
+
+########## hernan-cortes (荷南·科尔蒂斯) [person] ##########
+  [字段 contribution_scope] 1519年，西班牙将领荷南·科尔蒂斯（Hernán Cortés）和他的军队乘船抵达墨西哥 [S1 L43]
+  [limit] 本章未给生卒年与远征路线；「将领」为原文身份用语。
+  --- evd-hernan-cortes-001 [contribution_scope @ L43] 引文: 1519年，西班牙将领荷南·科尔蒂斯（Hernán Cortés）和他的军队乘船抵达墨西哥
+
+########## fall-of-tenochtitlan (特诺奇提特兰陷落) [event] ##########
+  [字段 date] 1521年 [S1 L43]
+  [字段 location] 在首都特诺奇提特兰城（Tenochtitlan，即后来的墨西哥城）沦陷之后 [S1 L43]
+  [字段 result] 阿兹特克被西班牙人征服 [S1 L43]
+  [limit] 本章未给围城时长、兵力与伤亡；「即后来的墨西哥城」为原文附注，非本卡推断。
+  --- evd-fall-of-tenochtitlan-001 [date @ L43] 引文: 1521年
+  --- evd-fall-of-tenochtitlan-002 [location @ L43] 引文: 在首都特诺奇提特兰城（Tenochtitlan，即后来的墨西哥城）沦陷之后
+  --- evd-fall-of-tenochtitlan-003 [result @ L43] 引文: 阿兹特克被西班牙人征服
+
+########## tenochtitlan-world-center (以特诺奇提特兰为世界中心的观念) [concept] ##########
+  [字段 thesis] 一些考古学家认为，这是为了将特诺奇提特兰确立为世界的中心，从而也成为权力的中心 [S1 L49]
+  [limit] 本章以「一些考古学家认为」转述，非定论；太阳石形制与尺寸归既有 aztec-sun-stone 卡，本卡不重复。仅 1 条证据。
+  --- evd-tenochtitlan-world-center-001 [thesis @ L49] 引文: 一些考古学家认为，这是为了将特诺奇提特兰确立为世界的中心，从而也成为权力的中心
+
+########## inca-empire (印加帝国) [polity] ##########
+  [字段 polity_name] 到了15世纪，印加已经发展成为一个超过1,200万人口的帝国 [S1 L45]
+  [字段 capital_or_centers] 12世纪，印加在现今隶属秘鲁的库斯科（Cuzco）建都 [S1 L45]
+  [字段 period] 1533年，它被另一位西班牙探险家弗朗西斯科·皮萨罗（Francisco Pizarro）征服 [S1 L45]
+  [limit] 本章未给世系、行省制与米塔劳役；人口数为本章给出的单一数值，未注统计口径。
+  --- evd-inca-empire-001 [polity_name @ L45] 引文: 到了15世纪，印加已经发展成为一个超过1,200万人口的帝国
+  --- evd-inca-empire-002 [capital_or_centers @ L45] 引文: 12世纪，印加在现今隶属秘鲁的库斯科（Cuzco）建都
+  --- evd-inca-empire-003 [period @ L45] 引文: 1533年，它被另一位西班牙探险家弗朗西斯科·皮萨罗（Francisco Pizarro）征服
+
+########## francisco-pizarro (弗朗西斯科·皮萨罗) [person] ##########
+  [字段 contribution_scope] 它被另一位西班牙探险家弗朗西斯科·皮萨罗（Francisco Pizarro）征服 [S1 L45]
+  [limit] 本章只此一句，未给生卒年、远征年份与路线；仅 1 条证据，判读按 partial。
+  --- evd-francisco-pizarro-001 [contribution_scope @ L45] 引文: 它被另一位西班牙探险家弗朗西斯科·皮萨罗（Francisco Pizarro）征服
+
+########## cuzco (库斯科) [place] ##########
+  [字段 historical_names] 印加在现今隶属秘鲁的库斯科（Cuzco）建都 [S1 L45]
+  [limit] 本章未给城址海拔、布局与建筑遗存；仅 1 句拆两片段。
+  --- evd-cuzco-001 [historical_names @ L45] 引文: 印加在现今隶属秘鲁的库斯科（Cuzco）建都
+
+########## portuguese-brazil (葡属巴西) [polity] ##########
+  [字段 polity_name] 巴西沦为葡萄牙殖民地 [S1 L45]
+  [字段 period] 次年 [S1 L45]
+  [limit] 本章「次年」承 L45「1533年」而来，即 1534 年，但原文未写年份；不代为补写。仅 1 句。
+  --- evd-portuguese-brazil-001 [polity_name @ L45] 引文: 巴西沦为葡萄牙殖民地
+  --- evd-portuguese-brazil-002 [period @ L45] 引文: 次年
+
+########## conquest-demographic-collapse (征服带来的战乱、疾病与人口损失) [concept] ##########
+  [字段 thesis] 西班牙人在中美洲和南美洲进行的其他征服战争引起了战乱与疾病，其间夺去了大量土著人的生命 [S1 L47]
+  [字段 context] 原生高度发展的文明被欧洲新形式的农业、矿业取代 [S1 L47]
+  [字段 critique] 美洲大陆的自然和人口资源都遭受剥削 [S1 L47]
+  [limit] 本章未给人口损失的估算数字与疫病种类。
+  --- evd-conquest-demographic-collapse-001 [thesis @ L47] 引文: 西班牙人在中美洲和南美洲进行的其他征服战争引起了战乱与疾病，其间夺去了大量土著人的生命
+  --- evd-conquest-demographic-collapse-002 [context @ L47] 引文: 原生高度发展的文明被欧洲新形式的农业、矿业取代
+  --- evd-conquest-demographic-collapse-003 [critique @ L47] 引文: 美洲大陆的自然和人口资源都遭受剥削
+
+########## colonial-craft-for-spanish-elite (殖民地手工艺先供西属上层) [concept] ##########
+  [字段 thesis] 新西班牙地区的手工艺生产首先要满足当地西班牙上流人士的需要，而并非用于大规模的出口 [S1 L47]
+  [字段 context] 事实上，西班牙殖民者并没有手工艺生产意识，在欧洲经济崩溃之前，他们只会极力掠夺殖民地的金银财富 [S1 L47]
+  [limit] 本章未给工场数量、产品种类与销售账目；「新西班牙地区」为原文地域限定。
+  --- evd-colonial-craft-for-spanish-elite-001 [thesis @ L47] 引文: 新西班牙地区的手工艺生产首先要满足当地西班牙上流人士的需要，而并非用于大规模的出口
+  --- evd-colonial-craft-for-spanish-elite-002 [context @ L47] 引文: 事实上，西班牙殖民者并没有手工艺生产意识，在欧洲经济崩溃之前，他们只会极力掠夺殖民地的金银财富
+
+########## indigenous-mold-made-figurines (土著模具制小型泥塑的既有工艺) [concept] ##########
+  [字段 thesis] 而当时的玛雅人、阿兹特克人、印加人和其他土著人已经掌握了诸如模具生产小型泥塑像这样高度发达的工艺技术 [S1 L47]
+  [limit] 本章只此一句，未给模制工序、胎土与器例；仅 1 条证据，判读按 partial。
+  --- evd-indigenous-mold-made-figurines-001 [thesis @ L47] 引文: 而当时的玛雅人、阿兹特克人、印加人和其他土著人已经掌握了诸如模具生产小型泥塑像这样高度发达的工艺技术
+
+########## aztec-temple-clay-vessels (阿兹特克神庙用黏土器) [work] ##########
+  [字段 title_original] 圣殿里还有别的黏土器，如熏香炉、礼器和骨灰盒 [S1 L51]
+  [limit] 本章按用途列举，未给单件形制与尺寸；本卡以品类集合收，不作单件器物卡。仅 1 条证据。
+  --- evd-aztec-temple-clay-vessels-001 [title_original @ L51] 引文: 圣殿里还有别的黏土器，如熏香炉、礼器和骨灰盒
+
+########## inca-textile-ceramic-patterning (印加织物与陶器共用几何纹样) [concept] ##########
+  [字段 thesis] 印加人的纺织品经常利用切割小方格形成不同的图案，他们的容器设计也同纺织品一样刻绘有复杂精致的几何图案 [S1 L53]
+  [limit] 本章只此一句，未给纹样母题清单与织造技法；仅 1 条证据，判读按 partial。
+  --- evd-inca-textile-ceramic-patterning-001 [thesis @ L53] 引文: 印加人的纺织品经常利用切割小方格形成不同的图案，他们的容器设计也同纺织品一样刻绘有复杂精致的几何图案
+
+########## inca-paccha-vessel (印加 Paccha 灌洒器) [work] ##########
+  [字段 title_original] Paccba是另一种印加的陶制品，它是种植祭祀仪式中不可或缺的灌洒装置 [S1 L53]
+  [limit] 本章拼写作 Paccba／Chicba，与前文 Urpu 卡的 Chicba 同指；照录不校。未给尺寸与藏地。
+  --- evd-inca-paccha-vessel-001 [title_original @ L53] 引文: Paccba是另一种印加的陶制品，它是种植祭祀仪式中不可或缺的灌洒装置
+
+########## paccha-planting-cycle (Paccha 形制所含种植—丰收—酿酒循环) [concept] ##########
+  [字段 thesis] 钩子部分代表了足犁和Urpu类似的微型容器，还有一个玉米棒的造型，它们组合在一起象征着种植、丰收和酿酒三者的循环 [S1 L53]
+  [limit] 本章以「米勒的研究描述了」转述，属他人释读；未给释读所据器物编号。仅 1 条证据。
+  --- evd-paccha-planting-cycle-001 [thesis @ L53] 引文: 钩子部分代表了足犁和Urpu类似的微型容器，还有一个玉米棒的造型，它们组合在一起象征着种植、丰收和酿酒三者的循环
+
+########## icipalli-throne (Icipalli 高背宝座) [work] ##########
+  [字段 title_original] 阿兹特克人还制作了一种叫作Icipalli的高背椅，用作皇帝蒙特苏马二世（Emperor MoctezumaⅡ）的宝座 [S1 L53]
+  [limit] 本章只此一句，未给材质、尺寸与藏地；仅 1 条证据，判读按 partial。
+  --- evd-icipalli-throne-001 [title_original @ L53] 引文: 阿兹特克人还制作了一种叫作Icipalli的高背椅，用作皇帝蒙特苏马二世（Emperor MoctezumaⅡ）的宝座
+
+########## moctezuma-ii (蒙特苏马二世) [person] ##########
+  [字段 contribution_scope] 用作皇帝蒙特苏马二世（Emperor MoctezumaⅡ）的宝座 [S1 L53]
+  [limit] 本章只此一句，未给生卒年与在位年；仅 1 条证据，判读按 partial。
+  --- evd-moctezuma-ii-001 [contribution_scope @ L53] 引文: 用作皇帝蒙特苏马二世（Emperor MoctezumaⅡ）的宝座
+
+########## quipucamayoc (结绳官) [term] ##########
+  [字段 term_original] 编织、解码绳结需要特殊的专家，他们被称为“结绳官”（Quipucamayocs） [S1 L55]
+  [limit] 本章未给结绳官的选拔、层级与任职年限。
+  --- evd-quipucamayoc-001 [term_original @ L55] 引文: 编织、解码绳结需要特殊的专家，他们被称为“结绳官”（Quipucamayocs）
+
+########## quipu-destruction-by-conquest (基普因宗教关联而被毁) [concept] ##########
+  [字段 thesis] 西班牙征服者毁掉了这种记录工具，这并不是因为它的低效率，而是因为它和印加的宗教信仰联系在一起 [S1 L55]
+  [字段 context] 征服者把它视为印加人皈依罗马天主教的一个障碍 [S1 L55]
+  [limit] 本章未给销毁规模、时间与执行者；「毁掉」为本章陈述。
+  --- evd-quipu-destruction-by-conquest-001 [thesis @ L55] 引文: 西班牙征服者毁掉了这种记录工具，这并不是因为它的低效率，而是因为它和印加的宗教信仰联系在一起
+  --- evd-quipu-destruction-by-conquest-002 [context @ L55] 引文: 征服者把它视为印加人皈依罗马天主教的一个障碍
+
+########## colonial-mixed-craft-labor (殖民地混血工匠群体的形成) [concept] ##########
+  [字段 thesis] 尽管一部分印第安和混血的工匠们要为西班牙人制造手工艺品 [S1 L61]
+  [字段 evolution] 为了提高生产效率 [S1 L61]
+  [limit] 本卡只取旧卡未占用的三个片段；奴隶购训与学徒链条的整句已归既有卡，不重复取证。
+  --- evd-colonial-mixed-craft-labor-001 [thesis @ L61] 引文: 尽管一部分印第安和混血的工匠们要为西班牙人制造手工艺品
+  --- evd-colonial-mixed-craft-labor-002 [evolution @ L61] 引文: 为了提高生产效率
+
+########## maya-folding-book-innovation (玛雅首创带插图折叠书) [concept] ##########
+  [字段 thesis] 在美洲土著部落中，玛雅人第一次创造了带插画的折叠书来记录他们的社会 [S1 L65]
+  [limit] 本章未给折叠册页数与书写年代；「第一次」为本章判断。仅 1 条证据，判读按 partial。
+  --- evd-maya-folding-book-innovation-001 [thesis @ L65] 引文: 在美洲土著部落中，玛雅人第一次创造了带插画的折叠书来记录他们的社会
+
+########## maya-huan-paper (Huan 纸) [term] ##########
+  [字段 term_original] 公元5世纪左右，玛雅人开始制造一种叫作Huan的纸张 [S1 L65]
+  [limit] 本章未给纤维原料与抄造工序；比较判断以「一些学者称」转述。
+  --- evd-maya-huan-paper-001 [term_original @ L65] 引文: 公元5世纪左右，玛雅人开始制造一种叫作Huan的纸张
+
+########## codex-destruction (教士以异教之名销毁古抄本) [concept] ##########
+  [字段 thesis] 征服者和教士认为这些古抄本带有异教意味，于是销毁了大多数 [S1 L65]
+  [limit] 本章只此一句，未给销毁地点、数量与幸存者清单。仅 1 条证据，判读按 partial。
+  --- evd-codex-destruction-001 [thesis @ L65] 引文: 征服者和教士认为这些古抄本带有异教意味，于是销毁了大多数
+
+########## sahagun-ethnographic-project (萨哈贡四十五年的人种学整理) [concept] ##########
+  [字段 thesis] 花费了 45 年整理原生墨西哥文化 [S1 L71]
+  [limit] 本章未给整理方法（如问询土著耆老的程序）；书志信息归既有 sahagun-florentine-codex 卡。
+  --- evd-sahagun-ethnographic-project-001 [thesis @ L71] 引文: 花费了 45 年整理原生墨西哥文化
+
+########## guaman-poma-critique (古阿曼·波马对征服者暴行的批判) [concept] ##########
+  [字段 thesis] 并强烈批判了西班牙人虐待殖民地人民的残酷与正义行径 [S1 L137]
+  [limit] 本章未给所批判的具体事件与章节分布；著作书志归既有 guaman-poma-nueva-coronica 卡。
+  --- evd-guaman-poma-critique-001 [thesis @ L137] 引文: 并强烈批判了西班牙人虐待殖民地人民的残酷与正义行径
+
+########## guaman-poma-typographic-drama (古阿曼·波马以字号制造戏剧效果) [concept] ##########
+  [字段 thesis] 然而在每个章节之间，他还是用了大号的字体（有时用花体字），为的是在部分书稿中表现出一些戏剧化的元素 [S1 L137]
+  [limit] 本章未给字号层级与具体页例；仅 1 条证据，判读按 partial。
+  --- evd-guaman-poma-typographic-drama-001 [thesis @ L137] 引文: 然而在每个章节之间，他还是用了大号的字体（有时用花体字），为的是在部分书稿中表现出一些戏剧化的元素
+
+########## catholic-mission-printing (以印刷品传教为新大陆出版之由) [concept] ##########
+  [字段 thesis] 围绕这个目的，他们通过印刷出版物传教，这就是新大陆早期出版物中格外强调宗教读本的原因 [S1 L141]
+  [limit] 本章未给教区指令、印量与发放对象；仅 1 句，判读按 partial。
+  --- evd-catholic-mission-printing-001 [thesis @ L141] 引文: 围绕这个目的，他们通过印刷出版物传教，这就是新大陆早期出版物中格外强调宗教读本的原因
+
+########## lima-press-1584 (利马出版社（1584）) [institution] ##########
+  [字段 official_name] 南美洲的第一家出版社成立于秘鲁的利马（Lima） [S1 L145]
+  [字段 publishing_roles] 其第一份出版物很有可能是一则有关历法修订的皇家公告，之后他又出版了一系列宗教和世俗读物 [S1 L145]
+  [limit] 本章未给社址、设备来源与存续年；「很有可能」为原文的推测语。
+  --- evd-lima-press-1584-001 [official_name @ L145] 引文: 南美洲的第一家出版社成立于秘鲁的利马（Lima）
+  --- evd-lima-press-1584-002 [publishing_roles @ L145] 引文: 其第一份出版物很有可能是一则有关历法修订的皇家公告，之后他又出版了一系列宗教和世俗读物
+
+########## antonio-ricardo (安东尼奥·里卡多) [person] ##########
+  [字段 birth_death] 印刷商是意大利都灵的安东尼奥·里卡多（Antonio Ricardo, 1532—约1605/1606年） [S1 L145]
+  [limit] 生卒年原文作「1532—约1605/1606年」，末年为约数并存两说；照录不校。
+  --- evd-antonio-ricardo-001 [birth_death @ L145] 引文: 印刷商是意大利都灵的安东尼奥·里卡多（Antonio Ricardo, 1532—约1605/1606年）
+
+########## jesuit-press-colombia-cordoba (耶稣会哥伦比亚与科尔多瓦印刷厂) [institution] ##########
+  [字段 official_name] 1738年耶稣会还在哥伦比亚（Colombia）设立了一家印刷厂 [S1 L147]
+  [字段 location] 大约1764年在阿根廷的科尔多瓦（Cordoba）设立了另一家 [S1 L147]
+  [limit] 本章未给两厂设备、主持人名与停办年；1738 与约 1764 两个年份分属两地。
+  --- evd-jesuit-press-colombia-cordoba-001 [official_name @ L147] 引文: 1738年耶稣会还在哥伦比亚（Colombia）设立了一家印刷厂
+  --- evd-jesuit-press-colombia-cordoba-002 [location @ L147] 引文: 大约1764年在阿根廷的科尔多瓦（Cordoba）设立了另一家
+
+########## recife-press (累西腓印刷厂) [institution] ##########
+  [字段 official_name] 巴西的第一座印刷厂设在北部的累西腓（Recife） [S1 L149]
+  [字段 collections] 能证明其存在的唯一文献记录是一份以葡萄牙国王名义签署的出版禁令 [S1 L149]
+  [limit] 本章未给设厂年、设备与出版物；「名字已无从考证」为原文。仅 2 条证据。
+  --- evd-recife-press-001 [official_name @ L149] 引文: 巴西的第一座印刷厂设在北部的累西腓（Recife）
+  --- evd-recife-press-002 [collections @ L149] 引文: 能证明其存在的唯一文献记录是一份以葡萄牙国王名义签署的出版禁令
+
+########## antonio-izidoro-da-fonseca (安东尼奥·伊西多尔·达·丰塞卡) [person] ##########
+  [字段 contribution_scope] 1747年，葡萄牙印刷商安东尼奥·伊西多尔·达·丰塞卡（Antônio Izidoro da Fonseca, 1728—约1760年）在里约热内卢成立了一家印刷社 [S1 L149]
+  [limit] 本章未给其出版物与停业原因；生卒作「1728—约1760年」，末年约数。
+  --- evd-antonio-izidoro-da-fonseca-001 [contribution_scope @ L149] 引文: 1747年，葡萄牙印刷商安东尼奥·伊西多尔·达·丰塞卡（Antônio Izidoro da Fonseca, 1728—约1760年）在里约热内卢成立了一家印刷社
+
+########## rio-press-first-documented (里约热内卢印刷社) [institution] ##########
+  [字段 official_name] 它是巴西第一个有据可查的出版机构 [S1 L149]
+  [limit] 本章只此半句判断，社址与设备另见丰塞卡人物卡；仅 1 条证据，判读按 partial。
+  --- evd-rio-press-first-documented-001 [official_name @ L149] 引文: 它是巴西第一个有据可查的出版机构
+
+########## carlos-habre (卡洛斯·哈布雷) [person] ##########
+  [字段 birth_death] 古巴第一位可考的印刷商名叫卡洛斯·哈布雷（Carlos Habré，生卒年不详） [S1 L149]
+  [字段 birthplace] 生于佛兰德（Flemish，今比利时西部地区） [S1 L149]
+  [limit] 生卒年原文即「不详」；「今比利时西部地区」为原文附注。
+  --- evd-carlos-habre-001 [birth_death @ L149] 引文: 古巴第一位可考的印刷商名叫卡洛斯·哈布雷（Carlos Habré，生卒年不详）
+  --- evd-carlos-habre-002 [birthplace @ L149] 引文: 生于佛兰德（Flemish，今比利时西部地区）
+
+########## tarifa-general-medicinas (《药物的海关费率》) [publication] ##########
+  [字段 title_original] 《药物的海关费率》（Tarifa General de Precios de Medicinas, 1723年）是他第一份见载的出版物 [S1 L149]
+  [limit] 本章未给篇幅、语种与藏地；「第一份见载」为原文判断，此前另有印刷物记载而不存。
+  --- evd-tarifa-general-medicinas-001 [title_original @ L149] 引文: 《药物的海关费率》（Tarifa General de Precios de Medicinas, 1723年）是他第一份见载的出版物
+
+########## habre-french-types (哈布雷印厂用法国而非西班牙字体) [concept] ##########
+  [字段 thesis] 不同寻常的是，哈布雷印刷厂的字体采用了法国而非西班牙的风格 [S1 L149]
+  [limit] 本章未给字体名、字模来源与比对样本；仅 1 条证据，判读按 partial。
+  --- evd-habre-french-types-001 [thesis @ L149] 引文: 不同寻常的是，哈布雷印刷厂的字体采用了法国而非西班牙的风格
+
+########## guatemala-press-1660 (危地马拉印刷厂（1660）) [institution] ##########
+  [字段 official_name] 1660年，美洲的第四家印刷厂在危地马拉（Guatamala）成立 [S1 L149]
+  [limit] 原文拼作 Guatamala（通作 Guatemala），照录不改；未给主持人、设备与出版物。
+  --- evd-guatemala-press-1660-001 [official_name @ L149] 引文: 1660年，美洲的第四家印刷厂在危地马拉（Guatamala）成立
+
+########## gazeta-de-la-habana (《哈瓦那公报》) [publication] ##########
+  [字段 title_original] 1764年，古巴发行了第一本期刊读物《哈瓦那公报》（Gazeta de la Habana） [S1 L151]
+  [limit] 本章未给刊期、主办者与存续年。
+  --- evd-gazeta-de-la-habana-001 [title_original @ L151] 引文: 1764年，古巴发行了第一本期刊读物《哈瓦那公报》（Gazeta de la Habana）
+
+########## papel-periodico-de-la-habana (《哈瓦那期刊报》) [publication] ##########
+  [字段 title_original] 第一份新闻报纸《哈瓦那期刊报》（Papel Periodico de la Habana）直到1790年才出现 [S1 L151]
+  [limit] 本章未给创办人与刊期；与 1764 年的期刊读物分属两类。
+  --- evd-papel-periodico-de-la-habana-001 [title_original @ L151] 引文: 第一份新闻报纸《哈瓦那期刊报》（Papel Periodico de la Habana）直到1790年才出现
+
+########## gaceta-mensual-guatemala (《每月公报》（危地马拉）) [publication] ##########
+  [字段 title_original] 1729年在危地马拉发行的《每月公报》（Gaceta Mensual） [S1 L151]
+  [limit] 本章只在并列列举中一提，未给刊期与主持人。
+  --- evd-gaceta-mensual-guatemala-001 [title_original @ L151] 引文: 1729年在危地马拉发行的《每月公报》（Gaceta Mensual）
+
+########## gaceta-de-lima (《利马公报》) [publication] ##########
+  [字段 title_original] 1744年发行的《利马公报》（Gazeta de Lima） [S1 L151]
+  [limit] 本章只在并列列举中一提，未给刊期、主办者与存续年。
+  --- evd-gaceta-de-lima-001 [title_original @ L151] 引文: 1744年发行的《利马公报》（Gazeta de Lima）
+
+########## gaceta-de-santa-fe (《圣达菲公报》) [publication] ##########
+  [字段 title_original] 以及1785年发行的《圣达菲公报》（Gazeta de Santa Fe） [S1 L151]
+  [limit] 本章只在并列列举中一提，未给刊期与主持人；「最晚出」为按所列年份的比较，非原文用语。
+  --- evd-gaceta-de-santa-fe-001 [title_original @ L151] 引文: 以及1785年发行的《圣达菲公报》（Gazeta de Santa Fe）
+
+########## pre-1607-indigenous-craft (1607 年前北美土著的精巧工艺与自给) [concept] ##########
+  [字段 thesis] 在1607年之前，英国探险家和殖民者们尚未抵达北美洲，这里的土著人就已经掌握了精巧复杂的手工艺生产技术，过着自给自足的生活 [S1 L157]
+  [limit] 本章未给族群清单与工艺门类；仅 1 句，判读按 partial。
+  --- evd-pre-1607-indigenous-craft-001 [thesis @ L157] 引文: 在1607年之前，英国探险家和殖民者们尚未抵达北美洲，这里的土著人就已经掌握了精巧复杂的手工艺生产技术，过着自给自足的生活
+
+########## indigenous-design-legacy-in-us (土著造物思想进入美国制造) [concept] ##########
+  [字段 thesis] 从独木舟发明出来之后的几个世纪里，美国制造商们吸纳了土著印第安人的造物设计思想，制造出了第一艘用于娱乐的帆布独木舟，之后又制造出了标准的铝制独木舟 [S1 L180]
+  [字段 influence] 满足军用、民间娱乐的各类帐篷先后被设计出来，这也可能受到了平原印第安人迁徙习性的启发 [S1 L180]
+  [limit] 本章未给具体厂商与年代；「可能」为原文的推测语。
+  --- evd-indigenous-design-legacy-in-us-001 [thesis @ L180] 引文: 从独木舟发明出来之后的几个世纪里，美国制造商们吸纳了土著印第安人的造物设计思想，制造出了第一艘用于娱乐的帆布独木舟，之后又制造出了标准的铝制独木舟
+  --- evd-indigenous-design-legacy-in-us-002 [influence @ L180] 引文: 满足军用、民间娱乐的各类帐篷先后被设计出来，这也可能受到了平原印第安人迁徙习性的启发
+
+########## indigenous-visual-decoration-knowledge (土著以视觉装饰表达自然与社会理解) [concept] ##########
+  [字段 thesis] 他们在物件的视觉装饰中运用了不同的技法形式，展现了他们对于自然和社会的理解 [S1 L180]
+  [limit] 本章未给具体母题与技法；仅 1 条证据，判读按 partial。
+  --- evd-indigenous-visual-decoration-knowledge-001 [thesis @ L180] 引文: 他们在物件的视觉装饰中运用了不同的技法形式，展现了他们对于自然和社会的理解
+
+########## southwest-women-potters (西南部陶工织工以妇女为主) [concept] ##########
+  [字段 thesis] 在西南方，土著陶工和织工绝大多数都是妇女，她们制造出来的工具既美观又实用 [S1 L178]
+  [limit] 本章未给族群名与具体器例；「西南方」承上文地域划分。仅 1 条证据。
+  --- evd-southwest-women-potters-001 [thesis @ L178] 引文: 在西南方，土著陶工和织工绝大多数都是妇女，她们制造出来的工具既美观又实用
+
+########## tlingit-carving (特林吉特木雕与其象征图形) [concept] ##########
+  [字段 thesis] 而在西北方，像特林吉特（Tlingit）这样的部落擅长织工和木雕技术 [S1 L178]
+  [字段 context] 特林吉特的长排房屋、图腾柱和仪式面具上呈现出精密复杂的象征图形，这也展示出他们精湛的木雕工艺水平 [S1 L178]
+  [limit] 本章未给具体氏族、图腾动物与雕刻工具；「Tlingit」为原文唯一举出的族名。
+  --- evd-tlingit-carving-001 [thesis @ L178] 引文: 而在西北方，像特林吉特（Tlingit）这样的部落擅长织工和木雕技术
+  --- evd-tlingit-carving-002 [context @ L178] 引文: 特林吉特的长排房屋、图腾柱和仪式面具上呈现出精密复杂的象征图形，这也展示出他们精湛的木雕工艺水平
+
+########## southern-plantation-craft-culture (南方种植园经济与工匠文化) [concept] ##########
+  [字段 thesis] 在南方的殖民地，农耕文化占据主要地位，并以种植园的形式栽种烟草和棉花 [S1 L184]
+  [字段 context] 即来自欧洲的白人种植园主和经理们管理黑奴，依靠他们收割庄稼并满足自身的物质需求 [S1 L184]
+  [limit] 本章未给各殖民地人口与作物比例；黑奴工艺与波特、杰尼根之说另见既有卡与新卡分述。
+  --- evd-southern-plantation-craft-culture-001 [thesis @ L184] 引文: 在南方的殖民地，农耕文化占据主要地位，并以种植园的形式栽种烟草和棉花
+  --- evd-southern-plantation-craft-culture-002 [context @ L184] 引文: 即来自欧洲的白人种植园主和经理们管理黑奴，依靠他们收割庄稼并满足自身的物质需求
+
+########## jernigan-artisan-slave-types (杰尼根四种奴隶工匠关系（三、四型）) [concept] ##########
+  [字段 thesis] 第三种，白人将自己的黑奴工匠出借，并获得劳动报酬；第四种是获得自由的黑奴，他们可以自由寻找工作机会 [S1 L186]
+  [limit] 第一、二型已被旧卡占用，本卡只取三、四型；四型总述归既有卡，不重复。仅 1 条证据。
+  --- evd-jernigan-artisan-slave-types-001 [thesis @ L186] 引文: 第三种，白人将自己的黑奴工匠出借，并获得劳动报酬；第四种是获得自由的黑奴，他们可以自由寻找工作机会
+
+########## puritan-dissent-and-migration (清教徒不满国教而出走新英格兰) [concept] ##########
+  [字段 thesis] 他们对于英国圣公会（the Anglican Church）愤愤不平，于是出走寻找自由的生活 [S1 L188]
+  [limit] 本章未给教派名、航线与定居点；20000 移民一句已被旧卡占用。
+  --- evd-puritan-dissent-and-migration-001 [thesis @ L188] 引文: 他们对于英国圣公会（the Anglican Church）愤愤不平，于是出走寻找自由的生活
+
+########## colonial-crown-noninterference (英王不干预移民生产) [concept] ##########
+  [字段 thesis] 尽管北美洲殖民地仍受英国国王管辖，但他并不想控制移民的生产活动 [S1 L188]
+  [limit] 本章未给具体法令与总督指令；仅 1 条证据，判读按 partial。
+  --- evd-colonial-crown-noninterference-001 [thesis @ L188] 引文: 尽管北美洲殖民地仍受英国国王管辖，但他并不想控制移民的生产活动
+
+########## new-england-tool-dependence (新英格兰移民依既有工具应变) [concept] ##########
+  [字段 thesis] 在一开始，不同于从东北部向西迁移的土著印第安人，这些移民们并没有发明出独木舟、圆锥形帐篷等实用物件 [S1 L190]
+  [字段 context] 相反，他们只能依靠原有的工具来适应新地方的紧急需要 [S1 L190]
+  [limit] 本章未给首批工具清单与年份；斧镰改良的具体条目另见下批。
+  --- evd-new-england-tool-dependence-001 [thesis @ L190] 引文: 在一开始，不同于从东北部向西迁移的土著印第安人，这些移民们并没有发明出独木舟、圆锥形帐篷等实用物件
+  --- evd-new-england-tool-dependence-002 [context @ L190] 引文: 相反，他们只能依靠原有的工具来适应新地方的紧急需要
+
+########## colonial-scythe-elongation (镰刀加长加弯以省力) [concept] ##########
+  [字段 thesis] 由此，长柄大镰刀自然有利于农民收割，刈痕更整齐，收割面也更大 [S1 L192]
+  [limit] 本章未给刃长、柄长与工时数据；斧的改良条目已被旧卡占用。
+  --- evd-colonial-scythe-elongation-001 [thesis @ L192] 引文: 由此，长柄大镰刀自然有利于农民收割，刈痕更整齐，收割面也更大
+
+########## colonial-tool-empiricism (殖民地工具改良的务实取向) [concept] ##########
+  [字段 thesis] 即便是处于殖民地的大环境里，独立生存的成长环境才是新英格兰人发展的沃土——创造性的开发和改进工具丰富了个体的物质收获 [S1 L196]
+  [字段 critique] 他们自给自足，这就意味着，他们更愿意制造最有效率的工具而非奢侈品 [S1 L196]
+  [limit] 本章未给改良者姓名与器物年代序列；「非匠非工」的论断见同段前句，已被旧卡占用。
+  --- evd-colonial-tool-empiricism-001 [thesis @ L196] 引文: 即便是处于殖民地的大环境里，独立生存的成长环境才是新英格兰人发展的沃土——创造性的开发和改进工具丰富了个体的物质收获
+  --- evd-colonial-tool-empiricism-002 [critique @ L196] 引文: 他们自给自足，这就意味着，他们更愿意制造最有效率的工具而非奢侈品
+
+########## colonial-social-role-differentiation (殖民地社会角色分化与精致品需求) [concept] ##########
+  [字段 thesis] 然而，随着南北方殖民地的商业发展和城镇扩张，殖民地居民的社会角色也拓展到了商人和其他专业领域，例如律师和医生 [S1 L198]
+  [字段 context] 拥有更多财富的人们愈发渴求获得家具等精致的个人物品来彰显自己的地位 [S1 L198]
+  [limit] 本章未给各职业人数与家具价格；三种风格另见既有卡。
+  --- evd-colonial-social-role-differentiation-001 [thesis @ L198] 引文: 然而，随着南北方殖民地的商业发展和城镇扩张，殖民地居民的社会角色也拓展到了商人和其他专业领域，例如律师和医生
+  --- evd-colonial-social-role-differentiation-002 [context @ L198] 引文: 拥有更多财富的人们愈发渴求获得家具等精致的个人物品来彰显自己的地位
+
+########## john-dunlap (约翰·当列普) [person] ##########
+  [字段 contribution_scope] 图 7.12：《独立宣言》，1776 年 7 月 4 日，约翰·当列普（John Dunlap）印制 [S1 L329]
+  [limit] 本章只在图注中出现，未给生卒年、印厂名与印数；正文未及此人。仅 1 条证据，判读按 partial。
+  --- evd-john-dunlap-001 [contribution_scope @ L329] 引文: 图 7.12：《独立宣言》，1776 年 7 月 4 日，约翰·当列普（John Dunlap）印制
+
+########## mughal-court-calligrapher-kashmiri (穆罕默德·胡赛因·阿克什米尔) [person] ##########
+  [字段 birth_death] 穆罕默德·胡赛因·阿克什米尔（Muhammad Husain al-Kashmiri, 1560—1611年） [S1 L352]
+  [字段 contribution_scope] 是阿克巴宫廷中最负盛名的书法家之一 [S1 L352]
+  [limit] 本章未给其书体、传世作品与任职年序；「并称」为原文对后世评价的转述。
+  --- evd-mughal-court-calligrapher-kashmiri-001 [birth_death @ L352] 引文: 穆罕默德·胡赛因·阿克什米尔（Muhammad Husain al-Kashmiri, 1560—1611年）
+  --- evd-mughal-court-calligrapher-kashmiri-002 [contribution_scope @ L352] 引文: 是阿克巴宫廷中最负盛名的书法家之一
+
+########## mir-ali (米尔·阿里) [person] ##########
+  [字段 birth_death] 米尔·阿里（Mir Ali，出生年不详—1446年） [S1 L352]
+  [字段 contribution_scope] 纳斯塔利字体（nastaliq script）的传奇创造者 [S1 L352]
+  [limit] 生年原文即「不详」；「传奇」为原文对其创制者身份的限定，不作信史确认。
+  --- evd-mir-ali-001 [birth_death @ L352] 引文: 米尔·阿里（Mir Ali，出生年不详—1446年）
+  --- evd-mir-ali-002 [contribution_scope @ L352] 引文: 纳斯塔利字体（nastaliq script）的传奇创造者
+
+########## nastaliq-script (纳斯塔利体) [term] ##########
+  [字段 term_original] 纳斯塔利字体（nastaliq script） [S1 L352]
+  [limit] 本章未给书体特征、使用地域与形成年代；词条仅由并称一句引出。
+  --- evd-nastaliq-script-001 [term_original @ L352] 引文: 纳斯塔利字体（nastaliq script）
+
+########## shah-jahan-luxury-turn (沙贾汗朝的浮华转向) [concept] ##########
+  [字段 thesis] 在沙贾汗统治时代（1628—1658年），莫卧儿宫廷成了浮华之处 [S1 L354]
+  [字段 context] 国王对于黄金和珠宝制成的贵重宝物的兴趣远远大于阿克巴（Akbar）国王时代发展起来的细密画和书法 [S1 L354]
+  [limit] 本章未给宫廷支出与工坊产出数据；「浮华之处」为原文评断。
+  --- evd-shah-jahan-luxury-turn-001 [thesis @ L354] 引文: 在沙贾汗统治时代（1628—1658年），莫卧儿宫廷成了浮华之处
+  --- evd-shah-jahan-luxury-turn-002 [context @ L354] 引文: 国王对于黄金和珠宝制成的贵重宝物的兴趣远远大于阿克巴（Akbar）国王时代发展起来的细密画和书法
+
+########## islamic-aniconism-in-taj (伊斯兰禁拟人像与泰姬陵装饰取向) [concept] ##########
+  [字段 thesis] 由于伊斯兰教视拟人形式为禁忌，这些装饰图案以书法、植物或抽象图案为主 [S1 L360]
+  [limit] 本章未给所据教法条文与各部装饰的分布；仅 1 条证据，判读按 partial。
+  --- evd-islamic-aniconism-in-taj-001 [thesis @ L360] 引文: 由于伊斯兰教视拟人形式为禁忌，这些装饰图案以书法、植物或抽象图案为主
+
+########## mughal-workshop-disincentive (皇家工坊模式抑制新设计与流水线) [concept] ##########
+  [字段 thesis] 莫卧儿宫廷以皇家财富建立专业工坊推动工艺发展的模式不利于新设计的发明，也不利于发展流水线生产 [S1 L362]
+  [limit] 本章未给工坊数目、匠籍与产出；仅 1 条证据，判读按 partial。
+  --- evd-mughal-workshop-disincentive-001 [thesis @ L362] 引文: 莫卧儿宫廷以皇家财富建立专业工坊推动工艺发展的模式不利于新设计的发明，也不利于发展流水线生产
+
+########## indian-furniture-european-vogue (印度家具早于欧洲知名而本土未普及) [concept] ##########
+  [字段 thesis] 16世纪之前，印度家具已闻名欧洲大陆，而在本国却没有传播开来 [S1 L362]
+  [limit] 本章只此一句，未给品类、外销渠道与「闻名」的依据；仅 1 条证据。
+  --- evd-indian-furniture-european-vogue-001 [thesis @ L362] 引文: 16世纪之前，印度家具已闻名欧洲大陆，而在本国却没有传播开来
+
+########## chippendale-sheraton-india (齐本德尔与谢拉顿式样在印度的复制) [concept] ##########
+  [字段 thesis] 不过，在英国本土还是能找到原为齐本德尔（Chippendale）和谢拉顿（Sheraton）设计的全套象牙家具复制品 [S1 L370]
+  [字段 context] 这套家具不仅被当成贵重的新奇物件出口到欧洲，也出售给倾慕欧洲家具的印度权贵 [S1 L370]
+  [limit] 本章未给具体套件、委托人与年代；齐本德尔、谢拉顿二人未另立人物卡（本章仅此一句提及）。
+  --- evd-chippendale-sheraton-india-001 [thesis @ L370] 引文: 不过，在英国本土还是能找到原为齐本德尔（Chippendale）和谢拉顿（Sheraton）设计的全套象牙家具复制品
+  --- evd-chippendale-sheraton-india-002 [context @ L370] 引文: 这套家具不仅被当成贵重的新奇物件出口到欧洲，也出售给倾慕欧洲家具的印度权贵
+
+########## indian-carving-specialty (印度工匠的长处在装饰与雕刻) [concept] ##########
+  [字段 thesis] 印度工匠精于将新材料应用到已有的设计上，也擅长木制和象牙的装饰性雕刻 [S1 L370]
+  [limit] 本章只此一句，未给工艺细节与器例；仅 1 条证据，判读按 partial。
+  --- evd-indian-carving-specialty-001 [thesis @ L370] 引文: 印度工匠精于将新材料应用到已有的设计上，也擅长木制和象牙的装饰性雕刻
+
+########## hybrid-furniture-critique (「混血」家具重手工而欠形式优雅) [concept] ##########
+  [字段 thesis] 这就让制造出来的“混血”家具不是那么令人满意，因为这些家具中突出的是手工的精细，而不是创造力和形式的优雅 [S1 L370]
+  [limit] 本章为作者评断，未给具体器例与比较样本；仅 1 条证据，判读按 partial。
+  --- evd-hybrid-furniture-critique-001 [thesis @ L370] 引文: 这就让制造出来的“混血”家具不是那么令人满意，因为这些家具中突出的是手工的精细，而不是创造力和形式的优雅
+
+########## indian-furniture-marginal-economy (家具生产在印度经济中居边缘) [concept] ##########
+  [字段 thesis] 家具生产在16世纪和17世纪的印度并非经济的主要组成部分 [S1 L372]
+  [limit] 本章只此一句，未给各业产值比重；仅 1 条证据，判读按 partial。
+  --- evd-indian-furniture-marginal-economy-001 [thesis @ L372] 引文: 家具生产在16世纪和17世纪的印度并非经济的主要组成部分
+
+########## calico-import-ban-acts (1720—1721 年英国禁入白棉布法案) [event] ##########
+  [字段 date] 于是，1720年和1721年英国政府在各种游说下颁布了两项禁止进口白棉布的法案 [S1 L374]
+  [limit] 本章未给法案名称、税率与议会辩论；「两项」为原文计数。
+  --- evd-calico-import-ban-acts-001 [date @ L374] 引文: 于是，1720年和1721年英国政府在各种游说下颁布了两项禁止进口白棉布的法案
+
+########## mughal-revenue-from-textiles (印度纺织品外销与莫卧儿宫廷收入) [concept] ##########
+  [字段 thesis] 虽然英国禁止白棉布，印度纺织品营销成就深远，给莫卧儿宫廷带来可观的收入 [S1 L376]
+  [字段 context] 尽管宫廷成员有点轻视贸易，并且比起往制造业投资，他们对培养奢华生活方式更感兴趣 [S1 L376]
+  [limit] 本章未给岁入数额与税则；「成就深远」为原文评断。
+  --- evd-mughal-revenue-from-textiles-001 [thesis @ L376] 引文: 虽然英国禁止白棉布，印度纺织品营销成就深远，给莫卧儿宫廷带来可观的收入
+  --- evd-mughal-revenue-from-textiles-002 [context @ L376] 引文: 尽管宫廷成员有点轻视贸易，并且比起往制造业投资，他们对培养奢华生活方式更感兴趣
+
+########## goa-roman-type-printing (果阿初以葡文罗马活字印书) [concept] ##########
+  [字段 thesis] 起初，所有的印刷品都是葡萄牙文，使用可拆卸的罗马活字印刷 [S1 L378]
+  [limit] 本章未给 1556 至 1679 年间的书目；字典一句已被旧卡占用，此处不复述。仅 1 条证据。
+  --- evd-goa-roman-type-printing-001 [thesis @ L378] 引文: 起初，所有的印刷品都是葡萄牙文，使用可拆卸的罗马活字印刷
+
+########## tamil-type-for-mission (泰米尔铅字即刻用于宗教读物) [concept] ##########
+  [字段 thesis] 和之前的书籍一样，这些铅字立刻被用到了宗教读物的印刷中 [S1 L378]
+  [limit] 本章只此一句，未给所印书目；制字一句已归旧卡，不重复。仅 1 条证据。
+  --- evd-tamil-type-for-mission-001 [thesis @ L378] 引文: 和之前的书籍一样，这些铅字立刻被用到了宗教读物的印刷中
+
+########## tamil-new-testament (泰米尔语《新约全书》) [publication] ##########
+  [字段 title_original] 值得一提的是一位德国学者翻译的泰米尔语《新约全书》 [S1 L378]
+  [limit] 本章未给译者姓名、出版年与印地；仅 1 条证据，判读按 partial。
+  --- evd-tamil-new-testament-001 [title_original @ L378] 引文: 值得一提的是一位德国学者翻译的泰米尔语《新约全书》
+
+########## ming-official-kilns (明代官窑以服务宫廷为主) [concept] ##########
+  [字段 thesis] 明代的官窑陶瓷生产更多服务于宫廷，较少进入贸易流通领域 [S1 L382]
+  [limit] 本章只此一句，未给官窑数目、烧造年份与御用制度；仅 1 条证据，判读按 partial。
+  --- evd-ming-official-kilns-001 [thesis @ L382] 引文: 明代的官窑陶瓷生产更多服务于宫廷，较少进入贸易流通领域
+
+########## jingdezhen (景德镇) [place] ##########
+  [字段 modern_name] 位于江西省东北部的景德镇是当时中国最大的瓷器生产地 [S1 L386]
+  [limit] 本章未给窑数、匠户与产量；「china」得名一句已归旧卡，不重复。仅 1 条证据，判读按 partial。
+  --- evd-jingdezhen-001 [modern_name @ L386] 引文: 位于江西省东北部的景德镇是当时中国最大的瓷器生产地
+
+########## european-supplied-ornament (西商提供图样、欧人代绘素瓷) [concept] ##########
+  [字段 thesis] 西方商人会提供一些装饰图案，中国生产的素色陶瓷也会被运到欧洲，由德国、荷兰和英国的艺术家进行装饰 [S1 L392]
+  [limit] 本章只此一句，未给图样来源、加绘工坊与数量；仅 1 条证据，判读按 partial。
+  --- evd-european-supplied-ornament-001 [thesis @ L392] 引文: 西方商人会提供一些装饰图案，中国生产的素色陶瓷也会被运到欧洲，由德国、荷兰和英国的艺术家进行装饰
+
+########## blue-and-white-asian-markets (青花另有亚洲与近东市场) [concept] ##########
+  [字段 thesis] 除了出口至欧洲，中国还会把青花瓷销往印度、暹罗、缅甸等其他亚洲国家，以及波斯和近东地区，一些瓷器上则带有阿拉伯铭文 [S1 L392]
+  [limit] 本章只此一句，未给各市场数量与器类差异；仅 1 条证据，判读按 partial。
+  --- evd-blue-and-white-asian-markets-001 [thesis @ L392] 引文: 除了出口至欧洲，中国还会把青花瓷销往印度、暹罗、缅甸等其他亚洲国家，以及波斯和近东地区，一些瓷器上则带有阿拉伯铭文
+
+########## guanmao-chair-roundback (圆背官帽椅变体) [work] ##########
+  [字段 title_original] 还有一种类似的椅子，靠背换成了圆形的曲面 [S1 L398]
+  [limit] 本章只此一句，未给尺寸、材质与藏地；直杆式官帽椅已归旧卡。仅 1 条证据。
+  --- evd-guanmao-chair-roundback-001 [title_original @ L398] 引文: 还有一种类似的椅子，靠背换成了圆形的曲面
+
+########## li-yu-nature-and-buddhism (李渔以自然为美源、受佛说影响) [concept] ##########
+  [字段 thesis] 他认为自然是美的源头 [S1 L404]
+  [字段 context] 他还受佛教教义的影响，因而赞赏生活中的简单事物 [S1 L404]
+  [limit] 本章未给所据佛典与文中出处；《闲情偶寄》书志与装饰主张归既有卡。
+  --- evd-li-yu-nature-and-buddhism-001 [thesis @ L404] 引文: 他认为自然是美的源头
+  --- evd-li-yu-nature-and-buddhism-002 [context @ L404] 引文: 他还受佛教教义的影响，因而赞赏生活中的简单事物
+
+########## za-guild-formation (日本「座」由商人与手艺人结成) [concept] ##########
+  [字段 thesis] 商人和手艺人很多都成立了行会 [S1 L414]
+  [limit] 原文以 TeX 残留「$^{2}$」代「座」字，本卡标题按上下文读作「座」，引文照录不含该符号；行会性质一句已归旧卡。仅 1 条证据。
+  --- evd-za-guild-formation-001 [thesis @ L414] 引文: 商人和手艺人很多都成立了行会
+
+########## kamakura-imperial-eclipse (镰仓时代皇室失实权而封建制扩张) [concept] ##########
+  [字段 thesis] 皇室仍在京都，但已不再像之前那样掌握实权 [S1 L410]
+  [字段 evolution] 皇室地位最终消失，而从镰仓时代开始形成的封建制度影响愈发广泛 [S1 L412]
+  [limit] 镰仓幕府本体卡已于第 5 章立于 polities/kamakura-shogunate；本章此二句只论皇室与封建制，故按观念卡收，不重复立政权卡。
+  --- evd-kamakura-imperial-eclipse-001 [thesis @ L410] 引文: 皇室仍在京都，但已不再像之前那样掌握实权
+  --- evd-kamakura-imperial-eclipse-002 [evolution @ L412] 引文: 皇室地位最终消失，而从镰仓时代开始形成的封建制度影响愈发广泛
+
+########## ashikaga-takauji (足利尊氏) [person] ##########
+  [字段 contribution_scope] 将军在1338年开启了新的幕府时代——室町（Muromachi）时代 [S1 L412]
+  [limit] 本章未给生卒年与战功；「皇室地位最终消失」另见室町幕府卡。仅 1 条证据。
+  --- evd-ashikaga-takauji-001 [contribution_scope @ L412] 引文: 将军在1338年开启了新的幕府时代——室町（Muromachi）时代
+
+########## muromachi-bakufu (室町幕府) [polity] ##########
+  [字段 polity_name] 室町（Muromachi）时代 [S1 L412]
+  [limit] 本章未给守护大名、应仁之乱与幕府财政；开府年份 1338 见足利尊氏卡。
+  --- evd-muromachi-bakufu-001 [polity_name @ L412] 引文: 室町（Muromachi）时代
+
+########## craft-diffusion-from-kyoto (权力转移带动技艺外流京都) [concept] ##########
+  [字段 thesis] 权力的转移伴随着手工技艺、金属加工工艺的外流，这些技术开始出现在京都之外的地方 [S1 L412]
+  [limit] 本章只此一句，未给具体产地与工匠名；仅 1 条证据，判读按 partial。
+  --- evd-craft-diffusion-from-kyoto-001 [thesis @ L412] 引文: 权力的转移伴随着手工技艺、金属加工工艺的外流，这些技术开始出现在京都之外的地方
+
+########## toyotomi-hideyoshi-unification (丰臣秀吉完成日本统一) [event] ##########
+  [字段 date] 在1590年完成了统一大业 [S1 L416]
+  [字段 participants] 他的继位人丰臣秀吉（Toyotomi Hideyoshi, 约1537—1598年） [S1 L416]
+  [limit] 本章未给统一所经战役与条规；生卒作「约1537—1598年」，生年为约数。date 与 result 两字段取同一片段，判读时按同句处理。
+  --- evd-toyotomi-hideyoshi-unification-001 [date @ L416] 引文: 在1590年完成了统一大业
+  --- evd-toyotomi-hideyoshi-unification-002 [participants @ L416] 引文: 他的继位人丰臣秀吉（Toyotomi Hideyoshi, 约1537—1598年）
+
+########## tokugawa-ieyasu (德川家康) [person] ##########
+  [字段 contribution_scope] 之后，德川家康（Tokugawa Ieyasu）成立了德川幕府统治日本 [S1 L416]
+  [limit] 本章未给生卒年、关原之战与开幕年份；仅 1 条证据，判读按 partial。
+  --- evd-tokugawa-ieyasu-001 [contribution_scope @ L416] 引文: 之后，德川家康（Tokugawa Ieyasu）成立了德川幕府统治日本
+
+########## meiji-restoration-1868 (明治天皇 1868 年重掌大权) [event] ##########
+  [字段 date] 明治天皇直到1868年才重掌大权 [S1 L416]
+  [limit] 本章未给王政复古的进程与参与者；「重掌大权」为原文用语，不代补「维新」等未出之词。
+  --- evd-meiji-restoration-1868-001 [date @ L416] 引文: 明治天皇直到1868年才重掌大权
+
+########## red-seal-ships (朱印船) [term] ##########
+  [字段 term_original] 带有武装的朱印（Red Seal）船经德川幕府授予朱印，可以经营海外贸易 [S1 L420]
+  [字段 definition] 朱印船比葡萄牙克拉克商船稍小，它结合了西方、日本和中国的船舶设计 [S1 L420]
+  [limit] 本章未给朱印船数、航线与存续年；「带有武装」为原文限定。
+  --- evd-red-seal-ships-001 [term_original @ L420] 引文: 带有武装的朱印（Red Seal）船经德川幕府授予朱印，可以经营海外贸易
+  --- evd-red-seal-ships-002 [definition @ L420] 引文: 朱印船比葡萄牙克拉克商船稍小，它结合了西方、日本和中国的船舶设计
+
+########## ayutthaya-shipbuilding (日本商族向大城府订造新船) [concept] ##########
+  [字段 thesis] 在建立起与东南亚的贸易之后，富裕的日本商业家族掌握着船只，他们不断从暹罗的大城府（Ayutthaya）订购新的船只 [S1 L420]
+  [字段 context] 因为那里不仅可以保证优秀的船舶建造质量，还有高品质的暹罗木材 [S1 L420]
+  [limit] 本章未给订船数、价格与船式；「掌握着船只」为原文对商族船队所有权的陈述。
+  --- evd-ayutthaya-shipbuilding-001 [thesis @ L420] 引文: 在建立起与东南亚的贸易之后，富裕的日本商业家族掌握着船只，他们不断从暹罗的大城府（Ayutthaya）订购新的船只
+  --- evd-ayutthaya-shipbuilding-002 [context @ L420] 引文: 因为那里不仅可以保证优秀的船舶建造质量，还有高品质的暹罗木材
+
+########## heian-steel-swordmaking (日本铸剑承平安炼钢而改弯刀) [concept] ##########
+  [字段 thesis] 日本铸剑师沿用平安（Heian）时代的炼钢技艺，并设计出了弯刀的新样式 [S1 L424]
+  [limit] 本章只此一句，未给炼钢工序、刃形参数与年代；仅 1 条证据，判读按 partial。
+  --- evd-heian-steel-swordmaking-001 [thesis @ L424] 引文: 日本铸剑师沿用平安（Heian）时代的炼钢技艺，并设计出了弯刀的新样式
+
+########## mongol-invasion-sword-reinforcement (抗蒙之战促成刀刃改良) [event] ##########
+  [字段 cause] 在对付蒙古人厚实的皮甲时，他们发现自己的刀锋更容易损伤 [S1 L426]
+  [字段 result] 于是，铸剑师开始改良刀刃设计，使其变得更容易穿透蒙古铠甲 [S1 L426]
+  [limit] 本章未给战役名、年表与刃形数据；「提升了水平」为原文评断。
+  --- evd-mongol-invasion-sword-reinforcement-001 [cause @ L426] 引文: 在对付蒙古人厚实的皮甲时，他们发现自己的刀锋更容易损伤
+  --- evd-mongol-invasion-sword-reinforcement-002 [result @ L426] 引文: 于是，铸剑师开始改良刀刃设计，使其变得更容易穿透蒙古铠甲
+
+########## matchlock-arrival-1543 (1543 年火绳枪传入日本) [event] ##########
+  [字段 date] 1543年，一艘葡萄牙船只偶然在日本主岛外的一个岛上登陆 [S1 L428]
+  [字段 result] 步枪（又称火绳枪）被引入日本，此事为日本的战事带来了极为显著的变化 [S1 L428]
+  [limit] 本章未给岛名、船主与经手人；「偶然」为原文限定。
+  --- evd-matchlock-arrival-1543-001 [date @ L428] 引文: 1543年，一艘葡萄牙船只偶然在日本主岛外的一个岛上登陆
+  --- evd-matchlock-arrival-1543-002 [result @ L428] 引文: 步枪（又称火绳枪）被引入日本，此事为日本的战事带来了极为显著的变化
+
+########## japanese-matchlock-mass-production (1550 年起日本量产火枪) [concept] ##########
+  [字段 thesis] 到了1550年，日本工厂开始大规模生产这种枪支，织田信长率先将其应用于战争 [S1 L428]
+  [limit] 本章未给产量、工场数与制式；仅 1 条证据，判读按 partial。
+  --- evd-japanese-matchlock-mass-production-001 [thesis @ L428] 引文: 到了1550年，日本工厂开始大规模生产这种枪支，织田信长率先将其应用于战争
+
+########## japanese-invasion-korea-1592 (1592 年日本侵朝) [event] ##########
+  [字段 participants] 这种枪支又在丰臣秀吉统一日本及之后1592年日本侵略朝鲜的战争中扮演了重要角色 [S1 L428]
+  [limit] 本章未给战事进程、兵力与结果；仅作一句背景交代。
+  --- evd-japanese-invasion-korea-1592-001 [participants @ L428] 引文: 这种枪支又在丰臣秀吉统一日本及之后1592年日本侵略朝鲜的战争中扮演了重要角色
+
+########## tea-introduction-to-japan (茶自中国传入日本) [concept] ##########
+  [字段 thesis] 9世纪时，茶从中国传入日本 [S1 L434]
+  [字段 evolution] 起初人们喝茶是为了其药用价值，而后便学会了欣赏茶本身的品质 [S1 L434]
+  [limit] 本章未给传播路径、茶种与文献；仅 2 条证据。
+  --- evd-tea-introduction-to-japan-001 [thesis @ L434] 引文: 9世纪时，茶从中国传入日本
+  --- evd-tea-introduction-to-japan-002 [evolution @ L434] 引文: 起初人们喝茶是为了其药用价值，而后便学会了欣赏茶本身的品质
+
+########## tea-ceremony-as-spiritual-rite (茶道成为精神仪式) [concept] ##########
+  [字段 thesis] 茶道发展成为一种精神仪式 [S1 L434]
+  [limit] 本章只此一句，未给仪式程序与流派；「16世纪影响陶瓷」一句已归旧卡，不重复。仅 1 条证据。
+  --- evd-tea-ceremony-as-spiritual-rite-001 [thesis @ L434] 引文: 茶道发展成为一种精神仪式
+
+########## chashitsu-two-entrances (茶室双入口与低门楣之礼) [concept] ##########
+  [字段 thesis] 茶室有两个入口，一个为主人使用，一个为客人使用 [S1 L436]
+  [字段 context] 进行茶道时，因为门楣较低，客人要弯腰进入以示谦恭 [S1 L436]
+  [limit] 本章未给茶室尺寸、材料与遗存；「构想」为原文对设计归属的表述。
+  --- evd-chashitsu-two-entrances-001 [thesis @ L436] 引文: 茶室有两个入口，一个为主人使用，一个为客人使用
+  --- evd-chashitsu-two-entrances-002 [context @ L436] 引文: 进行茶道时，因为门楣较低，客人要弯腰进入以示谦恭
+
+########## rikyu-garden-stone-lantern (千利休以小石灯饰庭、新器献茶) [concept] ##########
+  [字段 thesis] 千利休将小型的石灯用于庭院装饰，献茶时则会使用设计的新器具 [S1 L436]
+  [limit] 本章未给石灯形制、庭园实例与器具清单；仅 1 条证据，判读按 partial。
+  --- evd-rikyu-garden-stone-lantern-001 [thesis @ L436] 引文: 千利休将小型的石灯用于庭院装饰，献茶时则会使用设计的新器具
+
+########## mon-commercial-adoption (家纹为商会行会等组织采用) [concept] ##########
+  [字段 thesis] 一些商会、行会、寺院神殿、剧院公司甚至黑帮等组织也慢慢设计了区分身份的家纹 [S1 L438]
+  [limit] 本章只此一句，未给各组织的具体纹样；家纹定义与起源已归旧卡。仅 1 条证据。
+  --- evd-mon-commercial-adoption-001 [thesis @ L438] 引文: 一些商会、行会、寺院神殿、剧院公司甚至黑帮等组织也慢慢设计了区分身份的家纹
+
+########## mon-protected-crests (特定家纹受保护不得擅用) [concept] ##########
+  [字段 thesis] 特殊的家纹受到了特殊保护，未经授权不可使用，例如德川家族的蜀葵（图7.18）、皇室的菊花 [S1 L438]
+  [limit] 本章未给授权程序与罚则；仅 1 条证据，判读按 partial。
+  --- evd-mon-protected-crests-001 [thesis @ L438] 引文: 特殊的家纹受到了特殊保护，未经授权不可使用，例如德川家族的蜀葵（图7.18）、皇室的菊花
+
+########## temple-blockprinting-japan (日本寺院本刻佛典) [concept] ##########
+  [字段 thesis] 到 11 世纪，日本佛教寺院开始用木制雕版印刷宗教读物 [S1 L444]
+  [字段 context] 只有主要的大型寺院才能负担得起印刷费用，故印刷和书籍大部分也仅集中在寺院范围之内 [S1 L444]
+  [limit] 本章未给寺院名、刊本与部数；「公众教育水平不足」一句为同段第三句，未取。
+  --- evd-temple-blockprinting-japan-001 [thesis @ L444] 引文: 到 11 世纪，日本佛教寺院开始用木制雕版印刷宗教读物
+  --- evd-temple-blockprinting-japan-002 [context @ L444] 引文: 只有主要的大型寺院才能负担得起印刷费用，故印刷和书籍大部分也仅集中在寺院范围之内
+
+########## japanese-print-stagnation (活字传入前日本印刷进步甚微) [concept] ##########
+  [字段 thesis] 在 16 世纪活字印刷引入之前，日本的印刷技术进步甚微 [S1 L444]
+  [limit] 本章只此一句判断，未给技术比较的指标；仅 1 条证据，判读按 partial。
+  --- evd-japanese-print-stagnation-001 [thesis @ L444] 引文: 在 16 世纪活字印刷引入之前，日本的印刷技术进步甚微
+
+########## jesuit-primer-readership (耶稣会日本刊本首为传教读者) [concept] ##########
+  [字段 thesis] 第一版图书的读者是传教士及其学生 [S1 L446]
+  [limit] 本章只此一句，未给印量与学生人数；「罗马字表音」一句已归旧卡，不重复。仅 1 条证据。
+  --- evd-jesuit-primer-readership-001 [thesis @ L446] 引文: 第一版图书的读者是传教士及其学生
+
+########## hideyoshi-seizure-korean-printing (秀吉夺朝鲜印具归日) [event] ##########
+  [字段 date] 耶稣会印刷厂运作了三年之后 [S1 L448]
+  [字段 participants] 未来的幕府将军丰臣秀吉抢夺了朝鲜印刷部门，带回了印刷设备和活字印刷术 [S1 L448]
+  [字段 result] 这些战利品献给了后阳成（Go-Yozei）天皇，并立即投入了使用 [S1 L448]
+  [limit] 本章未给年份（可由 1590 年耶稣会获封地推之，原文未明写）与所夺机构名；不代为推算。
+  --- evd-hideyoshi-seizure-korean-printing-001 [date @ L448] 引文: 耶稣会印刷厂运作了三年之后
+  --- evd-hideyoshi-seizure-korean-printing-002 [participants @ L448] 引文: 未来的幕府将军丰臣秀吉抢夺了朝鲜印刷部门，带回了印刷设备和活字印刷术
+  --- evd-hideyoshi-seizure-korean-printing-003 [result @ L448] 引文: 这些战利品献给了后阳成（Go-Yozei）天皇，并立即投入了使用
+
+########## imperial-editions-japan (皇家版本) [publication] ##########
+  [字段 title_original] 他和继承者用此印刷的一系列书籍被后世称为“皇家版本” [S1 L448]
+  [字段 contents] 这批图书大部分是中文，但还有一部分是公元8世纪编辑的日本早期编年史 [S1 L448]
+  [limit] 本章未给部数、刊行年序与存藏；「大部分是中文」为原文对语种的说明。
+  --- evd-imperial-editions-japan-001 [title_original @ L448] 引文: 他和继承者用此印刷的一系列书籍被后世称为“皇家版本”
+  --- evd-imperial-editions-japan-002 [contents @ L448] 引文: 这批图书大部分是中文，但还有一部分是公元8世纪编辑的日本早期编年史
+
+########## ieyasu-ten-thousand-blocks (家康十万雕版与中籍大批刊印) [concept] ##########
+  [字段 thesis] 1600年之前，他拥有十万片木制雕版，在1599年到1606年之间印制了以中文著作为主的大批书籍 [S1 L450]
+  [limit] 本章未给书目与部数；「十万片」为原文单一数字，未注统计口径。仅 1 条证据。
+  --- evd-ieyasu-ten-thousand-blocks-001 [thesis @ L450] 引文: 1600年之前，他拥有十万片木制雕版，在1599年到1606年之间印制了以中文著作为主的大批书籍
+
+########## kornicki-private-printing (科尼克基论日本私人用活字) [concept] ##########
+  [字段 thesis] 彼得·科尼克基（Peter Kornicki，一位研究日本印刷的学者）提出此时日本的个人也开始使用活字印刷 [S1 L450]
+  [limit] 本章为转述，未给所据论著页码；科尼克基《日本图书》已另有出版物卡。仅 1 条证据。
+  --- evd-kornicki-private-printing-001 [thesis @ L450] 引文: 彼得·科尼克基（Peter Kornicki，一位研究日本印刷的学者）提出此时日本的个人也开始使用活字印刷
+
+########## cheap-books-for-wider-market (廉价刊本面向更广读者) [concept] ##########
+  [字段 thesis] 同时，其他出版商也开始大量印制面向更广泛消费的廉价作品 [S1 L452]
+  [limit] 本章只此一句，未给书目、价格与印数；仅 1 条证据，判读按 partial。
+  --- evd-cheap-books-for-wider-market-001 [thesis @ L452] 引文: 同时，其他出版商也开始大量印制面向更广泛消费的廉价作品
+
+########## moveable-type-abandoned-japan (日本活字于 17 世纪 50 年代被弃而复起) [concept] ##########
+  [字段 thesis] 到了17世纪50年代，活字印刷被废弃，而后在18世纪复兴 [S1 L454]
+  [字段 evolution] 如此一来，木刻印刷回归了一段时间 [S1 L454]
+  [limit] 本章未给废弃与复兴的具体年与推动者；两片段同出 L454。
+  --- evd-moveable-type-abandoned-japan-001 [thesis @ L454] 引文: 到了17世纪50年代，活字印刷被废弃，而后在18世纪复兴
+  --- evd-moveable-type-abandoned-japan-002 [evolution @ L454] 引文: 如此一来，木刻印刷回归了一段时间
+
+########## japanese-wood-type-choice (日本因成本与刻技多用木活字) [concept] ##########
+  [字段 thesis] 即便从欧洲和朝鲜舶来的印刷技术是基于铅字的，日本也因成本、制作刻板的技术等原因大多采用了木制活字 [S1 L454]
+  [limit] 本章只此一句，未给成本核算与工价；仅 1 条证据，判读按 partial。
+  --- evd-japanese-wood-type-choice-001 [thesis @ L454] 引文: 即便从欧洲和朝鲜舶来的印刷技术是基于铅字的，日本也因成本、制作刻板的技术等原因大多采用了木制活字
+
+########## japanese-many-type-matrices (日文字形多致活字模板繁重) [concept] ##########
+  [字段 thesis] 相比欧洲字形，日本每个字的字形都要制作出更多活字模板 [S1 L454]
+  [字段 context] 因此，印刷商更愿意重复使用木刻雕版来印刷新书，而不用重新设置活字 [S1 L454]
+  [limit] 本章未给字数与模板数；「更多」为原文的比较判断，未量化。
+  --- evd-japanese-many-type-matrices-001 [thesis @ L454] 引文: 相比欧洲字形，日本每个字的字形都要制作出更多活字模板
+  --- evd-japanese-many-type-matrices-002 [context @ L454] 引文: 因此，印刷商更愿意重复使用木刻雕版来印刷新书，而不用重新设置活字
+
+########## ukiyo-e-artists (浮世绘三家与城市生活题材) [concept] ##########
+  [字段 thesis] 葛饰北斋（Hokusai）、安藤广重（Hiroshige）和东洲斋写乐（Sharaku）等艺术家的作品描述了他们所处时代的城市生活、皇家绘画、室内绘画以及著名艺术家和艺妓的肖像 [S1 L470]
+  [limit] 本章只此一句，未给各人代表作与年代；浮世绘术语已归旧卡。仅 1 条证据。
+  --- evd-ukiyo-e-artists-001 [thesis @ L470] 引文: 葛饰北斋（Hokusai）、安藤广重（Hiroshige）和东洲斋写乐（Sharaku）等艺术家的作品描述了他们所处时代的城市生活、皇家绘画、室内绘画以及著名艺术家和艺妓的肖像
+
+########## japan-trade-before-sakoku (锁国前日本海外贸易活跃) [concept] ##########
+  [字段 thesis] 在德川幕府之前，日本的海外贸易已经非常活跃 [S1 L474]
+  [字段 context] 日本与中国明朝建立了外交关系，并且日本贸易商在朝鲜建立了海外驻地 [S1 L474]
+  [limit] 本章未给贸易额、港口与商路；第三句「葡船到达后对欧贸易增加」未取，另见火绳枪传入卡。
+  --- evd-japan-trade-before-sakoku-001 [thesis @ L474] 引文: 在德川幕府之前，日本的海外贸易已经非常活跃
+  --- evd-japan-trade-before-sakoku-002 [context @ L474] 引文: 日本与中国明朝建立了外交关系，并且日本贸易商在朝鲜建立了海外驻地
+
+########## european-admiration-japanese-craft (欧人惊于日本工艺而源于资源稀缺) [concept] ##########
+  [字段 thesis] 欧洲人惊讶于日本的工艺水平，而这种对于卓越品质的追求建立在自然资源稀缺的基础之上 [S1 L474]
+  [limit] 本章只此一句，未给资源清单与工艺门类；仅 1 条证据，判读按 partial。
+  --- evd-european-admiration-japanese-craft-001 [thesis @ L474] 引文: 欧洲人惊讶于日本的工艺水平，而这种对于卓越品质的追求建立在自然资源稀缺的基础之上
+
+########## sakoku-edicts (锁国令（1633—1639）) [event] ##########
+  [字段 date] 1633年至1639年发布的这一系列法令基本消除了外来的印记 [S1 L476]
+  [字段 cause] 出于天主教和外族对本国影响的担忧，德川幕府的统治者施行了闭关锁国政策 [S1 L476]
+  [字段 result] 天主教被宣布为非法存在，包括耶稣会在内的外国传教士都遭到驱逐 [S1 L476]
+  [limit] 本章未给法令条数、名目与执行细则；「基本消除了外来的印记」为原文评断。
+  --- evd-sakoku-edicts-001 [date @ L476] 引文: 1633年至1639年发布的这一系列法令基本消除了外来的印记
+  --- evd-sakoku-edicts-002 [cause @ L476] 引文: 出于天主教和外族对本国影响的担忧，德川幕府的统治者施行了闭关锁国政策
+  --- evd-sakoku-edicts-003 [result @ L476] 引文: 天主教被宣布为非法存在，包括耶稣会在内的外国传教士都遭到驱逐
+
+########## dutch-china-exception (锁国中的荷兰与中国例外) [concept] ##########
+  [字段 thesis] 唯一的例外是荷兰人，他们似乎不太热衷于劝化，而中国则一直是日本的贸易伙伴 [S1 L476]
+  [limit] 本章未给出岛商馆、许可年与贸易量；「似乎」为原文的推测语。仅 1 条证据。
+  --- evd-dutch-china-exception-001 [thesis @ L476] 引文: 唯一的例外是荷兰人，他们似乎不太热衷于劝化，而中国则一直是日本的贸易伙伴
+
+########## perry-arrival-1853 (佩里 1853 年率舰抵日) [event] ##########
+  [字段 date] 美国船队长官马休·佩里（Matthew Perry）率领四艘船在1853年抵达日本 [S1 L476]
+  [字段 result] 这一政策于1854年正式结束 [S1 L476]
+  [limit] 本章未给舰名、航线与交涉经过；1853 抵日与 1854 正式结束分属两年，不合并为一年。
+  --- evd-perry-arrival-1853-001 [date @ L476] 引文: 美国船队长官马休·佩里（Matthew Perry）率领四艘船在1853年抵达日本
+  --- evd-perry-arrival-1853-002 [result @ L476] 引文: 这一政策于1854年正式结束
+
+########## kanagawa-convention (《神奈川条约》) [event] ##########
+  [字段 participants] 并与日本签订了《神奈川条约》（Convention of Kanagawa） [S1 L476]
+  [字段 result] 日本由此对外国重新开放 [S1 L476]
+  [limit] 本章未给签约月日、条款与签字人；约名中英并见，照录不改。
+  --- evd-kanagawa-convention-001 [participants @ L476] 引文: 并与日本签订了《神奈川条约》（Convention of Kanagawa）
+  --- evd-kanagawa-convention-002 [result @ L476] 引文: 日本由此对外国重新开放
+
+########## japan-tech-gap-after-seclusion (二百年锁国致日本技术落后) [concept] ##########
+  [字段 thesis] 经历了200多年的闭关锁国，日本没能同世界其他国家一样在科学技术上取得发展，因此不得不加倍努力追赶其他国家，以在亚洲乃至世界上获得地位 [S1 L476]
+  [limit] 本章只此一句，未给技术门类与追赶措施；仅 1 条证据，判读按 partial。
+  --- evd-japan-tech-gap-after-seclusion-001 [thesis @ L476] 引文: 经历了200多年的闭关锁国，日本没能同世界其他国家一样在科学技术上取得发展，因此不得不加倍努力追赶其他国家，以在亚洲乃至世界上获得地位
+
+########## korean-print-destruction (朝鲜早期印本多已毁灭) [concept] ##########
+  [字段 thesis] 当地许多印刷物已遭毁灭 [S1 L482]
+  [limit] 本章只此一句，未给毁灭原因与数量；1377 年印本一句已归旧卡，不重复。仅 1 条证据。
+  --- evd-korean-print-destruction-001 [thesis @ L482] 引文: 当地许多印刷物已遭毁灭
+
+########## mary-ellen-miller-mesoamerica (米勒《中美洲艺术——从奥尔梅克到阿兹特克》) [publication] ##########
+  [字段 author] 玛丽·艾伦·米勒（Mary Ellen Miller）在《中美洲艺术——从奥尔梅克到阿兹特克》（The Art of Mesoamerica from Olmec to Aztec） [S1 L490]
+  [字段 bibliographic_boundary] Miller, Mary Ellen. The Art of Mesoamerica from Olmec to Aztec, rev. ed. (World of Art). [S1 L523]
+  [limit] 本章未给具体论点与页码；书目行未写完出版地（承下行 L525）。
+  --- evd-mary-ellen-miller-mesoamerica-001 [author @ L490] 引文: 玛丽·艾伦·米勒（Mary Ellen Miller）在《中美洲艺术——从奥尔梅克到阿兹特克》（The Art of Mesoamerica from Olmec to Aztec）
+  --- evd-mary-ellen-miller-mesoamerica-002 [bibliographic_boundary @ L523] 引文: Miller, Mary Ellen. The Art of Mesoamerica from Olmec to Aztec, rev. ed. (World of Art).
+
+########## rebecca-stone-miller-andes (斯通·米勒《安第斯艺术——从查文到印加》) [publication] ##########
+  [字段 author] 丽贝卡·斯通·米勒（Rebecca Stone Miller）在《安第斯艺术——从查文到印加》（Art of the Andes from Chavin to Inca）中论述了西班牙征服之前拉丁美洲的工艺与材料文明 [S1 L490]
+  [字段 bibliographic_boundary] Miller, Rebecca Stone. Art of the Andes from Chavin to Inca, 2nd ed. (World of Art). London: Thames and Hudson, 2002 (c. 1995). [S1 L527]
+  [limit] 正文拼作 Rebbeca，书目作 Rebecca；照录两处不校。1977 年首版未及。
+  --- evd-rebecca-stone-miller-andes-001 [author @ L490] 引文: 丽贝卡·斯通·米勒（Rebecca Stone Miller）在《安第斯艺术——从查文到印加》（Art of the Andes from Chavin to Inca）中论述了西班牙征服之前拉丁美洲的工艺与材料文明
+  --- evd-rebecca-stone-miller-andes-002 [bibliographic_boundary @ L527] 引文: Miller, Rebecca Stone. Art of the Andes from Chavin to Inca, 2nd ed. (World of Art). London: Thames and Hudson, 2002 (c. 1995).
+
+########## jorge-bermudez-grafica (贝穆德斯《图形与国家风格》) [publication] ##########
+  [字段 author] 约格·贝穆德斯（Jorge Bermúdez）在《图形与国家风格》（Gráfica e Identidad Nacional） [S1 L490]
+  [字段 bibliographic_boundary] Bermúdez, Jorge. Gráfica e Identidad Nacional. [S1 L512]
+  [limit] 书目行未写完出版地（L515—L517 为窜入的英文页眉与下行），不据残行补全。
+  --- evd-jorge-bermudez-grafica-001 [author @ L490] 引文: 约格·贝穆德斯（Jorge Bermúdez）在《图形与国家风格》（Gráfica e Identidad Nacional）
+  --- evd-jorge-bermudez-grafica-002 [bibliographic_boundary @ L512] 引文: Bermúdez, Jorge. Gráfica e Identidad Nacional.
+
+########## james-porter-modern-negro-art (波特《现代黑人艺术》) [publication] ##########
+  [字段 author] 詹姆斯·A.波特（James A. Porter）在《现代黑人艺术》（Modern Negro Art）中介绍了美国黑人艺术家 [S1 L490]
+  [字段 bibliographic_boundary] Porter, James A. Modern Negro Art. With a new introduction by David C. Driskell. Washington, DC: Howard University, 1992 (c. 1943). [S1 L533]
+  [limit] 正文称 James A.波特，正文另处作「詹姆斯·波特」引语，同指一人；初版 1943 年、1992 年重印。
+  --- evd-james-porter-modern-negro-art-001 [author @ L490] 引文: 詹姆斯·A.波特（James A. Porter）在《现代黑人艺术》（Modern Negro Art）中介绍了美国黑人艺术家
+  --- evd-james-porter-modern-negro-art-002 [bibliographic_boundary @ L533] 引文: Porter, James A. Modern Negro Art. With a new introduction by David C. Driskell. Washington, DC: Howard University, 1992 (c. 1943).
+
+########## william-reeser-first-hundred-years (瑞瑟〈英属北美印刷业的第一个百年〉) [publication] ##########
+  [字段 author] 威廉·S.瑞瑟（William S. Reeser）的网络文章《英属北美印刷业的第一个百年：印刷商与收藏家》（The First Hundred Years of Printing in British North America: Printers and Collectors）提供了有用的材料 [S1 L490]
+  [字段 bibliographic_boundary] Reese, William S., “The First Hundred Years of Printing in British North America; Printers and Collectors,” http://www.reeseco.com/papers/first100.htm (accessed November 18, 2011). [S1 L571]
+  [limit] 正文作 Reeser，书目作 Reese，同名异拼并存；照录不校。
+  --- evd-william-reeser-first-hundred-years-001 [author @ L490] 引文: 威廉·S.瑞瑟（William S. Reeser）的网络文章《英属北美印刷业的第一个百年：印刷商与收藏家》（The First Hundred Years of Printing in British North America: Printers and Collectors）提供了有用的材料
+  --- evd-william-reeser-first-hundred-years-002 [bibliographic_boundary @ L571] 引文: Reese, William S., “The First Hundred Years of Printing in British North America; Printers and Collectors,” http://www.reeseco.com/papers/first100.htm (accessed November 18, 2011).
+
+########## kesavan-printing-in-india (柯沙文《印度印刷与出版史》) [publication] ##########
+  [字段 author] B.S.柯沙文（B.S.Kesavan）在《印度印刷与出版史：一个文化觉醒的故事》（History of Printing and Publishing in India: A Story of Cultural Re-Awakening） [S1 L490]
+  [字段 bibliographic_boundary] Kesavan, B. S. History of Printing and Publishing in India: A Story of Cultural Re-Awakening, Vol. 1 (South Indian Origins of Printing and Its Efflorescence in Bengal). New Delhi: National Book Trust, 1985. [S1 L543]
+  [limit] 书目仅第一卷；本章未给其余卷次。
+  --- evd-kesavan-printing-in-india-001 [author @ L490] 引文: B.S.柯沙文（B.S.Kesavan）在《印度印刷与出版史：一个文化觉醒的故事》（History of Printing and Publishing in India: A Story of Cultural Re-Awakening）
+  --- evd-kesavan-printing-in-india-002 [bibliographic_boundary @ L543] 引文: Kesavan, B. S. History of Printing and Publishing in India: A Story of Cultural Re-Awakening, Vol. 1 (South Indian Origins of Printing and Its Efflorescence in Bengal). New Delhi: National Book Trust, 1985.
+
+########## priolkar-printing-press-india (普里奥尔卡《印度出版社》) [publication] ##########
+  [字段 author] 阿南特·卡克巴·普里奥尔卡（Anant Kakbar Priolkar）在《印度出版社》（The Printing Press in India）中，描述了果阿地区的印刷业活动 [S1 L490]
+  [字段 bibliographic_boundary] Priolkar, Anant Kakba. The Printing Press in India. Bombay: Marathi Samshodhana Mandala, 1958. [S1 L545]
+  [limit] 正文作 Anant Kakbar，书目作 Anant Kakba；照录不校。
+  --- evd-priolkar-printing-press-india-001 [author @ L490] 引文: 阿南特·卡克巴·普里奥尔卡（Anant Kakbar Priolkar）在《印度出版社》（The Printing Press in India）中，描述了果阿地区的印刷业活动
+  --- evd-priolkar-printing-press-india-002 [bibliographic_boundary @ L545] 引文: Priolkar, Anant Kakba. The Printing Press in India. Bombay: Marathi Samshodhana Mandala, 1958.
+
+########## berliner-handler-friends-of-house (波林纳、汉德勒《住房的好伙伴》) [publication] ##########
+  [字段 author] 南希·波林纳（Nancy Berliner）和萨拉·汉德勒（Sarah Handler）的《住房的好伙伴：来自中国乡镇的家具》（Friends of the House: Furniture from China's Towns and Villages） [S1 L490]
+  [字段 bibliographic_boundary] Berliner, Nancy and Sarah Handler. Friends of the House: Furniture from China's Towns and Villages. Salem, MA: Peabody Essex Museum, 1995. [S1 L549]
+  [limit] 本章未给该书的具体论点与图版。
+  --- evd-berliner-handler-friends-of-house-001 [author @ L490] 引文: 南希·波林纳（Nancy Berliner）和萨拉·汉德勒（Sarah Handler）的《住房的好伙伴：来自中国乡镇的家具》（Friends of the House: Furniture from China's Towns and Villages）
+  --- evd-berliner-handler-friends-of-house-002 [bibliographic_boundary @ L549] 引文: Berliner, Nancy and Sarah Handler. Friends of the House: Furniture from China's Towns and Villages. Salem, MA: Peabody Essex Museum, 1995.
+
+########## hang-jian-chinese-arts-crafts (杭间、郭秋惠《中国传统工艺》) [publication] ##########
+  [字段 author] 杭间和郭秋惠的《中国传统工艺：历史、技艺与形式》（Chinese Arts & Crafts: History, Techniques and Forms）提供了中国家具的研究材料，后者还提供了装饰艺术的材料 [S1 L490]
+  [字段 bibliographic_boundary] Jian, Hang and Guo Qiuhui. Chinese Arts & Crafts: History, Techniques and Forms. Translated by Zhu Youruo and Song Peiming. Beijing: China Intercontinental Press, 2006. [S1 L555]
+  [limit] 「后者」指同一书的两类材料，非指两位作者之一；书目作 Jian, Hang。
+  --- evd-hang-jian-chinese-arts-crafts-001 [author @ L490] 引文: 杭间和郭秋惠的《中国传统工艺：历史、技艺与形式》（Chinese Arts & Crafts: History, Techniques and Forms）提供了中国家具的研究材料，后者还提供了装饰艺术的材料
+  --- evd-hang-jian-chinese-arts-crafts-002 [bibliographic_boundary @ L555] 引文: Jian, Hang and Guo Qiuhui. Chinese Arts & Crafts: History, Techniques and Forms. Translated by Zhu Youruo and Song Peiming. Beijing: China Intercontinental Press, 2006.
+
+########## laures-jesuit-press-japan (罗兰〈耶稣会出版社在日本〉) [publication] ##########
+  [字段 author] 约翰内斯·罗兰（Johannes Laures）发表于《日本纪念馆》（Monumenta Nipponica 13 nos. 1/2）（1957年4月—6月刊）中的文章《耶稣会出版社在日本》（The Jesuit Press in Japan），对于该问题的描述更为详细 [S1 L490]
+  [字段 bibliographic_boundary] Laures, Johannes, “The Jesuit Press in Japan,” Monumenta Nipponica 13, nos. 1/2 (April–June 1957). [S1 L565]
+  [limit] 「此问题」指印刷与书法节的耶稣会印务；正文与书目的刊名写法一致。
+  --- evd-laures-jesuit-press-japan-001 [author @ L490] 引文: 约翰内斯·罗兰（Johannes Laures）发表于《日本纪念馆》（Monumenta Nipponica 13 nos. 1/2）（1957年4月—6月刊）中的文章《耶稣会出版社在日本》（The Jesuit Press in Japan），对于该问题的描述更为详细
+  --- evd-laures-jesuit-press-japan-002 [bibliographic_boundary @ L565] 引文: Laures, Johannes, “The Jesuit Press in Japan,” Monumenta Nipponica 13, nos. 1/2 (April–June 1957).
+
+########## alan-smith-world-economy (史密斯《创造世界经济》) [publication] ##########
+  [字段 bibliographic_boundary] Smith, Alan K. Creating a World Economy: Merchant Capital, Colonialism, and World Trade, [S1 L496]
+  [字段 publication_year] 1400—1825. Boulder, San Francisco, Oxford: Westview Press, 1991. [S1 L498]
+  [limit] 题名与副题跨 L496—L498 断行，本卡按行分引、不拼接；出版年 1991 见末行。
+  --- evd-alan-smith-world-economy-001 [bibliographic_boundary @ L496] 引文: Smith, Alan K. Creating a World Economy: Merchant Capital, Colonialism, and World Trade,
+  --- evd-alan-smith-world-economy-002 [publication_year @ L498] 引文: 1400—1825. Boulder, San Francisco, Oxford: Westview Press, 1991.
+
+########## oliver-fage-short-history-africa (奥利弗、法吉《非洲简史》) [publication] ##########
+  [字段 bibliographic_boundary] Oliver, Robert and J. D. Fage. A Short History of Africa. Baltimore: Penguin Books (Penguin African Library), 1962. [S1 L504]
+  [limit] 本章只此一条书目行，未给论点；仅 1 条证据，判读按 partial。
+  --- evd-oliver-fage-short-history-africa-001 [bibliographic_boundary @ L504] 引文: Oliver, Robert and J. D. Fage. A Short History of Africa. Baltimore: Penguin Books (Penguin African Library), 1962.
+
+########## chasteen-born-in-blood (查斯汀《生于血与火》) [publication] ##########
+  [字段 bibliographic_boundary] Chasteen, John Charles. Born in Blood and Fire: A Concise History of Latin America. New York and London: Norton, 2001. [S1 L519]
+  [limit] 本章只此一条书目行，未给论点；仅 1 条证据，判读按 partial。
+  --- evd-chasteen-born-in-blood-001 [bibliographic_boundary @ L519] 引文: Chasteen, John Charles. Born in Blood and Fire: A Concise History of Latin America. New York and London: Norton, 2001.
+
+########## keen-wasserman-latin-america (基恩、沃瑟曼《拉丁美洲简史》) [publication] ##########
+  [字段 bibliographic_boundary] Keen, Benjamin and Mark Wasserman. A Short History of Latin America, 2nd ed. Boston: Houghton Mifflin, 1984. [S1 L521]
+  [limit] 本章只此一条书目行；仅 1 条证据，判读按 partial。
+  --- evd-keen-wasserman-latin-america-001 [bibliographic_boundary @ L521] 引文: Keen, Benjamin and Mark Wasserman. A Short History of Latin America, 2nd ed. Boston: Houghton Mifflin, 1984.
+
+########## de-schweinitz-british-india (德·施韦尼茨《英属印度的兴衰》) [publication] ##########
+  [字段 bibliographic_boundary] de Schweinitz Jr., Karl. The Rise and Fall of British India: Imperialism as Inequality. London and New York: Methuen, 1983. [S1 L539]
+  [limit] 本章只此一条书目行；仅 1 条证据，判读按 partial。
+  --- evd-de-schweinitz-british-india-001 [bibliographic_boundary @ L539] 引文: de Schweinitz Jr., Karl. The Rise and Fall of British India: Imperialism as Inequality. London and New York: Methuen, 1983.
+
+########## beurdeley-chinese-furniture (伯德莱《中国家具》) [publication] ##########
+  [字段 bibliographic_boundary] Beurdeley, Michael. Chinese Furniture. Translated by Katherine Watson. Tokyo, New York, San Francisco: Kodansha International, 1979. [S1 L551]
+  [limit] 本章只此一条书目行；仅 1 条证据，判读按 partial。
+  --- evd-beurdeley-chinese-furniture-001 [bibliographic_boundary @ L551] 引文: Beurdeley, Michael. Chinese Furniture. Translated by Katherine Watson. Tokyo, New York, San Francisco: Kodansha International, 1979.
+
+########## clunas-chinese-furniture (柯律格《中国家具》) [publication] ##########
+  [字段 bibliographic_boundary] Clunas, Craig. Chinese Furniture. London: Victoria and Albert Museum, 1988. [S1 L553]
+  [limit] 本章只此一条书目行；仅 1 条证据，判读按 partial。
+  --- evd-clunas-chinese-furniture-001 [bibliographic_boundary @ L553] 引文: Clunas, Craig. Chinese Furniture. London: Victoria and Albert Museum, 1988.
+
+########## christensen-east-asian-printing (克里斯滕森〈东亚印刷传统是否影响欧洲文艺复兴〉) [publication] ##########
+  [字段 bibliographic_boundary] Christensen, Thomas, “Did East Asian Printing Traditions Influence the European Renaissance?,” http://www.rightreading.com (accessed November 28, 2011). [S1 L569]
+  [limit] 本章未给该文论点与篇幅；仅 1 条证据，判读按 partial。
+  --- evd-christensen-east-asian-printing-001 [bibliographic_boundary @ L569] 引文: Christensen, Thomas, “Did East Asian Printing Traditions Influence the European Renaissance?,” http://www.rightreading.com (accessed November 28, 2011).

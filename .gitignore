@@ -8,4 +8,4 @@ Thumbs.db
 .workbuddy/
 
 # 受版权保护的原书 OCR 语料：仅本地持有，不随公开仓库发布
-02-sources/**/original.md
+系统源码/02-sources/**/original.md

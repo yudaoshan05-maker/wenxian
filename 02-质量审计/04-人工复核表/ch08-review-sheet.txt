@@ -1,0 +1,1282 @@
+
+########## industrial-revolution (工业革命) [concept] ##########
+  [字段 thesis] 工业革命对于大规模生产体系的建成发挥了重要作用 [S1 L5]
+  [字段 constitutive_terms] 新能源、可工业化应用的发明以及工厂生产系统 [S1 L5]
+  [字段 context] 工业革命发源于英国 [S1 L5]
+  [字段 evolution] 从1760年延续至大约1830年 [S1 L5]
+  [字段 critique] 这些做法最终的结果都是引火烧身 [S1 L19]
+  [limit] 本章给的是设计史叙述口径，不作经济史分期定论；「最终传向世界各地」未给路径与年代，不外推。
+  --- evd-industrial-revolution-001 [thesis @ L5] 引文: 工业革命对于大规模生产体系的建成发挥了重要作用
+  --- evd-industrial-revolution-002 [constitutive_terms @ L5] 引文: 新能源、可工业化应用的发明以及工厂生产系统
+  --- evd-industrial-revolution-003 [context @ L5] 引文: 工业革命发源于英国
+  --- evd-industrial-revolution-004 [evolution @ L5] 引文: 从1760年延续至大约1830年
+  --- evd-industrial-revolution-005 [critique @ L19] 引文: 这些做法最终的结果都是引火烧身
+
+########## abraham-darby (亚布拉罕·达比) [person] ##########
+  [字段 birth_death] 达比（1678—1717年） [S1 L7]
+  [字段 occupation] 英国铁匠达比 [S1 L7]
+  [字段 contribution_scope] 亚布拉罕·达比（Abraham Darby）首次在高炉中使用焦炭提炼铁矿石 [S1 L5]
+  [字段 associated_institutions] 什罗普郡煤溪谷（Coalbrookdale） [S1 L7]
+  [limit] L7 在「成功地从烧」处断行，后文不在本行；不补断句、不据图注扩展其发明谱系。
+  --- evd-abraham-darby-001 [birth_death @ L7] 引文: 达比（1678—1717年）
+  --- evd-abraham-darby-002 [occupation @ L7] 引文: 英国铁匠达比
+  --- evd-abraham-darby-003 [contribution_scope @ L5] 引文: 亚布拉罕·达比（Abraham Darby）首次在高炉中使用焦炭提炼铁矿石
+  --- evd-abraham-darby-004 [associated_institutions @ L7] 引文: 什罗普郡煤溪谷（Coalbrookdale）
+
+########## thomas-newcomen (托马斯·纽克曼) [person] ##########
+  [字段 birth_death] 托马斯·纽克曼（Thomas Newcomen, 1663—1729年） [S1 L13]
+  [字段 occupation] 作为一名铁匠和五金商 [S1 L13]
+  [字段 contribution_scope] 发明了一种原始的抽水机 [S1 L13]
+  [字段 representative_works] 之后经詹姆斯·瓦特（1736—1819年）改良成为一种性能更好的机器 [S1 L13]
+  [limit] 本章未给抽水机的结构图、安装地点或专利材料；「原始」是本章措辞，不外推技术史评价。
+  --- evd-thomas-newcomen-001 [birth_death @ L13] 引文: 托马斯·纽克曼（Thomas Newcomen, 1663—1729年）
+  --- evd-thomas-newcomen-002 [occupation @ L13] 引文: 作为一名铁匠和五金商
+  --- evd-thomas-newcomen-003 [contribution_scope @ L13] 引文: 发明了一种原始的抽水机
+  --- evd-thomas-newcomen-004 [representative_works @ L13] 引文: 之后经詹姆斯·瓦特（1736—1819年）改良成为一种性能更好的机器
+
+########## james-watt (詹姆斯·瓦特) [person] ##########
+  [字段 birth_death] 詹姆斯·瓦特（1736—1819年） [S1 L13]
+  [字段 contribution_scope] 改良成为一种性能更好的机器 [S1 L13]
+  [字段 associated_institutions] 并在与企业家马修·博尔顿（Mathew Boulton, 1728—1809年）合作下成功将其推向市场 [S1 L13]
+  [字段 representative_works] 1787年，瓦特和博尔顿的蒸汽机开始为棉纺织厂提供动力 [S1 L15]
+  [字段 contribution_scope] 他不认同瓦特对于“强力蒸汽”的抵制 [S1 L23]
+  [limit] 本章未给瓦特专利文本或机器图纸；「固定式引擎」的比较见 L25，只作本章对照，不作技术史定论。
+  --- evd-james-watt-001 [birth_death @ L13] 引文: 詹姆斯·瓦特（1736—1819年）
+  --- evd-james-watt-002 [contribution_scope @ L13] 引文: 改良成为一种性能更好的机器
+  --- evd-james-watt-003 [associated_institutions @ L13] 引文: 并在与企业家马修·博尔顿（Mathew Boulton, 1728—1809年）合作下成功将其推向市场
+  --- evd-james-watt-004 [representative_works @ L15] 引文: 1787年，瓦特和博尔顿的蒸汽机开始为棉纺织厂提供动力
+  --- evd-james-watt-005 [contribution_scope @ L23] 引文: 他不认同瓦特对于“强力蒸汽”的抵制
+
+########## jenny-spinning-machine (珍妮纺纱机) [work] ##########
+  [字段 title_original] 珍妮纺纱机 [S1 L15]
+  [字段 creator] 詹姆斯·哈格里夫斯（James Hargreave, 1720—1778年）1764年发明的珍妮纺纱机 [S1 L15]
+  [字段 year] 1764年发明的珍妮纺纱机 [S1 L15]
+  [字段 format] 在转轮上添加几根纺锤 [S1 L15]
+  [字段 what_it_encodes] 它不需要机械动力就能够让一个工人完成之前数个工人的工作 [S1 L15]
+  [limit] 图 8.01 图注只作图版指认；本章未给纺锤数量或保存地点，名字按原文照录，不改写为常用译名。
+  --- evd-jenny-spinning-machine-001 [title_original @ L15] 引文: 珍妮纺纱机
+  --- evd-jenny-spinning-machine-002 [creator @ L15] 引文: 詹姆斯·哈格里夫斯（James Hargreave, 1720—1778年）1764年发明的珍妮纺纱机
+  --- evd-jenny-spinning-machine-003 [year @ L15] 引文: 1764年发明的珍妮纺纱机
+  --- evd-jenny-spinning-machine-004 [format @ L15] 引文: 在转轮上添加几根纺锤
+  --- evd-jenny-spinning-machine-005 [what_it_encodes @ L15] 引文: 它不需要机械动力就能够让一个工人完成之前数个工人的工作
+
+########## richard-arkwright (理查德·阿克莱特) [person] ##########
+  [字段 birth_death] 理查德·阿克莱特（Richard Arkwright, 1732—1792年） [S1 L15]
+  [字段 contribution_scope] 发明的依靠水力驱动的水力纺纱机更为高效 [S1 L15]
+  [字段 representative_works] 通过经营数个纺织工厂来供应各种纺织制品 [S1 L15]
+  [字段 contribution_scope] 据推测，阿克莱特很可能不是纺织机械的发明人，但从应用推广上来说他是最成功的 [S1 L15]
+  [limit] 「据推测」按原文照录，不转为史实判定；本章未给工厂清单或雇工人数。
+  --- evd-richard-arkwright-001 [birth_death @ L15] 引文: 理查德·阿克莱特（Richard Arkwright, 1732—1792年）
+  --- evd-richard-arkwright-002 [contribution_scope @ L15] 引文: 发明的依靠水力驱动的水力纺纱机更为高效
+  --- evd-richard-arkwright-003 [representative_works @ L15] 引文: 通过经营数个纺织工厂来供应各种纺织制品
+  --- evd-richard-arkwright-004 [contribution_scope @ L15] 引文: 据推测，阿克莱特很可能不是纺织机械的发明人，但从应用推广上来说他是最成功的
+
+########## factory-system (工厂体系) [concept] ##########
+  [字段 thesis] 工厂扩张的规模，其不断地将工人的工作范围进一步细化 [S1 L17]
+  [字段 constitutive_terms] 促进了人力和机械动力的结合 [S1 L17]
+  [字段 context] 工厂体系并不完全是工业革命的首创 [S1 L17]
+  [字段 evolution] 工厂生产扩大的同时也提供了更多的工作机会 [S1 L17]
+  [字段 critique] 最初劳动法的缺位导致儿童不是被送入学校接受教育，而是作为童工被送进工厂工作 [S1 L17]
+  [limit] 本章未给工厂法的条文或实施年代；「并不是首创」是本章判断，不外推为制度史结论。
+  --- evd-factory-system-001 [thesis @ L17] 引文: 工厂扩张的规模，其不断地将工人的工作范围进一步细化
+  --- evd-factory-system-002 [constitutive_terms @ L17] 引文: 促进了人力和机械动力的结合
+  --- evd-factory-system-003 [context @ L17] 引文: 工厂体系并不完全是工业革命的首创
+  --- evd-factory-system-004 [evolution @ L17] 引文: 工厂生产扩大的同时也提供了更多的工作机会
+  --- evd-factory-system-005 [critique @ L17] 引文: 最初劳动法的缺位导致儿童不是被送入学校接受教育，而是作为童工被送进工厂工作
+
+########## wealth-of-nations (《国富论》) [publication] ##########
+  [字段 title_original] 《国富论》（The Wealth of Nations） [S1 L19]
+  [字段 author] 亚当·斯密（Adam Smith） [S1 L19]
+  [字段 publication_year] 1776年，亚当·斯密（Adam Smith）在其开创性的政治经济学著作 [S1 L19]
+  [字段 contents] 称赞自由市场是资本主义这一新经济体系的核心 [S1 L19]
+  [字段 bibliographic_boundary] 肯定建设银行、工厂、运河和铁路等基础设施来促进生产和产品分配的必要性 [S1 L19]
+  [limit] 本章未给出版社、版次或页码；「开创性」是本章评价，不作独立书史判断。
+  --- evd-wealth-of-nations-001 [title_original @ L19] 引文: 《国富论》（The Wealth of Nations）
+  --- evd-wealth-of-nations-002 [author @ L19] 引文: 亚当·斯密（Adam Smith）
+  --- evd-wealth-of-nations-003 [publication_year @ L19] 引文: 1776年，亚当·斯密（Adam Smith）在其开创性的政治经济学著作
+  --- evd-wealth-of-nations-004 [contents @ L19] 引文: 称赞自由市场是资本主义这一新经济体系的核心
+  --- evd-wealth-of-nations-005 [bibliographic_boundary @ L19] 引文: 肯定建设银行、工厂、运河和铁路等基础设施来促进生产和产品分配的必要性
+
+########## consumer-market-britain (英国消费者市场) [concept] ##########
+  [字段 thesis] 各种商品供应能力的极大提高与消费者市场的崛起相伴相生 [S1 L21]
+  [字段 constitutive_terms] 而消费者市场由能够负担得起新衣物、家具或装饰物件的人群组成 [S1 L21]
+  [字段 context] 新消费者群体由崛起的中产阶级组成，其品位基本跟风于贵族和皇室 [S1 L21]
+  [字段 evolution] 为了满足新中产阶级对于家具日益增长的需求 [S1 L71]
+  [limit] 本章未给消费统计或阶层定义；「跟风」是本章概括，不作社会史定论。
+  --- evd-consumer-market-britain-001 [thesis @ L21] 引文: 各种商品供应能力的极大提高与消费者市场的崛起相伴相生
+  --- evd-consumer-market-britain-002 [constitutive_terms @ L21] 引文: 而消费者市场由能够负担得起新衣物、家具或装饰物件的人群组成
+  --- evd-consumer-market-britain-003 [context @ L21] 引文: 新消费者群体由崛起的中产阶级组成，其品位基本跟风于贵族和皇室
+  --- evd-consumer-market-britain-004 [evolution @ L71] 引文: 为了满足新中产阶级对于家具日益增长的需求
+
+########## five-design-roles (工业化初期五种设计角色) [term] ##########
+  [字段 term_original] 在工业化大生产的起始阶段，我们可以确定至少有五种类型 [S1 L21]
+  [字段 definition] 发明家、训练有素的工程师、技工、建筑师和艺术家 [S1 L21]
+  [字段 scope_note] 这并不是一项单个设计师的工作，而是具备不同技能的许多设计师共同完成各类设计工作 [S1 L21]
+  [limit] 本章未给五种角色的训练制度或机构边界；「至少」照录，不扩成固定职业分类。
+  --- evd-five-design-roles-001 [term_original @ L21] 引文: 在工业化大生产的起始阶段，我们可以确定至少有五种类型
+  --- evd-five-design-roles-002 [definition @ L21] 引文: 发明家、训练有素的工程师、技工、建筑师和艺术家
+  --- evd-five-design-roles-003 [scope_note @ L21] 引文: 这并不是一项单个设计师的工作，而是具备不同技能的许多设计师共同完成各类设计工作
+
+########## richard-trevithick (理查德·特里维西克) [person] ##########
+  [字段 birth_death] 理查德·特里维西克（Richard Trevithick, 1771—1833年） [S1 L23]
+  [字段 education] 特里维西克几乎不识字 [S1 L23]
+  [字段 contribution_scope] 在气缸中释放高压蒸汽的方式让他建成了一种更小、更轻且不损失动能的新式引擎 [S1 L23]
+  [字段 representative_works] 1803年，他在南威尔士的潘尼达伦铁矿场（Penydaren Ironworks）建造了世界上第一台铁路蒸汽机车头 [S1 L23]
+  [字段 contribution_scope] 他更注重机车的技术性能而非其外观 [S1 L25]
+  [limit] 「世界上第一台」是本章措辞，未给独立技术史核定；「谁能抓住我号」书名按原文照录，不另建卡。
+  --- evd-richard-trevithick-001 [birth_death @ L23] 引文: 理查德·特里维西克（Richard Trevithick, 1771—1833年）
+  --- evd-richard-trevithick-002 [education @ L23] 引文: 特里维西克几乎不识字
+  --- evd-richard-trevithick-003 [contribution_scope @ L23] 引文: 在气缸中释放高压蒸汽的方式让他建成了一种更小、更轻且不损失动能的新式引擎
+  --- evd-richard-trevithick-004 [representative_works @ L23] 引文: 1803年，他在南威尔士的潘尼达伦铁矿场（Penydaren Ironworks）建造了世界上第一台铁路蒸汽机车头
+  --- evd-richard-trevithick-005 [contribution_scope @ L25] 引文: 他更注重机车的技术性能而非其外观
+
+########## george-stephenson (乔治·史蒂芬孙) [person] ##########
+  [字段 birth_death] 乔治·史蒂芬孙（George Stephenson, 1781—1848年） [S1 L23]
+  [字段 education] 乔治·史蒂芬孙缺乏机械和工程学的正式训练 [S1 L31]
+  [字段 associated_institutions] 在基林沃思（Killingworth）矿场，史蒂芬孙作为首席机械师获准制造了几台实验性的机车 [S1 L31]
+  [字段 contribution_scope] 1825年，斯托克顿－达灵顿铁路成为世界上第一条货运和客运铁路 [S1 L31]
+  [字段 representative_works] 1829年，他和儿子罗伯特（Robert）一起推出了新式机车“火箭号”（Rocket） [S1 L31]
+  [limit] 本章未给其全部铁路项目清单；L41 与布鲁内尔的社会条件对比只作本章叙述，不外推为个人能力评价。
+  --- evd-george-stephenson-001 [birth_death @ L23] 引文: 乔治·史蒂芬孙（George Stephenson, 1781—1848年）
+  --- evd-george-stephenson-002 [education @ L31] 引文: 乔治·史蒂芬孙缺乏机械和工程学的正式训练
+  --- evd-george-stephenson-003 [associated_institutions @ L31] 引文: 在基林沃思（Killingworth）矿场，史蒂芬孙作为首席机械师获准制造了几台实验性的机车
+  --- evd-george-stephenson-004 [contribution_scope @ L31] 引文: 1825年，斯托克顿－达灵顿铁路成为世界上第一条货运和客运铁路
+  --- evd-george-stephenson-005 [representative_works @ L31] 引文: 1829年，他和儿子罗伯特（Robert）一起推出了新式机车“火箭号”（Rocket）
+
+########## rocket-locomotive (「火箭号」机车) [work] ##########
+  [字段 title_original] 新式机车“火箭号”（Rocket） [S1 L31]
+  [字段 creator] 他和儿子罗伯特（Robert）一起推出了新式机车 [S1 L31]
+  [字段 year] 1829年 [S1 L31]
+  [字段 what_it_encodes] 并以每小时36英里的速度赢得了这条线路的竞争 [S1 L31]
+  [limit] 本章未给机车结构图或现存馆藏；速度是本章给出的竞赛结果，不作工程性能核定。
+  --- evd-rocket-locomotive-001 [title_original @ L31] 引文: 新式机车“火箭号”（Rocket）
+  --- evd-rocket-locomotive-002 [creator @ L31] 引文: 他和儿子罗伯特（Robert）一起推出了新式机车
+  --- evd-rocket-locomotive-003 [year @ L31] 引文: 1829年
+  --- evd-rocket-locomotive-004 [what_it_encodes @ L31] 引文: 并以每小时36英里的速度赢得了这条线路的竞争
+
+########## society-of-arts (英国艺术协会) [institution] ##########
+  [字段 official_name] 英国艺术协会（the Society of Arts） [S1 L35]
+  [字段 institution_type] 并希望以奖励新点子的方式孵化新发明 [S1 L35]
+  [字段 active_period] 早在1754年 [S1 L35]
+  [字段 collections] 成立的六个委员会分别提名农业、制造业和贸易等不同领域的获奖者 [S1 L35]
+  [字段 publishing_roles] 新创意以宣传册或文章形式进行发表，并且将新发明的图像以美柔汀（mezzotint）版画的样式排列 [S1 L35]
+  [limit] 本章未给协会章程、会员名册或奖项清单；「孵化」是本章措辞，不作制度史评价。
+  --- evd-society-of-arts-001 [official_name @ L35] 引文: 英国艺术协会（the Society of Arts）
+  --- evd-society-of-arts-002 [institution_type @ L35] 引文: 并希望以奖励新点子的方式孵化新发明
+  --- evd-society-of-arts-003 [active_period @ L35] 引文: 早在1754年
+  --- evd-society-of-arts-004 [collections @ L35] 引文: 成立的六个委员会分别提名农业、制造业和贸易等不同领域的获奖者
+  --- evd-society-of-arts-005 [publishing_roles @ L35] 引文: 新创意以宣传册或文章形式进行发表，并且将新发明的图像以美柔汀（mezzotint）版画的样式排列
+
+########## london-mechanics-institute (伦敦机械学院) [institution] ##########
+  [字段 official_name] 伦敦机械学院（London Mechanics Institute） [S1 L37]
+  [字段 institution_type] 致力于向工人阶层推广机械艺术 [S1 L37]
+  [字段 active_period] 1823年末 [S1 L37]
+  [字段 collections] 他们提供了关于科学原理和实用艺术的讲座及短期课程，并且设立图书馆、维护各种机械模型以激发新的研究 [S1 L37]
+  [字段 publishing_roles] 到了1841年，英国成立了七百多家类似的机构 [S1 L37]
+  [limit] 本章未给校址、课程表或七百多家的名录；「培养出创新精神」是本章判断，不作因果定论。
+  --- evd-london-mechanics-institute-001 [official_name @ L37] 引文: 伦敦机械学院（London Mechanics Institute）
+  --- evd-london-mechanics-institute-002 [institution_type @ L37] 引文: 致力于向工人阶层推广机械艺术
+  --- evd-london-mechanics-institute-003 [active_period @ L37] 引文: 1823年末
+  --- evd-london-mechanics-institute-004 [collections @ L37] 引文: 他们提供了关于科学原理和实用艺术的讲座及短期课程，并且设立图书馆、维护各种机械模型以激发新的研究
+  --- evd-london-mechanics-institute-005 [publishing_roles @ L37] 引文: 到了1841年，英国成立了七百多家类似的机构
+
+########## isambard-brunel (伊桑巴德·金德姆·布鲁内尔) [person] ##########
+  [字段 birth_death] 伊桑巴德·金德姆·布鲁内尔（Isambard Kingdom Brunel, 1806—1859年） [S1 L39]
+  [字段 education] 他是在父亲的指导下接受了大部分工程训练 [S1 L39]
+  [字段 occupation] 作为工程师马克·伊桑巴德·布鲁内尔（Marc Isambard Brunel, 1769—1849年）之子 [S1 L39]
+  [字段 contribution_scope] 1833年，他作为英国大西部铁路线（the Great Britain Western Railway）项目首席工程师引入了宽轨铁道 [S1 L39]
+  [字段 representative_works] 1843年，他设计的另一艘船只“大不列颠号”（the Great Britain） [S1 L43]
+  [limit] 本章未给其全部项目清单；L41 的社会条件对比按原文照录，不外推为个人能力高下。
+  --- evd-isambard-brunel-001 [birth_death @ L39] 引文: 伊桑巴德·金德姆·布鲁内尔（Isambard Kingdom Brunel, 1806—1859年）
+  --- evd-isambard-brunel-002 [education @ L39] 引文: 他是在父亲的指导下接受了大部分工程训练
+  --- evd-isambard-brunel-003 [occupation @ L39] 引文: 作为工程师马克·伊桑巴德·布鲁内尔（Marc Isambard Brunel, 1769—1849年）之子
+  --- evd-isambard-brunel-004 [contribution_scope @ L39] 引文: 1833年，他作为英国大西部铁路线（the Great Britain Western Railway）项目首席工程师引入了宽轨铁道
+  --- evd-isambard-brunel-005 [representative_works @ L43] 引文: 1843年，他设计的另一艘船只“大不列颠号”（the Great Britain）
+
+########## great-britain-ship (「大不列颠号」) [work] ##########
+  [字段 title_original] “大不列颠号”（the Great Britain） [S1 L43]
+  [字段 year] 1843年 [S1 L43]
+  [字段 creator] 他设计的另一艘船只 [S1 L43]
+  [字段 medium] 一是用钢铁取代木材建造船只 [S1 L43]
+  [字段 what_it_encodes] 二是首次在大型船舶上安装螺旋桨进行驱动 [S1 L43]
+  [limit] 「两项变革」与「首次」均为本章措辞；本章未给图纸、吨位或收藏地，图 8.03 图注只作图版指认。
+  --- evd-great-britain-ship-001 [title_original @ L43] 引文: “大不列颠号”（the Great Britain）
+  --- evd-great-britain-ship-002 [year @ L43] 引文: 1843年
+  --- evd-great-britain-ship-003 [creator @ L43] 引文: 他设计的另一艘船只
+  --- evd-great-britain-ship-004 [medium @ L43] 引文: 一是用钢铁取代木材建造船只
+  --- evd-great-britain-ship-005 [what_it_encodes @ L43] 引文: 二是首次在大型船舶上安装螺旋桨进行驱动
+
+########## clifton-suspension-bridge (克里夫顿吊桥) [building] ##########
+  [字段 building_type] 克里夫顿吊桥（Clifton Suspension Bridge） [S1 L45]
+  [字段 commissioner] 布鲁内尔设计的克里夫顿吊桥 [S1 L45]
+  [字段 structure] 其塔楼的灵感来源于埃及纪念性建筑 [S1 L45]
+  [limit] 本章未给建造年代、跨度、材料或现状；「一个特例」按原文照录，不作建筑史比较。
+  --- evd-clifton-suspension-bridge-001 [building_type @ L45] 引文: 克里夫顿吊桥（Clifton Suspension Bridge）
+  --- evd-clifton-suspension-bridge-002 [commissioner @ L45] 引文: 布鲁内尔设计的克里夫顿吊桥
+  --- evd-clifton-suspension-bridge-003 [structure @ L45] 引文: 其塔楼的灵感来源于埃及纪念性建筑
+
+########## boulton-watt-partnership (博尔顿—瓦特合作) [institution] ##########
+  [字段 official_name] 他和詹姆斯·瓦特在1775年成为合作伙伴 [S1 L83]
+  [字段 active_period] 1775年 [S1 L83]
+  [字段 institution_type] 在预见到未来对于蒸汽动力的需求不断上升的情况下 [S1 L83]
+  [字段 publishing_roles] 并于1782年将所有的精力和资源投入到蒸汽机的改良和销售中 [S1 L83]
+  [limit] 本章未给合伙契约、出资比例或公司注册名；字段名 `publishing_roles` 在此宽义记商业化角色，判读时按证面边界标注。
+  --- evd-boulton-watt-partnership-001 [official_name @ L83] 引文: 他和詹姆斯·瓦特在1775年成为合作伙伴
+  --- evd-boulton-watt-partnership-002 [active_period @ L83] 引文: 1775年
+  --- evd-boulton-watt-partnership-003 [institution_type @ L83] 引文: 在预见到未来对于蒸汽动力的需求不断上升的情况下
+  --- evd-boulton-watt-partnership-004 [publishing_roles @ L83] 引文: 并于1782年将所有的精力和资源投入到蒸汽机的改良和销售中
+
+########## neo-classicism (新古典主义风格) [term] ##########
+  [字段 term_original] 其中最为流行的一种是新古典主义风格（Neo-Classicism） [S1 L55]
+  [字段 definition] 他融合了自己对罗马考古、法国饰品和意大利文艺复兴装饰的综合，创建了新古典主义风格 [S1 L57]
+  [字段 scope_note] 随后被中产阶级市场逐步接受并得到广泛应用 [S1 L55]
+  [字段 related_terms] 亚当内饰风格的标志性特点是，即便是最细微的细节也都统一于整体设计框架之中 [S1 L59]
+  [limit] 本章未给该风格的完整谱系；肯特混搭未广传与亚当版本流行均为本章叙述，不作风格史定论。
+  --- evd-neo-classicism-001 [term_original @ L55] 引文: 其中最为流行的一种是新古典主义风格（Neo-Classicism）
+  --- evd-neo-classicism-002 [definition @ L57] 引文: 他融合了自己对罗马考古、法国饰品和意大利文艺复兴装饰的综合，创建了新古典主义风格
+  --- evd-neo-classicism-003 [scope_note @ L55] 引文: 随后被中产阶级市场逐步接受并得到广泛应用
+  --- evd-neo-classicism-004 [related_terms @ L59] 引文: 亚当内饰风格的标志性特点是，即便是最细微的细节也都统一于整体设计框架之中
+
+########## robert-adam (罗伯特·亚当) [person] ##########
+  [字段 birth_death] 建筑师罗伯特·亚当（Robert Adam, 1728—1792年） [S1 L55]
+  [字段 education] 他已经游历完欧洲的部分大陆 [S1 L57]
+  [字段 occupation] 亚当同时也设计家具和陶器，他将人文知识带入自己的工艺 [S1 L57]
+  [字段 contribution_scope] 他融合了自己对罗马考古、法国饰品和意大利文艺复兴装饰的综合 [S1 L57]
+  [字段 representative_works] 亚当操刀了如塞昂宫（Syon House）和奥斯特利庄园（Osterley Park）的项目 [S1 L59]
+  [limit] 本章未给建筑图纸或完整作品目录；「真正古迹的坚实基础之上」是亚当自述，按原文照录。
+  --- evd-robert-adam-001 [birth_death @ L55] 引文: 建筑师罗伯特·亚当（Robert Adam, 1728—1792年）
+  --- evd-robert-adam-002 [education @ L57] 引文: 他已经游历完欧洲的部分大陆
+  --- evd-robert-adam-003 [occupation @ L57] 引文: 亚当同时也设计家具和陶器，他将人文知识带入自己的工艺
+  --- evd-robert-adam-004 [contribution_scope @ L57] 引文: 他融合了自己对罗马考古、法国饰品和意大利文艺复兴装饰的综合
+  --- evd-robert-adam-005 [representative_works @ L59] 引文: 亚当操刀了如塞昂宫（Syon House）和奥斯特利庄园（Osterley Park）的项目
+
+########## thomas-chippendale (托马斯·齐本德尔) [person] ##########
+  [字段 birth_death] 托马斯·齐本德尔（1718—1779年）原先的风格 [S1 L69]
+  [字段 contribution_scope] 1754年，他发表了著名的宣传册《绅士与木匠指导》（Gentleman and Cabinet-Maker's Director） [S1 L69]
+  [字段 representative_works] 18世纪60年代以来，齐本德尔与乔治·赫波怀特（George Hepplewhite）以及其他家具制造商所做的相同，他们都将采用罗伯特·亚当的新古典风格作为特色 [S1 L69]
+  [字段 contribution_scope] 与其他大型家具工坊主一样，齐本德尔的角色更偏向经理人而非制造者，而且其本人也并不负责所有设计工作 [S1 L69]
+  [limit] 本章未给工坊名册或家具实物清单；图 8.04 图注只作图版指认，不据其认定设计者。
+  --- evd-thomas-chippendale-001 [birth_death @ L69] 引文: 托马斯·齐本德尔（1718—1779年）原先的风格
+  --- evd-thomas-chippendale-002 [contribution_scope @ L69] 引文: 1754年，他发表了著名的宣传册《绅士与木匠指导》（Gentleman and Cabinet-Maker's Director）
+  --- evd-thomas-chippendale-003 [representative_works @ L69] 引文: 18世纪60年代以来，齐本德尔与乔治·赫波怀特（George Hepplewhite）以及其他家具制造商所做的相同，他们都将采用罗伯特·亚当的新古典风格作为特色
+  --- evd-thomas-chippendale-004 [contribution_scope @ L69] 引文: 与其他大型家具工坊主一样，齐本德尔的角色更偏向经理人而非制造者，而且其本人也并不负责所有设计工作
+
+########## gentleman-cabinet-maker-director (《绅士与木匠指导》) [publication] ##########
+  [字段 title_original] 《绅士与木匠指导》（Gentleman and Cabinet-Maker's Director） [S1 L69]
+  [字段 author] 托马斯·齐本德尔（1718—1779年） [S1 L69]
+  [字段 publication_year] 1754年，他发表了著名的宣传册 [S1 L69]
+  [字段 contents] 向公众介绍了数百件风格各异的本土家具 [S1 L69]
+  [字段 bibliographic_boundary] 一期《指导》在法国出版后，欧洲大陆形成了一股时尚潮流，并使齐本德尔的出口业务稳步成长 [S1 L69]
+  [limit] 本章未给版次、页数或馆藏；「宣传册」是本章用词，不按期刊处理。
+  --- evd-gentleman-cabinet-maker-director-001 [title_original @ L69] 引文: 《绅士与木匠指导》（Gentleman and Cabinet-Maker's Director）
+  --- evd-gentleman-cabinet-maker-director-002 [author @ L69] 引文: 托马斯·齐本德尔（1718—1779年）
+  --- evd-gentleman-cabinet-maker-director-003 [publication_year @ L69] 引文: 1754年，他发表了著名的宣传册
+  --- evd-gentleman-cabinet-maker-director-004 [contents @ L69] 引文: 向公众介绍了数百件风格各异的本土家具
+  --- evd-gentleman-cabinet-maker-director-005 [bibliographic_boundary @ L69] 引文: 一期《指导》在法国出版后，欧洲大陆形成了一股时尚潮流，并使齐本德尔的出口业务稳步成长
+
+########## chinoiserie (中国风) [term] ##########
+  [字段 term_original] 也就是为人们所熟知的“中国风”（Chinoiserie） [S1 L63]
+  [字段 definition] 这种“中国风”只是些中国生活或者建筑元素及龙图像简单而老套地呈现在颇为沉重的英式家具上（图8.04） [S1 L63]
+  [字段 scope_note] 与哥特式风格家具类似，在中国风格启发下设计的家具和中国的关系并不大 [S1 L63]
+  [字段 related_terms] 销往英国的中国瓷器很可能进一步推动了此设计风格的发展 [S1 L63]
+  [limit] 「很可能」照录，不作传播史因果定论；图 8.04 图注只作图版指认，不据其认定实物作者归属。
+  --- evd-chinoiserie-001 [term_original @ L63] 引文: 也就是为人们所熟知的“中国风”（Chinoiserie）
+  --- evd-chinoiserie-002 [definition @ L63] 引文: 这种“中国风”只是些中国生活或者建筑元素及龙图像简单而老套地呈现在颇为沉重的英式家具上（图8.04）
+  --- evd-chinoiserie-003 [scope_note @ L63] 引文: 与哥特式风格家具类似，在中国风格启发下设计的家具和中国的关系并不大
+  --- evd-chinoiserie-004 [related_terms @ L63] 引文: 销往英国的中国瓷器很可能进一步推动了此设计风格的发展
+
+########## boulton-fothergill-firm (博尔顿—福瑟吉尔公司) [institution] ##########
+  [字段 official_name] 马修·博尔顿在伯明翰（Birmingham, 1728—1809年）生产各式镀金或镀银产品的公司 [S1 L71]
+  [字段 active_period] 他与约翰·福瑟吉尔（John Fothergill, 1730—1782年）于1762年成立了合伙公司 [S1 L73]
+  [字段 institution_type] 到了1750年，伯明翰成为纽扣、带扣、扣钩等金属“小玩意儿”的生产中心 [S1 L73]
+  [字段 collections] 1766年，他与福瑟吉尔所办的工厂将水车驱动的省力机械与劳动分工结合起来，后者组织起600多名工人协同作业并明晰各自的分工 [S1 L73]
+  [字段 publishing_roles] 博尔顿努力用装饰瓶、瓷罐、茶壶等产品扩张生产线来满足英国人的“古风品位”（antique taste） [S1 L77]
+  [limit] 本章未给公司注册名、账册或产品目录原件；「600 多人」是本章给出的规模，不作独立核定。
+  --- evd-boulton-fothergill-firm-001 [official_name @ L71] 引文: 马修·博尔顿在伯明翰（Birmingham, 1728—1809年）生产各式镀金或镀银产品的公司
+  --- evd-boulton-fothergill-firm-002 [active_period @ L73] 引文: 他与约翰·福瑟吉尔（John Fothergill, 1730—1782年）于1762年成立了合伙公司
+  --- evd-boulton-fothergill-firm-003 [institution_type @ L73] 引文: 到了1750年，伯明翰成为纽扣、带扣、扣钩等金属“小玩意儿”的生产中心
+  --- evd-boulton-fothergill-firm-004 [collections @ L73] 引文: 1766年，他与福瑟吉尔所办的工厂将水车驱动的省力机械与劳动分工结合起来，后者组织起600多名工人协同作业并明晰各自的分工
+  --- evd-boulton-fothergill-firm-005 [publishing_roles @ L77] 引文: 博尔顿努力用装饰瓶、瓷罐、茶壶等产品扩张生产线来满足英国人的“古风品位”（antique taste）
+
+########## ormolu-gilding (仿金镀金工艺) [procedure] ##########
+  [字段 action_name] 仿金镀金工艺（ormolu） [S1 L75]
+  [字段 inputs] 青铜或黄铜等较为廉价的金属 [S1 L75]
+  [字段 process_steps] 这种技艺是将青铜或黄铜等较为廉价的金属外层镀上金和水银混合物 [S1 L75]
+  [字段 outputs] 大规模生产镀金装饰底座和其他产品 [S1 L75]
+  [limit] 本章未给配方比例、工时或毒性防护；「第一人」按本章措辞照录，不作工艺史核定。
+  --- evd-ormolu-gilding-001 [action_name @ L75] 引文: 仿金镀金工艺（ormolu）
+  --- evd-ormolu-gilding-002 [inputs @ L75] 引文: 青铜或黄铜等较为廉价的金属
+  --- evd-ormolu-gilding-003 [process_steps @ L75] 引文: 这种技艺是将青铜或黄铜等较为廉价的金属外层镀上金和水银混合物
+  --- evd-ormolu-gilding-004 [outputs @ L75] 引文: 大规模生产镀金装饰底座和其他产品
+
+########## josiah-wedgwood (约书亚·威治伍德) [person] ##########
+  [字段 birth_death] 约书亚·威治伍德（1730—1795 年） [S1 L85]
+  [字段 occupation] 其产品大部分是陶器而非金属器 [S1 L85]
+  [字段 contribution_scope] 全力实现其理想中的“制造不会犯错的机器工人”（to make such Machines of the Men as cannot Err） [S1 L89]
+  [字段 representative_works] 其中特别值得注意的是可以用来仿制希腊花瓶的黑色玄武岩炻器以及一种形似素瓷的白色材料点缀在流行的淡蓝色或深色调等多种颜色之中的碧玉细炻器 [S1 L91]
+  [字段 contribution_scope] 从这个角度来说，威治伍德既是设计的消费者，亦是消费的设计者 [S1 L101]
+  [limit] 本章未给工厂账册或全部产品清单；博尔顿称其为「英国第一制造商」是本章转述，不作排名定论。
+  --- evd-josiah-wedgwood-001 [birth_death @ L85] 引文: 约书亚·威治伍德（1730—1795 年）
+  --- evd-josiah-wedgwood-002 [occupation @ L85] 引文: 其产品大部分是陶器而非金属器
+  --- evd-josiah-wedgwood-003 [contribution_scope @ L89] 引文: 全力实现其理想中的“制造不会犯错的机器工人”（to make such Machines of the Men as cannot Err）
+  --- evd-josiah-wedgwood-004 [representative_works @ L91] 引文: 其中特别值得注意的是可以用来仿制希腊花瓶的黑色玄武岩炻器以及一种形似素瓷的白色材料点缀在流行的淡蓝色或深色调等多种颜色之中的碧玉细炻器
+  --- evd-josiah-wedgwood-005 [contribution_scope @ L101] 引文: 从这个角度来说，威治伍德既是设计的消费者，亦是消费的设计者
+
+########## queens-ware (王后御用陶器) [work] ##########
+  [字段 title_original] “王后御用陶器”（Queen's Ware） [S1 L89]
+  [字段 creator] 其米色陶器受到了乔治三世（King George III）的妻子夏洛特王后（Queen Charlotte）的资助 [S1 L89]
+  [字段 what_it_encodes] 作为一种结实耐用的产品，它发掘出了巨大的英国和海外市场 [S1 L89]
+  [字段 collection] 并成为威治伍德“实用器皿”的首选获得推荐 [S1 L89]
+  [limit] 本章未给器型清单、胎釉配方或馆藏编号；「首选获得推荐」按原文照录，不改写语法。
+  --- evd-queens-ware-001 [title_original @ L89] 引文: “王后御用陶器”（Queen's Ware）
+  --- evd-queens-ware-002 [creator @ L89] 引文: 其米色陶器受到了乔治三世（King George III）的妻子夏洛特王后（Queen Charlotte）的资助
+  --- evd-queens-ware-003 [what_it_encodes @ L89] 引文: 作为一种结实耐用的产品，它发掘出了巨大的英国和海外市场
+  --- evd-queens-ware-004 [collection @ L89] 引文: 并成为威治伍德“实用器皿”的首选获得推荐
+
+########## etruria-factory (伊特鲁里亚工厂) [institution] ##########
+  [字段 official_name] 伊特鲁里亚工厂（Etruria） [S1 L93]
+  [字段 location] 威治伍德在斯塔福德郡建立伊特鲁里亚工厂 [S1 L93]
+  [字段 institution_type] 生产装饰器具并最终扩展到了全部产品 [S1 L93]
+  [字段 active_period] “伊特鲁里亚”一名包含了新古典主义的典故 [S1 L93]
+  [字段 publishing_roles] 威治伍德在市场营销方面同样野心勃勃 [S1 L101]
+  [limit] 本章未给建厂年份与雇工数；`active_period` 字段在本卡宽义记名称典故所示年代取向，判读时按证面边界标注。
+  --- evd-etruria-factory-001 [official_name @ L93] 引文: 伊特鲁里亚工厂（Etruria）
+  --- evd-etruria-factory-002 [location @ L93] 引文: 威治伍德在斯塔福德郡建立伊特鲁里亚工厂
+  --- evd-etruria-factory-003 [institution_type @ L93] 引文: 生产装饰器具并最终扩展到了全部产品
+  --- evd-etruria-factory-004 [active_period @ L93] 引文: “伊特鲁里亚”一名包含了新古典主义的典故
+  --- evd-etruria-factory-005 [publishing_roles @ L101] 引文: 威治伍德在市场营销方面同样野心勃勃
+
+########## wedgwood-ornamental-wares (威治伍德装饰器具) [work] ##########
+  [字段 title_original] 黑色玄武岩炻器 [S1 L91]
+  [字段 medium] 一种形似素瓷的白色材料点缀在流行的淡蓝色或深色调等多种颜色之中的碧玉细炻器 [S1 L91]
+  [字段 format] 为了呈现出仿古浮雕的风格，白色的浮雕装饰会在模具中分别制作，然后再与器皿的主体黏合在一起 [S1 L91]
+  [字段 visual_features] 白色的浮雕装饰会在模具中分别制作，然后再与器皿的主体黏合在一起 [S1 L91]
+  [limit] 本章未给单件器物尺寸或馆藏；「仿古浮雕」是本文章法，不外推为古代器物复制。
+  --- evd-wedgwood-ornamental-wares-001 [title_original @ L91] 引文: 黑色玄武岩炻器
+  --- evd-wedgwood-ornamental-wares-002 [medium @ L91] 引文: 一种形似素瓷的白色材料点缀在流行的淡蓝色或深色调等多种颜色之中的碧玉细炻器
+  --- evd-wedgwood-ornamental-wares-003 [format @ L91] 引文: 为了呈现出仿古浮雕的风格，白色的浮雕装饰会在模具中分别制作，然后再与器皿的主体黏合在一起
+  --- evd-wedgwood-ornamental-wares-004 [visual_features @ L91] 引文: 白色的浮雕装饰会在模具中分别制作，然后再与器皿的主体黏合在一起
+
+########## john-flaxman (约翰·弗拉克斯曼) [person] ##########
+  [字段 birth_death] 约翰·弗拉克斯曼（John Flaxman, 1755—1826年） [S1 L95]
+  [字段 occupation] 新古典风格领军画师和镌刻家 [S1 L95]
+  [字段 associated_institutions] 弗拉克斯曼于1775年开始为威治伍德和班特雷工作 [S1 L95]
+  [字段 contribution_scope] 他的工作内容是为威治伍德的新想法提供模具，并将其有效融入多种形式之中 [S1 L95]
+  [字段 representative_works] 弗拉克斯曼还制作了6位希腊缪斯的模型，并将其应用于多种用途 [S1 L95]
+  [limit] 本章未给全部作品目录；「首个项目可能是一组22枚」含「可能」，按原文照录，不确证。
+  --- evd-john-flaxman-001 [birth_death @ L95] 引文: 约翰·弗拉克斯曼（John Flaxman, 1755—1826年）
+  --- evd-john-flaxman-002 [occupation @ L95] 引文: 新古典风格领军画师和镌刻家
+  --- evd-john-flaxman-003 [associated_institutions @ L95] 引文: 弗拉克斯曼于1775年开始为威治伍德和班特雷工作
+  --- evd-john-flaxman-004 [contribution_scope @ L95] 引文: 他的工作内容是为威治伍德的新想法提供模具，并将其有效融入多种形式之中
+  --- evd-john-flaxman-005 [representative_works @ L95] 引文: 弗拉克斯曼还制作了6位希腊缪斯的模型，并将其应用于多种用途
+
+########## dancing-hours (《舞蹈时刻》) [work] ##########
+  [字段 title_original] 《舞蹈时刻》（Dancing Hours，图8.06） [S1 L95]
+  [字段 creator] 弗拉克斯曼的浮雕品 [S1 L95]
+  [字段 visual_features] 基于他临摹的希腊花瓶绘画以及古典题材的古代绘画 [S1 L95]
+  [字段 medium] 如在其《舞蹈时刻》（Dancing Hours，图8.06）中所展示的 [S1 L95]
+  [limit] 本章未给创作年代与材质清单；图 8.06 图注只作图版指认，不据其补写年代。
+  --- evd-dancing-hours-001 [title_original @ L95] 引文: 《舞蹈时刻》（Dancing Hours，图8.06）
+  --- evd-dancing-hours-002 [creator @ L95] 引文: 弗拉克斯曼的浮雕品
+  --- evd-dancing-hours-003 [visual_features @ L95] 引文: 基于他临摹的希腊花瓶绘画以及古典题材的古代绘画
+  --- evd-dancing-hours-004 [medium @ L95] 引文: 如在其《舞蹈时刻》（Dancing Hours，图8.06）中所展示的
+
+########## wedgwood-showroom-catalogue (陈列室与目录接单) [procedure] ##########
+  [字段 action_name] 他令其销售人员在陈列室（彩图21）或者直接通过产品目录接受订单 [S1 L101]
+  [字段 process_steps] 这些订单在伊特鲁里亚工厂中进行装配并寄送给顾客 [S1 L101]
+  [字段 outputs] 相比于生产过量的库存产品的方法 [S1 L101]
+  [字段 quality_checks] 他没有采用低价竞争来回击竞争者，而是专注于公关、质量、产品生产和分销的新模式 [S1 L101]
+  [limit] 字段名 `outputs` 在此记该流程所避免的库存形态，`quality_checks` 记竞争策略，均属宽义用法，判读时按证面边界标注。
+  --- evd-wedgwood-showroom-catalogue-001 [action_name @ L101] 引文: 他令其销售人员在陈列室（彩图21）或者直接通过产品目录接受订单
+  --- evd-wedgwood-showroom-catalogue-002 [process_steps @ L101] 引文: 这些订单在伊特鲁里亚工厂中进行装配并寄送给顾客
+  --- evd-wedgwood-showroom-catalogue-003 [outputs @ L101] 引文: 相比于生产过量的库存产品的方法
+  --- evd-wedgwood-showroom-catalogue-004 [quality_checks @ L101] 引文: 他没有采用低价竞争来回击竞争者，而是专注于公关、质量、产品生产和分销的新模式
+
+########## william-caslon (威廉·卡斯隆) [person] ##########
+  [字段 birth_death] 他在1720年接受了第一份字体设计任务 [S1 L109]
+  [字段 occupation] 卡斯隆的精力主要放在了字体设计上 [S1 L107]
+  [字段 contribution_scope] 卡斯隆1722年左右设计的具有类似罗马正体字外形的“古体字”将英国图书印刷业从早期手工印书的影响中解放出来 [S1 L109]
+  [字段 representative_works] 1734年，卡斯隆的第一份样张用十四种字号展示了他的罗马正体和斜体字，并以此奠定了自己的声誉 [S1 L109]
+  [limit] 本章未给生卒年；图 8.07 书影为卡斯隆样张 OCR，排除取证。
+  --- evd-william-caslon-001 [birth_death @ L109] 引文: 他在1720年接受了第一份字体设计任务
+  --- evd-william-caslon-002 [occupation @ L107] 引文: 卡斯隆的精力主要放在了字体设计上
+  --- evd-william-caslon-003 [contribution_scope @ L109] 引文: 卡斯隆1722年左右设计的具有类似罗马正体字外形的“古体字”将英国图书印刷业从早期手工印书的影响中解放出来
+  --- evd-william-caslon-004 [representative_works @ L109] 引文: 1734年，卡斯隆的第一份样张用十四种字号展示了他的罗马正体和斜体字，并以此奠定了自己的声誉
+
+########## caslon-type (卡斯隆古体字) [term] ##########
+  [字段 term_original] 卡斯隆的字体应归类于“古体字”（Old Style） [S1 L107]
+  [字段 definition] 其字体中笔画的粗细区分不是很明显，若竖直衬线或类似线条与水平笔画相连，则通常以粗弧线连接这些笔画（图8.07） [S1 L107]
+  [字段 scope_note] 1734年，卡斯隆的第一份样张用十四种字号展示了他的罗马正体和斜体字 [S1 L109]
+  [字段 related_terms] 另一方面，巴斯克维尔的字体被认为是“古体字”和现代字体之间的过渡形态 [S1 L107]
+  [limit] 本章未给字模实物或完整字符表；L117–L340 的样张 OCR 为书影，排除取证。
+  --- evd-caslon-type-001 [term_original @ L107] 引文: 卡斯隆的字体应归类于“古体字”（Old Style）
+  --- evd-caslon-type-002 [definition @ L107] 引文: 其字体中笔画的粗细区分不是很明显，若竖直衬线或类似线条与水平笔画相连，则通常以粗弧线连接这些笔画（图8.07）
+  --- evd-caslon-type-003 [scope_note @ L109] 引文: 1734年，卡斯隆的第一份样张用十四种字号展示了他的罗马正体和斜体字
+  --- evd-caslon-type-004 [related_terms @ L107] 引文: 另一方面，巴斯克维尔的字体被认为是“古体字”和现代字体之间的过渡形态
+
+########## john-baskerville (约翰·巴斯克维尔) [person] ##########
+  [字段 occupation] 而巴斯克维尔的兴趣则在于整个印刷的过程 [S1 L107]
+  [字段 associated_institutions] 巴斯克维尔在伯明翰度过了青年时期，他通过生产日式风格的涂漆和装饰物件获得了利润，并借此开设了自己的出版社 [S1 L111]
+  [字段 contribution_scope] 在出版社中，他参与到了印刷流程中的各个步骤，包括高光泽白纸和浓厚黑墨水的改良 [S1 L111]
+  [字段 representative_works] 巴斯克维尔在1763年为剑桥大学刊印的大约50册对开本《圣经》被认为是其代表作 [S1 L113]
+  [字段 contribution_scope] 虽然巴斯克维尔的书籍设计在英国反应平平，但在法国和意大利却引起了热烈反响 [S1 L113]
+  [limit] 本章未给生卒年与出版社正式名称；法国、意大利的反响是本章叙述，未给评论出处。
+  --- evd-john-baskerville-001 [occupation @ L107] 引文: 而巴斯克维尔的兴趣则在于整个印刷的过程
+  --- evd-john-baskerville-002 [associated_institutions @ L111] 引文: 巴斯克维尔在伯明翰度过了青年时期，他通过生产日式风格的涂漆和装饰物件获得了利润，并借此开设了自己的出版社
+  --- evd-john-baskerville-003 [contribution_scope @ L111] 引文: 在出版社中，他参与到了印刷流程中的各个步骤，包括高光泽白纸和浓厚黑墨水的改良
+  --- evd-john-baskerville-004 [representative_works @ L113] 引文: 巴斯克维尔在1763年为剑桥大学刊印的大约50册对开本《圣经》被认为是其代表作
+  --- evd-john-baskerville-005 [contribution_scope @ L113] 引文: 虽然巴斯克维尔的书籍设计在英国反应平平，但在法国和意大利却引起了热烈反响
+
+########## baskerville-virgil-1757 (1757 年维吉尔诗集) [publication] ##########
+  [字段 title_original] 《牧歌》（Bucolica）、《农事诗集》（Georgica）和《埃涅阿斯纪》（et Aeneis） [S1 L111]
+  [字段 author] 罗马田园诗诗人维吉尔（Virgil） [S1 L111]
+  [字段 publication_year] 1757年出版的罗马田园诗诗人维吉尔 [S1 L111]
+  [字段 contents] 巴斯克维尔的版面设计在当时显得极为简单 [S1 L111]
+  [字段 bibliographic_boundary] 他迈向现代图书设计，而有意规避了当时欧洲大陆的主流插图和繁复边框装饰的设计 [S1 L111]
+  [limit] L346–L360 的拉丁文书影 OCR 排除取证；本章未给出版社地址或印数。
+  --- evd-baskerville-virgil-1757-001 [title_original @ L111] 引文: 《牧歌》（Bucolica）、《农事诗集》（Georgica）和《埃涅阿斯纪》（et Aeneis）
+  --- evd-baskerville-virgil-1757-002 [author @ L111] 引文: 罗马田园诗诗人维吉尔（Virgil）
+  --- evd-baskerville-virgil-1757-003 [publication_year @ L111] 引文: 1757年出版的罗马田园诗诗人维吉尔
+  --- evd-baskerville-virgil-1757-004 [contents @ L111] 引文: 巴斯克维尔的版面设计在当时显得极为简单
+  --- evd-baskerville-virgil-1757-005 [bibliographic_boundary @ L111] 引文: 他迈向现代图书设计，而有意规避了当时欧洲大陆的主流插图和繁复边框装饰的设计
+
+########## thomas-bewick (托马斯·比威克) [person] ##########
+  [字段 birth_death] 托马斯·比威克（Thomas Bewick, 1753—1828年） [S1 L115]
+  [字段 occupation] 来自纽卡斯尔的制版工和插画师 [S1 L115]
+  [字段 contribution_scope] 重新将木刻雕版术发扬光大 [S1 L115]
+  [字段 representative_works] 他在1790年出版发行了自己的巨著《四足动物通史》（A General History of Quadrupeds） [S1 L364]
+  [字段 contribution_scope] 本人是一名观鸟爱好者和自然主义者 [S1 L364]
+  [limit] L381 图注与正文图号（图 8.09）只作图版指认；本章未给其学徒合同或作坊账册。
+  --- evd-thomas-bewick-001 [birth_death @ L115] 引文: 托马斯·比威克（Thomas Bewick, 1753—1828年）
+  --- evd-thomas-bewick-002 [occupation @ L115] 引文: 来自纽卡斯尔的制版工和插画师
+  --- evd-thomas-bewick-003 [contribution_scope @ L115] 引文: 重新将木刻雕版术发扬光大
+  --- evd-thomas-bewick-004 [representative_works @ L364] 引文: 他在1790年出版发行了自己的巨著《四足动物通史》（A General History of Quadrupeds）
+  --- evd-thomas-bewick-005 [contribution_scope @ L364] 引文: 本人是一名观鸟爱好者和自然主义者
+
+########## white-line-wood-engraving (白线木刻雕版) [procedure] ##########
+  [字段 action_name] 创造了以微型插图为代表的“白线”（white-line）技艺 [S1 L344]
+  [字段 inputs] 比威克使用土耳其黄杨木制作雕版 [S1 L344]
+  [字段 process_steps] 即用称为“錾刀”的锋利雕刻工具来处理木头粗糙的根部纹路 [S1 L344]
+  [字段 outputs] 使得整个印刷过程只用在凸起的表面印刷一次 [S1 L115]
+  [字段 quality_checks] 这项技巧相比木刻能够呈现出更精细以及更暗的色调，并且印制的图案非常接近铜版印刷和钢雕印刷的效果 [S1 L344]
+  [limit] L105→L342 为跨书影断句，只取 L342 行内片段，不拼接复原；本章未给刀法图或印版实物。
+  --- evd-white-line-wood-engraving-001 [action_name @ L344] 引文: 创造了以微型插图为代表的“白线”（white-line）技艺
+  --- evd-white-line-wood-engraving-002 [inputs @ L344] 引文: 比威克使用土耳其黄杨木制作雕版
+  --- evd-white-line-wood-engraving-003 [process_steps @ L344] 引文: 即用称为“錾刀”的锋利雕刻工具来处理木头粗糙的根部纹路
+  --- evd-white-line-wood-engraving-004 [outputs @ L115] 引文: 使得整个印刷过程只用在凸起的表面印刷一次
+  --- evd-white-line-wood-engraving-005 [quality_checks @ L344] 引文: 这项技巧相比木刻能够呈现出更精细以及更暗的色调，并且印制的图案非常接近铜版印刷和钢雕印刷的效果
+
+########## history-british-birds (《英国鸟类史》) [publication] ##########
+  [字段 title_original] 《英国鸟类史》（History of British Birds） [S1 L364]
+  [字段 author] 本人是一名观鸟爱好者和自然主义者，而且在为众多18世纪作者绘制精巧的书籍插图之外 [S1 L364]
+  [字段 publication_year] 并分别在1797年和1804年出版了两卷 [S1 L364]
+  [字段 contents] 在为众多18世纪作者绘制精巧的书籍插图之外 [S1 L364]
+  [limit] 本章未给出版社、开本或印数；「麻鹂」图注只作图版指认，不计证据行。
+  --- evd-history-british-birds-001 [title_original @ L364] 引文: 《英国鸟类史》（History of British Birds）
+  --- evd-history-british-birds-002 [author @ L364] 引文: 本人是一名观鸟爱好者和自然主义者，而且在为众多18世纪作者绘制精巧的书籍插图之外
+  --- evd-history-british-birds-003 [publication_year @ L364] 引文: 并分别在1797年和1804年出版了两卷
+  --- evd-history-british-birds-004 [contents @ L364] 引文: 在为众多18世纪作者绘制精巧的书籍插图之外
+
+########## john-houghton (约翰·霍顿) [person] ##########
+  [字段 contribution_scope] 是报纸和期刊广告发展的创新者 [S1 L368]
+  [字段 occupation] 作为一名药剂师和宣传员 [S1 L368]
+  [字段 associated_institutions] 他不仅向商人和出版商展示了广告的作用 [S1 L368]
+  [字段 representative_works] 霍顿采用了一些具有视觉冲击效果的表现形式，如首字母下沉一行、首词大写、手指型指向标志和三星号段落标记等 [S1 L370]
+  [limit] 本章明言「生卒年不详」，照录不补；`associated_institutions` 在本卡宽义记其面向的商人/出版商群体，判读时按证面边界标注。
+  --- evd-john-houghton-001 [contribution_scope @ L368] 引文: 是报纸和期刊广告发展的创新者
+  --- evd-john-houghton-002 [occupation @ L368] 引文: 作为一名药剂师和宣传员
+  --- evd-john-houghton-003 [associated_institutions @ L368] 引文: 他不仅向商人和出版商展示了广告的作用
+  --- evd-john-houghton-004 [representative_works @ L370] 引文: 霍顿采用了一些具有视觉冲击效果的表现形式，如首字母下沉一行、首词大写、手指型指向标志和三星号段落标记等
+
+########## daily-courant (《每日新闻》) [publication] ##########
+  [字段 title_original] 《每日新闻》（Daily Courant） [S1 L368]
+  [字段 publication_year] 1702年创刊 [S1 L368]
+  [字段 bibliographic_boundary] 英国第一份日报 [S1 L368]
+  [limit] 本章未给创办人、版式或馆藏；「第一份日报」是本章措辞，不作报业史核定。
+  --- evd-daily-courant-001 [title_original @ L368] 引文: 《每日新闻》（Daily Courant）
+  --- evd-daily-courant-002 [publication_year @ L368] 引文: 1702年创刊
+  --- evd-daily-courant-003 [bibliographic_boundary @ L368] 引文: 英国第一份日报
+
+########## london-times (《泰晤士报》) [publication] ##########
+  [字段 title_original] 《泰晤士报》（London Times） [S1 L368]
+  [字段 publication_year] 1785年才创刊 [S1 L368]
+  [字段 publisher] 《泰晤士报》为康尼格印刷机改良版本的完善提供经济支持 [S1 L489]
+  [字段 contents] 并受益于印刷速度的极大提升而扩大了报纸的发行量 [S1 L489]
+  [字段 bibliographic_boundary] 1827年，《泰晤士报》向柯珀和其合伙人安布罗斯·奥普加斯（Ambrose Appelgarth，生卒年不详）订购了一款四缸蒸汽印刷机 [S1 L491]
+  [limit] 本章未给发行人、定价或发行量数字；「经济支持」按原文照录，不作资本关系推断。
+  --- evd-london-times-001 [title_original @ L368] 引文: 《泰晤士报》（London Times）
+  --- evd-london-times-002 [publication_year @ L368] 引文: 1785年才创刊
+  --- evd-london-times-003 [publisher @ L489] 引文: 《泰晤士报》为康尼格印刷机改良版本的完善提供经济支持
+  --- evd-london-times-004 [contents @ L489] 引文: 并受益于印刷速度的极大提升而扩大了报纸的发行量
+  --- evd-london-times-005 [bibliographic_boundary @ L491] 引文: 1827年，《泰晤士报》向柯珀和其合伙人安布罗斯·奥普加斯（Ambrose Appelgarth，生卒年不详）订购了一款四缸蒸汽印刷机
+
+########## warren-shoe-polish-ad (沃伦鞋油广告) [work] ##########
+  [字段 title_original] 沃伦公司的鞋油广告 [S1 L376]
+  [字段 creator] 绘制了这则广告 [S1 L383]
+  [字段 year] 生产鞋油的沃伦（Warren）公司发起的广告攻势 [S1 L376]
+  [字段 visual_features] 图片中描绘的是一只猫从闪亮的靴子中看自己倒影的情形 [S1 L376]
+  [字段 what_it_encodes] 第一个“观点呈现型”（idea illustration）广告，亦可认为是现今所说的“概念型广告” [S1 L376]
+  [limit] 「第一个」是广告史学家普利斯布瑞的判断，本章转述；L376→L383 跨书影断句不拼接， creator 只取 L383 行内片段。
+  --- evd-warren-shoe-polish-ad-001 [title_original @ L376] 引文: 沃伦公司的鞋油广告
+  --- evd-warren-shoe-polish-ad-002 [creator @ L383] 引文: 绘制了这则广告
+  --- evd-warren-shoe-polish-ad-003 [year @ L376] 引文: 生产鞋油的沃伦（Warren）公司发起的广告攻势
+  --- evd-warren-shoe-polish-ad-004 [visual_features @ L376] 引文: 图片中描绘的是一只猫从闪亮的靴子中看自己倒影的情形
+  --- evd-warren-shoe-polish-ad-005 [what_it_encodes @ L376] 引文: 第一个“观点呈现型”（idea illustration）广告，亦可认为是现今所说的“概念型广告”
+
+########## george-cruikshank (乔治·克鲁克山) [person] ##########
+  [字段 birth_death] 乔治·克鲁克山（George Cruikshank, 1792—1878年） [S1 L383]
+  [字段 occupation] 插画师 [S1 L383]
+  [字段 contribution_scope] 插画师乔治·克鲁克山（George Cruikshank, 1792—1878年） [S1 L383]
+  [字段 contribution_scope] 这种夸张手法在19世纪广告的视觉和文字修饰策略中十分普遍 [S1 L383]
+  [limit] L376→L383 跨书影断句不拼接；本章未给其广告作品全集。
+  --- evd-george-cruikshank-001 [birth_death @ L383] 引文: 乔治·克鲁克山（George Cruikshank, 1792—1878年）
+  --- evd-george-cruikshank-002 [occupation @ L383] 引文: 插画师
+  --- evd-george-cruikshank-003 [contribution_scope @ L383] 引文: 插画师乔治·克鲁克山（George Cruikshank, 1792—1878年）
+  --- evd-george-cruikshank-004 [contribution_scope @ L383] 引文: 这种夸张手法在19世纪广告的视觉和文字修饰策略中十分普遍
+
+########## william-hogarth (威廉·荷加斯) [person] ##########
+  [字段 birth_death] 威廉·荷加斯（William Hogarth, 1697—1764年） [S1 L387]
+  [字段 occupation] 英国版画家 [S1 L387]
+  [字段 education] 和比威克一样，在成为艺术家之前，荷加斯曾在年轻时学习金属雕版术 [S1 L387]
+  [字段 contribution_scope] 在图形设计专业出现前，像他一样的画师和雕刻师成为第一批广告设计师 [S1 L387]
+  [字段 representative_works] 他的代表作是系列组画和讽刺版画《浪子回头》（A Rake's Progress，完成于1732—1735年间） [S1 L387]
+  [limit] 本章未给商店传单原件清单；「第一批广告设计师」是本章判断，不作职业史核定。
+  --- evd-william-hogarth-001 [birth_death @ L387] 引文: 威廉·荷加斯（William Hogarth, 1697—1764年）
+  --- evd-william-hogarth-002 [occupation @ L387] 引文: 英国版画家
+  --- evd-william-hogarth-003 [education @ L387] 引文: 和比威克一样，在成为艺术家之前，荷加斯曾在年轻时学习金属雕版术
+  --- evd-william-hogarth-004 [contribution_scope @ L387] 引文: 在图形设计专业出现前，像他一样的画师和雕刻师成为第一批广告设计师
+  --- evd-william-hogarth-005 [representative_works @ L387] 引文: 他的代表作是系列组画和讽刺版画《浪子回头》（A Rake's Progress，完成于1732—1735年间）
+
+########## rakes-progress (《浪子回头》) [work] ##########
+  [字段 title_original] 《浪子回头》（A Rake's Progress，完成于1732—1735年间） [S1 L387]
+  [字段 creator] 他的代表作是系列组画和讽刺版画 [S1 L387]
+  [字段 year] 完成于1732—1735年间 [S1 L387]
+  [字段 format] 系列组画和讽刺版画 [S1 L387]
+  [limit] 本章未给单幅标题或馆藏；「系列组画和讽刺版画」按原文照录，不外推媒材清单。
+  --- evd-rakes-progress-001 [title_original @ L387] 引文: 《浪子回头》（A Rake's Progress，完成于1732—1735年间）
+  --- evd-rakes-progress-002 [creator @ L387] 引文: 他的代表作是系列组画和讽刺版画
+  --- evd-rakes-progress-003 [year @ L387] 引文: 完成于1732—1735年间
+  --- evd-rakes-progress-004 [format @ L387] 引文: 系列组画和讽刺版画
+
+########## display-type (展示字体) [term] ##########
+  [字段 term_original] 展示字体是一种新型字体 [S1 L389]
+  [字段 definition] 用以区分阅读所用的小型书本字体 [S1 L389]
+  [字段 scope_note] 广告形式从商店传单转变成海报，这要求印刷字体更适合鼓噪宣传，即字母应比传统书籍的印刷字体更大且更富创意 [S1 L389]
+  [limit] 本章未给展示字体的完整书目；「更适合鼓噪宣传」按原文照录。
+  --- evd-display-type-001 [term_original @ L389] 引文: 展示字体是一种新型字体
+  --- evd-display-type-002 [definition @ L389] 引文: 用以区分阅读所用的小型书本字体
+  --- evd-display-type-003 [scope_note @ L389] 引文: 广告形式从商店传单转变成海报，这要求印刷字体更适合鼓噪宣传，即字母应比传统书籍的印刷字体更大且更富创意
+
+########## thomas-cotterell (托马斯·科特罗) [person] ##########
+  [字段 birth_death] 托马斯·科特罗（Thomas Cotterell，出生年不详—1785 年） [S1 L389]
+  [字段 occupation] 首批尝试新字体设计的有几位威廉·卡斯隆过去的学徒 [S1 L389]
+  [字段 contribution_scope] 科特罗找到了一种沙模铸造两英寸高金属字母的方法，这比卡斯隆和巴斯克维尔的字体大十倍以上 [S1 L391]
+  [字段 representative_works] 他将该字体列入1766年出版的铸造产品目录中进行出售 [S1 L391]
+  [limit] 本章未给其他字体作品或铸造厂地址；「出生年不详」照录。
+  --- evd-thomas-cotterell-001 [birth_death @ L389] 引文: 托马斯·科特罗（Thomas Cotterell，出生年不详—1785 年）
+  --- evd-thomas-cotterell-002 [occupation @ L389] 引文: 首批尝试新字体设计的有几位威廉·卡斯隆过去的学徒
+  --- evd-thomas-cotterell-003 [contribution_scope @ L391] 引文: 科特罗找到了一种沙模铸造两英寸高金属字母的方法，这比卡斯隆和巴斯克维尔的字体大十倍以上
+  --- evd-thomas-cotterell-004 [representative_works @ L391] 引文: 他将该字体列入1766年出版的铸造产品目录中进行出售
+
+########## fat-face (粗黑体) [term] ##########
+  [字段 term_original] 粗黑体是一种夸张地放大粗细线条对比的罗马风格字体 [S1 L391]
+  [字段 definition] 粗黑体与科特罗大号字体之间的另一区别是竖线与衬线之间连接处，前者呈现一定的角度而后者呈现一定的弧度 [S1 L391]
+  [字段 scope_note] 并在1821年的样本图书中首次面向公众使用（图8.10） [S1 L406]
+  [字段 related_terms] 从大号的罗马字母到圆润粗黑体（Fat Face）的转变需要打破原有的字母设计形态 [S1 L391]
+  [limit] L391 末尾「1803年发」为跨书影断句，不取；L406 只取索罗古德购买版权与使用部分，不拼接复原。
+  --- evd-fat-face-001 [term_original @ L391] 引文: 粗黑体是一种夸张地放大粗细线条对比的罗马风格字体
+  --- evd-fat-face-002 [definition @ L391] 引文: 粗黑体与科特罗大号字体之间的另一区别是竖线与衬线之间连接处，前者呈现一定的角度而后者呈现一定的弧度
+  --- evd-fat-face-003 [scope_note @ L406] 引文: 并在1821年的样本图书中首次面向公众使用（图8.10）
+  --- evd-fat-face-004 [related_terms @ L391] 引文: 从大号的罗马字母到圆润粗黑体（Fat Face）的转变需要打破原有的字母设计形态
+
+########## robert-thorne (罗伯特·索恩) [person] ##########
+  [字段 birth_death] 罗伯特·索恩（Robert Throne，出生年不详—1820年） [S1 L391]
+  [字段 contribution_scope] 一般观点认为，罗伯特·索恩（Robert Throne，出生年不详—1820年）在1803年发 [S1 L391]
+  [字段 representative_works] 威廉·索罗古德（William Thorowgood，出生年不详—1877年）购买了其版权 [S1 L406]
+  [limit] L391 行末「在1803年发」是跨书影断句，缺「明」字，按原文照录不补；「一般观点认为」照录，不作确证。
+  --- evd-robert-thorne-001 [birth_death @ L391] 引文: 罗伯特·索恩（Robert Throne，出生年不详—1820年）
+  --- evd-robert-thorne-002 [contribution_scope @ L391] 引文: 一般观点认为，罗伯特·索恩（Robert Throne，出生年不详—1820年）在1803年发
+  --- evd-robert-thorne-003 [representative_works @ L406] 引文: 威廉·索罗古德（William Thorowgood，出生年不详—1877年）购买了其版权
+
+########## egyptian-type (埃及体) [term] ##########
+  [字段 term_original] 第二类印刷字体是粗体拉丁体或埃及体 [S1 L408]
+  [字段 definition] 该字体具有厚实的衬线，有些字母还带有向下的短延长线 [S1 L408]
+  [字段 scope_note] 这些字母的线条较粗且相对均匀，特别是上下出头部分较短，竖直笔画延伸出文字的主体部分（图8.11） [S1 L408]
+  [字段 related_terms] 据考可能是拿破仑·波拿巴（Napoleon Bonaparte）1798—1799年入侵埃及期间得名 [S1 L408]
+  [limit] 「据考可能」照录，不作命名史定论；图 8.11 书影 OCR 排除取证。
+  --- evd-egyptian-type-001 [term_original @ L408] 引文: 第二类印刷字体是粗体拉丁体或埃及体
+  --- evd-egyptian-type-002 [definition @ L408] 引文: 该字体具有厚实的衬线，有些字母还带有向下的短延长线
+  --- evd-egyptian-type-003 [scope_note @ L408] 引文: 这些字母的线条较粗且相对均匀，特别是上下出头部分较短，竖直笔画延伸出文字的主体部分（图8.11）
+  --- evd-egyptian-type-004 [related_terms @ L408] 引文: 据考可能是拿破仑·波拿巴（Napoleon Bonaparte）1798—1799年入侵埃及期间得名
+
+########## vincent-figgins (文森特·费金斯) [person] ##########
+  [字段 birth_death] 文森特·费金斯（Vincent Figgins, 1766—1844年） [S1 L408]
+  [字段 occupation] 费金斯是约瑟夫·杰克逊的学徒，他在1792年杰克逊逝世后成立了自己的铸造厂 [S1 L408]
+  [字段 contribution_scope] 并生产了一系列完整的罗马字型、外文字型以及许多从数学、天文学和其他学科中提取的符号 [S1 L408]
+  [字段 representative_works] 1815年的样本书中首次出现 [S1 L408]
+  [字段 contribution_scope] 只有费金斯定义其为无衬线字体 [S1 L464]
+  [limit] 本章未给铸造厂完整字号表；「首次出现」按本章措辞照录。
+  --- evd-vincent-figgins-001 [birth_death @ L408] 引文: 文森特·费金斯（Vincent Figgins, 1766—1844年）
+  --- evd-vincent-figgins-002 [occupation @ L408] 引文: 费金斯是约瑟夫·杰克逊的学徒，他在1792年杰克逊逝世后成立了自己的铸造厂
+  --- evd-vincent-figgins-003 [contribution_scope @ L408] 引文: 并生产了一系列完整的罗马字型、外文字型以及许多从数学、天文学和其他学科中提取的符号
+  --- evd-vincent-figgins-004 [representative_works @ L408] 引文: 1815年的样本书中首次出现
+  --- evd-vincent-figgins-005 [contribution_scope @ L464] 引文: 只有费金斯定义其为无衬线字体
+
+########## sans-serif (无衬线字体) [term] ##########
+  [字段 term_original] 印刷字体的第三种创新是19世纪早期的无衬线字体 [S1 L464]
+  [字段 definition] 即仅由无衬线的字母构成 [S1 L464]
+  [字段 scope_note] 它以英式埃及体的名义出现在1816年威廉·卡斯隆的样本书中，表明了该字体受到了费金斯1815年埃及体的影响 [S1 L464]
+  [字段 related_terms] 只有费金斯定义其为无衬线字体并沿用至今，成为使用最广泛的名称 [S1 L464]
+  [limit] 本章未给首件无衬线活字实物；「第三种创新」是本章分期，不外推字体史定论。
+  --- evd-sans-serif-001 [term_original @ L464] 引文: 印刷字体的第三种创新是19世纪早期的无衬线字体
+  --- evd-sans-serif-002 [definition @ L464] 引文: 即仅由无衬线的字母构成
+  --- evd-sans-serif-003 [scope_note @ L464] 引文: 它以英式埃及体的名义出现在1816年威廉·卡斯隆的样本书中，表明了该字体受到了费金斯1815年埃及体的影响
+  --- evd-sans-serif-004 [related_terms @ L464] 引文: 只有费金斯定义其为无衬线字体并沿用至今，成为使用最广泛的名称
+
+########## grotesques (畸形字体) [term] ##########
+  [字段 term_original] 索罗古德称自己的无衬线字体为“畸形字体”（grotesques） [S1 L464]
+  [字段 definition] 此称谓一直延续到了20世纪 [S1 L464]
+  [字段 related_terms] 而美国的波士顿字体和铅版铸造厂则将其称为“哥特体” [S1 L464]
+  [字段 scope_note] 无衬线字母系统的名称有很多 [S1 L464]
+  [limit] 本章未给「畸形字体」样本原件；不同铸造厂命名差异按原文照录，不统一归并。
+  --- evd-grotesques-001 [term_original @ L464] 引文: 索罗古德称自己的无衬线字体为“畸形字体”（grotesques）
+  --- evd-grotesques-002 [definition @ L464] 引文: 此称谓一直延续到了20世纪
+  --- evd-grotesques-003 [related_terms @ L464] 引文: 而美国的波士顿字体和铅版铸造厂则将其称为“哥特体”
+  --- evd-grotesques-004 [scope_note @ L464] 引文: 无衬线字母系统的名称有很多
+
+########## tuscan (托斯卡纳体) [term] ##########
+  [字段 term_original] 衬线于中央处断裂的托斯卡纳体（Tuscan） [S1 L466]
+  [字段 definition] 其中最华丽的当属衬线于中央处断裂的托斯卡纳体（Tuscan） [S1 L466]
+  [字段 scope_note] 早在1815年托斯卡纳体就出现在费金斯的产品目录中，到了1825年其他主要铸造厂也推出各自的仿制版本 [S1 L466]
+  [字段 related_terms] 最具表现力的字体是一种乡村风格的设计，字母看起来像是树枝 [S1 L466]
+  [limit] 本章未给托斯卡纳体样本图版；「乡村风格」字样按原文照录，不另建字体卡。
+  --- evd-tuscan-001 [term_original @ L466] 引文: 衬线于中央处断裂的托斯卡纳体（Tuscan）
+  --- evd-tuscan-002 [definition @ L466] 引文: 其中最华丽的当属衬线于中央处断裂的托斯卡纳体（Tuscan）
+  --- evd-tuscan-003 [scope_note @ L466] 引文: 早在1815年托斯卡纳体就出现在费金斯的产品目录中，到了1825年其他主要铸造厂也推出各自的仿制版本
+  --- evd-tuscan-004 [related_terms @ L466] 引文: 最具表现力的字体是一种乡村风格的设计，字母看起来像是树枝
+
+########## poster-layout (早期海报排版) [procedure] ##########
+  [字段 action_name] 早期海报的排版特点主要是不同字体的线堆叠在另一个之上 [S1 L468]
+  [字段 process_steps] 中间用一根垂直轴线串联起来 [S1 L468]
+  [字段 inputs] 不同的字母字号决定于印制内容的重要程度 [S1 L468]
+  [字段 outputs] 19世纪中期之前印制的海报使用不同字号、字型的字体串联起来呈现排版内容 [S1 L470]
+  [字段 quality_checks] 到了19世纪末，海报上字体、数字和线条混杂在一起，已经严重影响到阅读理解 [S1 L470]
+  [limit] 本章未给具体海报的尺寸或编排图；「严重影响到阅读理解」是本章判断，不作读者实验结论。
+  --- evd-poster-layout-001 [action_name @ L468] 引文: 早期海报的排版特点主要是不同字体的线堆叠在另一个之上
+  --- evd-poster-layout-002 [process_steps @ L468] 引文: 中间用一根垂直轴线串联起来
+  --- evd-poster-layout-003 [inputs @ L468] 引文: 不同的字母字号决定于印制内容的重要程度
+  --- evd-poster-layout-004 [outputs @ L470] 引文: 19世纪中期之前印制的海报使用不同字号、字型的字体串联起来呈现排版内容
+  --- evd-poster-layout-005 [quality_checks @ L470] 引文: 到了19世纪末，海报上字体、数字和线条混杂在一起，已经严重影响到阅读理解
+
+########## joseph-priestley (约瑟夫·普利斯特里) [person] ##########
+  [字段 birth_death] 约瑟夫·普利斯特里（Joseph Priestley, 1733—1804 年） [S1 L474]
+  [字段 occupation] 科学家和神学家 [S1 L474]
+  [字段 contribution_scope] 在 1765 年取得了突破 [S1 L474]
+  [字段 contribution_scope] 用时间线来呈现历史事件的设计在当时还是新奇的想法，普利斯特里的发明迅速在公众中取得了成功 [S1 L474]
+  [limit] 本章未给时间线图原件或全部栏目；「第一幅」按本章措辞照录。
+  --- evd-joseph-priestley-001 [birth_death @ L474] 引文: 约瑟夫·普利斯特里（Joseph Priestley, 1733—1804 年）
+  --- evd-joseph-priestley-002 [occupation @ L474] 引文: 科学家和神学家
+  --- evd-joseph-priestley-003 [contribution_scope @ L474] 引文: 在 1765 年取得了突破
+  --- evd-joseph-priestley-004 [contribution_scope @ L474] 引文: 用时间线来呈现历史事件的设计在当时还是新奇的想法，普利斯特里的发明迅速在公众中取得了成功
+
+########## priestley-timeline (普利斯特里时间线图) [work] ##########
+  [字段 title_original] 第一幅时间线图 [S1 L474]
+  [字段 year] 发布了第一幅时间线图 [S1 L474]
+  [字段 format] 该图表的不同栏目中分别呈现出约两千位历史人物的生平 [S1 L474]
+  [字段 what_it_encodes] 用时间线来呈现历史事件的设计在当时还是新奇的想法 [S1 L474]
+  [limit] 本章未给图版或栏目名；人数「约两千位」照录，不核算。
+  --- evd-priestley-timeline-001 [title_original @ L474] 引文: 第一幅时间线图
+  --- evd-priestley-timeline-002 [year @ L474] 引文: 发布了第一幅时间线图
+  --- evd-priestley-timeline-003 [format @ L474] 引文: 该图表的不同栏目中分别呈现出约两千位历史人物的生平
+  --- evd-priestley-timeline-004 [what_it_encodes @ L474] 引文: 用时间线来呈现历史事件的设计在当时还是新奇的想法
+
+########## william-playfair (威廉·普莱费尔) [person] ##########
+  [字段 birth_death] 威廉·普莱费尔（William Playfair, 1759—1823年） [S1 L476]
+  [字段 occupation] 他曾作为蒸汽机绘图员为詹姆斯·瓦特效力 [S1 L476]
+  [字段 education] 大约从1790年开始，普莱费尔的主要职业是作家 [S1 L476]
+  [字段 contribution_scope] 时间线方法深刻地影响了威廉·普莱费尔 [S1 L476]
+  [字段 representative_works] 普莱费尔还发明了另外几种呈现数据的图表统计方法 [S1 L481]
+  [limit] 本章未给全部著作清单；「主要职业是作家」按原文照录，不作传记定论。
+  --- evd-william-playfair-001 [birth_death @ L476] 引文: 威廉·普莱费尔（William Playfair, 1759—1823年）
+  --- evd-william-playfair-002 [occupation @ L476] 引文: 他曾作为蒸汽机绘图员为詹姆斯·瓦特效力
+  --- evd-william-playfair-003 [education @ L476] 引文: 大约从1790年开始，普莱费尔的主要职业是作家
+  --- evd-william-playfair-004 [contribution_scope @ L476] 引文: 时间线方法深刻地影响了威廉·普莱费尔
+  --- evd-william-playfair-005 [representative_works @ L481] 引文: 普莱费尔还发明了另外几种呈现数据的图表统计方法
+
+########## commercial-and-political-atlas (《商业与政治图解》) [publication] ##########
+  [字段 title_original] 《商业与政治图解》（Commercialand Political Atlas） [S1 L476]
+  [字段 publication_year] 他在1786年出版的里程碑式作品 [S1 L476]
+  [字段 contents] 应用了称之为“线性算法”（lineal arithmetic）的柱形统计图，用以表示一定年份中若干国家的进出口情况 [S1 L476]
+  [字段 bibliographic_boundary] 在这本书中折叠插页的数量比这正文本身页数还要多出两倍以上 [S1 L481]
+  [字段 edition] 但在1801年的第三版中，他已经非常自信地省略了这项内容 [S1 L481]
+  [limit] 书名原文缺空格（Commercialand），按原文照录不改；本章未给出版社与页数。
+  --- evd-commercial-and-political-atlas-001 [title_original @ L476] 引文: 《商业与政治图解》（Commercialand Political Atlas）
+  --- evd-commercial-and-political-atlas-002 [publication_year @ L476] 引文: 他在1786年出版的里程碑式作品
+  --- evd-commercial-and-political-atlas-003 [contents @ L476] 引文: 应用了称之为“线性算法”（lineal arithmetic）的柱形统计图，用以表示一定年份中若干国家的进出口情况
+  --- evd-commercial-and-political-atlas-004 [bibliographic_boundary @ L481] 引文: 在这本书中折叠插页的数量比这正文本身页数还要多出两倍以上
+  --- evd-commercial-and-political-atlas-005 [edition @ L481] 引文: 但在1801年的第三版中，他已经非常自信地省略了这项内容
+
+########## bar-chart (柱形统计图) [term] ##########
+  [字段 term_original] 称之为“线性算法”（lineal arithmetic）的柱形统计图 [S1 L476]
+  [字段 definition] 柱形图是第一种图形量化方法 [S1 L476]
+  [字段 scope_note] 它不能用于查找时间和空间数据，而是用来展现纯数据量化比较 [S1 L476]
+  [字段 related_terms] 由于缺乏苏格兰的数据，他将一年的进出口数据绘制成了34个柱形，呈现出苏格兰与17个贸易伙伴的互动情况（图8.13） [S1 L476]
+  [limit] 「第一种」是本章措辞，未给独立统计史核定；本章未说明「缺乏苏格兰的数据」与 34 柱之间的具体换算。
+  --- evd-bar-chart-001 [term_original @ L476] 引文: 称之为“线性算法”（lineal arithmetic）的柱形统计图
+  --- evd-bar-chart-002 [definition @ L476] 引文: 柱形图是第一种图形量化方法
+  --- evd-bar-chart-003 [scope_note @ L476] 引文: 它不能用于查找时间和空间数据，而是用来展现纯数据量化比较
+  --- evd-bar-chart-004 [related_terms @ L476] 引文: 由于缺乏苏格兰的数据，他将一年的进出口数据绘制成了34个柱形，呈现出苏格兰与17个贸易伙伴的互动情况（图8.13）
+
+########## statistical-breviary (《统计学摘要》) [publication] ##########
+  [字段 title_original] 《统计学摘要》（Statistical Breviary） [S1 L481]
+  [字段 publication_year] 他在1801年的《统计学摘要》 [S1 L481]
+  [字段 contents] 将其应用于展现土耳其帝国1789年前在亚洲、欧洲和非洲的领土比例 [S1 L481]
+  [字段 bibliographic_boundary] 另外还有扇形图 [S1 L481]
+  [limit] 本章未给出版社、页数或图版；「土耳其帝国」按原文照录，不替换为现代国名。
+  --- evd-statistical-breviary-001 [title_original @ L481] 引文: 《统计学摘要》（Statistical Breviary）
+  --- evd-statistical-breviary-002 [publication_year @ L481] 引文: 他在1801年的《统计学摘要》
+  --- evd-statistical-breviary-003 [contents @ L481] 引文: 将其应用于展现土耳其帝国1789年前在亚洲、欧洲和非洲的领土比例
+  --- evd-statistical-breviary-004 [bibliographic_boundary @ L481] 引文: 另外还有扇形图
+
+########## stanhope-press (斯坦霍普印刷机) [work] ##########
+  [字段 title_original] 斯坦霍普（Stanhope）印刷机 [S1 L487]
+  [字段 creator] 查尔斯·斯坦霍普勋爵（Lord Charles Stanhope, 1753—1816年） [S1 L487]
+  [字段 year] 直到1799年 [S1 L487]
+  [字段 format] 即用铸铁零件来制造印刷机 [S1 L487]
+  [字段 what_it_encodes] 可以印刷双倍大小的纸张，并且使工人只需要拉动控制杆就可以操作 [S1 L487]
+  [limit] 本章未给机器图纸或保存地点；「标准设备」按原文照录，未给市场份额数据。
+  --- evd-stanhope-press-001 [title_original @ L487] 引文: 斯坦霍普（Stanhope）印刷机
+  --- evd-stanhope-press-002 [creator @ L487] 引文: 查尔斯·斯坦霍普勋爵（Lord Charles Stanhope, 1753—1816年）
+  --- evd-stanhope-press-003 [year @ L487] 引文: 直到1799年
+  --- evd-stanhope-press-004 [format @ L487] 引文: 即用铸铁零件来制造印刷机
+  --- evd-stanhope-press-005 [what_it_encodes @ L487] 引文: 可以印刷双倍大小的纸张，并且使工人只需要拉动控制杆就可以操作
+
+########## koenig-press (康尼格蒸汽滚筒印刷机) [work] ##########
+  [字段 title_original] 蒸汽滚筒印刷机 [S1 L489]
+  [字段 creator] 德国印刷匠弗雷德里希·康尼格（Friedrich Koenig, 1774—1833年） [S1 L489]
+  [字段 year] 在1814年，康尼格成功研制出改良的新模型 [S1 L489]
+  [字段 format] 可以利用圆桶来回滚动使平板上的活字均匀受墨 [S1 L489]
+  [字段 what_it_encodes] 康尼格印刷机的印制速度是每小时一千份，而螺旋冲压印刷机只有其四分之一 [S1 L489]
+  [limit] 本章未给专利文本或机器实物；速度对比按原文照录，不作工程测定。
+  --- evd-koenig-press-001 [title_original @ L489] 引文: 蒸汽滚筒印刷机
+  --- evd-koenig-press-002 [creator @ L489] 引文: 德国印刷匠弗雷德里希·康尼格（Friedrich Koenig, 1774—1833年）
+  --- evd-koenig-press-003 [year @ L489] 引文: 在1814年，康尼格成功研制出改良的新模型
+  --- evd-koenig-press-004 [format @ L489] 引文: 可以利用圆桶来回滚动使平板上的活字均匀受墨
+  --- evd-koenig-press-005 [what_it_encodes @ L489] 引文: 康尼格印刷机的印制速度是每小时一千份，而螺旋冲压印刷机只有其四分之一
+
+########## papier-mache-stereotyping (纸胶模具曲面铅版) [procedure] ##########
+  [字段 action_name] 用纸胶模具（papier-mâché mold）制作的曲面金属铅版 [S1 L491]
+  [字段 inputs] 模具源自手持活字，继而制造出金属铅版 [S1 L491]
+  [字段 process_steps] 通过将铅版包裹在圆筒上再进行上墨的流程 [S1 L491]
+  [字段 outputs] 每小时的印刷数量就可以获得极大提升 [S1 L491]
+  [字段 quality_checks] 高速蒸汽印刷机实现了印刷过程的机械化，并且淘汰了大部分印刷匠 [S1 L491]
+  [limit] 本章未给模具材料配比或铅版厚度；「淘汰了大部分印刷匠」是本章判断，不作劳动史统计。
+  --- evd-papier-mache-stereotyping-001 [action_name @ L491] 引文: 用纸胶模具（papier-mâché mold）制作的曲面金属铅版
+  --- evd-papier-mache-stereotyping-002 [inputs @ L491] 引文: 模具源自手持活字，继而制造出金属铅版
+  --- evd-papier-mache-stereotyping-003 [process_steps @ L491] 引文: 通过将铅版包裹在圆筒上再进行上墨的流程
+  --- evd-papier-mache-stereotyping-004 [outputs @ L491] 引文: 每小时的印刷数量就可以获得极大提升
+  --- evd-papier-mache-stereotyping-005 [quality_checks @ L491] 引文: 高速蒸汽印刷机实现了印刷过程的机械化，并且淘汰了大部分印刷匠
+
+########## four-cylinder-steam-press (四缸蒸汽印刷机) [work] ##########
+  [字段 title_original] 一款四缸蒸汽印刷机 [S1 L491]
+  [字段 creator] 向柯珀和其合伙人安布罗斯·奥普加斯（Ambrose Appelgarth，生卒年不详）订购 [S1 L491]
+  [字段 year] 1827年 [S1 L491]
+  [字段 what_it_encodes] 双侧可以每小时各四千份的速度印刷 [S1 L491]
+  [limit] 本章未给机器实物或图纸；速度按原文照录，未独立核定。
+  --- evd-four-cylinder-steam-press-001 [title_original @ L491] 引文: 一款四缸蒸汽印刷机
+  --- evd-four-cylinder-steam-press-002 [creator @ L491] 引文: 向柯珀和其合伙人安布罗斯·奥普加斯（Ambrose Appelgarth，生卒年不详）订购
+  --- evd-four-cylinder-steam-press-003 [year @ L491] 引文: 1827年
+  --- evd-four-cylinder-steam-press-004 [what_it_encodes @ L491] 引文: 双侧可以每小时各四千份的速度印刷
+
+########## lithography (平版印刷术) [procedure] ##########
+  [字段 action_name] 在水平表面进行印刷的技术，即后世所称的平版印刷 [S1 L495]
+  [字段 inputs] 若用油笔在平石板上书写，并将油迹上墨后再用纸张压印 [S1 L493]
+  [字段 process_steps] 水分会先扩散并浸湿整个石头上以油笔涂墨的文字或图片区域之外的部分 [S1 L493]
+  [字段 outputs] 就能制成令人满意的印刷品 [S1 L493]
+  [字段 quality_checks] 后者通过蚀刻或雕刻工序完成凹版内部的凹槽 [S1 L495]
+  [limit] `quality_checks` 字段在本卡宽义记与凹版的对照，判读时标注；本章未给石版尺寸或印数。
+  --- evd-lithography-001 [action_name @ L495] 引文: 在水平表面进行印刷的技术，即后世所称的平版印刷
+  --- evd-lithography-002 [inputs @ L493] 引文: 若用油笔在平石板上书写，并将油迹上墨后再用纸张压印
+  --- evd-lithography-003 [process_steps @ L493] 引文: 水分会先扩散并浸湿整个石头上以油笔涂墨的文字或图片区域之外的部分
+  --- evd-lithography-004 [outputs @ L493] 引文: 就能制成令人满意的印刷品
+  --- evd-lithography-005 [quality_checks @ L495] 引文: 后者通过蚀刻或雕刻工序完成凹版内部的凹槽
+
+########## alois-senefelder (阿罗斯·塞尼菲尔德) [person] ##########
+  [字段 birth_death] 阿罗斯·塞尼菲尔德（Alois Senefelder, 1771—1834年） [S1 L493]
+  [字段 occupation] 德国演员、剧作家 [S1 L493]
+  [字段 contribution_scope] 大约在1796年发明了这项技术 [S1 L493]
+  [字段 representative_works] 起初，塞尼菲尔德创造出了黑白平版印刷术 [S1 L493]
+  [字段 contribution_scope] 1857年，评论家约翰·拉斯金公开发表了一份蕴含偏见的劝词，“若非绝路，莫让平版印刷品进入你的家门” [S1 L497]
+  [limit] 「不经意间发现」按原文照录；拉斯金劝词是本章转述的评价，不作平版印刷史定论。
+  --- evd-alois-senefelder-001 [birth_death @ L493] 引文: 阿罗斯·塞尼菲尔德（Alois Senefelder, 1771—1834年）
+  --- evd-alois-senefelder-002 [occupation @ L493] 引文: 德国演员、剧作家
+  --- evd-alois-senefelder-003 [contribution_scope @ L493] 引文: 大约在1796年发明了这项技术
+  --- evd-alois-senefelder-004 [representative_works @ L493] 引文: 起初，塞尼菲尔德创造出了黑白平版印刷术
+  --- evd-alois-senefelder-005 [contribution_scope @ L497] 引文: 1857年，评论家约翰·拉斯金公开发表了一份蕴含偏见的劝词，“若非绝路，莫让平版印刷品进入你的家门”
+
+########## chromolithography (石版套色印刷术) [procedure] ##########
+  [字段 action_name] 发明了石版套色印刷术 [S1 L493]
+  [字段 process_steps] 纸张可以在不同石板上经多次印刷，可以使不同颜色的墨水层层叠加 [S1 L493]
+  [字段 outputs] 这一过程能够印制出颜色复杂的图案，体现出图案的丰富层次和纹理 [S1 L493]
+  [字段 constraints] 当时有不少人对其抱有偏见，认为它是凹版腐蚀制版法或雕版印刷的廉价替代品 [S1 L497]
+  [limit] 本章未给套色版数或具体印品清单；「他人」未点名，不据此建卡。
+  --- evd-chromolithography-001 [action_name @ L493] 引文: 发明了石版套色印刷术
+  --- evd-chromolithography-002 [process_steps @ L493] 引文: 纸张可以在不同石板上经多次印刷，可以使不同颜色的墨水层层叠加
+  --- evd-chromolithography-003 [outputs @ L493] 引文: 这一过程能够印制出颜色复杂的图案，体现出图案的丰富层次和纹理
+  --- evd-chromolithography-004 [constraints @ L497] 引文: 当时有不少人对其抱有偏见，认为它是凹版腐蚀制版法或雕版印刷的廉价替代品
+
+########## sevres-porcelain-factory (塞佛尔陶瓷工厂) [institution] ##########
+  [字段 official_name] 塞佛尔（Sèvres）陶瓷工厂 [S1 L505]
+  [字段 location] 距凡尔赛不远的塞佛尔（Sèvres） [S1 L505]
+  [字段 active_period] 1753年，路易十五将其收为己有，这家工厂也成为最后一家皇家制造工厂 [S1 L505]
+  [字段 institution_type] 它很可能是模仿1710年成立的德国麦森（Meissen）工厂建造而成 [S1 L505]
+  [字段 collections] 一些法国举足轻重的艺术家，如洛可可派画师弗朗索瓦·布歇（François Boucher, 1703—1770 年）和 1757 年至 1766 年间的雕塑指导师艾蒂安－莫里斯·法尔科内（Étienne-Maurice Falconet, 1716—1791 年）都曾受邀加入这家企业 [S1 L507]
+  [limit] 「很可能模仿」照录，不作工厂史因果定论；本章未给产品目录或馆藏清单。
+  --- evd-sevres-porcelain-factory-001 [official_name @ L505] 引文: 塞佛尔（Sèvres）陶瓷工厂
+  --- evd-sevres-porcelain-factory-002 [location @ L505] 引文: 距凡尔赛不远的塞佛尔（Sèvres）
+  --- evd-sevres-porcelain-factory-003 [active_period @ L505] 引文: 1753年，路易十五将其收为己有，这家工厂也成为最后一家皇家制造工厂
+  --- evd-sevres-porcelain-factory-004 [institution_type @ L505] 引文: 它很可能是模仿1710年成立的德国麦森（Meissen）工厂建造而成
+  --- evd-sevres-porcelain-factory-005 [collections @ L507] 引文: 一些法国举足轻重的艺术家，如洛可可派画师弗朗索瓦·布歇（François Boucher, 1703—1770 年）和 1757 年至 1766 年间的雕塑指导师艾蒂安－莫里斯·法尔科内（Étienne-Maurice Falconet, 1716—1791 年）都曾受邀加入这家企业
+
+########## pompadour (蓬巴杜侯爵夫人) [person] ##########
+  [字段 occupation] 路易十五的情人蓬巴杜侯爵夫人（Mme. de Pompadour） [S1 L507]
+  [字段 associated_institutions] 她是这家工厂的赞助人 [S1 L507]
+  [字段 contribution_scope] 通过她的关系，一些法国举足轻重的艺术家 [S1 L507]
+  [limit] 本章未给生卒年与赞助契约；本章只记其赞助与引荐角色，受控 person 子类无对应值，sub_type 留空。
+  --- evd-pompadour-001 [occupation @ L507] 引文: 路易十五的情人蓬巴杜侯爵夫人（Mme. de Pompadour）
+  --- evd-pompadour-002 [associated_institutions @ L507] 引文: 她是这家工厂的赞助人
+  --- evd-pompadour-003 [contribution_scope @ L507] 引文: 通过她的关系，一些法国举足轻重的艺术家
+
+########## louis-xv-roccoco-furniture (路易十五式洛可可家具) [term] ##########
+  [字段 term_original] 路易十五时期的家具是法国洛可可风格的典型 [S1 L509]
+  [字段 definition] 它们展示了世间绝无仅有的华丽装饰技艺 [S1 L509]
+  [字段 scope_note] 工匠们选用郁金香、柠檬木和紫罗兰等异域材料，并将珍珠母和象牙应用于镶嵌 [S1 L509]
+  [字段 related_terms] 到了路易十五统治末期，洛可可风格逐渐被新古典主义风格所取代 [S1 L511]
+  [limit] 本章未给家具实物尺寸或馆藏；风格转折原因按原文照录，不作单因定论。
+  --- evd-louis-xv-roccoco-furniture-001 [term_original @ L509] 引文: 路易十五时期的家具是法国洛可可风格的典型
+  --- evd-louis-xv-roccoco-furniture-002 [definition @ L509] 引文: 它们展示了世间绝无仅有的华丽装饰技艺
+  --- evd-louis-xv-roccoco-furniture-003 [scope_note @ L509] 引文: 工匠们选用郁金香、柠檬木和紫罗兰等异域材料，并将珍珠母和象牙应用于镶嵌
+  --- evd-louis-xv-roccoco-furniture-004 [related_terms @ L511] 引文: 到了路易十五统治末期，洛可可风格逐渐被新古典主义风格所取代
+
+########## cugnot-steam-tricycle (古诺蒸汽三轮车) [work] ##########
+  [字段 title_original] 第一辆真正机动车的蒸汽三轮车 [S1 L521]
+  [字段 creator] 尼古拉斯·约瑟夫·古诺（Nicolas-Joseph Cugnot, 1725—1804 年） [S1 L521]
+  [字段 year] 古诺在 1769 年和 1770 年设计制造的两台用于牵引火炮的蒸汽牵引机 [S1 L521]
+  [字段 format] 炮架置于三轮车上，单独的前轮可以用来控制转向和驾驶功能 [S1 L521]
+  [字段 what_it_encodes] 古诺的三轮车还是展现了使用蒸汽驱动交通工具的可行性 [S1 L521]
+  [limit] 「被认为是第一辆」按原文照录；图 8.15 图注只作图版指认，不据其校正年份。
+  --- evd-cugnot-steam-tricycle-001 [title_original @ L521] 引文: 第一辆真正机动车的蒸汽三轮车
+  --- evd-cugnot-steam-tricycle-002 [creator @ L521] 引文: 尼古拉斯·约瑟夫·古诺（Nicolas-Joseph Cugnot, 1725—1804 年）
+  --- evd-cugnot-steam-tricycle-003 [year @ L521] 引文: 古诺在 1769 年和 1770 年设计制造的两台用于牵引火炮的蒸汽牵引机
+  --- evd-cugnot-steam-tricycle-004 [format @ L521] 引文: 炮架置于三轮车上，单独的前轮可以用来控制转向和驾驶功能
+  --- evd-cugnot-steam-tricycle-005 [what_it_encodes @ L521] 引文: 古诺的三轮车还是展现了使用蒸汽驱动交通工具的可行性
+
+########## marc-seguin (马克·赛甘) [person] ##########
+  [字段 birth_death] 马克·赛甘（Marc Seguin Sr., 1786—1875年） [S1 L523]
+  [字段 occupation] 另一位发明了悬索桥的工程师 [S1 L523]
+  [字段 contribution_scope] 设计了一种比英国人用在火车头上效率更高的锅炉 [S1 L523]
+  [字段 representative_works] 赛甘和其兄弟卡米尔（Camille）在1824年到1833年间共同负责建造了从圣埃蒂安（Saint-Étienne）到里昂（Lyon）的法国第一条铁路 [S1 L523]
+  [limit] 本章未给锅炉图纸或铁路工程档案；「效率更高」按原文照录，未给测量口径。
+  --- evd-marc-seguin-001 [birth_death @ L523] 引文: 马克·赛甘（Marc Seguin Sr., 1786—1875年）
+  --- evd-marc-seguin-002 [occupation @ L523] 引文: 另一位发明了悬索桥的工程师
+  --- evd-marc-seguin-003 [contribution_scope @ L523] 引文: 设计了一种比英国人用在火车头上效率更高的锅炉
+  --- evd-marc-seguin-004 [representative_works @ L523] 引文: 赛甘和其兄弟卡米尔（Camille）在1824年到1833年间共同负责建造了从圣埃蒂安（Saint-Étienne）到里昂（Lyon）的法国第一条铁路
+
+########## louis-luce (路易斯·勒内·吕斯) [person] ##########
+  [字段 birth_death] 路易斯·勒内·吕斯（Louis René Luce, 1695—1774年） [S1 L533]
+  [字段 occupation] 皇家凸模雕刻工 [S1 L533]
+  [字段 contribution_scope] 他的字体设计相比格朗让的皇家罗马字体更为细长，另外据说他引入了法国第一种长体罗马铅字 [S1 L533]
+  [字段 representative_works] 他的设计简单而精致，字形修长而有张力，迅速流行于诗歌排版中，并在法国得名“诗歌体”（Types Poétiques） [S1 L533]
+  [字段 contribution_scope] 这种设计思想处于格朗让的前洛可可传统和后来引领法国排版的新古典主义复兴之间的区域 [S1 L537]
+  [limit] 「据说」照录，不作字体史确证；L533→L535 书名跨断行只取 L533 行内片段。
+  --- evd-louis-luce-001 [birth_death @ L533] 引文: 路易斯·勒内·吕斯（Louis René Luce, 1695—1774年）
+  --- evd-louis-luce-002 [occupation @ L533] 引文: 皇家凸模雕刻工
+  --- evd-louis-luce-003 [contribution_scope @ L533] 引文: 他的字体设计相比格朗让的皇家罗马字体更为细长，另外据说他引入了法国第一种长体罗马铅字
+  --- evd-louis-luce-004 [representative_works @ L533] 引文: 他的设计简单而精致，字形修长而有张力，迅速流行于诗歌排版中，并在法国得名“诗歌体”（Types Poétiques）
+  --- evd-louis-luce-005 [contribution_scope @ L537] 引文: 这种设计思想处于格朗让的前洛可可传统和后来引领法国排版的新古典主义复兴之间的区域
+
+########## fournier-le-jeune (皮埃尔·西蒙·富尼尔·勒·热纳) [person] ##########
+  [字段 birth_death] 皮埃尔·西蒙·富尼尔·勒·热纳（Pierre Simon Fournier le Jeune, 1712—1768 年） [S1 L539]
+  [字段 occupation] 生于一个排版设计师家庭 [S1 L539]
+  [字段 contribution_scope] 他不仅发明了一系列洛可可风格的装饰性字体，还前瞻性地统一了字号的大小标准 [S1 L539]
+  [字段 representative_works] 作为一名装饰设计师，他的作品常用于做精细的花边，尤其是用在扉页的设计上 [S1 L539]
+  [字段 contribution_scope] 他还改良了富尼尔·勒·热纳的版式测量系统和点制系统（point system） [S1 L545]
+  [limit] 本章未给字号表原件；「前瞻性」是本章评价，不作标准史定论。
+  --- evd-fournier-le-jeune-001 [birth_death @ L539] 引文: 皮埃尔·西蒙·富尼尔·勒·热纳（Pierre Simon Fournier le Jeune, 1712—1768 年）
+  --- evd-fournier-le-jeune-002 [occupation @ L539] 引文: 生于一个排版设计师家庭
+  --- evd-fournier-le-jeune-003 [contribution_scope @ L539] 引文: 他不仅发明了一系列洛可可风格的装饰性字体，还前瞻性地统一了字号的大小标准
+  --- evd-fournier-le-jeune-004 [representative_works @ L539] 引文: 作为一名装饰设计师，他的作品常用于做精细的花边，尤其是用在扉页的设计上
+  --- evd-fournier-le-jeune-005 [contribution_scope @ L545] 引文: 他还改良了富尼尔·勒·热纳的版式测量系统和点制系统（point system）
+
+########## fournier-manuel-typographique (富尼尔《排版指南》) [publication] ##########
+  [字段 title_original] 《排版指南》（Manuel Typographique，图8.16） [S1 L539]
+  [字段 author] 皮埃尔·西蒙·富尼尔·勒·热纳 [S1 L539]
+  [字段 publication_year] 1764年出版 [S1 L539]
+  [字段 bibliographic_boundary] 原本是一套四本，然而作者只完成了前两本 [S1 L539]
+  [limit] 本章未给出版社或两卷内容详情；「巅峰代表作」是本章评价。
+  --- evd-fournier-manuel-typographique-001 [title_original @ L539] 引文: 《排版指南》（Manuel Typographique，图8.16）
+  --- evd-fournier-manuel-typographique-002 [author @ L539] 引文: 皮埃尔·西蒙·富尼尔·勒·热纳
+  --- evd-fournier-manuel-typographique-003 [publication_year @ L539] 引文: 1764年出版
+  --- evd-fournier-manuel-typographique-004 [bibliographic_boundary @ L539] 引文: 原本是一套四本，然而作者只完成了前两本
+
+########## didot-family (迪多家族) [family] ##########
+  [字段 lineage_origin] 该家族在弗朗西斯·迪多（François Didot, 1689—1757年）1713年建立巴黎印刷和图书销售生意后 [S1 L545]
+  [字段 members] 其子弗朗西斯·安布鲁瓦兹（François-Ambroise, 1730—1804年）也取得了一系列成就 [S1 L545]
+  [字段 members] 弗朗西斯·安布罗西有两个儿子 [S1 L547]
+  [字段 duration] 开始对法国排版和图书设计施加影响 [S1 L545]
+  [limit] 本章未给家族谱系图或婚姻联盟；同一字段 `members` 两条按原文照录，不合并人物。
+  --- evd-didot-family-001 [lineage_origin @ L545] 引文: 该家族在弗朗西斯·迪多（François Didot, 1689—1757年）1713年建立巴黎印刷和图书销售生意后
+  --- evd-didot-family-002 [members @ L545] 引文: 其子弗朗西斯·安布鲁瓦兹（François-Ambroise, 1730—1804年）也取得了一系列成就
+  --- evd-didot-family-003 [members @ L547] 引文: 弗朗西斯·安布罗西有两个儿子
+  --- evd-didot-family-004 [duration @ L545] 引文: 开始对法国排版和图书设计施加影响
+
+########## point-system (点制系统) [term] ##########
+  [字段 term_original] 点制系统（point system） [S1 L545]
+  [字段 definition] 这样就可以用点来测量确认字体，而非用传统上的“大、小”（petit-romain，小罗马体；gros-romain，大罗马体）来区分字号 [S1 L545]
+  [字段 scope_note] 点制系统最终被世界各地的铸字工人所采用并进一步完善 [S1 L545]
+  [字段 related_terms] 他还改良了富尼尔·勒·热纳的版式测量系统 [S1 L545]
+  [limit] 本章未给换算表；「世界各地」按原文照录，不作计量史核定。
+  --- evd-point-system-001 [term_original @ L545] 引文: 点制系统（point system）
+  --- evd-point-system-002 [definition @ L545] 引文: 这样就可以用点来测量确认字体，而非用传统上的“大、小”（petit-romain，小罗马体；gros-romain，大罗马体）来区分字号
+  --- evd-point-system-003 [scope_note @ L545] 引文: 点制系统最终被世界各地的铸字工人所采用并进一步完善
+  --- evd-point-system-004 [related_terms @ L545] 引文: 他还改良了富尼尔·勒·热纳的版式测量系统
+
+########## braille (布莱叶文) [term] ##########
+  [字段 term_original] 布莱叶发明的一套被普遍采用的盲人文字系统 [S1 L555]
+  [字段 definition] 这一文字系统包含了63个字符，每一字符由一到六个点来构成 [S1 L555]
+  [字段 scope_note] 这些凸起点印制在纸张横线上，并依靠手指在布莱叶文本上的滑动触摸来阅读文字（图8.17） [S1 L555]
+  [字段 related_terms] 面向英语读者的通用布莱叶文直到1932年才开始使用 [S1 L555]
+  [limit] 本章未给字符表原件；「被普遍采用」与后文「接纳缓慢」并存，按原文照录不调和。
+  --- evd-braille-001 [term_original @ L555] 引文: 布莱叶发明的一套被普遍采用的盲人文字系统
+  --- evd-braille-002 [definition @ L555] 引文: 这一文字系统包含了63个字符，每一字符由一到六个点来构成
+  --- evd-braille-003 [scope_note @ L555] 引文: 这些凸起点印制在纸张横线上，并依靠手指在布莱叶文本上的滑动触摸来阅读文字（图8.17）
+  --- evd-braille-004 [related_terms @ L555] 引文: 面向英语读者的通用布莱叶文直到1932年才开始使用
+
+########## biedermeier (比德迈厄风格) [term] ##########
+  [字段 term_original] 一种比德迈厄风格 [S1 L563]
+  [字段 definition] “比德迈厄”（Biedermeier）这个名称的含义是“朴实、谦逊的迈厄”（Meier，一个通用的德语名字） [S1 L563]
+  [字段 scope_note] 这种风格多见于1815年至1848年间生产的本土家具 [S1 L563]
+  [字段 related_terms] 它体现了日耳曼民族节制克己的品格 [S1 L563]
+  [limit] 「日耳曼民族品格」是本章解释，不作民族性定论；本章未给家具实物尺寸或馆藏。
+  --- evd-biedermeier-001 [term_original @ L563] 引文: 一种比德迈厄风格
+  --- evd-biedermeier-002 [definition @ L563] 引文: “比德迈厄”（Biedermeier）这个名称的含义是“朴实、谦逊的迈厄”（Meier，一个通用的德语名字）
+  --- evd-biedermeier-003 [scope_note @ L563] 引文: 这种风格多见于1815年至1848年间生产的本土家具
+  --- evd-biedermeier-004 [related_terms @ L563] 引文: 它体现了日耳曼民族节制克己的品格
+
+########## danhauser-factory (丹豪瑟家具厂) [institution] ##########
+  [字段 official_name] 丹豪瑟家具厂 [S1 L565]
+  [字段 location] 这片区域的家具制造中心是奥地利的首都维也纳 [S1 L565]
+  [字段 institution_type] 他的工厂仅生产自己设计的家具 [S1 L565]
+  [字段 collections] 其非凡的多样性体现于现存的2500余张设计图稿中 [S1 L565]
+  [字段 publishing_roles] 丹豪瑟设计了一条完整的、具有独特视觉风格的家具生产线 [S1 L565]
+  [limit] 本章未给工厂账簿或全部产品目录；与齐本德尔工坊的差别按原文照录，不作企业史评价。
+  --- evd-danhauser-factory-001 [official_name @ L565] 引文: 丹豪瑟家具厂
+  --- evd-danhauser-factory-002 [location @ L565] 引文: 这片区域的家具制造中心是奥地利的首都维也纳
+  --- evd-danhauser-factory-003 [institution_type @ L565] 引文: 他的工厂仅生产自己设计的家具
+  --- evd-danhauser-factory-004 [collections @ L565] 引文: 其非凡的多样性体现于现存的2500余张设计图稿中
+  --- evd-danhauser-factory-005 [publishing_roles @ L565] 引文: 丹豪瑟设计了一条完整的、具有独特视觉风格的家具生产线
+
+########## walbaum-type (瓦尔鲍姆字体) [term] ##########
+  [字段 term_original] 瓦尔鲍姆（Walbaum）字体设计 [S1 L569]
+  [字段 definition] 该字体有两种版本：一是1803年左右受迪多和博多尼字体影响而创造的罗马体；二是1828年前投产的德文尖角体 [S1 L569]
+  [字段 scope_note] 瓦尔鲍姆罗马体是一种庄重的字体，其粗细笔画间差异分明且曲线转笔平缓 [S1 L569]
+  [字段 related_terms] 反观德国尖角体，正如一位学者所述：它体现出德国的浪漫主义情怀 [S1 L569]
+  [limit] 「可能是19世纪德国的主流字体」照录，不作字体史排名；本章未给字样实物。
+  --- evd-walbaum-type-001 [term_original @ L569] 引文: 瓦尔鲍姆（Walbaum）字体设计
+  --- evd-walbaum-type-002 [definition @ L569] 引文: 该字体有两种版本：一是1803年左右受迪多和博多尼字体影响而创造的罗马体；二是1828年前投产的德文尖角体
+  --- evd-walbaum-type-003 [scope_note @ L569] 引文: 瓦尔鲍姆罗马体是一种庄重的字体，其粗细笔画间差异分明且曲线转笔平缓
+  --- evd-walbaum-type-004 [related_terms @ L569] 引文: 反观德国尖角体，正如一位学者所述：它体现出德国的浪漫主义情怀
+
+########## giambattista-bodoni (贾巴蒂斯塔·博多尼) [person] ##########
+  [字段 birth_death] 贾巴蒂斯塔·博多尼（Giambattista Bodoni, 1740—1813年） [S1 L575]
+  [字段 occupation] 18世纪意大利最著名的印刷匠 [S1 L575]
+  [字段 associated_institutions] 1768年时，他接手管理帕尔玛公爵皇家出版社直至退休 [S1 L575]
+  [字段 contribution_scope] 博多尼当时对洛可可式传统风格持反对态度，并且发展出了一种摒除所有装饰元素、布局简明的设计风格 [S1 L575]
+  [字段 representative_works] 博多尼设计了约300种字体 [S1 L577]
+  [limit] 本章未给字体样本全集；「约300种」照录，不核算。
+  --- evd-giambattista-bodoni-001 [birth_death @ L575] 引文: 贾巴蒂斯塔·博多尼（Giambattista Bodoni, 1740—1813年）
+  --- evd-giambattista-bodoni-002 [occupation @ L575] 引文: 18世纪意大利最著名的印刷匠
+  --- evd-giambattista-bodoni-003 [associated_institutions @ L575] 引文: 1768年时，他接手管理帕尔玛公爵皇家出版社直至退休
+  --- evd-giambattista-bodoni-004 [contribution_scope @ L575] 引文: 博多尼当时对洛可可式传统风格持反对态度，并且发展出了一种摒除所有装饰元素、布局简明的设计风格
+  --- evd-giambattista-bodoni-005 [representative_works @ L577] 引文: 博多尼设计了约300种字体
+
+########## bodoni-type (博多尼罗马体) [term] ##########
+  [字段 term_original] 其中最出名的是1790年左右以其名字命名的罗马字体 [S1 L577]
+  [字段 definition] 较细的笔画形如字体的衬线细如发丝 [S1 L577]
+  [字段 scope_note] 他还压缩字体以呈现出一种立体感，并且拉伸了字母的上下行部分 [S1 L577]
+  [字段 related_terms] 之前是抄录员发明字体，而现在这项工作落在了雕刻工身上 [S1 L577]
+  [limit] 本章未给字号表或铅字实物；「新纪元」是本章判断，不作字体史分期定论。
+  --- evd-bodoni-type-001 [term_original @ L577] 引文: 其中最出名的是1790年左右以其名字命名的罗马字体
+  --- evd-bodoni-type-002 [definition @ L577] 引文: 较细的笔画形如字体的衬线细如发丝
+  --- evd-bodoni-type-003 [scope_note @ L577] 引文: 他还压缩字体以呈现出一种立体感，并且拉伸了字母的上下行部分
+  --- evd-bodoni-type-004 [related_terms @ L577] 引文: 之前是抄录员发明字体，而现在这项工作落在了雕刻工身上
+
+########## bodoni-manual-typographique (博多尼《排版指南》) [publication] ##########
+  [字段 title_original] 《排版指南》（图8.18） [S1 L577]
+  [字段 publication_year] 在其去世后于1818年将其遗作以两卷本形式出版 [S1 L577]
+  [字段 editor] 博多尼的遗孀和员工 [S1 L577]
+  [字段 bibliographic_boundary] 和之前法国富尼尔·勒·热纳的出版物同名以表敬意 [S1 L577]
+  [limit] 本章未给出版社或两卷内容；「以表敬意」是本章解释，不作出版史因果定论。
+  --- evd-bodoni-manual-typographique-001 [title_original @ L577] 引文: 《排版指南》（图8.18）
+  --- evd-bodoni-manual-typographique-002 [publication_year @ L577] 引文: 在其去世后于1818年将其遗作以两卷本形式出版
+  --- evd-bodoni-manual-typographique-003 [editor @ L577] 引文: 博多尼的遗孀和员工
+  --- evd-bodoni-manual-typographique-004 [bibliographic_boundary @ L577] 引文: 和之前法国富尼尔·勒·热纳的出版物同名以表敬意
+
+########## peter-the-great (彼得大帝) [person] ##########
+  [字段 birth_death] 彼得大帝（Peter the Great, 1672—1725年） [S1 L584]
+  [字段 education] 1697年游历西欧期间，他熟悉了更为先进的西欧国家情况 [S1 L584]
+  [字段 occupation] 彼得大帝并不是设计师，但他的许多工程涉及了设计专业领域 [S1 L605]
+  [字段 contribution_scope] 彼得大帝将俄罗斯建成工业强国的野心最初受到军事需求的驱动 [S1 L584]
+  [字段 contribution_scope] 废除扎根在这片土地上的农奴制并形成一股城市中产阶级力量是不可能完成的任务 [S1 L605]
+  [limit] 本章未给改革法令全文；「不可能完成的任务」是本章判断，不作史评定论。
+  --- evd-peter-the-great-001 [birth_death @ L584] 引文: 彼得大帝（Peter the Great, 1672—1725年）
+  --- evd-peter-the-great-002 [education @ L584] 引文: 1697年游历西欧期间，他熟悉了更为先进的西欧国家情况
+  --- evd-peter-the-great-003 [occupation @ L605] 引文: 彼得大帝并不是设计师，但他的许多工程涉及了设计专业领域
+  --- evd-peter-the-great-004 [contribution_scope @ L584] 引文: 彼得大帝将俄罗斯建成工业强国的野心最初受到军事需求的驱动
+  --- evd-peter-the-great-005 [contribution_scope @ L605] 引文: 废除扎根在这片土地上的农奴制并形成一股城市中产阶级力量是不可能完成的任务
+
+########## russian-porcelain-factory (帝国瓷器工厂) [institution] ##########
+  [字段 official_name] 帝国瓷器工厂 [S1 L588]
+  [字段 active_period] 直到1749年，即彼得大帝逝世后几年内 [S1 L588]
+  [字段 institution_type] 并开始生产餐具、鼻烟壶和雕刻工艺品等一系列产品 [S1 L588]
+  [字段 publishing_roles] 受命任职该厂首席设计师 [S1 L588]
+  [字段 collections] 他们从一位著名的德裔大学教授约翰·戈特利布·格奥尔基（Johann Gottlieb Georgi, 1729—1802年）的研究中寻找例子 [S1 L588]
+  [limit] 本章称 1708 年首度建厂失败、1749 年才成功；两处按原文照录，不合并为同一建厂年。
+  --- evd-russian-porcelain-factory-001 [official_name @ L588] 引文: 帝国瓷器工厂
+  --- evd-russian-porcelain-factory-002 [active_period @ L588] 引文: 直到1749年，即彼得大帝逝世后几年内
+  --- evd-russian-porcelain-factory-003 [institution_type @ L588] 引文: 并开始生产餐具、鼻烟壶和雕刻工艺品等一系列产品
+  --- evd-russian-porcelain-factory-004 [publishing_roles @ L588] 引文: 受命任职该厂首席设计师
+  --- evd-russian-porcelain-factory-005 [collections @ L588] 引文: 他们从一位著名的德裔大学教授约翰·戈特利布·格奥尔基（Johann Gottlieb Georgi, 1729—1802年）的研究中寻找例子
+
+########## guriev-service (古里耶夫西餐具) [work] ##########
+  [字段 title_original] 古里耶夫西餐具（Guriev service） [S1 L590]
+  [字段 creator] 尼古拉·皮姆诺夫（Nikolai Pimenov, 1784—1833年）设计生产的瓷器餐具 [S1 L590]
+  [字段 year] 他于1809年至1831年间在皇家瓷器工厂的铸模车间担任主管 [S1 L590]
+  [字段 format] 整套餐具包含了4,500件器物，有雕塑、绘画和秉承最优秀传统生产的瓷器 [S1 L590]
+  [字段 what_it_encodes] 并以浪漫主义的视角将其作为俄罗斯民族灵魂的象征 [S1 L588]
+  [limit] 4,500 件按原文照录；「高尔基（Georgi）文学作品」名称与前文教授格奥尔基同指与否，本章未说明，不合并也不改写。
+  --- evd-guriev-service-001 [title_original @ L590] 引文: 古里耶夫西餐具（Guriev service）
+  --- evd-guriev-service-002 [creator @ L590] 引文: 尼古拉·皮姆诺夫（Nikolai Pimenov, 1784—1833年）设计生产的瓷器餐具
+  --- evd-guriev-service-003 [year @ L590] 引文: 他于1809年至1831年间在皇家瓷器工厂的铸模车间担任主管
+  --- evd-guriev-service-004 [format @ L590] 引文: 整套餐具包含了4,500件器物，有雕塑、绘画和秉承最优秀传统生产的瓷器
+  --- evd-guriev-service-005 [what_it_encodes @ L588] 引文: 并以浪漫主义的视角将其作为俄罗斯民族灵魂的象征
+
+########## russian-samovar (黄铜俄式茶壶) [work] ##########
+  [字段 title_original] 黄铜俄式茶壶是一件进入大众市场的产品 [S1 L592]
+  [字段 medium] 传统茶壶是一种较大的金属瓮，常用黄铜制成 [S1 L592]
+  [字段 format] 底部有水龙头，并且在中间装金属管填满炭火或其他材料来加热容器内的水 [S1 L597]
+  [字段 creator] 伊万·费奥多罗维奇·利西岑（Ivan Fyodorovich Lisitsyn，生卒年不详）和他的兄弟纳扎尔·费奥多罗维奇 [S1 L597]
+  [字段 what_it_encodes] 他们在1788年开设了一家工厂生产面向市场销售的俄式茶壶，其他工厂随之跟风模仿 [S1 L597]
+  [limit] 本章明言兄弟「并不是这一器物的发明者」，照录；图 8.19 图注年代为 19 世纪下半叶，不作 1788 年实物证据。
+  --- evd-russian-samovar-001 [title_original @ L592] 引文: 黄铜俄式茶壶是一件进入大众市场的产品
+  --- evd-russian-samovar-002 [medium @ L592] 引文: 传统茶壶是一种较大的金属瓮，常用黄铜制成
+  --- evd-russian-samovar-003 [format @ L597] 引文: 底部有水龙头，并且在中间装金属管填满炭火或其他材料来加热容器内的水
+  --- evd-russian-samovar-004 [creator @ L597] 引文: 伊万·费奥多罗维奇·利西岑（Ivan Fyodorovich Lisitsyn，生卒年不详）和他的兄弟纳扎尔·费奥多罗维奇
+  --- evd-russian-samovar-005 [what_it_encodes @ L597] 引文: 他们在1788年开设了一家工厂生产面向市场销售的俄式茶壶，其他工厂随之跟风模仿
+
+########## vedomosti (《新闻》) [publication] ##########
+  [字段 title_original] 《新闻》（Vedomosti） [S1 L603]
+  [字段 editor] 彼得大帝在1703年创建并编辑了第一份不配插图的俄文报纸 [S1 L603]
+  [字段 publication_year] 1703年 [S1 L603]
+  [字段 publisher] 这份报纸由1533年成立的国立莫斯科印刷厂（Moscow Print Yard）印制出版 [S1 L603]
+  [limit] 本章未给报纸存世号或版式尺寸；「第一份不配插图」按原文照录。
+  --- evd-vedomosti-001 [title_original @ L603] 引文: 《新闻》（Vedomosti）
+  --- evd-vedomosti-002 [editor @ L603] 引文: 彼得大帝在1703年创建并编辑了第一份不配插图的俄文报纸
+  --- evd-vedomosti-003 [publication_year @ L603] 引文: 1703年
+  --- evd-vedomosti-004 [publisher @ L603] 引文: 这份报纸由1533年成立的国立莫斯科印刷厂（Moscow Print Yard）印制出版
+
+########## civil-alphabet (国民字母表) [term] ##########
+  [字段 term_original] 一种简化的“国民字母表” [S1 L601]
+  [字段 definition] 替代古教会斯拉夫语的早期宗教文字 [S1 L601]
+  [字段 scope_note] 同时他还下令除宗教读物外的所有书籍都必须用此方式进行印刷 [S1 L601]
+  [字段 related_terms] 彼得大帝的这一做法促进了文学作品的广泛传播 [S1 L603]
+  [limit] 本章未给字母表字例或法令全文；「促进传播」是本章判断，不作识字率统计。
+  --- evd-civil-alphabet-001 [term_original @ L601] 引文: 一种简化的“国民字母表”
+  --- evd-civil-alphabet-002 [definition @ L601] 引文: 替代古教会斯拉夫语的早期宗教文字
+  --- evd-civil-alphabet-003 [scope_note @ L601] 引文: 同时他还下令除宗教读物外的所有书籍都必须用此方式进行印刷
+  --- evd-civil-alphabet-004 [related_terms @ L603] 引文: 彼得大帝的这一做法促进了文学作品的广泛传播
+
+########## eli-whitney (伊莱·惠特尼) [person] ##########
+  [字段 birth_death] 伊莱·惠特尼（Eli Whitney, 1765—1825年） [S1 L623]
+  [字段 education] 在从耶鲁大学毕业后在南方的游历中，惠特尼接触了棉花生产技术 [S1 L623]
+  [字段 contribution_scope] 惠特尼轧棉机发明于1793年 [S1 L625]
+  [字段 representative_works] 他重新设计了步枪，对生产流程的各个阶段做出详尽规划，并改良了各个部件的制造流程 [S1 L635]
+  [字段 contribution_scope] 轧棉机简单的设计很容易受到仿制，因此惠特尼的专利权不止一次受到侵犯 [S1 L625]
+  [limit] 本章未给专利号或合同原件；「并不是第一位推行零件标准化的人物」按原文照录，不作优先级定论。
+  --- evd-eli-whitney-001 [birth_death @ L623] 引文: 伊莱·惠特尼（Eli Whitney, 1765—1825年）
+  --- evd-eli-whitney-002 [education @ L623] 引文: 在从耶鲁大学毕业后在南方的游历中，惠特尼接触了棉花生产技术
+  --- evd-eli-whitney-003 [contribution_scope @ L625] 引文: 惠特尼轧棉机发明于1793年
+  --- evd-eli-whitney-004 [representative_works @ L635] 引文: 他重新设计了步枪，对生产流程的各个阶段做出详尽规划，并改良了各个部件的制造流程
+  --- evd-eli-whitney-005 [contribution_scope @ L625] 引文: 轧棉机简单的设计很容易受到仿制，因此惠特尼的专利权不止一次受到侵犯
+
+########## cotton-gin (轧棉机) [work] ##########
+  [字段 title_original] 惠特尼轧棉机 [S1 L625]
+  [字段 year] 发明于1793年 [S1 L625]
+  [字段 format] 外形如同盒子，内含一个带有数百个金属丝弯钩的旋转圆筒用以分离棉纤维和棉花籽 [S1 L625]
+  [字段 medium] 这种轧棉机可以依靠人力、水力或蒸汽驱动 [S1 L625]
+  [字段 what_it_encodes] 它属于那种内部精巧而外形毫无吸引力的发明之一 [S1 L625]
+  [limit] 图 8.20 图注只作图版指认；「繁荣的棉花经济刺激了奴隶制的复苏」是本章因果叙述，按原文照录。
+  --- evd-cotton-gin-001 [title_original @ L625] 引文: 惠特尼轧棉机
+  --- evd-cotton-gin-002 [year @ L625] 引文: 发明于1793年
+  --- evd-cotton-gin-003 [format @ L625] 引文: 外形如同盒子，内含一个带有数百个金属丝弯钩的旋转圆筒用以分离棉纤维和棉花籽
+  --- evd-cotton-gin-004 [medium @ L625] 引文: 这种轧棉机可以依靠人力、水力或蒸汽驱动
+  --- evd-cotton-gin-005 [what_it_encodes @ L625] 引文: 它属于那种内部精巧而外形毫无吸引力的发明之一
+
+########## american-system-of-manufacture (美国制造系统) [term] ##########
+  [字段 term_original] “美国制造系统”（American system of manufacture） [S1 L635]
+  [字段 definition] 这种使用通用零部件制造的方法后来被称为 [S1 L635]
+  [字段 scope_note] 而创造该名词的政治家亨利·克莱（Henry Clay）希望词条包含更为广泛的意义 [S1 L635]
+  [字段 related_terms] 这种方法把具有相同公共诉求的国民群体的资本和资源集中在一起，去建设一个自上而下的完整产业 [S1 L635]
+  [字段 broader_terms] 1729年左右，可更换部件就已应用于瑞典的钟表制造中 [S1 L633]
+  [limit] 本章未给克莱原始演讲文本；「希望包含更广泛意义」照录，不替其补充定义。
+  --- evd-american-system-of-manufacture-001 [term_original @ L635] 引文: “美国制造系统”（American system of manufacture）
+  --- evd-american-system-of-manufacture-002 [definition @ L635] 引文: 这种使用通用零部件制造的方法后来被称为
+  --- evd-american-system-of-manufacture-003 [scope_note @ L635] 引文: 而创造该名词的政治家亨利·克莱（Henry Clay）希望词条包含更为广泛的意义
+  --- evd-american-system-of-manufacture-004 [related_terms @ L635] 引文: 这种方法把具有相同公共诉求的国民群体的资本和资源集中在一起，去建设一个自上而下的完整产业
+  --- evd-american-system-of-manufacture-005 [broader_terms @ L633] 引文: 1729年左右，可更换部件就已应用于瑞典的钟表制造中
+
+########## cyrus-mccormick (赛勒斯·麦克尔米克) [person] ##########
+  [字段 birth_death] 赛勒斯·麦克尔米克（Cyrus McCormicj, 1809—1884年） [S1 L643]
+  [字段 contribution_scope] 麦克尔米克于次年为自己的收割机型号申请了专利（图8.22） [S1 L643]
+  [字段 occupation] 他在市场销售和生产方面都是创新者 [S1 L645]
+  [字段 representative_works] 除了完全控制了工厂组织架构外，他还利用广告、公共展览、产品保单以及信用拓展等方式来促进销售量增长 [S1 L645]
+  [字段 contribution_scope] 麦克尔米克由于愿意与其他发明者合作改进机械而最终胜出 [S1 L643]
+  [limit] 人名末字母本章作 `McCormicj`，按原文照录不改写；图 8.22 图注年份与正文不同，均照录不调和。
+  --- evd-cyrus-mccormick-001 [birth_death @ L643] 引文: 赛勒斯·麦克尔米克（Cyrus McCormicj, 1809—1884年）
+  --- evd-cyrus-mccormick-002 [contribution_scope @ L643] 引文: 麦克尔米克于次年为自己的收割机型号申请了专利（图8.22）
+  --- evd-cyrus-mccormick-003 [occupation @ L645] 引文: 他在市场销售和生产方面都是创新者
+  --- evd-cyrus-mccormick-004 [representative_works @ L645] 引文: 除了完全控制了工厂组织架构外，他还利用广告、公共展览、产品保单以及信用拓展等方式来促进销售量增长
+  --- evd-cyrus-mccormick-005 [contribution_scope @ L643] 引文: 麦克尔米克由于愿意与其他发明者合作改进机械而最终胜出
+
+########## mccormick-reaper (谷物收割机) [work] ##########
+  [字段 title_original] 谷物收割机是一种更为节省劳动力的机器 [S1 L643]
+  [字段 creator] 奥贝德·赫西（Obed Hussey, 1792—1860年）和赛勒斯·麦克尔米克 [S1 L643]
+  [字段 year] 1833年，他的收割机在俄亥俄州（Ohio）进行首次试验 [S1 L643]
+  [字段 what_it_encodes] 收割机节省了大量劳动力 [S1 L645]
+  [字段 collection] 使得农民能够扩大两倍多的种植面积 [S1 L645]
+  [limit] `collection` 字段在本卡宽义记使用效果，非馆藏，判读时标注；本章未给机器结构图或现存实物。
+  --- evd-mccormick-reaper-001 [title_original @ L643] 引文: 谷物收割机是一种更为节省劳动力的机器
+  --- evd-mccormick-reaper-002 [creator @ L643] 引文: 奥贝德·赫西（Obed Hussey, 1792—1860年）和赛勒斯·麦克尔米克
+  --- evd-mccormick-reaper-003 [year @ L643] 引文: 1833年，他的收割机在俄亥俄州（Ohio）进行首次试验
+  --- evd-mccormick-reaper-004 [what_it_encodes @ L645] 引文: 收割机节省了大量劳动力
+  --- evd-mccormick-reaper-005 [collection @ L645] 引文: 使得农民能够扩大两倍多的种植面积
+
+########## john-bull-locomotive (「约翰公牛号」机车) [work] ##########
+  [字段 title_original] “约翰公牛号”（John Bull） [S1 L653]
+  [字段 creator] “史蒂芬孙与合伙人公司”于1831年引进 [S1 L653]
+  [字段 year] 1831年 [S1 L653]
+  [字段 medium] 该车配备了典型的美国本土化改良——排障器 [S1 L653]
+  [字段 what_it_encodes] 即架设在火车头前方用于将离群动物从铁轨上推开的设备 [S1 L653]
+  [limit] 本章未给机车现存地点；「首辆全尺寸」按原文照录，不与更早实验机车混同。
+  --- evd-john-bull-locomotive-001 [title_original @ L653] 引文: “约翰公牛号”（John Bull）
+  --- evd-john-bull-locomotive-002 [creator @ L653] 引文: “史蒂芬孙与合伙人公司”于1831年引进
+  --- evd-john-bull-locomotive-003 [year @ L653] 引文: 1831年
+  --- evd-john-bull-locomotive-004 [medium @ L653] 引文: 该车配备了典型的美国本土化改良——排障器
+  --- evd-john-bull-locomotive-005 [what_it_encodes @ L653] 引文: 即架设在火车头前方用于将离群动物从铁轨上推开的设备
+
+########## baldwin-locomotive-works (鲍德温机车制造公司) [institution] ##########
+  [字段 official_name] 鲍德温机车制造公司 [S1 L653]
+  [字段 location] 马蒂亚斯·威廉·鲍德温（Matthias William Baldwin, 1795—1866年）是美国机车制造业的翘楚 [S1 L653]
+  [字段 institution_type] 并最终创办了一家制造真正机车的成功企业 [S1 L653]
+  [字段 publishing_roles] 快速发展的轨道交通为鲍德温机车制造公司、波士顿机车制造厂和位于新罕布什尔州（New Hampshire）曼彻斯特（Manchester）的阿莫斯克亚格（Amoskeag）机车制造厂等其他公司提供了现成的市场 [S1 L653]
+  [limit] 本章未给公司成立年份与产量；`location` 字段在本卡宽义记行业位置而非地理坐标，判读时标注。
+  --- evd-baldwin-locomotive-works-001 [official_name @ L653] 引文: 鲍德温机车制造公司
+  --- evd-baldwin-locomotive-works-002 [location @ L653] 引文: 马蒂亚斯·威廉·鲍德温（Matthias William Baldwin, 1795—1866年）是美国机车制造业的翘楚
+  --- evd-baldwin-locomotive-works-003 [institution_type @ L653] 引文: 并最终创办了一家制造真正机车的成功企业
+  --- evd-baldwin-locomotive-works-004 [publishing_roles @ L653] 引文: 快速发展的轨道交通为鲍德温机车制造公司、波士顿机车制造厂和位于新罕布什尔州（New Hampshire）曼彻斯特（Manchester）的阿莫斯克亚格（Amoskeag）机车制造厂等其他公司提供了现成的市场
+
+########## robert-fulton (罗伯特·富尔顿) [person] ##########
+  [字段 birth_death] 罗伯特·富尔顿（Robert Fulton, 1765—1815年） [S1 L657]
+  [字段 occupation] 美国艺术家和发明家 [S1 L657]
+  [字段 education] 曾涉足潜水艇设计的富尔顿在游历英国后对船舶制造产生了兴趣 [S1 L657]
+  [字段 contribution_scope] 他迅速将其改良为两侧明轮，并使用詹姆斯·瓦特和马修·博尔顿制造的大型蒸汽机作为动力输出源（图8.23） [S1 L657]
+  [字段 representative_works] 成功设计出第一艘商用蒸汽轮船 [S1 L657]
+  [limit] 本章未给潜水艇图纸；「第一艘商用蒸汽轮船」是本章措辞，前文同时列菲奇与赛明顿的试验，不作优先权定论。
+  --- evd-robert-fulton-001 [birth_death @ L657] 引文: 罗伯特·富尔顿（Robert Fulton, 1765—1815年）
+  --- evd-robert-fulton-002 [occupation @ L657] 引文: 美国艺术家和发明家
+  --- evd-robert-fulton-003 [education @ L657] 引文: 曾涉足潜水艇设计的富尔顿在游历英国后对船舶制造产生了兴趣
+  --- evd-robert-fulton-004 [contribution_scope @ L657] 引文: 他迅速将其改良为两侧明轮，并使用詹姆斯·瓦特和马修·博尔顿制造的大型蒸汽机作为动力输出源（图8.23）
+  --- evd-robert-fulton-005 [representative_works @ L657] 引文: 成功设计出第一艘商用蒸汽轮船
+
+########## clermont (「克莱蒙特号」) [work] ##########
+  [字段 title_original] “克莱蒙特号”（Clermont） [S1 L657]
+  [字段 creator] 富尔顿的“克莱蒙特号”（Clermont） [S1 L657]
+  [字段 year] 1807年 [S1 L657]
+  [字段 what_it_encodes] 从纽约出发，用了32个小时抵达奥尔巴尼（Albany），比单桅帆船航行同样的路程需要四天时间明显快很多 [S1 L657]
+  [字段 format] 更大的蒸汽客船的船主们雇用了内饰设计师将船舱设计成了像宾馆一样的精装客房 [S1 L663]
+  [limit] `format` 一行记后续大型客船趋势，不是本船的直接描述，判读时标注证面边界；本章未给该船图纸。
+  --- evd-clermont-001 [title_original @ L657] 引文: “克莱蒙特号”（Clermont）
+  --- evd-clermont-002 [creator @ L657] 引文: 富尔顿的“克莱蒙特号”（Clermont）
+  --- evd-clermont-003 [year @ L657] 引文: 1807年
+  --- evd-clermont-004 [what_it_encodes @ L657] 引文: 从纽约出发，用了32个小时抵达奥尔巴尼（Albany），比单桅帆船航行同样的路程需要四天时间明显快很多
+  --- evd-clermont-005 [format @ L663] 引文: 更大的蒸汽客船的船主们雇用了内饰设计师将船舱设计成了像宾馆一样的精装客房
+
+########## wood-type (木刻活字大规模生产) [procedure] ##########
+  [字段 action_name] 木制活字的生产打破了金属浇铸活字的局限性 [S1 L682]
+  [字段 inputs] 他最初自行雕刻活字 [S1 L692]
+  [字段 process_steps] 当他发明的侧边剉铣机与威廉·莱文沃斯（William Leavenworth, 1799—1860 年）1834 年引入的比例画图仪相结合后，人们可以制造规格统一的字母活字并以较快速度进行生产 [S1 L692]
+  [字段 outputs] 于 1828 年出版了历史上已知的第一份木刻活字目录 [S1 L692]
+  [字段 quality_checks] 在他的活字目录中，威尔斯列举了木刻活字较金属活字的优点：更廉价、更耐久、更为精准 [S1 L692]
+  [limit] L684→L692 人名跨书影断句，不拼接复原；本章明言「木刻活字本身并不是一种创新」，创新在大规模生产，不改写为发明。
+  --- evd-wood-type-001 [action_name @ L682] 引文: 木制活字的生产打破了金属浇铸活字的局限性
+  --- evd-wood-type-002 [inputs @ L692] 引文: 他最初自行雕刻活字
+  --- evd-wood-type-003 [process_steps @ L692] 引文: 当他发明的侧边剉铣机与威廉·莱文沃斯（William Leavenworth, 1799—1860 年）1834 年引入的比例画图仪相结合后，人们可以制造规格统一的字母活字并以较快速度进行生产
+  --- evd-wood-type-004 [outputs @ L692] 引文: 于 1828 年出版了历史上已知的第一份木刻活字目录
+  --- evd-wood-type-005 [quality_checks @ L692] 引文: 在他的活字目录中，威尔斯列举了木刻活字较金属活字的优点：更廉价、更耐久、更为精准
+
+########## history-industrial-design-vol1 (《工业设计史·卷一》) [publication] ##########
+  [字段 title_original] 《工业设计史·卷一：1750—1850年，工业革命时期》（History of Industrial Design, Vol. 1: 1750—1850, The Age of the Industrial Revolution） [S1 L702]
+  [字段 author] 伊莱克塔（Electa）设计史三部曲的第一卷 [S1 L702]
+  [字段 contents] 对工业革命的详尽描述借鉴了来自于不同作者的多篇文章 [S1 L702]
+  [字段 bibliographic_boundary] 其中主要参考了 [S1 L702]
+  [limit] 本章只给一句综述性用途定位，本机无该书全文；所有卡片只承接二手转述，`role=reference`。
+  --- evd-history-industrial-design-vol1-001 [title_original @ L702] 引文: 《工业设计史·卷一：1750—1850年，工业革命时期》（History of Industrial Design, Vol. 1: 1750—1850, The Age of the Industrial Revolution）
+  --- evd-history-industrial-design-vol1-002 [author @ L702] 引文: 伊莱克塔（Electa）设计史三部曲的第一卷
+  --- evd-history-industrial-design-vol1-003 [contents @ L702] 引文: 对工业革命的详尽描述借鉴了来自于不同作者的多篇文章
+  --- evd-history-industrial-design-vol1-004 [bibliographic_boundary @ L702] 引文: 其中主要参考了
+
+########## social-history-engineering (《工程社会史》) [publication] ##########
+  [字段 title_original] 《工程社会史》（A Social History of Engineering） [S1 L702]
+  [字段 author] W.H.G.阿米蒂奇（W. H. G. Armytage） [S1 L702]
+  [字段 contents] 此时期科技进步的大量资料参阅了 [S1 L702]
+  [字段 bibliographic_boundary] 简洁却信息量极丰富 [S1 L702]
+  [limit] 本章未给出版社或页码；「简洁却信息量极丰富」是本章评价，不作独立书评。
+  --- evd-social-history-engineering-001 [title_original @ L702] 引文: 《工程社会史》（A Social History of Engineering）
+  --- evd-social-history-engineering-002 [author @ L702] 引文: W.H.G.阿米蒂奇（W. H. G. Armytage）
+  --- evd-social-history-engineering-003 [contents @ L702] 引文: 此时期科技进步的大量资料参阅了
+  --- evd-social-history-engineering-004 [bibliographic_boundary @ L702] 引文: 简洁却信息量极丰富
+
+########## birth-consumer-society (《消费者市场的诞生》) [publication] ##########
+  [字段 title_original] 《消费者市场的诞生：十八世纪英国的商业化》（The Birth of a Consumer Society: The Commercialization of Eighteenth-Century England） [S1 L704]
+  [字段 author] 尼尔·麦肯德里克（Neil McKendrick）、约翰·布鲁尔（John Brewer）和J.H.普拉姆（J.H. Plumb） [S1 L704]
+  [字段 editor] 共同编著 [S1 L704]
+  [字段 bibliographic_boundary] 是一部针对英国消费文化起源的开创性研究著作 [S1 L704]
+  [limit] 本章未给出版社、卷页；「开创性」是本章评价，不作学术史定论。
+  --- evd-birth-consumer-society-001 [title_original @ L704] 引文: 《消费者市场的诞生：十八世纪英国的商业化》（The Birth of a Consumer Society: The Commercialization of Eighteenth-Century England）
+  --- evd-birth-consumer-society-002 [author @ L704] 引文: 尼尔·麦肯德里克（Neil McKendrick）、约翰·布鲁尔（John Brewer）和J.H.普拉姆（J.H. Plumb）
+  --- evd-birth-consumer-society-003 [editor @ L704] 引文: 共同编著
+  --- evd-birth-consumer-society-004 [bibliographic_boundary @ L704] 引文: 是一部针对英国消费文化起源的开创性研究著作
+
+########## history-graphic-design (《平面设计史》) [publication] ##########
+  [字段 title_original] 《平面设计史》 [S1 L704]
+  [字段 author] 菲利普·梅格斯 [S1 L704]
+  [字段 contents] 对于本章中排版、印刷和平面设计方面的资料主要来源于 [S1 L704]
+  [字段 bibliographic_boundary] 沃伦·查普尔（Warren Chappell）的《文字印刷简史》（A Short History of the Printed Word） [S1 L704]
+  [limit] 本章未给版次与页码；`bibliographic_boundary` 所列同段他书不另建卡，按 ≥3 字段门槛从简。
+  --- evd-history-graphic-design-001 [title_original @ L704] 引文: 《平面设计史》
+  --- evd-history-graphic-design-002 [author @ L704] 引文: 菲利普·梅格斯
+  --- evd-history-graphic-design-003 [contents @ L704] 引文: 对于本章中排版、印刷和平面设计方面的资料主要来源于
+  --- evd-history-graphic-design-004 [bibliographic_boundary @ L704] 引文: 沃伦·查普尔（Warren Chappell）的《文字印刷简史》（A Short History of the Printed Word）
+
+########## quantitative-graphics-statistics (《统计学量化图形简史》) [publication] ##########
+  [字段 title_original] 《统计学量化图形简史》（Quantitative Graphics in Statistics: A Brief History） [S1 L706]
+  [字段 author] 詹姆斯·R.贝林格（James R. Beringer）和多萝西·L.罗宾（Dorothy L. Robyn） [S1 L706]
+  [字段 publisher] 《美国统计学家》（The American Statistician） [S1 L706]
+  [字段 bibliographic_boundary] The American Statistician 32, no.1 (February 1978). [S1 L790]
+  [字段 contents] 对于威廉·普莱费尔统计制图法的精辟见解 [S1 L706]
+  [limit] 正文与目录的著者拼写（Beringer/Beniger）不一致，按各自原文照录不统一改写；本机无论文全文。
+  --- evd-quantitative-graphics-statistics-001 [title_original @ L706] 引文: 《统计学量化图形简史》（Quantitative Graphics in Statistics: A Brief History）
+  --- evd-quantitative-graphics-statistics-002 [author @ L706] 引文: 詹姆斯·R.贝林格（James R. Beringer）和多萝西·L.罗宾（Dorothy L. Robyn）
+  --- evd-quantitative-graphics-statistics-003 [publisher @ L706] 引文: 《美国统计学家》（The American Statistician）
+  --- evd-quantitative-graphics-statistics-004 [bibliographic_boundary @ L790] 引文: The American Statistician 32, no.1 (February 1978).
+  --- evd-quantitative-graphics-statistics-005 [contents @ L706] 引文: 对于威廉·普莱费尔统计制图法的精辟见解

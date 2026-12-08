@@ -1,0 +1,996 @@
+
+########## benin-kingdom (贝宁王国（埃多语）) [polity] ##########
+  [字段 polity_name] 其中一个是埃多语（Edo-speaking）王国贝宁[S1 L17]
+  [字段 territory] 它位于今天的尼日利亚南部地区[S1 L17]
+  [字段 period] 贝宁在西非的政治影响可追溯到10世纪，并延续到19世纪[S1 L17]
+  [字段 ruling_structure] 这个国家的首要政治人物被称为奥巴（Oba），他掌握着国家政权、经济和臣民[S1 L17]
+  [字段 historiographic_note] 据传，奥巴王位从伊瓦尔（Ewuare）开始传给他的儿子——征服者奥佐拉（Ozolua the Conqueror），后又传给了奥佐拉的儿子埃希基（Esigie，16世纪早期至中期在位）[S1 L17]
+  [字段 craft_organization] 众多贝宁工匠的首要任务是为奥巴和他的扈从们制造工艺品[S1 L19]
+  [字段 evidence_basis] 在欧洲殖民势力控制这片大陆前，数个非洲部落已经发展出了高度发达的工艺文化[S1 L17]
+  [limit] 本章未给贝宁的疆界、人口、语言谱系或考古材料；「据传」的王位世系按原文照录，不作史实核定。图 7.01/7.02 图注只作图版指认，不计证据表。
+  --- evd-benin-kingdom-001 [polity_name @ L17] 引文: 其中一个是埃多语（Edo-speaking）王国贝宁
+  --- evd-benin-kingdom-002 [territory @ L17] 引文: 它位于今天的尼日利亚南部地区
+  --- evd-benin-kingdom-003 [period @ L17] 引文: 贝宁在西非的政治影响可追溯到10世纪，并延续到19世纪
+  --- evd-benin-kingdom-004 [ruling_structure @ L17] 引文: 这个国家的首要政治人物被称为奥巴（Oba），他掌握着国家政权、经济和臣民
+  --- evd-benin-kingdom-005 [historiographic_note @ L17] 引文: 据传，奥巴王位从伊瓦尔（Ewuare）开始传给他的儿子——征服者奥佐拉（Ozolua the Conqueror），后又传给了奥佐拉的儿子埃希基（Esigie，16世纪早期至中期在位）
+  --- evd-benin-kingdom-006 [craft_organization @ L19] 引文: 众多贝宁工匠的首要任务是为奥巴和他的扈从们制造工艺品
+  --- evd-benin-kingdom-007 [evidence_basis @ L17] 引文: 在欧洲殖民势力控制这片大陆前，数个非洲部落已经发展出了高度发达的工艺文化
+
+########## benin-craft-guilds (贝宁工匠行会) [institution] ##########
+  [字段 institution_type] 这些工匠被编入行会，贝宁也因为这些象牙雕工、木雕工、黄铜工、青铜铸工、织工、皮匠和绣工闻名于世[S1 L19]
+  [字段 active_period] 在伊瓦尔统治期间[S1 L19]
+  [字段 location] 行会的居住和工作场所全都设在宫殿东侧的专门区域内[S1 L19]
+  [字段 parent_institution] 所有的工匠都为奥巴服务，制造出来的工艺品也归奥巴所有[S1 L19]
+  [字段 collections] 他占据着几乎所有的工艺品，但也允许其他人按照社会等级拥有为数颇多的工艺品[S1 L19]
+  [limit] 本章未给行会章程、入会程序或各工种人数；「与欧洲行会制度类似」是本章的比较，不外推为制度同源。技艺传承与学徒制度另见 C325（非洲工艺传统），本卡不重复取证。
+  --- evd-benin-craft-guilds-001 [institution_type @ L19] 引文: 这些工匠被编入行会，贝宁也因为这些象牙雕工、木雕工、黄铜工、青铜铸工、织工、皮匠和绣工闻名于世
+  --- evd-benin-craft-guilds-002 [active_period @ L19] 引文: 在伊瓦尔统治期间
+  --- evd-benin-craft-guilds-003 [location @ L19] 引文: 行会的居住和工作场所全都设在宫殿东侧的专门区域内
+  --- evd-benin-craft-guilds-004 [parent_institution @ L19] 引文: 所有的工匠都为奥巴服务，制造出来的工艺品也归奥巴所有
+  --- evd-benin-craft-guilds-005 [collections @ L19] 引文: 他占据着几乎所有的工艺品，但也允许其他人按照社会等级拥有为数颇多的工艺品
+
+########## asante-brass-weights (阿桑特黄铜砝码) [work] ##########
+  [字段 medium] 生活在库马西的穆斯林生意人带来了新的装饰样式和艺术形式，如黄铜质地的容器和几何形的砝码[S1 L29]
+  [字段 format] 这些黄铜砝码最早的形态是正方形或长方形，一侧刻绘几何图案[S1 L29]
+  [字段 year] 到了 18 世纪，阿桑特的工匠也开始制作实用器及贵重器物样式的砝码[S1 L29]
+  [字段 visual_features] 在这些砝码上还出现了相关谚语中的动物和人物的造型（图 7.01）[S1 L29]
+  [字段 what_it_encodes] 所有的贸易参与者，或者像收税人这种置身于经济活动中的人士都拥有或者有渠道获取并挑选一组符合自己社会地位或个人品位的砝码[S1 L29]
+  [limit] 本章只在 L29 一段描述砝码，未给重量单位、计量制度或收藏地；「goldweights」是通称，本章只写「砝码」，不外推为黄金称量制度。受控表无砝码子类，sub_type 留空并进 work.weight 候选池。
+  --- evd-asante-brass-weights-001 [medium @ L29] 引文: 生活在库马西的穆斯林生意人带来了新的装饰样式和艺术形式，如黄铜质地的容器和几何形的砝码
+  --- evd-asante-brass-weights-002 [format @ L29] 引文: 这些黄铜砝码最早的形态是正方形或长方形，一侧刻绘几何图案
+  --- evd-asante-brass-weights-003 [year @ L29] 引文: 到了 18 世纪，阿桑特的工匠也开始制作实用器及贵重器物样式的砝码
+  --- evd-asante-brass-weights-004 [visual_features @ L29] 引文: 在这些砝码上还出现了相关谚语中的动物和人物的造型（图 7.01）
+  --- evd-asante-brass-weights-005 [what_it_encodes @ L29] 引文: 所有的贸易参与者，或者像收税人这种置身于经济活动中的人士都拥有或者有渠道获取并挑选一组符合自己社会地位或个人品位的砝码
+
+########## african-headrest (非洲头枕) [work] ##########
+  [字段 title_original] 头枕是非洲历史上一件非常流行的家具[S1 L31]
+  [字段 format] 它枕面不高，带有一定的弧度以支撑头部[S1 L31]
+  [字段 year] 头枕的历史最早可以追溯到11世纪[S1 L31]
+  [字段 what_it_encodes] 一个是宗教或政治功能，使受尊敬的精神领袖或政治首脑的头部免于接触地面[S1 L31]
+  [字段 visual_features] 另一个则是其杰出的实用性，用来避免弄乱精致的发型[S1 L31]
+  [字段 evidence_basis] 垫子通常用芦苇、纸莎草和竹子编织而成，在非洲大陆上的使用颇为广泛[S1 L37]
+  [limit] L31 尾部与 L37 头部为断句，按边界规则排除；本章未给头枕的材质、区域分布或收藏地。evidence_basis 行写的是同段编织垫，属本章给出的家居品语境，不是头枕本身的材料证据，判读时按证面边界标注。
+  --- evd-african-headrest-001 [title_original @ L31] 引文: 头枕是非洲历史上一件非常流行的家具
+  --- evd-african-headrest-002 [format @ L31] 引文: 它枕面不高，带有一定的弧度以支撑头部
+  --- evd-african-headrest-003 [year @ L31] 引文: 头枕的历史最早可以追溯到11世纪
+  --- evd-african-headrest-004 [what_it_encodes @ L31] 引文: 一个是宗教或政治功能，使受尊敬的精神领袖或政治首脑的头部免于接触地面
+  --- evd-african-headrest-005 [visual_features @ L31] 引文: 另一个则是其杰出的实用性，用来避免弄乱精致的发型
+  --- evd-african-headrest-006 [evidence_basis @ L37] 引文: 垫子通常用芦苇、纸莎草和竹子编织而成，在非洲大陆上的使用颇为广泛
+
+########## asipim-chair (埃斯皮孟座椅（asipim）) [work] ##########
+  [字段 title_original] 这可能是阿桑特王国特有的埃斯皮孟座椅（asipim）的雏形[S1 L39]
+  [字段 year] 早在1481年，葡萄牙人就把一种叫作“肘椅”（elbow chair）的坐具引入加纳[S1 L39]
+  [字段 medium] 而这种椅子正是改造自一种装饰有黄铜饰钉、木头及皮革制的、具有文艺复兴风格的椅子[S1 L39]
+  [字段 what_it_encodes] 非洲人立刻将其视作名望和权力的象征，并进行大量的仿造[S1 L39]
+  [字段 format] 而埃斯皮孟这个名字的含义包含了坚固的构造和稳定的政权这两层含义（图7.02）[S1 L39]
+  [limit] 本章用「可能是」表推测，不作为形制传承定论；「许多非洲椅子流行于葡萄牙与西班牙，并且在意大利也有其影响」一句主语是非洲椅子而非本卡对象，未取。图 7.02 图注只作图版指认，不计证据表。format 字段记名称含义而非形制，判读时按证面边界标注。
+  --- evd-asipim-chair-001 [title_original @ L39] 引文: 这可能是阿桑特王国特有的埃斯皮孟座椅（asipim）的雏形
+  --- evd-asipim-chair-002 [year @ L39] 引文: 早在1481年，葡萄牙人就把一种叫作“肘椅”（elbow chair）的坐具引入加纳
+  --- evd-asipim-chair-003 [medium @ L39] 引文: 而这种椅子正是改造自一种装饰有黄铜饰钉、木头及皮革制的、具有文艺复兴风格的椅子
+  --- evd-asipim-chair-004 [what_it_encodes @ L39] 引文: 非洲人立刻将其视作名望和权力的象征，并进行大量的仿造
+  --- evd-asipim-chair-005 [format @ L39] 引文: 而埃斯皮孟这个名字的含义包含了坚固的构造和稳定的政权这两层含义（图7.02）
+
+########## african-craft-tradition (非洲工艺传统与性别分工) [culture] ##########
+  [字段 culture_name] 每个部落的传统都别具一格[S1 L27]
+  [字段 technology_modes] 锻工和木工一般是男人的职业，而女人的职业则倾向于陶工和织工[S1 L27]
+  [字段 dating] 农业在17世纪的非洲仍占据着主导地位，工匠在农活之外才会去制造工艺品[S1 L27]
+  [字段 research_controversy] 由于缺少19世纪以前非洲物质文化的相关记载，椅、凳、容器等特定类型器物的起源已难以追溯[S1 L27]
+  [字段 geographic_range] 然而可以确定的是，在欧洲人到来之前，这些工艺已经在非洲大陆上广为流传[S1 L27]
+  [字段 production_technique] 虽然手艺往往通过父子相传或者由叔、舅传至侄、甥，但通过与欧洲行会制度类似的学徒制度，这些工匠也能得到训练[S1 L21]
+  [limit] 本章是概述而非某一考古学文化，未给命名遗址或诊断性器物组合；「不会有变化」「不愿创新」是本章判断，不外推为定论。L27 末句「统治者用装饰华丽、精美的艺术品和工艺品来布置宫殿、巩固权力」已写入 C320 语境，未重复取证。
+  --- evd-african-craft-tradition-001 [culture_name @ L27] 引文: 每个部落的传统都别具一格
+  --- evd-african-craft-tradition-002 [technology_modes @ L27] 引文: 锻工和木工一般是男人的职业，而女人的职业则倾向于陶工和织工
+  --- evd-african-craft-tradition-003 [dating @ L27] 引文: 农业在17世纪的非洲仍占据着主导地位，工匠在农活之外才会去制造工艺品
+  --- evd-african-craft-tradition-004 [research_controversy @ L27] 引文: 由于缺少19世纪以前非洲物质文化的相关记载，椅、凳、容器等特定类型器物的起源已难以追溯
+  --- evd-african-craft-tradition-005 [geographic_range @ L27] 引文: 然而可以确定的是，在欧洲人到来之前，这些工艺已经在非洲大陆上广为流传
+  --- evd-african-craft-tradition-006 [production_technique @ L21] 引文: 虽然手艺往往通过父子相传或者由叔、舅传至侄、甥，但通过与欧洲行会制度类似的学徒制度，这些工匠也能得到训练
+
+########## aztec-sun-stone (阿兹特克太阳石) [work] ##########
+  [字段 title_original] 即现今为人所知的太阳石（the Sun Stone）[S1 L49]
+  [字段 year] 太阳石刻成于1479年，并在特诺奇提特兰向公众展示[S1 L49]
+  [字段 medium] 阿兹特克人有一套精密的历法，并将其刻到一块巨大的圆形玄武岩石料上[S1 L49]
+  [字段 format] 太阳石直径12英尺（3.657,6米），重约24吨[S1 L49]
+  [字段 visual_features] 太阳石正中心刻着阿兹特克人的太阳神托纳蒂乌（Tonatiuh）的脸，周围刻着一些代表月份和日期的符号[S1 L49]
+  [字段 what_it_encodes] 而太阳神周围的四个矩形则可能代表着阿兹特克神话年表中的四个纪元[S1 L49]
+  [字段 evidence_basis] 考古学家目前仍没确定它的具体用途，但最有可能的是用于宗教活动[S1 L49]
+  [limit] 本章对用途连续使用「最有可能」「可能」「一些考古学家认为」「也有可能」，均属推测，不作定论；未给现存收藏地。图 7.03 是 Quipu 图版，与本卡无关。
+  --- evd-aztec-sun-stone-001 [title_original @ L49] 引文: 即现今为人所知的太阳石（the Sun Stone）
+  --- evd-aztec-sun-stone-002 [year @ L49] 引文: 太阳石刻成于1479年，并在特诺奇提特兰向公众展示
+  --- evd-aztec-sun-stone-003 [medium @ L49] 引文: 阿兹特克人有一套精密的历法，并将其刻到一块巨大的圆形玄武岩石料上
+  --- evd-aztec-sun-stone-004 [format @ L49] 引文: 太阳石直径12英尺（3.657,6米），重约24吨
+  --- evd-aztec-sun-stone-005 [visual_features @ L49] 引文: 太阳石正中心刻着阿兹特克人的太阳神托纳蒂乌（Tonatiuh）的脸，周围刻着一些代表月份和日期的符号
+  --- evd-aztec-sun-stone-006 [what_it_encodes @ L49] 引文: 而太阳神周围的四个矩形则可能代表着阿兹特克神话年表中的四个纪元
+  --- evd-aztec-sun-stone-007 [evidence_basis @ L49] 引文: 考古学家目前仍没确定它的具体用途，但最有可能的是用于宗教活动
+
+########## aztec-pottery (阿兹特克陶器) [work] ##########
+  [字段 title_original] 阿兹特克人最早的日常用具由黏土制成[S1 L51]
+  [字段 medium] 每个家庭都有几件陶器，最普遍的是水罐和用来煮豆子、泡玉米的黏土锅[S1 L51]
+  [字段 format] 富裕人家还有盘子、碗、高脚杯和可可壶[S1 L51]
+  [字段 visual_features] 例如这样一种罐子：球形器身，长颈广口，带有把手，棕红色的容器表面刻有装饰花纹[S1 L51]
+  [字段 what_it_encodes] 阿兹特克人在制作容器等器物时并不采用轮制这种技术，虽然这种技术在世界各地被广泛使用，但他们对此一无所知[S1 L51]
+  [字段 evidence_basis] 从学徒一点点学起的专家们制作出了精美绝伦的陶器[S1 L51]
+  [limit] 本章把「不用轮制」作为技术判断给出，未给窑炉、烧成温度或分期；未给收藏地。圣殿器物清单只写入 desc，不单列字段，避免把器物类别误记为收藏信息。
+  --- evd-aztec-pottery-001 [title_original @ L51] 引文: 阿兹特克人最早的日常用具由黏土制成
+  --- evd-aztec-pottery-002 [medium @ L51] 引文: 每个家庭都有几件陶器，最普遍的是水罐和用来煮豆子、泡玉米的黏土锅
+  --- evd-aztec-pottery-003 [format @ L51] 引文: 富裕人家还有盘子、碗、高脚杯和可可壶
+  --- evd-aztec-pottery-004 [visual_features @ L51] 引文: 例如这样一种罐子：球形器身，长颈广口，带有把手，棕红色的容器表面刻有装饰花纹
+  --- evd-aztec-pottery-005 [what_it_encodes @ L51] 引文: 阿兹特克人在制作容器等器物时并不采用轮制这种技术，虽然这种技术在世界各地被广泛使用，但他们对此一无所知
+  --- evd-aztec-pottery-006 [evidence_basis @ L51] 引文: 从学徒一点点学起的专家们制作出了精美绝伦的陶器
+
+########## inca-urpu-paccha (印加 Urpu 与 Paccha 陶器) [work] ##########
+  [字段 title_original] Urpu是一种印加特有的陶器形式[S1 L53]
+  [字段 format] 这种罐型器身大、呈圆形、长颈、低把手[S1 L53]
+  [字段 medium] 印加也有发达的制陶传统，他们常在陶器上刻绘几何图案[S1 L53]
+  [字段 visual_features] 瓶子下方是突出的尖底座，这样放进地面时能够保持稳定[S1 L53]
+  [字段 what_it_encodes] 人们用它把Chicba浇灌进土地，以这种方式祈祷来年丰收[S1 L53]
+  [字段 evidence_basis] 瑞贝卡·斯通·米勒（Rebbeca Stone Miller）的研究描述了Paccha逻辑精密的象征含义[S1 L53]
+  [limit] 本章把两种器形放在同一段，且 Paccha 的象征含义是转述斯通·米勒的研究，不是本章自证；不外推为考古定论。同段末句「阿兹特克人还制作了一种叫作Icipalli的高背椅」属另一文明，未取。
+  --- evd-inca-urpu-paccha-001 [title_original @ L53] 引文: Urpu是一种印加特有的陶器形式
+  --- evd-inca-urpu-paccha-002 [format @ L53] 引文: 这种罐型器身大、呈圆形、长颈、低把手
+  --- evd-inca-urpu-paccha-003 [medium @ L53] 引文: 印加也有发达的制陶传统，他们常在陶器上刻绘几何图案
+  --- evd-inca-urpu-paccha-004 [visual_features @ L53] 引文: 瓶子下方是突出的尖底座，这样放进地面时能够保持稳定
+  --- evd-inca-urpu-paccha-005 [what_it_encodes @ L53] 引文: 人们用它把Chicba浇灌进土地，以这种方式祈祷来年丰收
+  --- evd-inca-urpu-paccha-006 [evidence_basis @ L53] 引文: 瑞贝卡·斯通·米勒（Rebbeca Stone Miller）的研究描述了Paccha逻辑精密的象征含义
+
+########## quipu (Quipu 结绳记事) [work] ##########
+  [字段 title_original] 而是一种叫作Quipu的结绳记事的记录工具[S1 L55]
+  [字段 medium] 它是由美洲驼或羊驼的毛或棉纱捻织出来的彩色结绳[S1 L55]
+  [字段 format] 绳结的数量代表了事情的数量，而不同的颜色可能代表了非数值类的信息[S1 L55]
+  [字段 what_it_encodes] 它可以帮助人们回忆发生过的一系列事情（图7.03）[S1 L55]
+  [字段 visual_features] 最近有学者提出，绳结可能也包含着语义信息[S1 L55]
+  [字段 evidence_basis] 这些专家记录着经济产出，同时也对整个国家的人口进行统计[S1 L55]
+  [limit] 本章明确说颜色含义「还需人们进行继续解读」、语义信息是「最近有学者提出」，均非定论；不作破译成果陈述。图 7.03 图注只作图版指认，不计证据表。evidence_basis 记专家职能，属本章给出的证据语境。
+  --- evd-quipu-001 [title_original @ L55] 引文: 而是一种叫作Quipu的结绳记事的记录工具
+  --- evd-quipu-002 [medium @ L55] 引文: 它是由美洲驼或羊驼的毛或棉纱捻织出来的彩色结绳
+  --- evd-quipu-003 [format @ L55] 引文: 绳结的数量代表了事情的数量，而不同的颜色可能代表了非数值类的信息
+  --- evd-quipu-004 [what_it_encodes @ L55] 引文: 它可以帮助人们回忆发生过的一系列事情（图7.03）
+  --- evd-quipu-005 [visual_features @ L55] 引文: 最近有学者提出，绳结可能也包含着语义信息
+  --- evd-quipu-006 [evidence_basis @ L55] 引文: 这些专家记录着经济产出，同时也对整个国家的人口进行统计
+
+########## maya-codices (玛雅古抄本（Codices）) [publication] ##########
+  [字段 title_original] 如今我们称之为古抄本（Codices，图7.04）[S1 L65]
+  [字段 author] 抄写员将插图和象形文字绘在上面[S1 L65]
+  [字段 contents] 阿兹特克人和印加人亦绘制了相似的古抄本[S1 L65]
+  [字段 bibliographic_boundary] 其中大部分都是在西班牙人入侵之前完成的，之后又制作了一些[S1 L65]
+  [字段 evidence_basis] 一些学者称，Huan这种玛雅纸张较罗马纸张更为耐用，纸面较埃及莎草纸更适合书写[S1 L65]
+  [limit] 本章未给任何一部古抄本的专名、册数或现存收藏地；「古抄本」是类名而非单部书的书目身份，故 publication_year / publisher / edition 留空不造。Huan 纸的耐用性属「一些学者称」的转述，不作定论。文献卡 role=reference。
+  --- evd-maya-codices-001 [title_original @ L65] 引文: 如今我们称之为古抄本（Codices，图7.04）
+  --- evd-maya-codices-002 [author @ L65] 引文: 抄写员将插图和象形文字绘在上面
+  --- evd-maya-codices-003 [contents @ L65] 引文: 阿兹特克人和印加人亦绘制了相似的古抄本
+  --- evd-maya-codices-004 [bibliographic_boundary @ L65] 引文: 其中大部分都是在西班牙人入侵之前完成的，之后又制作了一些
+  --- evd-maya-codices-005 [evidence_basis @ L65] 引文: 一些学者称，Huan这种玛雅纸张较罗马纸张更为耐用，纸面较埃及莎草纸更适合书写
+
+########## sahagun-florentine-codex (《新西班牙风物通志》) [publication] ##########
+  [字段 title_original] 最终写成《新西班牙风物通志》（La Historia General de las Cosas de Nueva España）[S1 L71]
+  [字段 author] 方济会修士贝尔纳迪奥·德·萨哈贡（Bernardino de Sahagun, 1499—1590 年）[S1 L71]
+  [字段 edition] 这本书分为 12 个章节，有明显为西班牙入侵辩护的倾向[S1 L71]
+  [字段 contents] 记录了阿兹特克人的礼仪习俗、经济、文化以及自然风貌[S1 L71]
+  [字段 bibliographic_boundary] 全书用西班牙语和纳瓦特尔语（Nahautl）手写，包含了 2,000 余幅由当地艺术家绘制的原版版画（图 7.05）[S1 L71]
+  [字段 evidence_basis] 伴随着西班牙人的征服，一些天主教教士完成了一项浩大的人种学研究项目，并出版了附有插图的书籍[S1 L71]
+  [limit] 本章未给出版地、出版年、出版社或现存版本；Nahautl 是本章拼法，不作统一改写。「2,000 余幅由当地艺术家绘制的原版版画」是本章计数，未核原书。L75–L135 为该书书影 OCR，不是正文、排除取证。文献卡 role=reference，全库一手文献仍为 0。
+  --- evd-sahagun-florentine-codex-001 [title_original @ L71] 引文: 最终写成《新西班牙风物通志》（La Historia General de las Cosas de Nueva España）
+  --- evd-sahagun-florentine-codex-002 [author @ L71] 引文: 方济会修士贝尔纳迪奥·德·萨哈贡（Bernardino de Sahagun, 1499—1590 年）
+  --- evd-sahagun-florentine-codex-003 [edition @ L71] 引文: 这本书分为 12 个章节，有明显为西班牙入侵辩护的倾向
+  --- evd-sahagun-florentine-codex-004 [contents @ L71] 引文: 记录了阿兹特克人的礼仪习俗、经济、文化以及自然风貌
+  --- evd-sahagun-florentine-codex-005 [bibliographic_boundary @ L71] 引文: 全书用西班牙语和纳瓦特尔语（Nahautl）手写，包含了 2,000 余幅由当地艺术家绘制的原版版画（图 7.05）
+  --- evd-sahagun-florentine-codex-006 [evidence_basis @ L71] 引文: 伴随着西班牙人的征服，一些天主教教士完成了一项浩大的人种学研究项目，并出版了附有插图的书籍
+
+########## guaman-poma-nueva-coronica (《新历史与好政府》) [publication] ##########
+  [字段 title_original] 他的著作《新历史与好政府》持有不同观点[S1 L137]
+  [字段 author] Guamán Poma de Ayala，约1535—约1616年）[S1 L137]
+  [字段 contents] 书中以编年形式记载了安第斯山地区的起源到早期西班牙统治的历史[S1 L137]
+  [字段 bibliographic_boundary] 作者用西班牙语创作了1,200页的散文，一些章节还使用了印加的盖丘亚语（Quechua）[S1 L137]
+  [字段 edition] 他希望能在每页呈现尽量多的内容，因此手稿中使用了小字体[S1 L137]
+  [字段 evidence_basis] 古阿曼·波马将近400幅原版的全页插图置于手抄文本中，其中不少刻画了西班牙征服者的暴行[S1 L137]
+  [limit] L73「菲利佩·古阿曼·波马·德·阿亚拉（Felipe」与 L137 开头「Guamán Poma de Ayala，…）」是同一人名被图版页切断，按边界规则**不拼接复原**：author 字段只取 L137 行内片段，中文名与西文名不合并，故该字段带有孤立的右括号，照录不补。本章未给出版年、出版地；书名的拉丁文全称作图 7.03 图注出现（L58），只作图版指认，不计证据表。文献卡 role=
+  --- evd-guaman-poma-nueva-coronica-001 [title_original @ L137] 引文: 他的著作《新历史与好政府》持有不同观点
+  --- evd-guaman-poma-nueva-coronica-002 [author @ L137] 引文: Guamán Poma de Ayala，约1535—约1616年）
+  --- evd-guaman-poma-nueva-coronica-003 [contents @ L137] 引文: 书中以编年形式记载了安第斯山地区的起源到早期西班牙统治的历史
+  --- evd-guaman-poma-nueva-coronica-004 [bibliographic_boundary @ L137] 引文: 作者用西班牙语创作了1,200页的散文，一些章节还使用了印加的盖丘亚语（Quechua）
+  --- evd-guaman-poma-nueva-coronica-005 [edition @ L137] 引文: 他希望能在每页呈现尽量多的内容，因此手稿中使用了小字体
+  --- evd-guaman-poma-nueva-coronica-006 [evidence_basis @ L137] 引文: 古阿曼·波马将近400幅原版的全页插图置于手抄文本中，其中不少刻画了西班牙征服者的暴行
+
+########## colonial-spanish-craft-guild (西属美洲手工艺行会) [institution] ##########
+  [字段 institution_type] 殖民地的西班牙手工艺行会吸收这些当地的工匠，但他们没有机会升任主事[S1 L61]
+  [字段 active_period] 在西班牙占领期间[S1 L61]
+  [字段 parent_institution] 这些美洲的殖民公司会从征服者手上买来大批非洲奴隶并训练他们[S1 L61]
+  [字段 publishing_roles] 而这些非洲奴隶反过来又会在工坊中培训大量的印第安学徒[S1 L61]
+  [字段 collections] 土著人仍不断制造用于满足自己生活的陶器、衣物和日常用品[S1 L61]
+  [字段 evidence_basis] 如此一来，能讲西班牙语并谙熟西班牙贸易的土著人、非洲人和混血工匠越来越多[S1 L61]
+  [limit] 本章只用一段概述，未给行会章程、入会程序、城市或年限；「殖民公司」与「手工艺行会」是两类组织，本卡以行会为端点，公司只作劳动力来源写入 parent_institution。publishing_roles / collections 两字段在此记培训职能与产品语境，属受控字段名与内容不完全相称，判读时按证面边界标注。
+  --- evd-colonial-spanish-craft-guild-001 [institution_type @ L61] 引文: 殖民地的西班牙手工艺行会吸收这些当地的工匠，但他们没有机会升任主事
+  --- evd-colonial-spanish-craft-guild-002 [active_period @ L61] 引文: 在西班牙占领期间
+  --- evd-colonial-spanish-craft-guild-003 [parent_institution @ L61] 引文: 这些美洲的殖民公司会从征服者手上买来大批非洲奴隶并训练他们
+  --- evd-colonial-spanish-craft-guild-004 [publishing_roles @ L61] 引文: 而这些非洲奴隶反过来又会在工坊中培训大量的印第安学徒
+  --- evd-colonial-spanish-craft-guild-005 [collections @ L61] 引文: 土著人仍不断制造用于满足自己生活的陶器、衣物和日常用品
+  --- evd-colonial-spanish-craft-guild-006 [evidence_basis @ L61] 引文: 如此一来，能讲西班牙语并谙熟西班牙贸易的土著人、非洲人和混血工匠越来越多
+
+########## casa-de-juan-cromberger (卡萨·德·胡安·克伦伯格出版公司) [institution] ##########
+  [字段 official_name] 建立了名为卡萨·德·胡安·克伦伯格（Casa de Juan Cromberger，详见第六章）的出版公司[S1 L141]
+  [字段 institution_type] 1538年，塞维利亚的印刷商胡安·克伦伯格（Juan Cromberger）成立了墨西哥地区也是新大陆的第一家印刷企业[S1 L141]
+  [字段 location] 该公司设立在墨西哥城，仅仅18年前，这里还是阿兹特克的首都特诺奇提特兰[S1 L141]
+  [字段 active_period] 克伦伯格于1540年去世，但是帕布洛在1545年前的所有早期出版物上仍沿用了之前的公司名字[S1 L141]
+  [字段 publishing_roles] 并在次年发行了第一部书《成人手艺指南》（Manual de Adultos，图7.06）[S1 L141]
+  [字段 parent_institution] 他和之后改名为胡安·帕布洛（Juan Pablos）的乔瓦尼·佩奥利（Giovanni Paoli）签订了合约一起经营公司[S1 L141]
+  [字段 evidence_basis] 除了掠夺金银财富，西班牙殖民主义的另一动机是传播天主教教义[S1 L141]
+  [limit] 本章明言「详见第六章」，但 ch06 并无同名的克伦伯格机构卡，本轮不凭这句立跨章边；待第 6 章回读时再核。图 7.06 图注只作图版指认。evidence_basis 记本章给出的传教动机语境，不是机构自身的书目证据。
+  --- evd-casa-de-juan-cromberger-001 [official_name @ L141] 引文: 建立了名为卡萨·德·胡安·克伦伯格（Casa de Juan Cromberger，详见第六章）的出版公司
+  --- evd-casa-de-juan-cromberger-002 [institution_type @ L141] 引文: 1538年，塞维利亚的印刷商胡安·克伦伯格（Juan Cromberger）成立了墨西哥地区也是新大陆的第一家印刷企业
+  --- evd-casa-de-juan-cromberger-003 [location @ L141] 引文: 该公司设立在墨西哥城，仅仅18年前，这里还是阿兹特克的首都特诺奇提特兰
+  --- evd-casa-de-juan-cromberger-004 [active_period @ L141] 引文: 克伦伯格于1540年去世，但是帕布洛在1545年前的所有早期出版物上仍沿用了之前的公司名字
+  --- evd-casa-de-juan-cromberger-005 [publishing_roles @ L141] 引文: 并在次年发行了第一部书《成人手艺指南》（Manual de Adultos，图7.06）
+  --- evd-casa-de-juan-cromberger-006 [parent_institution @ L141] 引文: 他和之后改名为胡安·帕布洛（Juan Pablos）的乔瓦尼·佩奥利（Giovanni Paoli）签订了合约一起经营公司
+  --- evd-casa-de-juan-cromberger-007 [evidence_basis @ L141] 引文: 除了掠夺金银财富，西班牙殖民主义的另一动机是传播天主教教义
+
+########## antonio-de-espinosa (安东尼奥·德·埃斯皮诺萨) [person] ##########
+  [字段 birth_death] 生年不详—1630 年[S1 L143]
+  [字段 occupation] 墨西哥真正制造铅字的第一人是来自塞维利亚的铸字工[S1 L143]
+  [字段 contribution_scope] 他为胡安·帕布洛设计了新的字样，帮助他提高了第一批出版物的质量[S1 L143]
+  [字段 associated_institutions] 埃斯皮诺萨最终开始了自己的出版社生意，在出版物设计和发行量方面都超过了之前供职的公司[S1 L143]
+  [limit] 本章只在 L143 一段给此人生平，未给国籍、师承或代表作清单；《西墨双语词典》的字体处理另建 C336，本卡不重复取证。birth_death 只取括号内残段，不含姓名，属行内连续片段。
+  --- evd-antonio-de-espinosa-001 [birth_death @ L143] 引文: 生年不详—1630 年
+  --- evd-antonio-de-espinosa-002 [occupation @ L143] 引文: 墨西哥真正制造铅字的第一人是来自塞维利亚的铸字工
+  --- evd-antonio-de-espinosa-003 [contribution_scope @ L143] 引文: 他为胡安·帕布洛设计了新的字样，帮助他提高了第一批出版物的质量
+  --- evd-antonio-de-espinosa-004 [associated_institutions @ L143] 引文: 埃斯皮诺萨最终开始了自己的出版社生意，在出版物设计和发行量方面都超过了之前供职的公司
+
+########## vocabulario-castellana-mexicano (《西墨双语词典》) [publication] ##########
+  [字段 title_original] 《西墨双语词典》（Vocabulario en Lengua Castellana y Mexicano）[S1 L143]
+  [字段 author] 阿隆索·德·莫利纳（Alonso de Molina）[S1 L143]
+  [字段 contents] 埃斯皮诺萨在处理书中标题首字母时使用了罗马字体，在围绕插图的正文中使用了圆润的哥特字体[S1 L143]
+  [字段 bibliographic_boundary] 这种形式在欧洲的《圣经》和其他宗教读本中常被采用[S1 L143]
+  [字段 edition] 这也许是受到了德国字体设计的启发[S1 L143]
+  [limit] 本章未给出版地、出版社、卷数或现存版本；「也许」是推测语气，不作字体源流定论。edition 字段在此记字体形式推测而非版次，判读时按证面边界标注。文献卡 role=reference，本书全文不在本机。
+  --- evd-vocabulario-castellana-mexicano-001 [title_original @ L143] 引文: 《西墨双语词典》（Vocabulario en Lengua Castellana y Mexicano）
+  --- evd-vocabulario-castellana-mexicano-002 [author @ L143] 引文: 阿隆索·德·莫利纳（Alonso de Molina）
+  --- evd-vocabulario-castellana-mexicano-003 [contents @ L143] 引文: 埃斯皮诺萨在处理书中标题首字母时使用了罗马字体，在围绕插图的正文中使用了圆润的哥特字体
+  --- evd-vocabulario-castellana-mexicano-004 [bibliographic_boundary @ L143] 引文: 这种形式在欧洲的《圣经》和其他宗教读本中常被采用
+  --- evd-vocabulario-castellana-mexicano-005 [edition @ L143] 引文: 这也许是受到了德国字体设计的启发
+
+########## pedro-ocharte (佩德罗·欧恰特) [person] ##########
+  [字段 birth_death] 生年不详—1592 年[S1 L143]
+  [字段 occupation] 与胡安·帕布洛有关的第二个印刷商是他的女婿佩德罗·欧恰特[S1 L143]
+  [字段 contribution_scope] 在 1563—1592 年间，欧恰特出版了一系列宗教和世俗书籍[S1 L143]
+  [字段 associated_institutions] 在欧恰特去世之后，他的儿子梅尔吉奥（Melchoir, 1571—约 1616 年）继承了他在墨西哥的出版事业[S1 L143]
+  [字段 evidence_basis] 此前，他在墨西哥城与佩德罗·欧恰特一起工作[S1 L145]
+  [limit] 本章未给欧恰特的具体书名、工坊名或字号；「他的儿子梅尔吉奥」的继承句写入 associated_institutions 属受控字段名与内容不完全相称，判读时按证面边界标注。L145 的 evidence_basis 句是里卡多的履历，只作本章人物关联语境。
+  --- evd-pedro-ocharte-001 [birth_death @ L143] 引文: 生年不详—1592 年
+  --- evd-pedro-ocharte-002 [occupation @ L143] 引文: 与胡安·帕布洛有关的第二个印刷商是他的女婿佩德罗·欧恰特
+  --- evd-pedro-ocharte-003 [contribution_scope @ L143] 引文: 在 1563—1592 年间，欧恰特出版了一系列宗教和世俗书籍
+  --- evd-pedro-ocharte-004 [associated_institutions @ L143] 引文: 在欧恰特去世之后，他的儿子梅尔吉奥（Melchoir, 1571—约 1616 年）继承了他在墨西哥的出版事业
+  --- evd-pedro-ocharte-005 [evidence_basis @ L145] 引文: 此前，他在墨西哥城与佩德罗·欧恰特一起工作
+
+########## jesuit-wooden-type-press (耶稣会木刻活字印刷) [procedure] ##########
+  [字段 action_name] 在耶稣会神父指导下，瓜拉尼（Guarani）印第安人修建了一座木版印刷厂[S1 L147]
+  [字段 materials_used] 设备完全由手工制造[S1 L147]
+  [字段 process_steps] 用木刻的活字和雕版制作装饰插图、印刷图书[S1 L147]
+  [字段 outputs] 玻利维亚已知的第一份印刷品约于1613年由一家耶稣会出版社出版[S1 L147]
+  [字段 evidence_basis] 1705年前后，他们在巴拉圭成立了一家出版社[S1 L147]
+  [字段 constraints] 耶稣会成员在其他国家亦是活跃的印刷商[S1 L147]
+  [limit] 本章未给木刻活字的字数、刻制工序细节或印本实物；「设备完全由手工制造」只说明来源，不展开工艺。constraints 字段在此记组织分布而非工序限制，属受控字段名与内容不完全相称，判读时按证面边界标注。
+  --- evd-jesuit-wooden-type-press-001 [action_name @ L147] 引文: 在耶稣会神父指导下，瓜拉尼（Guarani）印第安人修建了一座木版印刷厂
+  --- evd-jesuit-wooden-type-press-002 [materials_used @ L147] 引文: 设备完全由手工制造
+  --- evd-jesuit-wooden-type-press-003 [process_steps @ L147] 引文: 用木刻的活字和雕版制作装饰插图、印刷图书
+  --- evd-jesuit-wooden-type-press-004 [outputs @ L147] 引文: 玻利维亚已知的第一份印刷品约于1613年由一家耶稣会出版社出版
+  --- evd-jesuit-wooden-type-press-005 [evidence_basis @ L147] 引文: 1705年前后，他们在巴拉圭成立了一家出版社
+  --- evd-jesuit-wooden-type-press-006 [constraints @ L147] 引文: 耶稣会成员在其他国家亦是活跃的印刷商
+
+########## birchbark-canoe (桦树皮独木舟) [work] ##########
+  [字段 medium] 东北海岸的土著人发现桦树皮既柔韧又防水[S1 L157]
+  [字段 format] 当地人用根须把桦树皮缝在一块，再用树脂堵住缝隙[S1 L157]
+  [字段 visual_features] 一艘典型的独木舟长约15英尺（约4.57米），可以用来运送货物、猎人和渔夫（图7.07）[S1 L157]
+  [字段 what_it_encodes] 打仗所用的轻舟长达100英尺（约30.48米），可容纳20名桨手[S1 L157]
+  [字段 creator] 东北部的阿尔冈昆（Algonquin）印第安人最先使用独木舟，西部地区紧随其后[S1 L157]
+  [字段 evidence_basis] 桦树皮独木舟和圆锥形帐篷的设计展现了土著人先进的材料与结构知识[S1 L180]
+  [limit] 本章未给独木舟的龙骨结构图、各地区形制差异或年代序列；「美国制造商吸纳设计思想」是本章概述，未给厂商与年份。受控表无运载器子类，sub_type 留空并并入 work.transport 候选池；该池已过 ≥5 门槛，转正仍待用户裁定。图 7.07 图注只作图版指认。
+  --- evd-birchbark-canoe-001 [medium @ L157] 引文: 东北海岸的土著人发现桦树皮既柔韧又防水
+  --- evd-birchbark-canoe-002 [format @ L157] 引文: 当地人用根须把桦树皮缝在一块，再用树脂堵住缝隙
+  --- evd-birchbark-canoe-003 [visual_features @ L157] 引文: 一艘典型的独木舟长约15英尺（约4.57米），可以用来运送货物、猎人和渔夫（图7.07）
+  --- evd-birchbark-canoe-004 [what_it_encodes @ L157] 引文: 打仗所用的轻舟长达100英尺（约30.48米），可容纳20名桨手
+  --- evd-birchbark-canoe-005 [creator @ L157] 引文: 东北部的阿尔冈昆（Algonquin）印第安人最先使用独木舟，西部地区紧随其后
+  --- evd-birchbark-canoe-006 [evidence_basis @ L180] 引文: 桦树皮独木舟和圆锥形帐篷的设计展现了土著人先进的材料与结构知识
+
+########## plains-tipi (平原印第安人圆锥形帐篷) [work] ##########
+  [字段 title_original] 游牧的平原（Plains）印第安人发明了一种轻便可携带以供居住的圆锥形帐篷（图7.08）[S1 L159]
+  [字段 medium] 帐篷由三四根长杆组成骨架，再用一些杆子搭好，外面蒙上防水的兽皮，可用来抵御草原上的风沙雨水[S1 L159]
+  [字段 format] 这种顶部开口构造的圆锥形结构利于中间的火炉排烟[S1 L159]
+  [字段 visual_features] 墙壁下部和地板周围用内衬围挡起来，生活在里面的人得以免受穿堂风的困扰[S1 L159]
+  [字段 what_it_encodes] 在迁徙时，帐篷可以折叠起来用马匹运输[S1 L159]
+  [字段 evidence_basis] 在用相对不高的技术制造出尽量多的各式物件和工具方面，平原印第安人着实费了很多心思[S1 L180]
+  [limit] 本章未给帐篷的高度、覆盖张数或部落差异；「可能受到了…启发」是推测，不作传承定论。受控表无可移动居所子类，sub_type 留空并新建 work.shelter 候选池（1 个对象，未达 ≥5）。图 7.08 图注只作图版指认。
+  --- evd-plains-tipi-001 [title_original @ L159] 引文: 游牧的平原（Plains）印第安人发明了一种轻便可携带以供居住的圆锥形帐篷（图7.08）
+  --- evd-plains-tipi-002 [medium @ L159] 引文: 帐篷由三四根长杆组成骨架，再用一些杆子搭好，外面蒙上防水的兽皮，可用来抵御草原上的风沙雨水
+  --- evd-plains-tipi-003 [format @ L159] 引文: 这种顶部开口构造的圆锥形结构利于中间的火炉排烟
+  --- evd-plains-tipi-004 [visual_features @ L159] 引文: 墙壁下部和地板周围用内衬围挡起来，生活在里面的人得以免受穿堂风的困扰
+  --- evd-plains-tipi-005 [what_it_encodes @ L159] 引文: 在迁徙时，帐篷可以折叠起来用马匹运输
+  --- evd-plains-tipi-006 [evidence_basis @ L180] 引文: 在用相对不高的技术制造出尽量多的各式物件和工具方面，平原印第安人着实费了很多心思
+
+########## enslaved-artisan-labor (黑奴工匠与白人主人的四种关系) [concept] ##########
+  [字段 thesis] 正如詹姆斯·波特（James Porter）所言，黑奴是南方工业生产的支柱[S1 L184]
+  [字段 constitutive_terms] 马库斯·杰尼根（Marcus Jernigan）将掌握工匠技艺的黑人奴隶及其白人主人的关系分成了四种类型[S1 L186]
+  [字段 context] 他们谙熟木工、金属加工、缝纫等各种技艺[S1 L184]
+  [字段 influence] 奴隶无论男女，都能为其白人主人制造工具、餐具、衣物甚至武器[S1 L184]
+  [字段 evolution] 第一种，奴隶为主人制造物品；第二种，师傅和学徒关系，学徒受白人师傅的束缚[S1 L186]
+  [字段 evidence_basis] 第一批非洲奴隶于1619年到达殖民地后，殖民地农耕文化的阶级分层变得明晰起来[S1 L184]
+  [limit] 两种引述都属本章转述，未给波特与杰尼根著作的完整书目；第三、四种类型未单列字段，写入 desc。子类按受控表近似归 concept.theory（一个可陈述的分析框架），本章未给该框架的专名。
+  --- evd-enslaved-artisan-labor-001 [thesis @ L184] 引文: 正如詹姆斯·波特（James Porter）所言，黑奴是南方工业生产的支柱
+  --- evd-enslaved-artisan-labor-002 [constitutive_terms @ L186] 引文: 马库斯·杰尼根（Marcus Jernigan）将掌握工匠技艺的黑人奴隶及其白人主人的关系分成了四种类型
+  --- evd-enslaved-artisan-labor-003 [context @ L184] 引文: 他们谙熟木工、金属加工、缝纫等各种技艺
+  --- evd-enslaved-artisan-labor-004 [influence @ L184] 引文: 奴隶无论男女，都能为其白人主人制造工具、餐具、衣物甚至武器
+  --- evd-enslaved-artisan-labor-005 [evolution @ L186] 引文: 第一种，奴隶为主人制造物品；第二种，师傅和学徒关系，学徒受白人师傅的束缚
+  --- evd-enslaved-artisan-labor-006 [evidence_basis @ L184] 引文: 第一批非洲奴隶于1619年到达殖民地后，殖民地农耕文化的阶级分层变得明晰起来
+
+########## new-england-self-sufficiency (新英格兰自给自足观) [concept] ##########
+  [字段 thesis] 于是，高度独立和自给自足的观念在移民中生成[S1 L188]
+  [字段 context] 他们把一种拒绝奢靡享受、提倡勤俭节制的生活方式带到了美洲大陆[S1 L188]
+  [字段 evolution] 和英国农村地区及欧洲其他国家的经济形式类似，一个家庭即是一个小工坊，成人和孩子都要出力来满足家庭所需[S1 L188]
+  [字段 constitutive_terms] 到了1635年，超过20,000名移民抵达了新英格兰，其中大多数是英国的清教徒[S1 L188]
+  [字段 evidence_basis] 在这片土地上工作的大多数人都要自己修理工具、给牲畜制作挽具以及给家人缝制衣物[S1 L188]
+  [字段 critique] 其创新的设计更像是朴素的手工改进，而非传统手艺[S1 L196]
+  [limit] 本章未给清教派别、教会组织或具体法令；「英王并不想控制移民的生产活动」是本章判断，不作制度史定论。critique 字段取 L196 对改良性质的判断（朴素的手工改进而非传统手艺），与 C343 取的人物身份句、C344 取的功能优先句互不重叠。
+  --- evd-new-england-self-sufficiency-001 [thesis @ L188] 引文: 于是，高度独立和自给自足的观念在移民中生成
+  --- evd-new-england-self-sufficiency-002 [context @ L188] 引文: 他们把一种拒绝奢靡享受、提倡勤俭节制的生活方式带到了美洲大陆
+  --- evd-new-england-self-sufficiency-003 [evolution @ L188] 引文: 和英国农村地区及欧洲其他国家的经济形式类似，一个家庭即是一个小工坊，成人和孩子都要出力来满足家庭所需
+  --- evd-new-england-self-sufficiency-004 [constitutive_terms @ L188] 引文: 到了1635年，超过20,000名移民抵达了新英格兰，其中大多数是英国的清教徒
+  --- evd-new-england-self-sufficiency-005 [evidence_basis @ L188] 引文: 在这片土地上工作的大多数人都要自己修理工具、给牲畜制作挽具以及给家人缝制衣物
+  --- evd-new-england-self-sufficiency-006 [critique @ L196] 引文: 其创新的设计更像是朴素的手工改进，而非传统手艺
+
+########## colonial-improved-axe (殖民地改良斧与长柄大镰刀) [work] ##########
+  [字段 title_original] 从欧洲带来的斧头和长柄镰刀经过几代人的不断改良，效率变得越来越高[S1 L190]
+  [字段 format] 例如欧洲的短柄斧，前端和钝头末端都增加了重量，这样挥舞起来更顺手、更精确[S1 L190]
+  [字段 visual_features] 在某些情况下，斧头上会再增加一面刃，伐木工不用停下来磨斧子，可用于工作的时间也就翻了一倍[S1 L190]
+  [字段 what_it_encodes] 另一个改进是把斧柄加长加弯并重新塑形，这样挥舞起增加重量的斧头就更为轻松了[S1 L190]
+  [字段 creator] 改良斧头和镰刀的人既不是工匠也不是工程师，他们是务实的普通人[S1 L196]
+  [字段 evidence_basis] 效仿斧子的改进，新英格兰的农民也把欧洲较短的镰刀加长、加弯，这样能在农田中站得稍直，工作更久也不会疲惫[S1 L192]
+  [limit] 本章未给改良的年份、工匠姓名或实物图版；「长柄大镰刀自然有利于农民收割，刈痕更整齐，收割面也更大」写入 desc 未单列字段。creator 字段记的是「不是工匠/工程师」的否定式身份，属受控字段名与内容不完全相称，判读时按证面边界标注。
+  --- evd-colonial-improved-axe-001 [title_original @ L190] 引文: 从欧洲带来的斧头和长柄镰刀经过几代人的不断改良，效率变得越来越高
+  --- evd-colonial-improved-axe-002 [format @ L190] 引文: 例如欧洲的短柄斧，前端和钝头末端都增加了重量，这样挥舞起来更顺手、更精确
+  --- evd-colonial-improved-axe-003 [visual_features @ L190] 引文: 在某些情况下，斧头上会再增加一面刃，伐木工不用停下来磨斧子，可用于工作的时间也就翻了一倍
+  --- evd-colonial-improved-axe-004 [what_it_encodes @ L190] 引文: 另一个改进是把斧柄加长加弯并重新塑形，这样挥舞起增加重量的斧头就更为轻松了
+  --- evd-colonial-improved-axe-005 [creator @ L196] 引文: 改良斧头和镰刀的人既不是工匠也不是工程师，他们是务实的普通人
+  --- evd-colonial-improved-axe-006 [evidence_basis @ L192] 引文: 效仿斧子的改进，新英格兰的农民也把欧洲较短的镰刀加长、加弯，这样能在农田中站得稍直，工作更久也不会疲惫
+
+########## colonial-functionalism (殖民地工具的功能优先观) [concept] ##########
+  [字段 thesis] 他们也因此更加关注工具的功能性而非装饰效果或视觉风格[S1 L196]
+  [字段 context] 相比做工精良、外观优美的工艺品，他们的目标是制造出实用有效的工具[S1 L196]
+  [字段 evolution] 工具的不断改进最终为美洲生产力的发展提供了坚实的基础[S1 L194]
+  [字段 influence] 这与平原印第安人传统的工具改良思路类似，但新移民更注重改良的持续性以及外观设计和易用性之间的紧密联系[S1 L194]
+  [字段 critique] 早期移民首要解决的问题在于改善生存状态，特别是农业生产的状况，他们还无心考虑制造可供买卖的物品[S1 L194]
+  [字段 evidence_basis] 鉴于自己和家庭成员都要处理大量工作，他们非常希望提高工具效率，因此对已存在的工具不断地进行创新改进[S1 L194]
+  [limit] 「功能优先」是本章叙述的概括，不是当时人自用的术语；本章未给任何设计文献或宣言。子类按受控表近似归 concept.style_concept（关于形式与功能取舍的观念）。
+  --- evd-colonial-functionalism-001 [thesis @ L196] 引文: 他们也因此更加关注工具的功能性而非装饰效果或视觉风格
+  --- evd-colonial-functionalism-002 [context @ L196] 引文: 相比做工精良、外观优美的工艺品，他们的目标是制造出实用有效的工具
+  --- evd-colonial-functionalism-003 [evolution @ L194] 引文: 工具的不断改进最终为美洲生产力的发展提供了坚实的基础
+  --- evd-colonial-functionalism-004 [influence @ L194] 引文: 这与平原印第安人传统的工具改良思路类似，但新移民更注重改良的持续性以及外观设计和易用性之间的紧密联系
+  --- evd-colonial-functionalism-005 [critique @ L194] 引文: 早期移民首要解决的问题在于改善生存状态，特别是农业生产的状况，他们还无心考虑制造可供买卖的物品
+  --- evd-colonial-functionalism-006 [evidence_basis @ L194] 引文: 鉴于自己和家庭成员都要处理大量工作，他们非常希望提高工具效率，因此对已存在的工具不断地进行创新改进
+
+########## william-and-mary-style (威廉-玛丽风格) [term] ##########
+  [字段 term_original] “威廉-玛丽”（William and Mary）风格[S1 L200]
+  [字段 definition] 1700年，新任皇家总督向殖民地引进了装饰华丽堂皇的巴洛克风格家具[S1 L200]
+  [字段 scope_note] 代表了富裕的殖民者和英国皇室的品位（图7.09）[S1 L200]
+  [字段 broader_terms] 在精巧的意大利和荷兰风格影响下[S1 L200]
+  [字段 related_terms] 遵循了英国家具工匠格利特·杰森（Gerrit Jensen, 1680—1715年）的设计思想[S1 L200]
+  [字段 evidence_basis] 17世纪时，殖民地的家具，比如木质凳子、长椅、桌子、碗橱等等都还是最原始的造型和风格，富裕的阶级则追求更精美的物件[S1 L200]
+  [limit] 本章未给该风格的形制清单、代表家具实物或年份范围；格利特·杰森的生卒按原文照录，未核其设计作品。图 7.09 图注只作图版指认。definition 字段取的是风格被引进的事件句，不是严格定义句，判读时按证面边界标注。
+  --- evd-william-and-mary-style-001 [term_original @ L200] 引文: “威廉-玛丽”（William and Mary）风格
+  --- evd-william-and-mary-style-002 [definition @ L200] 引文: 1700年，新任皇家总督向殖民地引进了装饰华丽堂皇的巴洛克风格家具
+  --- evd-william-and-mary-style-003 [scope_note @ L200] 引文: 代表了富裕的殖民者和英国皇室的品位（图7.09）
+  --- evd-william-and-mary-style-004 [broader_terms @ L200] 引文: 在精巧的意大利和荷兰风格影响下
+  --- evd-william-and-mary-style-005 [related_terms @ L200] 引文: 遵循了英国家具工匠格利特·杰森（Gerrit Jensen, 1680—1715年）的设计思想
+  --- evd-william-and-mary-style-006 [evidence_basis @ L200] 引文: 17世纪时，殖民地的家具，比如木质凳子、长椅、桌子、碗橱等等都还是最原始的造型和风格，富裕的阶级则追求更精美的物件
+
+########## queen-anne-style (安妮女王风格) [term] ##########
+  [字段 term_original] 安妮女王（Queen Anne）风格[S1 L202]
+  [字段 definition] 这种风格更关注形制而不是装饰[S1 L202]
+  [字段 scope_note] 桌腿处颇具特色的优雅的落脚弧度设计借鉴自希腊和罗马[S1 L202]
+  [字段 broader_terms] 曲线造型的灵感来源于四脚动物的腿部外形[S1 L202]
+  [字段 related_terms] 这不仅在家具制作中有所体现，在保暖锅和其他装饰性物件中，以及后来的炉子和冰箱等家庭用具的制造中也有采用[S1 L202]
+  [字段 evidence_basis] 殖民地另一种典雅的家具风格是[S1 L202]
+  [limit] 本章未给该风格在殖民地的起止年份、代表工匠或实物；「借鉴自希腊和罗马」是本章判断，不作源流定论。evidence_basis 只取句首引导语作本章语境，属短片段，判读时按证面边界标注。图 7.10 图注只作图版指认。
+  --- evd-queen-anne-style-001 [term_original @ L202] 引文: 安妮女王（Queen Anne）风格
+  --- evd-queen-anne-style-002 [definition @ L202] 引文: 这种风格更关注形制而不是装饰
+  --- evd-queen-anne-style-003 [scope_note @ L202] 引文: 桌腿处颇具特色的优雅的落脚弧度设计借鉴自希腊和罗马
+  --- evd-queen-anne-style-004 [broader_terms @ L202] 引文: 曲线造型的灵感来源于四脚动物的腿部外形
+  --- evd-queen-anne-style-005 [related_terms @ L202] 引文: 这不仅在家具制作中有所体现，在保暖锅和其他装饰性物件中，以及后来的炉子和冰箱等家庭用具的制造中也有采用
+  --- evd-queen-anne-style-006 [evidence_basis @ L202] 引文: 殖民地另一种典雅的家具风格是
+
+########## windsor-chair-colonies (殖民地温莎椅) [work] ##########
+  [字段 title_original] 原来只在英国乡下使用的细轴靠背的温莎(Windsor)椅(图7.10)[S1 L202]
+  [字段 format] 代表着流行的第三种风格，这种风格最终也被认定为美国殖民地风格[S1 L202]
+  [字段 year] 1725年前后从费城开始，人们制造出了各式各样的仿制品[S1 L202]
+  [字段 what_it_encodes] 与英国相反，温莎椅进入了殖民地各阶层的家庭、酒馆、旅店以及公园和花园的户外场合[S1 L202]
+  [字段 evidence_basis] 在当时的殖民地，温莎椅实在太受欢迎了[S1 L202]
+  [limit] 本章未给温莎椅的构件数、木材或制作工坊；「最终也被认定为美国殖民地风格」是风格归属判断，未给认定者与年代。图 7.10 图注只作图版指认。
+  --- evd-windsor-chair-colonies-001 [title_original @ L202] 引文: 原来只在英国乡下使用的细轴靠背的温莎(Windsor)椅(图7.10)
+  --- evd-windsor-chair-colonies-002 [format @ L202] 引文: 代表着流行的第三种风格，这种风格最终也被认定为美国殖民地风格
+  --- evd-windsor-chair-colonies-003 [year @ L202] 引文: 1725年前后从费城开始，人们制造出了各式各样的仿制品
+  --- evd-windsor-chair-colonies-004 [what_it_encodes @ L202] 引文: 与英国相反，温莎椅进入了殖民地各阶层的家庭、酒馆、旅店以及公园和花园的户外场合
+  --- evd-windsor-chair-colonies-005 [evidence_basis @ L202] 引文: 在当时的殖民地，温莎椅实在太受欢迎了
+
+########## bay-psalm-book (《海湾圣诗》) [publication] ##########
+  [字段 title_original] 《海湾圣诗》（Bay Psalm Book，图 7.11）[S1 L214]
+  [字段 publisher] 英国锁匠史蒂芬·戴（Stephen Day，约 1594—1698 年）在马萨诸塞州的坎布里奇（Cambridge）成立了坎布里奇印刷厂[S1 L214]
+  [字段 publication_year] 于 1640 年印刷了殖民地的第一本书[S1 L214]
+  [字段 bibliographic_boundary] 他们的业务效仿英国印刷同行的生意模式，一般是设计贸易票据、公共通告和其他印刷事务[S1 L243]
+  [字段 evidence_basis] 在 1776 年殖民地宣布脱离英国实行独立之前的一百年里，印刷业一直非常活跃[S1 L214]
+  [limit] 本章未给该书的译者、页数、版式或现存册数；L216–L241 的英文标题页是书影 OCR，不是正文、排除取证，不据其辨认书名或年代。文献卡 role=reference，本机无该书全文。
+  --- evd-bay-psalm-book-001 [title_original @ L214] 引文: 《海湾圣诗》（Bay Psalm Book，图 7.11）
+  --- evd-bay-psalm-book-002 [publisher @ L214] 引文: 英国锁匠史蒂芬·戴（Stephen Day，约 1594—1698 年）在马萨诸塞州的坎布里奇（Cambridge）成立了坎布里奇印刷厂
+  --- evd-bay-psalm-book-003 [publication_year @ L214] 引文: 于 1640 年印刷了殖民地的第一本书
+  --- evd-bay-psalm-book-004 [bibliographic_boundary @ L243] 引文: 他们的业务效仿英国印刷同行的生意模式，一般是设计贸易票据、公共通告和其他印刷事务
+  --- evd-bay-psalm-book-005 [evidence_basis @ L214] 引文: 在 1776 年殖民地宣布脱离英国实行独立之前的一百年里，印刷业一直非常活跃
+
+########## caslon-type-colonies (卡斯隆体) [term] ##########
+  [字段 term_original] 卡斯隆体[S1 L243]
+  [字段 definition] 在此期间，使用最多的字体是英国雕刻师威廉·卡斯隆设计的卡斯隆体[S1 L243]
+  [字段 scope_note] 直到18世纪，卡斯隆体仍主导着殖民地所有的印刷字体，并最终应用到了《独立宣言》（Declaration of Independence）上（图7.12）[S1 L243]
+  [字段 broader_terms] 戴和其他同时期的印刷商沿用了欧洲的字体印刷，其中大部分来自英国[S1 L243]
+  [字段 related_terms] 尽管他对约翰·巴斯克维尔（John Baskerville）使用的英国字体赞赏有加，但他绝大多数的印刷品还是选择了卡斯隆体，从而巩固了这种字体在美国印刷业中的主导地位[S1 L335]
+  [字段 evidence_basis] 印刷商们不断地从英国和荷兰进口印刷字体，然后配上罗马字体封面和相应的斜体字即复印成书[S1 L247]
+  [limit] 本章未给卡斯隆体的字号谱系、铸造年份或字样样本；「最终应用到了《独立宣言》上」据 L243，L253–L331 的《独立宣言》全文书影是 OCR 残文，不作证据行、不据其辨认字体。term_original 是同行短片段，判读时按证面边界标注。图 7.12 图注只作图版指认。
+  --- evd-caslon-type-colonies-001 [term_original @ L243] 引文: 卡斯隆体
+  --- evd-caslon-type-colonies-002 [definition @ L243] 引文: 在此期间，使用最多的字体是英国雕刻师威廉·卡斯隆设计的卡斯隆体
+  --- evd-caslon-type-colonies-003 [scope_note @ L243] 引文: 直到18世纪，卡斯隆体仍主导着殖民地所有的印刷字体，并最终应用到了《独立宣言》（Declaration of Independence）上（图7.12）
+  --- evd-caslon-type-colonies-004 [broader_terms @ L243] 引文: 戴和其他同时期的印刷商沿用了欧洲的字体印刷，其中大部分来自英国
+  --- evd-caslon-type-colonies-005 [related_terms @ L335] 引文: 尽管他对约翰·巴斯克维尔（John Baskerville）使用的英国字体赞赏有加，但他绝大多数的印刷品还是选择了卡斯隆体，从而巩固了这种字体在美国印刷业中的主导地位
+  --- evd-caslon-type-colonies-006 [evidence_basis @ L247] 引文: 印刷商们不断地从英国和荷兰进口印刷字体，然后配上罗马字体封面和相应的斜体字即复印成书
+
+########## colonial-printing-control (殖民地初期的印刷管制) [concept] ##########
+  [字段 thesis] 最初，总督们对于印刷业热情不高，因此印刷业发展缓慢[S1 L245]
+  [字段 context] 印刷业在当时的英国被严格管控，而在殖民地的英国官员则害怕印刷业会助长煽动宣传文字的传播[S1 L245]
+  [字段 evolution] 这样一来，宗教读物、单面活页和官方文件就成了早期美国印刷品的主要内容[S1 L245]
+  [字段 evidence_basis] 为了向土著印第安人传播基督教义，美国最早的《圣经》是用阿尔冈昆印第安人的语言印制成的[S1 L245]
+  [字段 critique] 经历了17世纪的缓慢发展后，印刷业在18世纪二三十年代迎来了急速扩张[S1 L247]
+  [字段 influence] 出版社开遍了美洲殖民地，继波士顿之后，费城和纽约成为最重要的印刷中心[S1 L247]
+  [limit] 本章未给任何许可法令的名称、年份或案例（L249 哈里斯查封另属 C351）；「害怕」是本章对官员心理的概述，不作法制史定论。critique / influence 两字段在此记时段转折与地理扩张，属受控字段名与内容不完全相称，判读时按证面边界标注。
+  --- evd-colonial-printing-control-001 [thesis @ L245] 引文: 最初，总督们对于印刷业热情不高，因此印刷业发展缓慢
+  --- evd-colonial-printing-control-002 [context @ L245] 引文: 印刷业在当时的英国被严格管控，而在殖民地的英国官员则害怕印刷业会助长煽动宣传文字的传播
+  --- evd-colonial-printing-control-003 [evolution @ L245] 引文: 这样一来，宗教读物、单面活页和官方文件就成了早期美国印刷品的主要内容
+  --- evd-colonial-printing-control-004 [evidence_basis @ L245] 引文: 为了向土著印第安人传播基督教义，美国最早的《圣经》是用阿尔冈昆印第安人的语言印制成的
+  --- evd-colonial-printing-control-005 [critique @ L247] 引文: 经历了17世纪的缓慢发展后，印刷业在18世纪二三十年代迎来了急速扩张
+  --- evd-colonial-printing-control-006 [influence @ L247] 引文: 出版社开遍了美洲殖民地，继波士顿之后，费城和纽约成为最重要的印刷中心
+
+########## publik-occurrences (《国内外公共事件报》) [publication] ##########
+  [字段 title_original] 《国内外公共事件报》（Publik Occurrences Both Foreign and Domestik）[S1 L249]
+  [字段 author] 本杰明·哈里斯（Benjamin Harris, 1673—1716年）[S1 L249]
+  [字段 publication_year] 于1690年发行了殖民地首份报纸[S1 L249]
+  [字段 contents] 报纸在早先的活页单张格式的基础上扩展到四页，留出最后一张空白页供读者发表意见[S1 L249]
+  [字段 bibliographic_boundary] 因为没有出版许可证，报纸出版了一期之后就遭英国当局查封，哈里斯也被关进了监狱[S1 L249]
+  [字段 evidence_basis] 印刷业快速膨胀的一个重要推力是新闻出版业的兴起，它的出现增进了13块殖民地之间的交流，为政治问题的讨论提供了关键平台[S1 L249]
+  [limit] 本章未给该报的版面尺寸、印数或存世情况；「首份报纸」是本章判断。文献卡 role=reference，本机无该报全文。
+  --- evd-publik-occurrences-001 [title_original @ L249] 引文: 《国内外公共事件报》（Publik Occurrences Both Foreign and Domestik）
+  --- evd-publik-occurrences-002 [author @ L249] 引文: 本杰明·哈里斯（Benjamin Harris, 1673—1716年）
+  --- evd-publik-occurrences-003 [publication_year @ L249] 引文: 于1690年发行了殖民地首份报纸
+  --- evd-publik-occurrences-004 [contents @ L249] 引文: 报纸在早先的活页单张格式的基础上扩展到四页，留出最后一张空白页供读者发表意见
+  --- evd-publik-occurrences-005 [bibliographic_boundary @ L249] 引文: 因为没有出版许可证，报纸出版了一期之后就遭英国当局查封，哈里斯也被关进了监狱
+  --- evd-publik-occurrences-006 [evidence_basis @ L249] 引文: 印刷业快速膨胀的一个重要推力是新闻出版业的兴起，它的出现增进了13块殖民地之间的交流，为政治问题的讨论提供了关键平台
+
+########## boston-news-letter (《波士顿新闻通报》) [publication] ##########
+  [字段 title_original] 《波士顿新闻通报》（Boston News-Letter）[S1 L251]
+  [字段 author] 1704年，来自波士顿的书商、邮政局长约翰·坎贝尔（John Campbell，生年不详—1732年）发行了[S1 L251]
+  [字段 contents] 这是殖民地第一份稳定发行的报纸[S1 L251]
+  [字段 bibliographic_boundary] 这份报纸采用单页双面印刷，在1776年前曾多次更改名字[S1 L251]
+  [字段 edition] 双侧分栏格式，报头则使用大号字体置顶[S1 L333]
+  [字段 evidence_basis] 当时，美国报纸的版面仿效了伦敦的做法：字体布局紧密，除非英国国王发布公告或演说，否则不添加大标题[S1 L333]
+  [limit] 本章未给该报的发行周期、印数或停刊年；L333 末句《纽约公报》与威廉·布拉德福特只有一处，按门槛登记 hold、不建卡。图 7.12 图注与《独立宣言》书影不作证据行。文献卡 role=reference。
+  --- evd-boston-news-letter-001 [title_original @ L251] 引文: 《波士顿新闻通报》（Boston News-Letter）
+  --- evd-boston-news-letter-002 [author @ L251] 引文: 1704年，来自波士顿的书商、邮政局长约翰·坎贝尔（John Campbell，生年不详—1732年）发行了
+  --- evd-boston-news-letter-003 [contents @ L251] 引文: 这是殖民地第一份稳定发行的报纸
+  --- evd-boston-news-letter-004 [bibliographic_boundary @ L251] 引文: 这份报纸采用单页双面印刷，在1776年前曾多次更改名字
+  --- evd-boston-news-letter-005 [edition @ L333] 引文: 双侧分栏格式，报头则使用大号字体置顶
+  --- evd-boston-news-letter-006 [evidence_basis @ L333] 引文: 当时，美国报纸的版面仿效了伦敦的做法：字体布局紧密，除非英国国王发布公告或演说，否则不添加大标题
+
+########## benjamin-franklin-printer (本杰明·富兰克林（印刷商）) [person] ##########
+  [字段 birth_death] 本杰明·富兰克林（Benjamin Franklin, 1706—1790年）[S1 L335]
+  [字段 occupation] 除了发明家、科学家、外交家的身份之外，还是一位印刷商[S1 L335]
+  [字段 associated_institutions] 他在1729年的费城成立了一家印刷厂[S1 L335]
+  [字段 contribution_scope] 富兰克林为报纸的版式设计带来了重要革新：加大字号，更加注重油墨质量的改进，采用新行距，留出更多空间[S1 L335]
+  [字段 representative_works] 他还以政治漫画《加入或灭亡》（Join or Die）而闻名[S1 L335]
+  [字段 evidence_basis] 就在富兰克林成立印刷厂的同年，他收购了一家费城报纸，将其改名为《宾夕法尼亚公报》（Pennsylvania Gazette）[S1 L335]
+  [limit] 本章只记其印刷与出版活动，未给电学、外交等生平事迹；不据通识外推。representative_works 只记本章提到的漫画，未列其他著作。两条关系边均取 L335 同一段的明确陈述，两端都写镜像。
+  --- evd-benjamin-franklin-printer-001 [birth_death @ L335] 引文: 本杰明·富兰克林（Benjamin Franklin, 1706—1790年）
+  --- evd-benjamin-franklin-printer-002 [occupation @ L335] 引文: 除了发明家、科学家、外交家的身份之外，还是一位印刷商
+  --- evd-benjamin-franklin-printer-003 [associated_institutions @ L335] 引文: 他在1729年的费城成立了一家印刷厂
+  --- evd-benjamin-franklin-printer-004 [contribution_scope @ L335] 引文: 富兰克林为报纸的版式设计带来了重要革新：加大字号，更加注重油墨质量的改进，采用新行距，留出更多空间
+  --- evd-benjamin-franklin-printer-005 [representative_works @ L335] 引文: 他还以政治漫画《加入或灭亡》（Join or Die）而闻名
+  --- evd-benjamin-franklin-printer-006 [evidence_basis @ L335] 引文: 就在富兰克林成立印刷厂的同年，他收购了一家费城报纸，将其改名为《宾夕法尼亚公报》（Pennsylvania Gazette）
+
+########## pennsylvania-gazette (《宾夕法尼亚公报》) [publication] ##########
+  [字段 title_original] 《宾夕法尼亚公报》（Pennsylvania Gazette）[S1 L335]
+  [字段 publisher] 他收购了一家费城报纸，将其改名为[S1 L335]
+  [字段 contents] 首先，他把各个广告栏目分开，上下方留白，并加入分隔线[S1 L337]
+  [字段 bibliographic_boundary] 他比英国和美国同行都更欢迎图片式广告，他把报纸上的小块空间整合成更适合广告商的半幅或全幅版面[S1 L337]
+  [字段 edition] 他把广告分散于报纸中，改变了过去从封底向前排版广告的做法[S1 L346]
+  [字段 evidence_basis] 他还建议把广告客户的名字加入到精心设计的页眉中，用装饰性的外框包裹出一份紧凑的推广广告[S1 L346]
+  [limit] 本章未给该报的发行周期、印数或停刊年；1758 年「采用更大的纸张，并扩展至三个分栏」因断句被排除，不写入字段。publisher 字段取的是改名动作短语而非机构名，属受控字段名与内容不完全相称，判读时按证面边界标注。文献卡 role=reference。
+  --- evd-pennsylvania-gazette-001 [title_original @ L335] 引文: 《宾夕法尼亚公报》（Pennsylvania Gazette）
+  --- evd-pennsylvania-gazette-002 [publisher @ L335] 引文: 他收购了一家费城报纸，将其改名为
+  --- evd-pennsylvania-gazette-003 [contents @ L337] 引文: 首先，他把各个广告栏目分开，上下方留白，并加入分隔线
+  --- evd-pennsylvania-gazette-004 [bibliographic_boundary @ L337] 引文: 他比英国和美国同行都更欢迎图片式广告，他把报纸上的小块空间整合成更适合广告商的半幅或全幅版面
+  --- evd-pennsylvania-gazette-005 [edition @ L346] 引文: 他把广告分散于报纸中，改变了过去从封底向前排版广告的做法
+  --- evd-pennsylvania-gazette-006 [evidence_basis @ L346] 引文: 他还建议把广告客户的名字加入到精心设计的页眉中，用装饰性的外框包裹出一份紧凑的推广广告
+
+########## join-or-die-cartoon (《加入或灭亡》政治漫画) [work] ##########
+  [字段 title_original] 政治漫画《加入或灭亡》（Join or Die）[S1 L335]
+  [字段 creator] 他在1754年创作了此漫画，并将其刊载于《宾夕法尼亚公报》上[S1 L335]
+  [字段 medium] 这张木刻图像中被切成碎块的蛇象征着各殖民地[S1 L335]
+  [字段 what_it_encodes] 作者意在告诫读者：殖民地的团结是反抗英国的关键（图7.13）[S1 L335]
+  [字段 evidence_basis] 这可能是美国的首份政治漫画[S1 L335]
+  [limit] 本章用「可能是」表推测，不作「首份」定论；未给图像尺寸、现存藏地或复制史。受控表无版画/图像子类，sub_type 留空并入既有 work.diagram 候选池；该池原有对象不足 ≥5，本轮只登记不转正。图 7.13 图注只作图版指认。
+  --- evd-join-or-die-cartoon-001 [title_original @ L335] 引文: 政治漫画《加入或灭亡》（Join or Die）
+  --- evd-join-or-die-cartoon-002 [creator @ L335] 引文: 他在1754年创作了此漫画，并将其刊载于《宾夕法尼亚公报》上
+  --- evd-join-or-die-cartoon-003 [medium @ L335] 引文: 这张木刻图像中被切成碎块的蛇象征着各殖民地
+  --- evd-join-or-die-cartoon-004 [what_it_encodes @ L335] 引文: 作者意在告诫读者：殖民地的团结是反抗英国的关键（图7.13）
+  --- evd-join-or-die-cartoon-005 [evidence_basis @ L335] 引文: 这可能是美国的首份政治漫画
+
+########## jamdani-textile (坚达尼（jamdani）棉织物) [work] ##########
+  [字段 title_original] 穆斯林服饰坚达尼(jamdani)[S1 L350]
+  [字段 medium] 到了16世纪，在棉织品主产区之一的孟加拉[S1 L350]
+  [字段 visual_features] 出口至欧洲的被褥出现了多种装饰主题，诸如古典时代的诸神与英雄、《旧约全书》中的人物、葡萄牙士兵和印度恶魔[S1 L350]
+  [字段 what_it_encodes] 印度工匠设计的产品愈发迎合新的欧洲客户的品位[S1 L350]
+  [字段 format] 在众多的织物中，坚达尼的花纹图案设计更精致，带有更浓郁的波斯风格[S1 L354]
+  [字段 evidence_basis] 从8世纪开始，伊斯兰教传播至印度，这为印度的手工艺发展注入了新的灵感[S1 L350]
+  [limit] 本章未给坚达尼的织造技法、纱支或具体实物尺寸；「更浓郁的波斯风格」是本章比较判断，不作风格谱系定论。medium 字段取的是产区与年代语境而非纤维成分，判读时按证面边界标注。
+  --- evd-jamdani-textile-001 [title_original @ L350] 引文: 穆斯林服饰坚达尼(jamdani)
+  --- evd-jamdani-textile-002 [medium @ L350] 引文: 到了16世纪，在棉织品主产区之一的孟加拉
+  --- evd-jamdani-textile-003 [visual_features @ L350] 引文: 出口至欧洲的被褥出现了多种装饰主题，诸如古典时代的诸神与英雄、《旧约全书》中的人物、葡萄牙士兵和印度恶魔
+  --- evd-jamdani-textile-004 [what_it_encodes @ L350] 引文: 印度工匠设计的产品愈发迎合新的欧洲客户的品位
+  --- evd-jamdani-textile-005 [format @ L354] 引文: 在众多的织物中，坚达尼的花纹图案设计更精致，带有更浓郁的波斯风格
+  --- evd-jamdani-textile-006 [evidence_basis @ L350] 引文: 从8世纪开始，伊斯兰教传播至印度，这为印度的手工艺发展注入了新的灵感
+
+########## mughal-court-workshops (莫卧儿宫廷工坊) [institution] ##########
+  [字段 institution_type] 他为画师们修建了画室，由两位来自波斯宫廷的艺术家负责管理[S1 L352]
+  [字段 active_period] 莫卧儿王朝（1556—1707年）时期，手工艺呈现出百花齐放的局面[S1 L352]
+  [字段 parent_institution] 第一代皇帝阿克巴（Akbar）是包括书法在内的艺术活动的重要资助人[S1 L352]
+  [字段 publishing_roles] 阿克巴及其继承者贾汉吉（Jahangir）、沙贾汗（Shah Jahan）也为纺织品、木器、珠宝、装饰性武器、金属器和玉器的制作设立了专门的工坊[S1 L354]
+  [字段 collections] 很明显，精致的家具是为宫廷住宅生产的，这里和其他国家一样都是由皇室主导工艺品制造[S1 L354]
+  [字段 evidence_basis] 在他们的指导下，印度艺术家很快就将波斯细密画改造为更具激情和自然主义色彩的莫卧儿风格[S1 L352]
+  [字段 location] 除了为艺术家设置宫廷工坊之外[S1 L354]
+  [limit] 本章未给工坊的地点、人数、章程或分工明细；「由皇室主导工艺品制造」是本章概括。publishing_roles 字段在此记各类专门工坊的设置（职能），location 为句首引导语短片段，均属受控字段名与内容不完全相称，判读时按证面边界标注。
+  --- evd-mughal-court-workshops-001 [institution_type @ L352] 引文: 他为画师们修建了画室，由两位来自波斯宫廷的艺术家负责管理
+  --- evd-mughal-court-workshops-002 [active_period @ L352] 引文: 莫卧儿王朝（1556—1707年）时期，手工艺呈现出百花齐放的局面
+  --- evd-mughal-court-workshops-003 [parent_institution @ L352] 引文: 第一代皇帝阿克巴（Akbar）是包括书法在内的艺术活动的重要资助人
+  --- evd-mughal-court-workshops-004 [publishing_roles @ L354] 引文: 阿克巴及其继承者贾汉吉（Jahangir）、沙贾汗（Shah Jahan）也为纺织品、木器、珠宝、装饰性武器、金属器和玉器的制作设立了专门的工坊
+  --- evd-mughal-court-workshops-005 [collections @ L354] 引文: 很明显，精致的家具是为宫廷住宅生产的，这里和其他国家一样都是由皇室主导工艺品制造
+  --- evd-mughal-court-workshops-006 [evidence_basis @ L352] 引文: 在他们的指导下，印度艺术家很快就将波斯细密画改造为更具激情和自然主义色彩的莫卧儿风格
+  --- evd-mughal-court-workshops-007 [location @ L354] 引文: 除了为艺术家设置宫廷工坊之外
+
+########## hamzanama (《艾穆孜纳玛》插图手抄本) [publication] ##########
+  [字段 title_original] 插图手抄本《艾穆孜纳玛》（Hamzanama）[S1 L352]
+  [字段 contents] 该书讲述的是先知穆罕默德的叔叔哈姆扎（Hamza）的冒险故事[S1 L352]
+  [字段 bibliographic_boundary] 除了大量的手抄文字，该书还有1,400幅图画，全书耗时15年才得以完成（彩图17）[S1 L352]
+  [字段 edition] 在这间工坊里，最雄心勃勃的作品可能就是[S1 L352]
+  [limit] 本章用「可能就是」表推测，未给作者、成书年、卷数或现存藏地；「1,400 幅」「15 年」是本章计数，未核原书。edition 字段为句首引导语，edition 名与内容不相称，判读时按证面边界标注。彩图 17 只作图版指认。文献卡 role=reference。
+  --- evd-hamzanama-001 [title_original @ L352] 引文: 插图手抄本《艾穆孜纳玛》（Hamzanama）
+  --- evd-hamzanama-002 [contents @ L352] 引文: 该书讲述的是先知穆罕默德的叔叔哈姆扎（Hamza）的冒险故事
+  --- evd-hamzanama-003 [bibliographic_boundary @ L352] 引文: 除了大量的手抄文字，该书还有1,400幅图画，全书耗时15年才得以完成（彩图17）
+  --- evd-hamzanama-004 [edition @ L352] 引文: 在这间工坊里，最雄心勃勃的作品可能就是
+
+########## taj-mahal (泰姬陵) [building] ##########
+  [字段 building_type] 作为世界上最伟大的建筑和工艺的结合体之一[S1 L360]
+  [字段 built_when] 这座宏伟的陵墓是他于1632至1648年间为其第三任妻子修建的[S1 L354]
+  [字段 commissioner] 沙贾汗对精巧奢侈事物的兴趣也在泰姬陵（图7.14）上有着鲜明体现[S1 L354]
+  [字段 material] 主楼的建筑材料是镶嵌着宝石的白色大理石[S1 L360]
+  [字段 structure] 具有高耸的圆形穹顶，并被四座尖塔围绕[S1 L360]
+  [字段 plan] 这一精巧的复合建筑被一座典型的莫卧儿花园和一弯倒映陵墓的池水包围[S1 L360]
+  [字段 scale] 这样一座设计卓绝的建筑不仅需要建筑师、工匠和书法家，更要动用成千上万的劳力[S1 L360]
+  [字段 evidence_basis] 人们用画笔、灰墁、镶嵌和雕刻等工艺塑造出了优雅的表面装饰[S1 L360]
+  [limit] L357 图注写「1632—1653 年」，L354 正文写「1632至1648年」，两者不一致；按「图注不作证据行」只取正文，差异照录不改写、不裁定。本章未给建筑师姓名、平面尺寸或造价。building_type 字段取的是本章评价句而非类型词，判读时按证面边界标注。
+  --- evd-taj-mahal-001 [building_type @ L360] 引文: 作为世界上最伟大的建筑和工艺的结合体之一
+  --- evd-taj-mahal-002 [built_when @ L354] 引文: 这座宏伟的陵墓是他于1632至1648年间为其第三任妻子修建的
+  --- evd-taj-mahal-003 [commissioner @ L354] 引文: 沙贾汗对精巧奢侈事物的兴趣也在泰姬陵（图7.14）上有着鲜明体现
+  --- evd-taj-mahal-004 [material @ L360] 引文: 主楼的建筑材料是镶嵌着宝石的白色大理石
+  --- evd-taj-mahal-005 [structure @ L360] 引文: 具有高耸的圆形穹顶，并被四座尖塔围绕
+  --- evd-taj-mahal-006 [plan @ L360] 引文: 这一精巧的复合建筑被一座典型的莫卧儿花园和一弯倒映陵墓的池水包围
+  --- evd-taj-mahal-007 [scale @ L360] 引文: 这样一座设计卓绝的建筑不仅需要建筑师、工匠和书法家，更要动用成千上万的劳力
+  --- evd-taj-mahal-008 [evidence_basis @ L360] 引文: 人们用画笔、灰墁、镶嵌和雕刻等工艺塑造出了优雅的表面装饰
+
+########## indo-european-furniture (印欧风格家具) [term] ##########
+  [字段 term_original] 一种新的印欧风格开始显现，而后又反过来影响了欧洲（图7.15）[S1 L362]
+  [字段 definition] 从欧洲移居的商人更倾向于西方风格，他们从家乡带回家具原型让印度工匠们仿制，这也就是印度研究制作西式家具的原因所在[S1 L362]
+  [字段 scope_note] 最初，这种新样式来自葡萄牙和荷兰，直至18世纪，英国才对其产生影响[S1 L362]
+  [字段 broader_terms] 印度北部的莫卧儿风格印证了葡萄牙对其的影响，例如用嵌骨和象牙装饰乌木或黑木家具[S1 L362]
+  [字段 related_terms] 当英国人在18世纪把势力扩张到了印度，印欧风格的家具更多受到英国风格的影响[S1 L370]
+  [字段 evidence_basis] 从外域样式对印度工匠的强烈影响来看，16世纪到17世纪期间，他们在家具设计上的主要贡献在于家具装饰[S1 L370]
+  [limit] 科罗曼德海岸的荷兰影响因断句排除，未写入字段；齐本德尔/谢拉顿象牙家具复制品（L370）与 L372 造船内容另属他节，本卡不取。「混血」是本章带评价色彩的说法，不作风格学定论。term_original 与 definition 均偏长，判读时按证面边界标注。
+  --- evd-indo-european-furniture-001 [term_original @ L362] 引文: 一种新的印欧风格开始显现，而后又反过来影响了欧洲（图7.15）
+  --- evd-indo-european-furniture-002 [definition @ L362] 引文: 从欧洲移居的商人更倾向于西方风格，他们从家乡带回家具原型让印度工匠们仿制，这也就是印度研究制作西式家具的原因所在
+  --- evd-indo-european-furniture-003 [scope_note @ L362] 引文: 最初，这种新样式来自葡萄牙和荷兰，直至18世纪，英国才对其产生影响
+  --- evd-indo-european-furniture-004 [broader_terms @ L362] 引文: 印度北部的莫卧儿风格印证了葡萄牙对其的影响，例如用嵌骨和象牙装饰乌木或黑木家具
+  --- evd-indo-european-furniture-005 [related_terms @ L370] 引文: 当英国人在18世纪把势力扩张到了印度，印欧风格的家具更多受到英国风格的影响
+  --- evd-indo-european-furniture-006 [evidence_basis @ L370] 引文: 从外域样式对印度工匠的强烈影响来看，16世纪到17世纪期间，他们在家具设计上的主要贡献在于家具装饰
+
+########## surat-shipbuilding-limits (苏拉特造船的优势与瓶颈) [concept] ##########
+  [字段 thesis] 受东印度公司决定在印度造船的刺激，古吉拉特邦的经济中心——港口城市苏拉特（Surat）成了造船中心[S1 L372]
+  [字段 constitutive_terms] 印度木工们可以复制任何英国船只的设计，而且他们的手艺通常也比英国同行们高超[S1 L372]
+  [字段 context] 比如，印度人铆接固定木板的方法比英国人嵌缝的方法有效，印度人用木板制作的水箱和英国制桶匠的产品一样好，而后者是欧洲很专业的手艺[S1 L372]
+  [字段 critique] 然而，正如伊尔凡·哈比卜（Irfan Habib）所记载的那样，印度在导航技术和铁质材料的质量上发展滞后，还要依靠英国的零件供应和技术设备，所以他们无法与英国人竞争[S1 L372]
+  [字段 evidence_basis] 尽管印度很大程度上仍依靠农业经济，而纺织业，特别是在印度西部的古吉拉特邦（Gujerat）是最发达的产业[S1 L372]
+  [limit] 本章只给一段概述，未给船型、吨位、船厂数量或年份；哈比卜的论断是转述，未给其著作完整书目（见本章参考文献）。子类按受控表近似归 concept.theory（关于技术优势与瓶颈的比较论断），本章未给该论断专名。与 ch06 的东印度公司两卡不重复建卡。
+  --- evd-surat-shipbuilding-limits-001 [thesis @ L372] 引文: 受东印度公司决定在印度造船的刺激，古吉拉特邦的经济中心——港口城市苏拉特（Surat）成了造船中心
+  --- evd-surat-shipbuilding-limits-002 [constitutive_terms @ L372] 引文: 印度木工们可以复制任何英国船只的设计，而且他们的手艺通常也比英国同行们高超
+  --- evd-surat-shipbuilding-limits-003 [context @ L372] 引文: 比如，印度人铆接固定木板的方法比英国人嵌缝的方法有效，印度人用木板制作的水箱和英国制桶匠的产品一样好，而后者是欧洲很专业的手艺
+  --- evd-surat-shipbuilding-limits-004 [critique @ L372] 引文: 然而，正如伊尔凡·哈比卜（Irfan Habib）所记载的那样，印度在导航技术和铁质材料的质量上发展滞后，还要依靠英国的零件供应和技术设备，所以他们无法与英国人竞争
+  --- evd-surat-shipbuilding-limits-005 [evidence_basis @ L372] 引文: 尽管印度很大程度上仍依靠农业经济，而纺织业，特别是在印度西部的古吉拉特邦（Gujerat）是最发达的产业
+
+########## calico-trade (calico 白棉布) [work] ##########
+  [字段 title_original] 一种名叫calico的（得名自印度城市卡利卡特）国产白棉布[S1 L374]
+  [字段 format] 白棉布经常用于壁挂、床单和礼服[S1 L374]
+  [字段 what_it_encodes] 这种布料在英国广为流行，甚至威胁到了它的羊毛纺织业[S1 L374]
+  [字段 visual_features] 印度生产商也根据外国人的品位供应花纹布匹[S1 L374]
+  [字段 year] 17世纪英国与印度贸易关系开始升温，英国也开始进口这种棉织品[S1 L374]
+  [字段 evidence_basis] 这就促进了英国国内用进口原材料生产白棉布纺织业的发展，并使得白棉布取代羊毛，成为英国首屈一指的产业[S1 L376]
+  [limit] 本章未给棉布的织造规格、价格或法案名称；1720/1721 两项法案只作本章叙述，未核法令原文。year / visual_features 两字段记贸易时段与花纹供应，属受控字段名与内容不完全相称，判读时按证面边界标注。ch06 已有 english-wool-domestic-industry，本卡讲的是印度白棉布及其贸易/禁令，不重复建卡。
+  --- evd-calico-trade-001 [title_original @ L374] 引文: 一种名叫calico的（得名自印度城市卡利卡特）国产白棉布
+  --- evd-calico-trade-002 [format @ L374] 引文: 白棉布经常用于壁挂、床单和礼服
+  --- evd-calico-trade-003 [what_it_encodes @ L374] 引文: 这种布料在英国广为流行，甚至威胁到了它的羊毛纺织业
+  --- evd-calico-trade-004 [visual_features @ L374] 引文: 印度生产商也根据外国人的品位供应花纹布匹
+  --- evd-calico-trade-005 [year @ L374] 引文: 17世纪英国与印度贸易关系开始升温，英国也开始进口这种棉织品
+  --- evd-calico-trade-006 [evidence_basis @ L376] 引文: 这就促进了英国国内用进口原材料生产白棉布纺织业的发展，并使得白棉布取代羊毛，成为英国首屈一指的产业
+
+########## goa-printing-press (果阿印刷厂) [institution] ##########
+  [字段 official_name] 印度第一家出版社果阿印刷厂成立在果阿[S1 L378]
+  [字段 institution_type] 葡萄牙人成立这家出版社的目的在于传播宗教读物[S1 L378]
+  [字段 location] 一座临近东南海岸的葡萄牙殖民城市[S1 L378]
+  [字段 active_period] 最早的印刷图书是一本宗教宣传册，出现于1556年[S1 L378]
+  [字段 publishing_roles] 但在1679年出版了一部葡文和当地泰米尔语（Tamil）的字典[S1 L378]
+  [字段 collections] 出版社把葡文原文的活字和泰米尔字母的雕版混合在了一起[S1 L378]
+  [字段 evidence_basis] 第一本图书出版不久，三名从德国哈雷（Halle）来的印刷匠制作了泰米尔铅字并带到了果阿，这是印度语中的第一套金属活字[S1 L378]
+  [limit] 本章未给印刷厂名之外的机构章程、印刷匠姓名或印本存世情况；「印度语中的第一套金属活字」是本章判断。collections 字段在此记混排工艺而非藏品，属受控字段名与内容不完全相称，判读时按证面边界标注。与 C338 耶稣会木刻活字、ch06 古腾堡活字体系不同指。
+  --- evd-goa-printing-press-001 [official_name @ L378] 引文: 印度第一家出版社果阿印刷厂成立在果阿
+  --- evd-goa-printing-press-002 [institution_type @ L378] 引文: 葡萄牙人成立这家出版社的目的在于传播宗教读物
+  --- evd-goa-printing-press-003 [location @ L378] 引文: 一座临近东南海岸的葡萄牙殖民城市
+  --- evd-goa-printing-press-004 [active_period @ L378] 引文: 最早的印刷图书是一本宗教宣传册，出现于1556年
+  --- evd-goa-printing-press-005 [publishing_roles @ L378] 引文: 但在1679年出版了一部葡文和当地泰米尔语（Tamil）的字典
+  --- evd-goa-printing-press-006 [collections @ L378] 引文: 出版社把葡文原文的活字和泰米尔字母的雕版混合在了一起
+  --- evd-goa-printing-press-007 [evidence_basis @ L378] 引文: 第一本图书出版不久，三名从德国哈雷（Halle）来的印刷匠制作了泰米尔铅字并带到了果阿，这是印度语中的第一套金属活字
+
+########## ming-blue-and-white (青花风格) [term] ##########
+  [字段 term_original] “青花”风格（图7.16）[S1 L382]
+  [字段 definition] 最流行的装饰需要结合釉[S1 L382]
+  [字段 scope_note] 用于釉的蓝色颜料多来自于波斯，中国“青花瓷”的发明一定程度上受到波斯陶瓷风格的影响[S1 L384]
+  [字段 broader_terms] 明代（1368—1644年）的装饰艺术，尤其是陶瓷，受到了君王的慷慨支持[S1 L382]
+  [字段 related_terms] 1644年清朝建立之后，中国瓷器尤其是“青花瓷”开始广泛流行于欧洲[S1 L384]
+  [字段 evidence_basis] 陶瓷工匠则谙熟于装饰艺术以迎合宫廷趣味，因而摒弃了宋代的单色瓷[S1 L382]
+  [limit] 本章未给青花瓷的窑口、钴料成分或分期器型；「一定程度上受到波斯陶瓷风格的影响」是本章判断，不作源流定论。definition 是行内短片段（「结合釉」），判读时按证面边界标注。L384 后两句清代生产流水线归 C365 语境，本卡不取。
+  --- evd-ming-blue-and-white-001 [term_original @ L382] 引文: “青花”风格（图7.16）
+  --- evd-ming-blue-and-white-002 [definition @ L382] 引文: 最流行的装饰需要结合釉
+  --- evd-ming-blue-and-white-003 [scope_note @ L384] 引文: 用于釉的蓝色颜料多来自于波斯，中国“青花瓷”的发明一定程度上受到波斯陶瓷风格的影响
+  --- evd-ming-blue-and-white-004 [broader_terms @ L382] 引文: 明代（1368—1644年）的装饰艺术，尤其是陶瓷，受到了君王的慷慨支持
+  --- evd-ming-blue-and-white-005 [related_terms @ L384] 引文: 1644年清朝建立之后，中国瓷器尤其是“青花瓷”开始广泛流行于欧洲
+  --- evd-ming-blue-and-white-006 [evidence_basis @ L382] 引文: 陶瓷工匠则谙熟于装饰艺术以迎合宫廷趣味，因而摒弃了宋代的单色瓷
+
+########## jingdezhen-modular-production (景德镇模块化制瓷) [procedure] ##########
+  [字段 action_name] 受益于模块化的生产工艺[S1 L386]
+  [字段 materials_used] 装饰处于瓷器的正中位置，内容的选择相对有限，如树木、花草、亭阁、钓鱼、渔船或飞鸟[S1 L392]
+  [字段 process_steps] 制作一件瓷器的工匠多达70人，每个人仅负责流程中的一小部分，这种分工比同时期的欧洲要细致得多[S1 L386]
+  [字段 outputs] 这里生产了数量巨大并在日后被世界统称为“china”的瓷器[S1 L386]
+  [字段 constraints] 工匠把装饰模块用不同方式组合在一起，印于盘子、碗和杯子上[S1 L392]
+  [字段 quality_checks] 景德镇完成瓷器制作后，大部分的装饰交由专业工坊中的艺术家完成[S1 L392]
+  [字段 evidence_basis] 随着 16 世纪国际贸易规模的不断扩大，中国以超越欧洲的制瓷技术和设计水平在世界陶瓷市场中成为佼佼者[S1 L386]
+  [limit] 本章未给窑炉形制、烧成温度、坯釉配方或年产量；70 人分工是 18 世纪早期一位耶稣会传教士的记载，本章未给其姓名或著作，属转述。materials_used / constraints / quality_checks 三字段在此记装饰母题、模块组合与工序衔接，属受控字段名与内容不完全相称，判读时按证面边界标注。L392 后半西方商人提供图案、素瓷运欧再装饰、销往亚洲与带阿拉伯铭文等句未取，写入
+  --- evd-jingdezhen-modular-production-001 [action_name @ L386] 引文: 受益于模块化的生产工艺
+  --- evd-jingdezhen-modular-production-002 [materials_used @ L392] 引文: 装饰处于瓷器的正中位置，内容的选择相对有限，如树木、花草、亭阁、钓鱼、渔船或飞鸟
+  --- evd-jingdezhen-modular-production-003 [process_steps @ L386] 引文: 制作一件瓷器的工匠多达70人，每个人仅负责流程中的一小部分，这种分工比同时期的欧洲要细致得多
+  --- evd-jingdezhen-modular-production-004 [outputs @ L386] 引文: 这里生产了数量巨大并在日后被世界统称为“china”的瓷器
+  --- evd-jingdezhen-modular-production-005 [constraints @ L392] 引文: 工匠把装饰模块用不同方式组合在一起，印于盘子、碗和杯子上
+  --- evd-jingdezhen-modular-production-006 [quality_checks @ L392] 引文: 景德镇完成瓷器制作后，大部分的装饰交由专业工坊中的艺术家完成
+  --- evd-jingdezhen-modular-production-007 [evidence_basis @ L386] 引文: 随着 16 世纪国际贸易规模的不断扩大，中国以超越欧洲的制瓷技术和设计水平在世界陶瓷市场中成为佼佼者
+
+########## ming-qing-furniture-workshops (明清家具工坊) [institution] ##########
+  [字段 institution_type] 生产家具的工坊根据不同技艺分工协作，如家具制造、漆饰[S1 L396]
+  [字段 parent_institution] 清代为皇宫供应家具的工坊由内务府管理，此部门与法国路易十四时期的哥白林厂作用类似[S1 L396]
+  [字段 collections] 供应皇室和用于出口的家具装饰或用外涂漆料，或用螺钿[S1 L396]
+  [字段 publishing_roles] 农村木匠则为普通人家制作地方风格的家具[S1 L398]
+  [字段 evidence_basis] 与国际瓷器市场不同，中国明清时期的家具更多地是为满足国内的消费需求而不销往国外[S1 L394]
+  [limit] 本章未给工坊名称、地点、人数或内务府的官制细节；「与哥白林厂作用类似」是本章类比，不作制度同源结论（ch06 已建 gobelins-manufactory，本轮不重复建卡）。collections / publishing_roles 两字段在此记装饰工艺与农村木匠，属受控字段名与内容不完全相称，判读时按证面边界标注。
+  --- evd-ming-qing-furniture-workshops-001 [institution_type @ L396] 引文: 生产家具的工坊根据不同技艺分工协作，如家具制造、漆饰
+  --- evd-ming-qing-furniture-workshops-002 [parent_institution @ L396] 引文: 清代为皇宫供应家具的工坊由内务府管理，此部门与法国路易十四时期的哥白林厂作用类似
+  --- evd-ming-qing-furniture-workshops-003 [collections @ L396] 引文: 供应皇室和用于出口的家具装饰或用外涂漆料，或用螺钿
+  --- evd-ming-qing-furniture-workshops-004 [publishing_roles @ L398] 引文: 农村木匠则为普通人家制作地方风格的家具
+  --- evd-ming-qing-furniture-workshops-005 [evidence_basis @ L394] 引文: 与国际瓷器市场不同，中国明清时期的家具更多地是为满足国内的消费需求而不销往国外
+
+########## guanmao-chair (官帽椅) [work] ##########
+  [字段 title_original] 明清时代家具的杰出代表作是一种“官帽椅”[S1 L398]
+  [字段 format] 它的靠背上沿水平的横杆形似于明代官员帽子的两翼，并因此得名（图7.17）[S1 L398]
+  [字段 visual_features] 椅子有水平的木制座位，竖直的椅脚，带有略微弧度的靠背以及扶手[S1 L398]
+  [字段 what_it_encodes] 这种设计关注线条和平面，传达着质朴和拒绝浮华的观念[S1 L398]
+  [字段 evidence_basis] 与宫廷的奢华趣味不同，受到明朝皇帝猜忌的中国文人形成了简约、内敛和典雅的美学观，这也是贵族购买古典家具时所遵循的基本原则[S1 L398]
+  [limit] 本章未给官帽椅的尺寸、木材或产地；「受到明朝皇帝猜忌的文人形成…美学观」是本章概括，未给文献出处。图 7.17 图注与 L402 图片行只作图版指认，不计证据表。
+  --- evd-guanmao-chair-001 [title_original @ L398] 引文: 明清时代家具的杰出代表作是一种“官帽椅”
+  --- evd-guanmao-chair-002 [format @ L398] 引文: 它的靠背上沿水平的横杆形似于明代官员帽子的两翼，并因此得名（图7.17）
+  --- evd-guanmao-chair-003 [visual_features @ L398] 引文: 椅子有水平的木制座位，竖直的椅脚，带有略微弧度的靠背以及扶手
+  --- evd-guanmao-chair-004 [what_it_encodes @ L398] 引文: 这种设计关注线条和平面，传达着质朴和拒绝浮华的观念
+  --- evd-guanmao-chair-005 [evidence_basis @ L398] 引文: 与宫廷的奢华趣味不同，受到明朝皇帝猜忌的中国文人形成了简约、内敛和典雅的美学观，这也是贵族购买古典家具时所遵循的基本原则
+
+########## xianqing-ouji (《闲情偶寄》与李渔的室内装饰观) [publication] ##########
+  [字段 title_original] 在作品《闲情偶寄》中，他对室内装饰表达了自己的看法[S1 L404]
+  [字段 author] 明清时期，李渔（1611—1680年）最能代表当时文人对于室内装饰和家具的态度[S1 L404]
+  [字段 contents] 他追求简朴的装饰，并批评那些将家具和装饰艺术塞满住所的人，认为这些人将住所变成了商店[S1 L404]
+  [字段 edition] 李渔提倡家居装饰的原创性，极力主张室内陈设应当时常变更[S1 L404]
+  [字段 bibliographic_boundary] 他还认为，穷人也能够装饰房屋，只要将有用之物布置得当，它们也能与富裕之家的奢侈品相提并论[S1 L404]
+  [字段 evidence_basis] 他辞官转而追求美的哲学，另外在园艺、织物和家具制作上也有相当丰富的经验[S1 L404]
+  [limit] 本章未给《闲情偶寄》的卷数、刊年、版本或出版社；L406 只说「有关室内装饰的一部研究著作」，未明言即《闲情偶寄》，故该句不作本书书名证据，译者注所给出处（浙江古籍出版社 2000 年）亦不作证据行。bibliographic_boundary / edition 两字段在此记具体主张而非版本信息，属受控字段名与内容不完全相称，判读时按证面边界标注。文献卡 role=reference，本机无该书
+  --- evd-xianqing-ouji-001 [title_original @ L404] 引文: 在作品《闲情偶寄》中，他对室内装饰表达了自己的看法
+  --- evd-xianqing-ouji-002 [author @ L404] 引文: 明清时期，李渔（1611—1680年）最能代表当时文人对于室内装饰和家具的态度
+  --- evd-xianqing-ouji-003 [contents @ L404] 引文: 他追求简朴的装饰，并批评那些将家具和装饰艺术塞满住所的人，认为这些人将住所变成了商店
+  --- evd-xianqing-ouji-004 [edition @ L404] 引文: 李渔提倡家居装饰的原创性，极力主张室内陈设应当时常变更
+  --- evd-xianqing-ouji-005 [bibliographic_boundary @ L404] 引文: 他还认为，穷人也能够装饰房屋，只要将有用之物布置得当，它们也能与富裕之家的奢侈品相提并论
+  --- evd-xianqing-ouji-006 [evidence_basis @ L404] 引文: 他辞官转而追求美的哲学，另外在园艺、织物和家具制作上也有相当丰富的经验
+
+########## li-yu-warm-chair (李渔的暖椅) [work] ##########
+  [字段 title_original] 他设想了一种由书桌和椅子组合成的“暖椅”[S1 L406]
+  [字段 format] 书桌下面有火盆或者可以放置炭火的金属盘，这样用几块炭火就可以保暖[S1 L406]
+  [字段 visual_features] 桌子的侧面有小门，方便书童添加木炭[S1 L406]
+  [字段 what_it_encodes] 这种组合还被用于床铺，椅子串上两根横杆还能变成一顶轿子[S1 L406]
+  [字段 creator] 李渔也提倡实用性[S1 L406]
+  [字段 evidence_basis] 是身也，事也，床也，案也，轿也，炉也，薰笼也，定省晨昏之孝子也，送暖偎寒之贤妇也，总以一物焉代之。[S1 L406]
+  [limit] 本章只转述李渔的设想，未给实物、图版或制作年代；「一物焉代之」的引文出自本章所引，译者注标其出处为《闲情偶寄·器玩部》，但 L406 正文只称「有关室内装饰的一部研究著作」，未明言即《闲情偶寄》，故不据此为 C368 补书名证据。creator 字段是短片段（提倡实用性，非制作者身份），判读时按证面边界标注。
+  --- evd-li-yu-warm-chair-001 [title_original @ L406] 引文: 他设想了一种由书桌和椅子组合成的“暖椅”
+  --- evd-li-yu-warm-chair-002 [format @ L406] 引文: 书桌下面有火盆或者可以放置炭火的金属盘，这样用几块炭火就可以保暖
+  --- evd-li-yu-warm-chair-003 [visual_features @ L406] 引文: 桌子的侧面有小门，方便书童添加木炭
+  --- evd-li-yu-warm-chair-004 [what_it_encodes @ L406] 引文: 这种组合还被用于床铺，椅子串上两根横杆还能变成一顶轿子
+  --- evd-li-yu-warm-chair-005 [creator @ L406] 引文: 李渔也提倡实用性
+  --- evd-li-yu-warm-chair-006 [evidence_basis @ L406] 引文: 是身也，事也，床也，案也，轿也，炉也，薰笼也，定省晨昏之孝子也，送暖偎寒之贤妇也，总以一物焉代之。
+
+########## japanese-za-guild (日本「座」行会) [institution] ##########
+  [字段 institution_type] 就生产而言，大部分作坊都是一名师傅带领几名徒弟[S1 L414]
+  [字段 active_period] 在14世纪成为一股很强的势力，直至16世纪，一些其他形式的贸易组织开始与之竞争[S1 L414]
+  [字段 parent_institution] 它们由寺院发起成立，还有一些名门望族为其提供保护以换取利益[S1 L414]
+  [字段 collections] 他们的工作由其专长明确界定，例如制作鞋子、马鞍、伞、毛笔、弓箭、草席、篮筐、纸张、陶瓷、盔甲和刀剑[S1 L414]
+  [字段 publishing_roles] 与欧洲行会有一些相似之处，而两者的主要不同在于日本的行会不像欧洲行会那样能够获取官方认证或批准[S1 L414]
+  [字段 evidence_basis] 这个时期里的卷轴画展示了许多工匠的形象[S1 L414]
+  [字段 location] （Ginza）的意思是银座，亦即银制品贸易行会的所在地[S1 L414]
+  [limit] L414 的「座」字被 OCR 记作 $^{2}$，出现 4 处；按「照录不补」原则，本卡只取行内不含占位符的连续片段，译者注（座 / za / 同业组合）写入 desc 但不作证据行，不跨占位符拼接复原。本章未给行会名称、章程或入会程序。collections / publishing_roles 两字段在此记工种清单与欧日比较，属受控字段名与内容不完全相称，判读时按证面边界标注。
+  --- evd-japanese-za-guild-001 [institution_type @ L414] 引文: 就生产而言，大部分作坊都是一名师傅带领几名徒弟
+  --- evd-japanese-za-guild-002 [active_period @ L414] 引文: 在14世纪成为一股很强的势力，直至16世纪，一些其他形式的贸易组织开始与之竞争
+  --- evd-japanese-za-guild-003 [parent_institution @ L414] 引文: 它们由寺院发起成立，还有一些名门望族为其提供保护以换取利益
+  --- evd-japanese-za-guild-004 [collections @ L414] 引文: 他们的工作由其专长明确界定，例如制作鞋子、马鞍、伞、毛笔、弓箭、草席、篮筐、纸张、陶瓷、盔甲和刀剑
+  --- evd-japanese-za-guild-005 [publishing_roles @ L414] 引文: 与欧洲行会有一些相似之处，而两者的主要不同在于日本的行会不像欧洲行会那样能够获取官方认证或批准
+  --- evd-japanese-za-guild-006 [evidence_basis @ L414] 引文: 这个时期里的卷轴画展示了许多工匠的形象
+  --- evd-japanese-za-guild-007 [location @ L414] 引文: （Ginza）的意思是银座，亦即银制品贸易行会的所在地
+
+########## oda-nobunaga-reforms (织田信长的经济与军事改革) [person] ##########
+  [字段 birth_death] 织田信长（Oda Nobunaga, 1534—1582年）[S1 L416]
+  [字段 occupation] 战国时代末期，一位势力强大的大名[S1 L416]
+  [字段 contribution_scope] 织田信长在位时，他着力重整日本经济，将重心从农业转向了商业，发布了刺激商业发展的政策，推行自由的市场体制来取代之前强大而刻板的专业协会和行会组织[S1 L416]
+  [字段 associated_institutions] 除了开放之前被关闭的行会，他通过免税政策与法律鼓励和规范商业融资渠道来促进资本的流动[S1 L416]
+  [字段 representative_works] 作为军事统领，织田信长改变了日本战争的形式，他第一次将火器应用于战事，发展出一套运用长枪与火枪相结合以更好适应当时战争需要的新战术[S1 L416]
+  [字段 evidence_basis] 从15世纪中叶到16世纪晚期的这段时期被称为战国时代（Sengoku），此时期社会动荡、战争频繁[S1 L416]
+  [limit] 本章把经济改革与军事改革并列，未给政策名称、法令原文或年份；丰臣秀吉、德川家康与明治天皇只在同段列名，未单独建人物卡。associated_institutions / representative_works 两字段在此记政策与战术而非机构/著作，属受控字段名与内容不完全相称，判读时按证面边界标注。
+  --- evd-oda-nobunaga-reforms-001 [birth_death @ L416] 引文: 织田信长（Oda Nobunaga, 1534—1582年）
+  --- evd-oda-nobunaga-reforms-002 [occupation @ L416] 引文: 战国时代末期，一位势力强大的大名
+  --- evd-oda-nobunaga-reforms-003 [contribution_scope @ L416] 引文: 织田信长在位时，他着力重整日本经济，将重心从农业转向了商业，发布了刺激商业发展的政策，推行自由的市场体制来取代之前强大而刻板的专业协会和行会组织
+  --- evd-oda-nobunaga-reforms-004 [associated_institutions @ L416] 引文: 除了开放之前被关闭的行会，他通过免税政策与法律鼓励和规范商业融资渠道来促进资本的流动
+  --- evd-oda-nobunaga-reforms-005 [representative_works @ L416] 引文: 作为军事统领，织田信长改变了日本战争的形式，他第一次将火器应用于战事，发展出一套运用长枪与火枪相结合以更好适应当时战争需要的新战术
+  --- evd-oda-nobunaga-reforms-006 [evidence_basis @ L416] 引文: 从15世纪中叶到16世纪晚期的这段时期被称为战国时代（Sengoku），此时期社会动荡、战争频繁
+
+########## atakebune-ironclad (安宅船与铁甲战船) [work] ##########
+  [字段 title_original] 其中最大的船只叫作“安宅船”（Atakebune）[S1 L418]
+  [字段 year] 1576年，织田信长下令建造六艘铁甲安宅船，这是历史上的第一艘铁甲战船[S1 L418]
+  [字段 format] 装备上火炮和大口径步枪之后，织田信长的战船击败了敌方的木质船[S1 L418]
+  [字段 visual_features] 由于它们巨大的吨位，这些船在日本被称作“tekkosen（大铁甲船）”，相比战船来说，它们更像是漂浮的堡垒[S1 L418]
+  [字段 what_it_encodes] 这样的庞然大物已经不能靠帆驱动，只能依靠划桨手提供动力[S1 L418]
+  [字段 evidence_basis] 在各方诸侯争夺霸权的战国时代，他们意识到了海战的重要性并开始组建近海海军[S1 L418]
+  [limit] 本章未给铁甲的结构、装甲材质、尺寸或战例名称；「历史上的第一艘铁甲战船」是本章判断，不作技术史定论。受控表无运载器子类，sub_type 留空并并入 work.transport 候选池（该池已过 ≥5 门槛，转正仍待用户裁定）。format 字段记战果而非形制，判读时按证面边界标注。
+  --- evd-atakebune-ironclad-001 [title_original @ L418] 引文: 其中最大的船只叫作“安宅船”（Atakebune）
+  --- evd-atakebune-ironclad-002 [year @ L418] 引文: 1576年，织田信长下令建造六艘铁甲安宅船，这是历史上的第一艘铁甲战船
+  --- evd-atakebune-ironclad-003 [format @ L418] 引文: 装备上火炮和大口径步枪之后，织田信长的战船击败了敌方的木质船
+  --- evd-atakebune-ironclad-004 [visual_features @ L418] 引文: 由于它们巨大的吨位，这些船在日本被称作“tekkosen（大铁甲船）”，相比战船来说，它们更像是漂浮的堡垒
+  --- evd-atakebune-ironclad-005 [what_it_encodes @ L418] 引文: 这样的庞然大物已经不能靠帆驱动，只能依靠划桨手提供动力
+  --- evd-atakebune-ironclad-006 [evidence_basis @ L418] 引文: 在各方诸侯争夺霸权的战国时代，他们意识到了海战的重要性并开始组建近海海军
+
+########## uchigatana-daisho (打刀与大小对刀) [work] ##########
+  [字段 title_original] 随后，用剑进行白刃战的日本武士采用一种新样式的剑“打刀”（uchigatana）[S1 L426]
+  [字段 format] 相比为骑兵设计的长利刃太刀（tachi）更短[S1 L426]
+  [字段 visual_features] 打刀起初的质量不佳，后来才慢慢得到改善（彩图18）[S1 L426]
+  [字段 what_it_encodes] 最终，太刀被大多数的武士抛弃，取而代之的是被称之为“大小对刀”（daisho）的一长一短两把打刀[S1 L426]
+  [字段 evidence_basis] 在15世纪战国时代的激烈混战中，镰仓时代（被一些人认为是日本铸剑的黄金时期）精致且带有艺术气息的剑被替换成了更实用、一次性的武器[S1 L426]
+  [limit] 跨页断句与页码「165」已排除，故本章关于 13 世纪抵御蒙古与铸剑水平提升的叙述未取证；L426 前半「日本武士对抗蒙古人…刀锋更容易损伤」「于是，铸剑师开始改良刀刃设计」只写入 desc。彩图 18 只作图版指认。本章未给刀身长度、锻造流派或存世实物。format 字段取的是比较句而非形制数据，判读时按证面边界标注。
+  --- evd-uchigatana-daisho-001 [title_original @ L426] 引文: 随后，用剑进行白刃战的日本武士采用一种新样式的剑“打刀”（uchigatana）
+  --- evd-uchigatana-daisho-002 [format @ L426] 引文: 相比为骑兵设计的长利刃太刀（tachi）更短
+  --- evd-uchigatana-daisho-003 [visual_features @ L426] 引文: 打刀起初的质量不佳，后来才慢慢得到改善（彩图18）
+  --- evd-uchigatana-daisho-004 [what_it_encodes @ L426] 引文: 最终，太刀被大多数的武士抛弃，取而代之的是被称之为“大小对刀”（daisho）的一长一短两把打刀
+  --- evd-uchigatana-daisho-005 [evidence_basis @ L426] 引文: 在15世纪战国时代的激烈混战中，镰仓时代（被一些人认为是日本铸剑的黄金时期）精致且带有艺术气息的剑被替换成了更实用、一次性的武器
+
+########## seto-ceramics (濑户窑业) [institution] ##########
+  [字段 institution_type] 数年之后，他返回日本，在濑户（Seto）成立了一间制造工厂[S1 L432]
+  [字段 active_period] 在镰仓时代，陶器生产在早期的萎靡之后恢复了活力[S1 L432]
+  [字段 location] 不久，这一地区出现了200多座窑炉，烧制了大量陶器[S1 L432]
+  [字段 parent_institution] 由于不满本国的陶瓷业，日本陶工加藤景正（Kato Shirozaemon，生卒年不详，亦称Toshiro）大约于1227年抵达中国学习陶瓷技术[S1 L432]
+  [字段 collections] 但是，自1338年室町时代以后，濑户陶工们开始生产茶碗、盘子、茶碟、瓶子和其他满足国内消费需求的物件[S1 L432]
+  [字段 publishing_roles] 濑户以及其他五个城市是日本陶艺成就最高的地方，它们一起被称为“古代日本的陶艺六都”[S1 L432]
+  [字段 evidence_basis] 起初，陶器在佛教祭典中作为礼器使用以示庄重[S1 L432]
+  [limit] 本章未给窑炉形制、釉料或加藤景正的生平细节；「陶艺六都」中另外五城未列名，不补。parent_institution / collections / publishing_roles 三字段在此记创始者、产品与称号，属受控字段名与内容不完全相称，判读时按证面边界标注。
+  --- evd-seto-ceramics-001 [institution_type @ L432] 引文: 数年之后，他返回日本，在濑户（Seto）成立了一间制造工厂
+  --- evd-seto-ceramics-002 [active_period @ L432] 引文: 在镰仓时代，陶器生产在早期的萎靡之后恢复了活力
+  --- evd-seto-ceramics-003 [location @ L432] 引文: 不久，这一地区出现了200多座窑炉，烧制了大量陶器
+  --- evd-seto-ceramics-004 [parent_institution @ L432] 引文: 由于不满本国的陶瓷业，日本陶工加藤景正（Kato Shirozaemon，生卒年不详，亦称Toshiro）大约于1227年抵达中国学习陶瓷技术
+  --- evd-seto-ceramics-005 [collections @ L432] 引文: 但是，自1338年室町时代以后，濑户陶工们开始生产茶碗、盘子、茶碟、瓶子和其他满足国内消费需求的物件
+  --- evd-seto-ceramics-006 [publishing_roles @ L432] 引文: 濑户以及其他五个城市是日本陶艺成就最高的地方，它们一起被称为“古代日本的陶艺六都”
+  --- evd-seto-ceramics-007 [evidence_basis @ L432] 引文: 起初，陶器在佛教祭典中作为礼器使用以示庄重
+
+########## sen-rikyu-tea-aesthetics (千利休与茶室美学) [person] ##########
+  [字段 birth_death] 千利休（Sen Rikyu，约1521—1591年）[S1 L434]
+  [字段 occupation] 是16世纪时的茶道大师，他起先为织田信长和丰臣秀吉服务[S1 L434]
+  [字段 contribution_scope] 他为茶道带来了美学上的改良，并延续到了今天经典的茶道之中[S1 L434]
+  [字段 associated_institutions] 千利休构想了一种独立的茶室，其中的一个房间可用来清洗茶具[S1 L436]
+  [字段 representative_works] 他放弃了之前中国的茶具设计，创造了具有极简风格的器具，用不对称的设计来消解完美主义[S1 L436]
+  [字段 evidence_basis] 16世纪，茶道极大地影响了陶瓷生产[S1 L434]
+  [limit] 本章未给千利休的流派、著作或具体茶室名；L436 中茶室双入口、低门楣、石灯等句写入 desc，未单列字段。associated_institutions / representative_works 两字段在此记茶室构想与器具风格，属受控字段名与内容不完全相称，判读时按证面边界标注。L434 关于 9 世纪茶自中国传入与药用价值的句子未取。
+  --- evd-sen-rikyu-tea-aesthetics-001 [birth_death @ L434] 引文: 千利休（Sen Rikyu，约1521—1591年）
+  --- evd-sen-rikyu-tea-aesthetics-002 [occupation @ L434] 引文: 是16世纪时的茶道大师，他起先为织田信长和丰臣秀吉服务
+  --- evd-sen-rikyu-tea-aesthetics-003 [contribution_scope @ L434] 引文: 他为茶道带来了美学上的改良，并延续到了今天经典的茶道之中
+  --- evd-sen-rikyu-tea-aesthetics-004 [associated_institutions @ L436] 引文: 千利休构想了一种独立的茶室，其中的一个房间可用来清洗茶具
+  --- evd-sen-rikyu-tea-aesthetics-005 [representative_works @ L436] 引文: 他放弃了之前中国的茶具设计，创造了具有极简风格的器具，用不对称的设计来消解完美主义
+  --- evd-sen-rikyu-tea-aesthetics-006 [evidence_basis @ L434] 引文: 16世纪，茶道极大地影响了陶瓷生产
+
+########## raku-ware (乐烧（Raku ware）) [procedure] ##########
+  [字段 action_name] 千利休还请了制瓦师朝次郎（Chojiro, 1516—约1592年）制作了特殊的手造茶碗[S1 L436]
+  [字段 materials_used] 朝次郎用红色或黑色的陶土制作出的茶碗样式粗犷，名曰“乐烧”器（Raku ware）[S1 L436]
+  [字段 process_steps] 每个碗都用高温烧制，在窑炉中烧制得通红时取出，放在露天或特制的容器中冷却，形成带有铅的光泽[S1 L436]
+  [字段 outputs] 朝次郎发明的特殊烧制技术流传到了后世，形成了日本陶瓷生产的独特风格[S1 L436]
+  [字段 evidence_basis] 其中“Raku”意为“欣赏、放松”[S1 L436]
+  [limit] 本章未给窑温、釉料配方或铅光泽的化学说明；「Raku 意为欣赏、放松」是本章释义，不作语源考订。outputs / evidence_basis 两字段在此记技术传承与名称释义，属受控字段名与内容不完全相称，判读时按证面边界标注。千利休茶室的低门楣、双入口与石灯句归 C375 语境，本卡不取。
+  --- evd-raku-ware-001 [action_name @ L436] 引文: 千利休还请了制瓦师朝次郎（Chojiro, 1516—约1592年）制作了特殊的手造茶碗
+  --- evd-raku-ware-002 [materials_used @ L436] 引文: 朝次郎用红色或黑色的陶土制作出的茶碗样式粗犷，名曰“乐烧”器（Raku ware）
+  --- evd-raku-ware-003 [process_steps @ L436] 引文: 每个碗都用高温烧制，在窑炉中烧制得通红时取出，放在露天或特制的容器中冷却，形成带有铅的光泽
+  --- evd-raku-ware-004 [outputs @ L436] 引文: 朝次郎发明的特殊烧制技术流传到了后世，形成了日本陶瓷生产的独特风格
+  --- evd-raku-ware-005 [evidence_basis @ L436] 引文: 其中“Raku”意为“欣赏、放松”
+
+########## japanese-mon-crests (家纹（mon）) [term] ##########
+  [字段 term_original] 家纹（mon，亦作“kamon”“monsho”）[S1 L438]
+  [字段 definition] 是日本历史上一个家族或部落的纹饰，和欧洲的纹章盾类似[S1 L438]
+  [字段 scope_note] 它是一种单色的图标，如以一朵花、一只鸟或是一支箭、一只水轮、一个风扇等物件封缩在圆形边框里面[S1 L438]
+  [字段 broader_terms] 最古老的家族家纹可追溯到1100年前后，当时为天皇服务的贵族阶层开始使用标记来区分推车、匣子、家具和衣物[S1 L438]
+  [字段 related_terms] 随着各部落扩张以及相互的攻伐，战场上的旗帜、帐篷和器物等都印上了家纹[S1 L438]
+  [字段 evidence_basis] 15世纪出版的一本家纹书籍收纳了超过250种不同的家纹[S1 L438]
+  [limit] 本章未给家纹的分类体系、色彩规制或该 15 世纪书名；「与欧洲纹章盾类似」是本章类比，不作符号学同源结论。受控 term 六个子类中 classification（分类体系）与「家族纹饰」不合，故 sub_type 留空并新建 term.emblem 候选池（1 个对象，未达 ≥5）。图 7.18 图注只作图版指认。
+  --- evd-japanese-mon-crests-001 [term_original @ L438] 引文: 家纹（mon，亦作“kamon”“monsho”）
+  --- evd-japanese-mon-crests-002 [definition @ L438] 引文: 是日本历史上一个家族或部落的纹饰，和欧洲的纹章盾类似
+  --- evd-japanese-mon-crests-003 [scope_note @ L438] 引文: 它是一种单色的图标，如以一朵花、一只鸟或是一支箭、一只水轮、一个风扇等物件封缩在圆形边框里面
+  --- evd-japanese-mon-crests-004 [broader_terms @ L438] 引文: 最古老的家族家纹可追溯到1100年前后，当时为天皇服务的贵族阶层开始使用标记来区分推车、匣子、家具和衣物
+  --- evd-japanese-mon-crests-005 [related_terms @ L438] 引文: 随着各部落扩张以及相互的攻伐，战场上的旗帜、帐篷和器物等都印上了家纹
+  --- evd-japanese-mon-crests-006 [evidence_basis @ L438] 引文: 15世纪出版的一本家纹书籍收纳了超过250种不同的家纹
+
+########## jesuit-press-nagasaki (长崎耶稣会印刷厂) [institution] ##########
+  [字段 institution_type] 他们从欧洲带过来一台印刷机，并迅速刻出了一版日语铅字[S1 L446]
+  [字段 location] 1590年，耶稣会在长崎（Nagasaki）获得了一块封地[S1 L446]
+  [字段 publishing_roles] 耶稣会出版社还出版了第一份日本文学作品《平家物语》（Heike monogatari）的部分章节、一部汉日双语字典[S1 L446]
+  [字段 collections] 以及葡萄牙耶稣会教父诺昂·罗德格斯（João Rodrigues）的日语词典和语法著作[S1 L446]
+  [字段 evidence_basis] 其传教内容是用日语和罗马字的日语表音书写而成[S1 L446]
+  [limit] 本章未给该印刷厂的名称、关闭年份或印本存世情况；L448 丰臣秀吉抢夺朝鲜印刷部门与后阳成天皇「皇家版本」另属他节，本卡不取、不据此立关系。collections 字段在此记出版物而非收藏，判读时按证面边界标注。与 C338 巴拉圭耶稣会木刻活字、C363 果阿印刷厂不同地域与技术。
+  --- evd-jesuit-press-nagasaki-001 [institution_type @ L446] 引文: 他们从欧洲带过来一台印刷机，并迅速刻出了一版日语铅字
+  --- evd-jesuit-press-nagasaki-002 [location @ L446] 引文: 1590年，耶稣会在长崎（Nagasaki）获得了一块封地
+  --- evd-jesuit-press-nagasaki-003 [publishing_roles @ L446] 引文: 耶稣会出版社还出版了第一份日本文学作品《平家物语》（Heike monogatari）的部分章节、一部汉日双语字典
+  --- evd-jesuit-press-nagasaki-004 [collections @ L446] 引文: 以及葡萄牙耶稣会教父诺昂·罗德格斯（João Rodrigues）的日语词典和语法著作
+  --- evd-jesuit-press-nagasaki-005 [evidence_basis @ L446] 引文: 其传教内容是用日语和罗马字的日语表音书写而成
+
+########## saga-books (嵯峨本（左贺区印本）) [publication] ##########
+  [字段 title_original] 他们的书籍根据印刷所在地命名，即京都的左贺区（Saga）[S1 L452]
+  [字段 author] 本阿弥光悦是一位著名的书法家、茶道陶艺的创始人和漆器制作师；角仓素庵是来自商业圈的一位知识分子[S1 L452]
+  [字段 contents] 大部分书籍使用了日语而非中文，内容主要是为小众的鉴赏家欣赏的文学作品，如《伊势物语》（Ise monogatari，图7.19）[S1 L452]
+  [字段 bibliographic_boundary] 除了增加插图，书籍用纸有时非常昂贵，采用彩色印刷并加入了云母颗粒，使之看起来闪闪发亮[S1 L452]
+  [字段 edition] 本阿弥光悦很可能是以书法技艺制作印刷雕版，并负责书籍的艺术指导[S1 L452]
+  [字段 evidence_basis] 《伊势物语》是活字印刷可以制作出高水平美学作品的例证，而根据不同的书法风格刻字确实不易[S1 L454]
+  [limit] 跨页断句使本阿弥光悦的中西文名与生卒无法在同一行内完整取证，按边界规则不补、不合并；「左贺区（Saga）」按本章译名照录，不改写为通称「嵯峨」。L454 关于 17 世纪 50 年代活字废弃、木制活字与木刻回归的句子写入 desc，不作证据行。图 7.19 图注与 L458–L469 假名书影只作图版指认、排除取证。edition 字段记雕版与艺术指导而非版次，判读时按证面边界标注。文献卡 rol
+  --- evd-saga-books-001 [title_original @ L452] 引文: 他们的书籍根据印刷所在地命名，即京都的左贺区（Saga）
+  --- evd-saga-books-002 [author @ L452] 引文: 本阿弥光悦是一位著名的书法家、茶道陶艺的创始人和漆器制作师；角仓素庵是来自商业圈的一位知识分子
+  --- evd-saga-books-003 [contents @ L452] 引文: 大部分书籍使用了日语而非中文，内容主要是为小众的鉴赏家欣赏的文学作品，如《伊势物语》（Ise monogatari，图7.19）
+  --- evd-saga-books-004 [bibliographic_boundary @ L452] 引文: 除了增加插图，书籍用纸有时非常昂贵，采用彩色印刷并加入了云母颗粒，使之看起来闪闪发亮
+  --- evd-saga-books-005 [edition @ L452] 引文: 本阿弥光悦很可能是以书法技艺制作印刷雕版，并负责书籍的艺术指导
+  --- evd-saga-books-006 [evidence_basis @ L454] 引文: 《伊势物语》是活字印刷可以制作出高水平美学作品的例证，而根据不同的书法风格刻字确实不易
+
+########## ukiyo-e (浮世绘（ukiyo-e）) [term] ##########
+  [字段 term_original] 人们称之为“浮世绘”（ukiyo-e）[S1 L470]
+  [字段 definition] 雕版彩色印刷术是此时期一大重要发展[S1 L470]
+  [字段 scope_note] 17世纪时，这项技术还不普及，而到了18世纪中期，此技术得到了更广泛的传播，甚至被应用到印制一些廉价的小说上[S1 L470]
+  [字段 broader_terms] 17世纪早期的出版商也开始进行个体印刷，这些印刷品部分使用了大量雕版[S1 L470]
+  [字段 related_terms] 彩色木雕印刷随后开始为戏院制作单张宣传页或海报[S1 L470]
+  [字段 evidence_basis] 18世纪中叶是这类印刷的黄金时期[S1 L470]
+  [limit] L470 行首「かし衣き所もれりれが生まえ進い」与 L458–L469 是《伊势物语》日文假名书影 OCR 与中文正文粘连，按边界规则只取中文正文片段，假名部分排除、不拼接复原；L456「插图也越来越普遍，一些」亦为断句，未取。本章未给浮世绘的版式尺寸、出版商或具体作品名。艺术家名单写入 desc 未单列字段。
+  --- evd-ukiyo-e-001 [term_original @ L470] 引文: 人们称之为“浮世绘”（ukiyo-e）
+  --- evd-ukiyo-e-002 [definition @ L470] 引文: 雕版彩色印刷术是此时期一大重要发展
+  --- evd-ukiyo-e-003 [scope_note @ L470] 引文: 17世纪时，这项技术还不普及，而到了18世纪中期，此技术得到了更广泛的传播，甚至被应用到印制一些廉价的小说上
+  --- evd-ukiyo-e-004 [broader_terms @ L470] 引文: 17世纪早期的出版商也开始进行个体印刷，这些印刷品部分使用了大量雕版
+  --- evd-ukiyo-e-005 [related_terms @ L470] 引文: 彩色木雕印刷随后开始为戏院制作单张宣传页或海报
+  --- evd-ukiyo-e-006 [evidence_basis @ L470] 引文: 18世纪中叶是这类印刷的黄金时期
+
+########## korean-metal-type (朝鲜金属活字印刷) [procedure] ##########
+  [字段 action_name] 朝鲜的活字印刷始于13世纪早期[S1 L480]
+  [字段 materials_used] 中国的活字使用硬木制作而成，在缺少这类资源的情况下，朝鲜采用了金属材料制作活字进行弥补[S1 L480]
+  [字段 process_steps] 由于在铜质钟、雕像和造币上的经验与成就，朝鲜在金属活字制作技术上也有其优势[S1 L480]
+  [字段 outputs] 现存最早的图书是1377年金属活字印刷的《佛教先贤与庄园大师选讲》（Selected Teaching of Buddhist Sages and Soen Masters）[S1 L482]
+  [字段 constraints] 1392年，朝鲜国王设立印刷处(Printing Office)，专门制作活字和印刷图书[S1 L482]
+  [字段 quality_checks] 朝鲜的活字印刷早于德国，这标志着排版印刷术源于东亚[S1 L482]
+  [字段 evidence_basis] 然而，在出现了排版印刷技术之后，一些朝鲜印刷匠继续使用着木制活字进行印刷[S1 L482]
+  [limit] 本章未给活字铸造工序、字模数或印刷处官制；「早于德国」「源于东亚」是本章的史学判断，L482 未给论证文献。process_steps / constraints / quality_checks 三字段在此记技术优势、机构设置与史学结论，属受控字段名与内容不完全相称，判读时按证面边界标注。与 ch06 古腾堡活字体系不合并、不立跨章 supported 边（单源封顶）。
+  --- evd-korean-metal-type-001 [action_name @ L480] 引文: 朝鲜的活字印刷始于13世纪早期
+  --- evd-korean-metal-type-002 [materials_used @ L480] 引文: 中国的活字使用硬木制作而成，在缺少这类资源的情况下，朝鲜采用了金属材料制作活字进行弥补
+  --- evd-korean-metal-type-003 [process_steps @ L480] 引文: 由于在铜质钟、雕像和造币上的经验与成就，朝鲜在金属活字制作技术上也有其优势
+  --- evd-korean-metal-type-004 [outputs @ L482] 引文: 现存最早的图书是1377年金属活字印刷的《佛教先贤与庄园大师选讲》（Selected Teaching of Buddhist Sages and Soen Masters）
+  --- evd-korean-metal-type-005 [constraints @ L482] 引文: 1392年，朝鲜国王设立印刷处(Printing Office)，专门制作活字和印刷图书
+  --- evd-korean-metal-type-006 [quality_checks @ L482] 引文: 朝鲜的活字印刷早于德国，这标志着排版印刷术源于东亚
+  --- evd-korean-metal-type-007 [evidence_basis @ L482] 引文: 然而，在出现了排版印刷技术之后，一些朝鲜印刷匠继续使用着木制活字进行印刷
+
+########## hangul (朝鲜语字母（Hangul）) [term] ##########
+  [字段 term_original] Hangul[S1 L484]
+  [字段 definition] 他推广了一种被称为“朝鲜语字母表书写符”（Hangul）的拼音字母[S1 L484]
+  [字段 scope_note] 与希腊和罗马字母不同，朝鲜语字母不是线性书写的，而是以字块集合形成音节[S1 L484]
+  [字段 broader_terms] 虽然朝鲜使用中国书法作为其书写语言的基础[S1 L484]
+  [字段 related_terms] 这种拼音其后进入大众文化领域，在妇女和通俗小说作家中使用得更多[S1 L484]
+  [字段 evidence_basis] 但为了提高民众的识字率，1418年至1450年间的统治者世宗大王（Sejong the Great）召集了一众学者研究书写文字的简化[S1 L484]
+  [limit] 本章未给字母数量、字形表或颁行文书名称；「不是线性书写，而是以字块集合形成音节」是本章描述，不作文字学定论。term_original 为行内短片段，判读时按证面边界标注。与 C381 朝鲜金属活字不同指：文字系统 vs 印刷技术。
+  --- evd-hangul-001 [term_original @ L484] 引文: Hangul
+  --- evd-hangul-002 [definition @ L484] 引文: 他推广了一种被称为“朝鲜语字母表书写符”（Hangul）的拼音字母
+  --- evd-hangul-003 [scope_note @ L484] 引文: 与希腊和罗马字母不同，朝鲜语字母不是线性书写的，而是以字块集合形成音节
+  --- evd-hangul-004 [broader_terms @ L484] 引文: 虽然朝鲜使用中国书法作为其书写语言的基础
+  --- evd-hangul-005 [related_terms @ L484] 引文: 这种拼音其后进入大众文化领域，在妇女和通俗小说作家中使用得更多
+  --- evd-hangul-006 [evidence_basis @ L484] 引文: 但为了提高民众的识字率，1418年至1450年间的统治者世宗大王（Sejong the Great）召集了一众学者研究书写文字的简化
+
+########## sieber-african-furniture (《非洲家具与室内饰物》) [publication] ##########
+  [字段 title_original] 《非洲家具与室内饰物》（African Furniture and Household Objects）[S1 L490]
+  [字段 author] Sieber, Roy.[S1 L508]
+  [字段 publication_year] 1980.[S1 L508]
+  [字段 contents] 中关于家具风格有出色的论述，然而并没有将其与历史时期对应起来[S1 L490]
+  [字段 bibliographic_boundary] New York: American Federation of Arts; and Bloomington and London: Indiana University Press[S1 L508]
+  [limit] 本机无该书全文，只有本章转述与一行书目；「没有将其与历史时期对应起来」是本章的批评，不代表对该书的独立评价。文献卡 role=reference。
+  --- evd-sieber-african-furniture-001 [title_original @ L490] 引文: 《非洲家具与室内饰物》（African Furniture and Household Objects）
+  --- evd-sieber-african-furniture-002 [author @ L508] 引文: Sieber, Roy.
+  --- evd-sieber-african-furniture-003 [publication_year @ L508] 引文: 1980.
+  --- evd-sieber-african-furniture-004 [contents @ L490] 引文: 中关于家具风格有出色的论述，然而并没有将其与历史时期对应起来
+  --- evd-sieber-african-furniture-005 [bibliographic_boundary @ L508] 引文: New York: American Federation of Arts; and Bloomington and London: Indiana University Press
+
+########## pulos-american-design-ethic (《美国设计伦理》) [publication] ##########
+  [字段 title_original] 《美国设计伦理》（American Design Ethic）[S1 L490]
+  [字段 author] Pulos, Arthur.[S1 L535]
+  [字段 publication_year] 1983.[S1 L535]
+  [字段 contents] 中介绍了美洲殖民地期间的手工艺发展[S1 L490]
+  [字段 bibliographic_boundary] American Design Ethic: A History of Industrial Design to 1940. Cambridge, MA: MIT Press[S1 L535]
+  [limit] 本机无该书全文；L490 只给简题与一句用途定位，不外推为本章逐条引用。文献卡 role=reference。本章 C341/C342 关于黑奴工匠与新英格兰自给自足的论述未标明引自本书，故不立关系边。
+  --- evd-pulos-american-design-ethic-001 [title_original @ L490] 引文: 《美国设计伦理》（American Design Ethic）
+  --- evd-pulos-american-design-ethic-002 [author @ L535] 引文: Pulos, Arthur.
+  --- evd-pulos-american-design-ethic-003 [publication_year @ L535] 引文: 1983.
+  --- evd-pulos-american-design-ethic-004 [contents @ L490] 引文: 中介绍了美洲殖民地期间的手工艺发展
+  --- evd-pulos-american-design-ethic-005 [bibliographic_boundary @ L535] 引文: American Design Ethic: A History of Industrial Design to 1940. Cambridge, MA: MIT Press
+
+########## habib-technology-medieval-india (《中世纪印度的科技》) [publication] ##########
+  [字段 title_original] 《中世纪（公元650至1750年）印度的科技》（Technology in Medieval India c.650—1750）[S1 L490]
+  [字段 author] Habib, Irfan.[S1 L541]
+  [字段 publication_year] 2008.[S1 L541]
+  [字段 contents] 中提供了很多该时期的印度科技发展信息[S1 L490]
+  [字段 bibliographic_boundary] Technology in Medieval India c. 650—1750. (A People's History of India 20). New Dehli: Tulika Books[S1 L541]
+  [limit] 本机无该书全文；L490 作「哈比布」、L372 作「哈比卜」，两种译名按各自原文照录、不统一改写。文献卡 role=reference。
+  --- evd-habib-technology-medieval-india-001 [title_original @ L490] 引文: 《中世纪（公元650至1750年）印度的科技》（Technology in Medieval India c.650—1750）
+  --- evd-habib-technology-medieval-india-002 [author @ L541] 引文: Habib, Irfan.
+  --- evd-habib-technology-medieval-india-003 [publication_year @ L541] 引文: 2008.
+  --- evd-habib-technology-medieval-india-004 [contents @ L490] 引文: 中提供了很多该时期的印度科技发展信息
+  --- evd-habib-technology-medieval-india-005 [bibliographic_boundary @ L541] 引文: Technology in Medieval India c. 650—1750. (A People's History of India 20). New Dehli: Tulika Books
+
+########## kornicki-book-in-japan (《日本图书：从初始到十九世纪的文化史》) [publication] ##########
+  [字段 title_original] 《日本图书：从初始到十九世纪的文化史》（The Book in Japan: A Cultural History from the Beginnings to the Nineteenth Century）[S1 L490]
+  [字段 author] Kornicki, Peter Francis.[S1 L559]
+  [字段 publication_year] 1998.[S1 L561]
+  [字段 contents] 中涉及了日本的图书文化[S1 L490]
+  [字段 bibliographic_boundary] A Cultural History from the Beginnings to the Nineteenth Century. Leiden: Brill[S1 L561]
+  [字段 evidence_basis] The Book in Japan:[S1 L559]
+  [limit] 本机无该书全文；书目断行不擅自补副题、不拼接复原，故 author 与 evidence_basis 只取 L559 行内片段。L490 作「彼得·弗兰西斯·科尼克基」、L450 作「彼得·科尼克基」，两种称谓按各自原文照录。文献卡 role=reference。
+  --- evd-kornicki-book-in-japan-001 [title_original @ L490] 引文: 《日本图书：从初始到十九世纪的文化史》（The Book in Japan: A Cultural History from the Beginnings to the Nineteenth Century）
+  --- evd-kornicki-book-in-japan-002 [author @ L559] 引文: Kornicki, Peter Francis.
+  --- evd-kornicki-book-in-japan-003 [publication_year @ L561] 引文: 1998.
+  --- evd-kornicki-book-in-japan-004 [contents @ L490] 引文: 中涉及了日本的图书文化
+  --- evd-kornicki-book-in-japan-005 [bibliographic_boundary @ L561] 引文: A Cultural History from the Beginnings to the Nineteenth Century. Leiden: Brill
+  --- evd-kornicki-book-in-japan-006 [evidence_basis @ L559] 引文: The Book in Japan:
+
+########## oswald-printing-in-americas (《美洲出版印刷》) [publication] ##########
+  [字段 title_original] 《美洲出版印刷》（Printing in the Americas）[S1 L490]
+  [字段 author] Oswald, John Clyde.[S1 L529]
+  [字段 publication_year] 1937.[S1 L529]
+  [字段 contents] 中，介绍了拉丁美洲早期印刷业的相关问题[S1 L490]
+  [字段 bibliographic_boundary] Printing in the Americas, 2 vols. Port Washington, NY: Kennikat Press[S1 L529]
+  [limit] 本机无该书全文；L490 把两书并列，本卡不把对贝穆德斯的评价挪到奥斯瓦尔德名下，故 contents 只取并列句末的共同谓语。L512→L517 的贝穆德斯书目断行按门槛只登记 hold、未建卡。文献卡 role=reference。
+  --- evd-oswald-printing-in-americas-001 [title_original @ L490] 引文: 《美洲出版印刷》（Printing in the Americas）
+  --- evd-oswald-printing-in-americas-002 [author @ L529] 引文: Oswald, John Clyde.
+  --- evd-oswald-printing-in-americas-003 [publication_year @ L529] 引文: 1937.
+  --- evd-oswald-printing-in-americas-004 [contents @ L490] 引文: 中，介绍了拉丁美洲早期印刷业的相关问题
+  --- evd-oswald-printing-in-americas-005 [bibliographic_boundary @ L529] 引文: Printing in the Americas, 2 vols. Port Washington, NY: Kennikat Press

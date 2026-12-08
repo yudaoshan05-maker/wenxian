@@ -1,0 +1,464 @@
+
+########## post-roman-non-european-arc (罗马陨落后的非欧世界自主发展) [concept] ##########
+  [字段 thesis] 罗马陨落之后，欧洲经历了一段时期的文化和经济衰退，而希腊罗马文化影响之外的世界其他地区则继续沿着自身的道路发展 [S1 L7]
+  [字段 context] 却不料随后遭遇了欧洲殖民扩张 [S1 L7]
+  [字段 influence] 世界人民在这段时期创造出了实用的方式方法，保障了自己的生存与繁荣 [S1 L7]
+  [limit] 本章未讨论「罗马陨落」的年代学争议与各地区分期差异；只转录本章开篇的论断。
+  --- evd-post-roman-non-european-arc-001 [thesis @ L7] 引文: 罗马陨落之后，欧洲经历了一段时期的文化和经济衰退，而希腊罗马文化影响之外的世界其他地区则继续沿着自身的道路发展
+  --- evd-post-roman-non-european-arc-002 [context @ L7] 引文: 却不料随后遭遇了欧洲殖民扩张
+  --- evd-post-roman-non-european-arc-003 [influence @ L7] 引文: 世界人民在这段时期创造出了实用的方式方法，保障了自己的生存与繁荣
+
+########## assembly-line-production (组装线生产技术（早期尝试）) [term] ##########
+  [字段 term_zh] 中国早在公元前2世纪就开始尝试组装线生产技术 [S1 L9]
+  [字段 scope_note] 特奥蒂瓦坎人（Teotihuacán）拥有用模具制造陶器和其他陶瓷的组装线生产方法 [S1 L13]
+  [字段 related_terms] 中国发展了精巧的陶瓷、漆器生产技术，同时也孵育创造了一大批新发明 [S1 L9]
+  [limit] 本章未给「组装线」的定义与判定标准；两处用法各自附在本章叙述上，不合并为统一技术史概念。
+  --- evd-assembly-line-production-001 [term_zh @ L9] 引文: 中国早在公元前2世纪就开始尝试组装线生产技术
+  --- evd-assembly-line-production-002 [scope_note @ L13] 引文: 特奥蒂瓦坎人（Teotihuacán）拥有用模具制造陶器和其他陶瓷的组装线生产方法
+  --- evd-assembly-line-production-003 [related_terms @ L9] 引文: 中国发展了精巧的陶瓷、漆器生产技术，同时也孵育创造了一大批新发明
+
+########## chinese-technical-priority (中国在印刷机械化与文字记载上的领先) [concept] ##########
+  [字段 thesis] 早在欧洲之前，中国的印刷业就明显倾向于机械化生产，并且被公认发明了第一个活字印刷系统 [S1 L9]
+  [字段 constitutive_terms] 只有中国突破了语言的早期形式，把手工生产技术用文字记载下来 [S1 L13]
+  [字段 context] 日本比中国落后很多，在此期间严重依赖中国的先进技术 [S1 L9]
+  [limit] 本章未给「被公认」的学术出处；「突破语言的早期形式」是本章措辞，不作文字学定论。
+  --- evd-chinese-technical-priority-001 [thesis @ L9] 引文: 早在欧洲之前，中国的印刷业就明显倾向于机械化生产，并且被公认发明了第一个活字印刷系统
+  --- evd-chinese-technical-priority-002 [constitutive_terms @ L13] 引文: 只有中国突破了语言的早期形式，把手工生产技术用文字记载下来
+  --- evd-chinese-technical-priority-003 [context @ L9] 引文: 日本比中国落后很多，在此期间严重依赖中国的先进技术
+
+########## indian-productivity-caste (种姓制度对印度生产力的抑制) [concept] ##########
+  [字段 thesis] 尽管印度野心勃勃的统治者监督建设了众多寺庙，但由于受到种姓制度的阻碍，印度的生产力进展缓慢 [S1 L9]
+  [字段 constitutive_terms] 得益于丰富的优质钢材，印度工匠也成为生产匕首和剑的专家 [S1 L9]
+  [字段 influence] 这些产品远销海外 [S1 L9]
+  [limit] 本章未给种姓与工种对应的具体条例；只转录「限制—进展缓慢」这一因果表述。
+  --- evd-indian-productivity-caste-001 [thesis @ L9] 引文: 尽管印度野心勃勃的统治者监督建设了众多寺庙，但由于受到种姓制度的阻碍，印度的生产力进展缓慢
+  --- evd-indian-productivity-caste-002 [constitutive_terms @ L9] 引文: 得益于丰富的优质钢材，印度工匠也成为生产匕首和剑的专家
+  --- evd-indian-productivity-caste-003 [influence @ L9] 引文: 这些产品远销海外
+
+########## bantu (班图（Bantu）) [term] ##########
+  [字段 scope_note] 在南非，班图（Bantu）部落保留了先前铁器时代的技术 [S1 L11]
+  [字段 definition] 在非洲南部，班图部落继承铁器时代的技术，缓慢地从大陆的中心向南迁移 [S1 L175]
+  [字段 related_terms] 他们定居在今天的赞比亚、津巴布韦和南非地区 [S1 L175]
+  [limit] 本章未给语言学意义上的班图语支分类；「部落」是本章用词，照录。
+  --- evd-bantu-001 [scope_note @ L11] 引文: 在南非，班图（Bantu）部落保留了先前铁器时代的技术
+  --- evd-bantu-002 [definition @ L175] 引文: 在非洲南部，班图部落继承铁器时代的技术，缓慢地从大陆的中心向南迁移
+  --- evd-bantu-003 [related_terms @ L175] 引文: 他们定居在今天的赞比亚、津巴布韦和南非地区
+
+########## song-dynasty (宋朝) [polity] ##########
+  [字段 polity_name] 宋朝的经济十分活跃，掌握着先进技术和文化 [S1 L41]
+  [字段 period] 北宋（960—1127年）和南宋（1127—1279年） [S1 L41]
+  [字段 capital_or_centers] 宋最初建都于北方的汴梁，即现在的开封 [S1 L41]
+  [字段 end] 直到1279年被蒙古可汗忽必烈领导的军队击败而退出历史舞台 [S1 L41]
+  [字段 economic_basis] 超过一百万人口的汴梁和临安都是当时世界上最大的城市之一 [S1 L51]
+  [limit] 本章未给疆域、官僚制度与赋税数据；「超过一百万人口」是本章对两京的估计。
+  --- evd-song-dynasty-001 [polity_name @ L41] 引文: 宋朝的经济十分活跃，掌握着先进技术和文化
+  --- evd-song-dynasty-002 [period @ L41] 引文: 北宋（960—1127年）和南宋（1127—1279年）
+  --- evd-song-dynasty-003 [capital_or_centers @ L41] 引文: 宋最初建都于北方的汴梁，即现在的开封
+  --- evd-song-dynasty-004 [end @ L41] 引文: 直到1279年被蒙古可汗忽必烈领导的军队击败而退出历史舞台
+  --- evd-song-dynasty-005 [economic_basis @ L51] 引文: 超过一百万人口的汴梁和临安都是当时世界上最大的城市之一
+
+########## five-dynasties-ten-kingdoms (五代十国) [polity] ##########
+  [字段 polity_name] 北方五代和南方十国的快速崛起和沉沦 [S1 L41]
+  [字段 period] 在公元907年唐朝灭亡至960年宋朝建立的短暂时期内 [S1 L35]
+  [字段 historiographic_note] 中国经历了一系列的动荡 [S1 L35]
+  [limit] L35 行末有「〔原文此处缺失〕」，跨行内容不拼接；本章未给十国名单。
+  --- evd-five-dynasties-ten-kingdoms-001 [polity_name @ L41] 引文: 北方五代和南方十国的快速崛起和沉沦
+  --- evd-five-dynasties-ten-kingdoms-002 [period @ L35] 引文: 在公元907年唐朝灭亡至960年宋朝建立的短暂时期内
+  --- evd-five-dynasties-ten-kingdoms-003 [historiographic_note @ L35] 引文: 中国经历了一系列的动荡
+
+########## kublai-khan (忽必烈) [person] ##########
+  [字段 occupation] 蒙古可汗忽必烈 [S1 L41]
+  [字段 contribution_scope] 这位蒙古可汗在中国南部建立了自己的朝代——元朝 [S1 L41]
+  [limit] 本章未给生卒年与即位年；只记其军事击败宋与建元两事。
+  --- evd-kublai-khan-001 [occupation @ L41] 引文: 蒙古可汗忽必烈
+  --- evd-kublai-khan-002 [contribution_scope @ L41] 引文: 这位蒙古可汗在中国南部建立了自己的朝代——元朝
+
+########## song-urbanization (宋代城市扩张与工匠组织) [concept] ##########
+  [字段 thesis] 伴随着城市的快速扩张，人口出现爆炸式增长 [S1 L51]
+  [字段 constitutive_terms] 这推动了国内贸易、工艺品生产的快速增长，也出现了更多严密的工匠组织团体 [S1 L51]
+  [字段 influence] 其中包括小窑厂、陶器店、榨油商和制造葡萄酒、纸张以及其他产品的企业 [S1 L45]
+  [limit] 本章未给城市人口统计口径与工匠行会章程；不作城市化率的推算。
+  --- evd-song-urbanization-001 [thesis @ L51] 引文: 伴随着城市的快速扩张，人口出现爆炸式增长
+  --- evd-song-urbanization-002 [constitutive_terms @ L51] 引文: 这推动了国内贸易、工艺品生产的快速增长，也出现了更多严密的工匠组织团体
+  --- evd-song-urbanization-003 [influence @ L45] 引文: 其中包括小窑厂、陶器店、榨油商和制造葡萄酒、纸张以及其他产品的企业
+
+########## song-porcelain-specialization (宋代窑口的彩绘分工与用度分层) [concept] ##########
+  [字段 thesis] 装饰艺术在宋代，尤其在南宋时期繁荣起来 [S1 L53]
+  [字段 constitutive_terms] 在不同的地方都建造有大型陶瓷窑炉，每个窑炉都生产具有不同彩绘特征的陶瓷制品 [S1 L53]
+  [字段 influence] 然而，宋朝的大部分顶级陶瓷生产是为了皇家使用 [S1 L57]
+  [字段 critique] 装饰着浓郁彩色图像的磁州瓷器被认为是普通陶瓷，它和青白瓷一样是由老百姓使用的 [S1 L57]
+  [limit] 本章未给各窑址的考古分期与釉料配方；「普通陶瓷」是本章的价值判断用词。
+  --- evd-song-porcelain-specialization-001 [thesis @ L53] 引文: 装饰艺术在宋代，尤其在南宋时期繁荣起来
+  --- evd-song-porcelain-specialization-002 [constitutive_terms @ L53] 引文: 在不同的地方都建造有大型陶瓷窑炉，每个窑炉都生产具有不同彩绘特征的陶瓷制品
+  --- evd-song-porcelain-specialization-003 [influence @ L57] 引文: 然而，宋朝的大部分顶级陶瓷生产是为了皇家使用
+  --- evd-song-porcelain-specialization-004 [critique @ L57] 引文: 装饰着浓郁彩色图像的磁州瓷器被认为是普通陶瓷，它和青白瓷一样是由老百姓使用的
+
+########## ding-ware-lotus-dish (定窑牙白釉莲花纹瓷盘) [work] ##########
+  [字段 title_original] 定窑的代表是 [S1 L53]
+  [字段 visual_features] 有浅刻莲花和缠枝纹的牙白釉瓷盘 [S1 L53]
+  [字段 what_it_encodes] 定窑的陶瓷被认为是最薄的宋瓷，是宋代五种经典陶瓷之一 [S1 L55]
+  [limit] 本章未给该盘的尺寸、藏地与具体年代；「五种经典陶瓷」未列全名单。
+  --- evd-ding-ware-lotus-dish-001 [title_original @ L53] 引文: 定窑的代表是
+  --- evd-ding-ware-lotus-dish-002 [visual_features @ L53] 引文: 有浅刻莲花和缠枝纹的牙白釉瓷盘
+  --- evd-ding-ware-lotus-dish-003 [what_it_encodes @ L55] 引文: 定窑的陶瓷被认为是最薄的宋瓷，是宋代五种经典陶瓷之一
+
+########## cizhou-pillow (磁州窑瓷枕) [work] ##########
+  [字段 title_original] 瓷枕在这段时期也比较常见（图5.03） [S1 L57]
+  [字段 visual_features] 这些枕头上经常绘有不寻常的图案，其造型还有树叶或动物形状 [S1 L57]
+  [字段 what_it_encodes] 原因在于人们认为枕头能给人传递所表现物象的特殊品质 [S1 L57]
+  [limit] 本章未给该枕的尺寸与藏地（图 5.03 图注另标北宋 960—1127 年，不并入正文引文）。
+  --- evd-cizhou-pillow-001 [title_original @ L57] 引文: 瓷枕在这段时期也比较常见（图5.03）
+  --- evd-cizhou-pillow-002 [visual_features @ L57] 引文: 这些枕头上经常绘有不寻常的图案，其造型还有树叶或动物形状
+  --- evd-cizhou-pillow-003 [what_it_encodes @ L57] 引文: 原因在于人们认为枕头能给人传递所表现物象的特殊品质
+
+########## blue-and-white-porcelain (青花瓷) [work] ##########
+  [字段 title_original] 这就是欧洲人梦寐以求的著名“青花”（blue-and-white）制品 [S1 L29]
+  [字段 what_it_encodes] 它一度成为中国出口到欧洲最大规模的商品 [S1 L29]
+  [limit] 本章在上一句记其 14 世纪首现景德镇（该句已由既有卡取证），本卡只取剩余两句，不重复引用。
+  --- evd-blue-and-white-porcelain-001 [title_original @ L29] 引文: 这就是欧洲人梦寐以求的著名“青花”（blue-and-white）制品
+  --- evd-blue-and-white-porcelain-002 [what_it_encodes @ L29] 引文: 它一度成为中国出口到欧洲最大规模的商品
+
+########## heian-kyo (平安京) [place] ##########
+  [字段 historical_names] 日本在平安京 [S1 L100]
+  [字段 modern_name] 即现今的京都 [S1 L100]
+  [字段 related_events] 随后的794年 [S1 L100]
+  [字段 administrative_context] 建立了朝廷 [S1 L100]
+  [limit] 本章未给城址范围、条坊制布局与人口；「平安京—京都」的对应按本章原文照录。
+  --- evd-heian-kyo-001 [historical_names @ L100] 引文: 日本在平安京
+  --- evd-heian-kyo-002 [modern_name @ L100] 引文: 即现今的京都
+  --- evd-heian-kyo-003 [related_events @ L100] 引文: 随后的794年
+  --- evd-heian-kyo-004 [administrative_context @ L100] 引文: 建立了朝廷
+
+########## heian-court-aesthetic (平安宫廷的高雅审美文化) [concept] ##########
+  [字段 thesis] 直到平安时代，中国文化依旧影响着日本和其他东亚地区的艺术与生活 [S1 L100]
+  [字段 constitutive_terms] 平安时代的大部分时期在朝廷都活跃着一种纯粹的高雅审美文化，这使之与日本其他地区大有不同 [S1 L100]
+  [字段 context] 最初学者用汉语书写散文和诗歌，同时贵族阶层也极为崇尚中国文化 [S1 L100]
+  [字段 influence] 就如同地中海文明对欧洲文化的强烈影响一样 [S1 L100]
+  [limit] 本章未给「高雅审美文化」的具体门类清单；「纯粹」是本章评语。
+  --- evd-heian-court-aesthetic-001 [thesis @ L100] 引文: 直到平安时代，中国文化依旧影响着日本和其他东亚地区的艺术与生活
+  --- evd-heian-court-aesthetic-002 [constitutive_terms @ L100] 引文: 平安时代的大部分时期在朝廷都活跃着一种纯粹的高雅审美文化，这使之与日本其他地区大有不同
+  --- evd-heian-court-aesthetic-003 [context @ L100] 引文: 最初学者用汉语书写散文和诗歌，同时贵族阶层也极为崇尚中国文化
+  --- evd-heian-court-aesthetic-004 [influence @ L100] 引文: 就如同地中海文明对欧洲文化的强烈影响一样
+
+########## shotoku-empress (孝谦天皇) [person] ##########
+  [字段 occupation] 孝谦（Shotuku）天皇 [S1 L102]
+  [字段 contribution_scope] 于764年命令将这种卷轴放于木塔之中，分发到全日本的寺庙中供奉 [S1 L102]
+  [limit] 本章未给生卒年与在位年；拉丁转写作 Shotuku，照录不改。
+  --- evd-shotoku-empress-001 [occupation @ L102] 引文: 孝谦（Shotuku）天皇
+  --- evd-shotoku-empress-002 [contribution_scope @ L102] 引文: 于764年命令将这种卷轴放于木塔之中，分发到全日本的寺庙中供奉
+
+########## miniature-sutra-scrolls (佛教经文微型卷轴) [work] ##########
+  [字段 title_original] 日本最早雕版印刷的范本是佛教经文的微型卷轴 [S1 L102]
+  [字段 what_it_encodes] 早在8世纪，雕版印刷的书籍就从中国的寺庙传入日本 [S1 L102]
+  [limit] 本章未给卷轴尺寸、经文名与存世件；不据「微型」推算开本。
+  --- evd-miniature-sutra-scrolls-001 [title_original @ L102] 引文: 日本最早雕版印刷的范本是佛教经文的微型卷轴
+  --- evd-miniature-sutra-scrolls-002 [what_it_encodes @ L102] 引文: 早在8世纪，雕版印刷的书籍就从中国的寺庙传入日本
+
+########## court-craft-monopoly (朝廷对工艺的垄断与农村技术的停滞) [concept] ##########
+  [字段 thesis] 木材和金属加工、陶瓷、漆器和纺织生产等工艺技巧都与朝廷相关 [S1 L104]
+  [字段 constitutive_terms] 在朝廷之外则并没有太多独特的工艺 [S1 L104]
+  [字段 context] 当时国家的经济支柱在农村，农具设计上几乎没有创新，农民继续使用传统工具耕种土地 [S1 L104]
+  [limit] 本章未给工匠人数、作坊名录与农具图样；「几乎没有创新」是本章判断。
+  --- evd-court-craft-monopoly-001 [thesis @ L104] 引文: 木材和金属加工、陶瓷、漆器和纺织生产等工艺技巧都与朝廷相关
+  --- evd-court-craft-monopoly-002 [constitutive_terms @ L104] 引文: 在朝廷之外则并没有太多独特的工艺
+  --- evd-court-craft-monopoly-003 [context @ L104] 引文: 当时国家的经济支柱在农村，农具设计上几乎没有创新，农民继续使用传统工具耕种土地
+
+########## minamoto-yoritomo (源赖朝) [person] ##########
+  [字段 occupation] 源赖朝（Minamoto Yoritomo） [S1 L106]
+  [字段 contribution_scope] 在长期的部落战争中胜利 [S1 L106]
+  [limit] 本章未给生卒年与任官历；只记胜战与建府两事。
+  --- evd-minamoto-yoritomo-001 [occupation @ L106] 引文: 源赖朝（Minamoto Yoritomo）
+  --- evd-minamoto-yoritomo-002 [contribution_scope @ L106] 引文: 在长期的部落战争中胜利
+
+########## japan-cultural-independence (日本本土文化的萌发) [concept] ##########
+  [字段 thesis] 10世纪初，很大程度上由于唐朝瓦解之后的动乱，日本切断了与中国的联系 [S1 L114]
+  [字段 influence] 因此，日本本土文化开始萌发 [S1 L114]
+  [limit] 本章未给断绝朝贡的具体年份与事件链；「很大程度上」保留为本章的限定语。
+  --- evd-japan-cultural-independence-001 [thesis @ L114] 引文: 10世纪初，很大程度上由于唐朝瓦解之后的动乱，日本切断了与中国的联系
+  --- evd-japan-cultural-independence-002 [influence @ L114] 引文: 因此，日本本土文化开始萌发
+
+########## onnade (女手（onnade）) [term] ##########
+  [字段 term_original] 它被称为“onnade”或女性书写 [S1 L116]
+  [字段 definition] 因此，平假名最初在女性之间流行，由于女性的采用 [S1 L116]
+  [limit] 本章未给 onnade 与男手（otokode）的并用时段；两者关系只按本章叙述记录。
+  --- evd-onnade-001 [term_original @ L116] 引文: 它被称为“onnade”或女性书写
+  --- evd-onnade-002 [definition @ L116] 引文: 因此，平假名最初在女性之间流行，由于女性的采用
+
+########## sei-shonagon (清少纳言) [person] ##########
+  [字段 occupation] 清少纳言（Sei Shonagon） [S1 L118]
+  [字段 representative_works] 宫廷生活回忆录《枕草子》（The Pillow Book） [S1 L118]
+  [字段 contribution_scope] 都是突出的代表 [S1 L118]
+  [limit] 本章未给生卒年与宫廷职位；不作人物传记补充。
+  --- evd-sei-shonagon-001 [occupation @ L118] 引文: 清少纳言（Sei Shonagon）
+  --- evd-sei-shonagon-002 [representative_works @ L118] 引文: 宫廷生活回忆录《枕草子》（The Pillow Book）
+  --- evd-sei-shonagon-003 [contribution_scope @ L118] 引文: 都是突出的代表
+
+########## pillow-book (《枕草子》) [publication] ##########
+  [字段 title_original] 《枕草子》（The Pillow Book） [S1 L118]
+  [字段 contents] 宫廷生活回忆录 [S1 L118]
+  [limit] 本章未给卷数、成书年与传本谱系；「两本书」指《源氏物语》与本书，不单指本书。
+  --- evd-pillow-book-001 [title_original @ L118] 引文: 《枕草子》（The Pillow Book）
+  --- evd-pillow-book-002 [contents @ L118] 引文: 宫廷生活回忆录
+
+########## rashtrakuta-dynasty (罗湿陀罗拘陀王朝) [polity] ##########
+  [字段 polity_name] 北方罗湿陀罗拘陀王朝 [S1 L132]
+  [字段 economic_basis] 经济严重依赖棉花和棉布的生产 [S1 L132]
+  [字段 craft_organization] 罗湿陀罗拘陀王朝的工匠不是单独的生产商，他们在行会里进行经营 [S1 L132]
+  [limit] 本章未给王朝起讫年与都城；与 L128 三王朝争雄句不重复取证。
+  --- evd-rashtrakuta-dynasty-001 [polity_name @ L132] 引文: 北方罗湿陀罗拘陀王朝
+  --- evd-rashtrakuta-dynasty-002 [economic_basis @ L132] 引文: 经济严重依赖棉花和棉布的生产
+  --- evd-rashtrakuta-dynasty-003 [craft_organization @ L132] 引文: 罗湿陀罗拘陀王朝的工匠不是单独的生产商，他们在行会里进行经营
+
+########## indian-cotton-cloth (印度白色棉布) [work] ##########
+  [字段 title_original] 用未漂白的棉花平纹编织的白色棉布 [S1 L132]
+  [字段 what_it_encodes] 出口到波斯、土耳其、阿拉伯和埃及 [S1 L132]
+  [limit] 本章未给幅宽、纱支与产地细分；不据「平纹」推定织机类型。
+  --- evd-indian-cotton-cloth-001 [title_original @ L132] 引文: 用未漂白的棉花平纹编织的白色棉布
+  --- evd-indian-cotton-cloth-002 [what_it_encodes @ L132] 引文: 出口到波斯、土耳其、阿拉伯和埃及
+
+########## indian-guild-banking (印度行会的特权与放贷职能) [concept] ##########
+  [字段 thesis] 很多行会获得了由皇家赋予的特权 [S1 L132]
+  [字段 constitutive_terms] 有些还经营银行贷款给商人和其他企业 [S1 L132]
+  [字段 context] 这个时期的行会里有纺织工、编织篮子和垫子的编织工 [S1 L132]
+  [limit] 本章未给行会章程、利率与契约文本；「银行」是本章对放贷职能的描述词。
+  --- evd-indian-guild-banking-001 [thesis @ L132] 引文: 很多行会获得了由皇家赋予的特权
+  --- evd-indian-guild-banking-002 [constitutive_terms @ L132] 引文: 有些还经营银行贷款给商人和其他企业
+  --- evd-indian-guild-banking-003 [context @ L132] 引文: 这个时期的行会里有纺织工、编织篮子和垫子的编织工
+
+########## indian-damascus-sword (印度大马士革钢剑) [work] ##########
+  [字段 title_original] 印度大马士革作坊生产的剑 [S1 L134]
+  [字段 creator] 印度工匠成为生产匕首和不同种类钢刃剑的专家 [S1 L134]
+  [字段 what_it_encodes] 远销国外 [S1 L134]
+  [limit] 本章未给具体剑型、尺寸与收藏；「大马士革钢」的冶金成分本章未载。
+  --- evd-indian-damascus-sword-001 [title_original @ L134] 引文: 印度大马士革作坊生产的剑
+  --- evd-indian-damascus-sword-002 [creator @ L134] 引文: 印度工匠成为生产匕首和不同种类钢刃剑的专家
+  --- evd-indian-damascus-sword-003 [what_it_encodes @ L134] 引文: 远销国外
+
+########## indian-military-metalwork (印度金属工匠的军工生产) [procedure] ##########
+  [字段 action_name] 金属工匠也受雇于军工产业 [S1 L138]
+  [字段 process_steps] 他们生产金属盾牌、剑、战斧、标枪，同时也擅长制造弓和箭 [S1 L138]
+  [字段 outputs] 其他的金属工匠为公共和私人的铸币厂制造硬币 [S1 L138]
+  [字段 constraints] 据史料记载 [S1 L138]
+  [limit] 本章未给工序顺序、炉温与工料配比；不把「擅长制造」补成具体技法。
+  --- evd-indian-military-metalwork-001 [action_name @ L138] 引文: 金属工匠也受雇于军工产业
+  --- evd-indian-military-metalwork-002 [process_steps @ L138] 引文: 他们生产金属盾牌、剑、战斧、标枪，同时也擅长制造弓和箭
+  --- evd-indian-military-metalwork-003 [outputs @ L138] 引文: 其他的金属工匠为公共和私人的铸币厂制造硬币
+  --- evd-indian-military-metalwork-004 [constraints @ L138] 引文: 据史料记载
+
+########## temple-chariot (寺庙战车) [work] ##########
+  [字段 title_original] 工匠制造了和木制手推车一样也可以用于国内运输的战车 [S1 L138]
+  [字段 what_it_encodes] 这两种类型的车辆在节日期间都会被用来运输寺庙中的神像 [S1 L138]
+  [limit] 本章未给车体尺寸、轮制与牵引方式；「战车」的军事用途本章只以「据史料记载」带过。
+  --- evd-temple-chariot-001 [title_original @ L138] 引文: 工匠制造了和木制手推车一样也可以用于国内运输的战车
+  --- evd-temple-chariot-002 [what_it_encodes @ L138] 引文: 这两种类型的车辆在节日期间都会被用来运输寺庙中的神像
+
+########## gupta-script (笈多文) [term] ##########
+  [字段 term_original] 笈多文 [S1 L142]
+  [字段 definition] 这是一种产生于4世纪到6世纪印度北部的字母文字系统 [S1 L142]
+  [字段 scope_note] 根据4世纪笈多帝国的统治者而命名 [S1 L142]
+  [字段 related_terms] 它发源于婆罗米文并且影响了其他的印度文字 [S1 L142]
+  [limit] 本章未给笈多文的字母表与碑铭样本；命名依据只按本章一句照录。
+  --- evd-gupta-script-001 [term_original @ L142] 引文: 笈多文
+  --- evd-gupta-script-002 [definition @ L142] 引文: 这是一种产生于4世纪到6世纪印度北部的字母文字系统
+  --- evd-gupta-script-003 [scope_note @ L142] 引文: 根据4世纪笈多帝国的统治者而命名
+  --- evd-gupta-script-004 [related_terms @ L142] 引文: 它发源于婆罗米文并且影响了其他的印度文字
+
+########## devanagari (梵文字母（Devanagari）) [term] ##########
+  [字段 definition] 用来书写梵文（Devanagari）字母、印地语和其他各种语言 [S1 L142]
+  [字段 scope_note] 梵文字母在7世纪开始使用，并在那段时期逐渐成熟 [S1 L142]
+  [字段 related_terms] 与包含不同的开放和封闭标记的婆罗米语不同，梵文字母图形一致 [S1 L142]
+  [limit] 本章未给字母数与连写规则；「连贯的水平线」只作视觉特征照录。
+  --- evd-devanagari-001 [definition @ L142] 引文: 用来书写梵文（Devanagari）字母、印地语和其他各种语言
+  --- evd-devanagari-002 [scope_note @ L142] 引文: 梵文字母在7世纪开始使用，并在那段时期逐渐成熟
+  --- evd-devanagari-003 [related_terms @ L142] 引文: 与包含不同的开放和封闭标记的婆罗米语不同，梵文字母图形一致
+
+########## chola-dynasty (朱罗王朝) [polity] ##########
+  [字段 historiographic_note] 朱罗人源自印度南部和斯里兰卡的土著泰米尔族（Tamils） [S1 L128]
+  [字段 craft_organization] 朱罗王朝正是以精心雕刻人像的寺庙而闻名 [S1 L128]
+  [limit] 本章未给朱罗王表与疆域图；「南方的主导力量」一句已由既有卡取证，本卡不重复。
+  --- evd-chola-dynasty-001 [historiographic_note @ L128] 引文: 朱罗人源自印度南部和斯里兰卡的土著泰米尔族（Tamils）
+  --- evd-chola-dynasty-002 [craft_organization @ L128] 引文: 朱罗王朝正是以精心雕刻人像的寺庙而闻名
+
+########## arabic-calendar (阿拉伯人的日历) [term] ##########
+  [字段 term_original] 阿拉伯人还带来了其他的创新，尤其值得一提的是他们的日历 [S1 L163]
+  [字段 scope_note] 除了新的宗教、口头与书面语言之外 [S1 L163]
+  [limit] 本章未给历法类型、置闰规则与纪年起点；「日历」为本章泛称，不代指某一具体历法。
+  --- evd-arabic-calendar-001 [term_original @ L163] 引文: 阿拉伯人还带来了其他的创新，尤其值得一提的是他们的日历
+  --- evd-arabic-calendar-002 [scope_note @ L163] 引文: 除了新的宗教、口头与书面语言之外
+
+########## uqba-mosque (奥卡巴清真寺) [building] ##########
+  [字段 building_type] 现在被称为奥卡巴（Uqba）的清真寺 [S1 L163]
+  [字段 scale] 北非最大、给人印象最为深刻的遗迹之一 [S1 L163]
+  [字段 commissioner] 建造工程中汇集了无数工匠和技术建造工人 [S1 L163]
+  [字段 current_state] 相同规模的欧洲大教堂则出现在6个多世纪以后 [S1 L163]
+  [limit] 本章未给建筑面积、柱列数与赞助人名；「6个多世纪」是本章的比较值。
+  --- evd-uqba-mosque-001 [building_type @ L163] 引文: 现在被称为奥卡巴（Uqba）的清真寺
+  --- evd-uqba-mosque-002 [scale @ L163] 引文: 北非最大、给人印象最为深刻的遗迹之一
+  --- evd-uqba-mosque-003 [commissioner @ L163] 引文: 建造工程中汇集了无数工匠和技术建造工人
+  --- evd-uqba-mosque-004 [current_state @ L163] 引文: 相同规模的欧洲大教堂则出现在6个多世纪以后
+
+########## berber (柏柏尔人) [term] ##########
+  [字段 definition] 柏柏尔人是一个游牧民族，还是活跃的商人 [S1 L165]
+  [字段 scope_note] 虽然期间也遭到过反对和抵抗，但经过几个世纪的努力，大量柏柏尔人还是皈依了伊斯兰教 [S1 L165]
+  [字段 related_terms] 他们从事制陶、编织品、皮革品等传统手艺以供日常所需 [S1 L165]
+  [字段 broader_terms] 他们向西部柏柏尔人的领地推进 [S1 L165]
+  [limit] 本章未给柏柏尔诸支系的语言分类；「游牧民族」是本章的概括。
+  --- evd-berber-001 [definition @ L165] 引文: 柏柏尔人是一个游牧民族，还是活跃的商人
+  --- evd-berber-002 [scope_note @ L165] 引文: 虽然期间也遭到过反对和抵抗，但经过几个世纪的努力，大量柏柏尔人还是皈依了伊斯兰教
+  --- evd-berber-003 [related_terms @ L165] 引文: 他们从事制陶、编织品、皮革品等传统手艺以供日常所需
+  --- evd-berber-004 [broader_terms @ L165] 引文: 他们向西部柏柏尔人的领地推进
+
+########## camel-caravan (骆驼运输传统) [term] ##########
+  [字段 term_original] 他们依赖驯养骆驼运输的传统 [S1 L165]
+  [字段 scope_note] 至少从3世纪就已经开始 [S1 L165]
+  [limit] 本章未给骆驼引入北非的年代争议与路线图；只记「至少从3世纪」。
+  --- evd-camel-caravan-001 [term_original @ L165] 引文: 他们依赖驯养骆驼运输的传统
+  --- evd-camel-caravan-002 [scope_note @ L165] 引文: 至少从3世纪就已经开始
+
+########## fatimid-caliphate (法蒂玛王朝) [polity] ##########
+  [字段 polity_name] 法蒂玛（Fatimid）王朝 [S1 L167]
+  [字段 period] 973年年底 [S1 L167]
+  [字段 economic_basis] 埃及在法蒂玛家族掌权时期繁荣起来，成为亚麻布和棉布的主要供应国 [S1 L167]
+  [limit] 本章未给王朝起讫年与都城；「973年年底」是本章所记的迁民时点，非王朝元年。
+  --- evd-fatimid-caliphate-001 [polity_name @ L167] 引文: 法蒂玛（Fatimid）王朝
+  --- evd-fatimid-caliphate-002 [period @ L167] 引文: 973年年底
+  --- evd-fatimid-caliphate-003 [economic_basis @ L167] 引文: 埃及在法蒂玛家族掌权时期繁荣起来，成为亚麻布和棉布的主要供应国
+
+########## fatimid-gold-dinar (法蒂玛金币) [work] ##########
+  [字段 title_original] 法蒂玛家族开始铸造由当地金匠设计的金币 [S1 L167]
+  [字段 what_it_encodes] 而埃及与北非和西方国家之间的贸易额也急剧增长 [S1 L167]
+  [limit] 本章未给币重、成色与铭文；「金币」为本章泛称，不指某一具体钱式。
+  --- evd-fatimid-gold-dinar-001 [title_original @ L167] 引文: 法蒂玛家族开始铸造由当地金匠设计的金币
+  --- evd-fatimid-gold-dinar-002 [what_it_encodes @ L167] 引文: 而埃及与北非和西方国家之间的贸易额也急剧增长
+
+########## almoravid-dynasty (穆拉比特王朝) [polity] ##########
+  [字段 polity_name] 穆拉比特（Almoravid）王朝强大起来 [S1 L169]
+  [字段 period] 在11世纪 [S1 L169]
+  [字段 territory] 其军队不仅活跃在非洲北部，而且也击败了西部的加纳帝国 [S1 L169]
+  [limit] 本章未给王朝起讫年、都城与统治结构；只记其军事活动范围。
+  --- evd-almoravid-dynasty-001 [polity_name @ L169] 引文: 穆拉比特（Almoravid）王朝强大起来
+  --- evd-almoravid-dynasty-002 [period @ L169] 引文: 在11世纪
+  --- evd-almoravid-dynasty-003 [territory @ L169] 引文: 其军队不仅活跃在非洲北部，而且也击败了西部的加纳帝国
+
+########## kumbi-saleh (昆比撒勒城) [place] ##########
+  [字段 historical_names] 帝国的首都是昆比撒勒城（Kumbi Saleh） [S1 L169]
+  [字段 administrative_context] 这个王国通过贸易和农业积攒了财富 [S1 L169]
+  [limit] 本章未给城址面积、双城区布局（该叙述在 L171，另卡取证）与年代序列。
+  --- evd-kumbi-saleh-001 [historical_names @ L169] 引文: 帝国的首都是昆比撒勒城（Kumbi Saleh）
+  --- evd-kumbi-saleh-002 [administrative_context @ L169] 引文: 这个王国通过贸易和农业积攒了财富
+
+########## takrur (台克鲁尔) [polity] ##########
+  [字段 polity_name] 伊斯兰贸易帝国台克鲁尔（Takrur） [S1 L171]
+  [字段 end] 在1230年占领其首都，加纳帝国随即灭亡 [S1 L171]
+  [limit] 本章未给台克鲁尔的都城、疆域与立国年；不补其后为马里所代的时序（该句已由既有卡取证）。
+  --- evd-takrur-001 [polity_name @ L171] 引文: 伊斯兰贸易帝国台克鲁尔（Takrur）
+  --- evd-takrur-002 [end @ L171] 引文: 在1230年占领其首都，加纳帝国随即灭亡
+
+########## kanem-kingdom (加涅姆王国) [polity] ##########
+  [字段 polity_name] 加涅姆（Kanem）王国 [S1 L173]
+  [字段 territory] 在北非中部，即今天的乍得、尼日利亚、利比亚地区 [S1 L173]
+  [字段 period] 在公元前6世纪左右亚述帝国瓦解之后建立起来 [S1 L173]
+  [字段 end] 但是，它在14世纪末已经衰败了 [S1 L173]
+  [limit] L173 原文作「公元前6世纪左右亚述帝国瓦解之后建立」，与同段「穆斯林商人在11世纪引入了伊斯兰教」并置，年代明显抵牾；照录原文，不代为改正、不改写为公元。
+  --- evd-kanem-kingdom-001 [polity_name @ L173] 引文: 加涅姆（Kanem）王国
+  --- evd-kanem-kingdom-002 [territory @ L173] 引文: 在北非中部，即今天的乍得、尼日利亚、利比亚地区
+  --- evd-kanem-kingdom-003 [period @ L173] 引文: 在公元前6世纪左右亚述帝国瓦解之后建立起来
+  --- evd-kanem-kingdom-004 [end @ L173] 引文: 但是，它在14世纪末已经衰败了
+
+########## african-trade-not-manufacture (非洲诸王国以贸易而非制造为本) [concept] ##########
+  [字段 thesis] 加涅姆和其他王国一样，在伊斯兰教和欧洲人到来期间，贸易是主要的活动而不是制造 [S1 L173]
+  [字段 context] 虽然没有证据表明期间有任何农具设计上的突破，但农业仍是这些王国的重要部分 [S1 L173]
+  [字段 critique] 这些地区也和欧洲或者非洲之外的阿拉伯文化不同，没有表现出需要用机器提供动力和节省劳力方面的任何兴趣 [S1 L173]
+  [limit] 本章未给贸易量与产业统计；「没有兴趣」是本章对缺席证据的推断，不作史料定论。
+  --- evd-african-trade-not-manufacture-001 [thesis @ L173] 引文: 加涅姆和其他王国一样，在伊斯兰教和欧洲人到来期间，贸易是主要的活动而不是制造
+  --- evd-african-trade-not-manufacture-002 [context @ L173] 引文: 虽然没有证据表明期间有任何农具设计上的突破，但农业仍是这些王国的重要部分
+  --- evd-african-trade-not-manufacture-003 [critique @ L173] 引文: 这些地区也和欧洲或者非洲之外的阿拉伯文化不同，没有表现出需要用机器提供动力和节省劳力方面的任何兴趣
+
+########## islam-literacy-africa (伊斯兰教传播与非洲识字率) [concept] ##########
+  [字段 thesis] 伊斯兰教传播的一个重要影响是当地识字率的提升 [S1 L173]
+  [字段 constitutive_terms] 伊斯兰教有书面文本的支撑 [S1 L173]
+  [字段 context] 否则这段时期内非洲大陆上文字的使用就会极其稀少 [S1 L173]
+  [limit] 本章未给识字人口比例与学校设置；「识字率」只作定性表述照录。
+  --- evd-islam-literacy-africa-001 [thesis @ L173] 引文: 伊斯兰教传播的一个重要影响是当地识字率的提升
+  --- evd-islam-literacy-africa-002 [constitutive_terms @ L173] 引文: 伊斯兰教有书面文本的支撑
+  --- evd-islam-literacy-africa-003 [context @ L173] 引文: 否则这段时期内非洲大陆上文字的使用就会极其稀少
+
+########## maya-fine-line-vessel (玛雅细线描绘容器) [work] ##########
+  [字段 title_original] 他们留下了大量用细线描绘场景的容器 [S1 L189]
+  [字段 what_it_encodes] 玛雅人在陶器上描绘了许多日常生活的不同场景 [S1 L189]
+  [limit] 本章未给具体器号、尺寸与藏地；「细线」未给笔法或工具说明。
+  --- evd-maya-fine-line-vessel-001 [title_original @ L189] 引文: 他们留下了大量用细线描绘场景的容器
+  --- evd-maya-fine-line-vessel-002 [what_it_encodes @ L189] 引文: 玛雅人在陶器上描绘了许多日常生活的不同场景
+
+########## maya-polychrome-vase (玛雅多色花瓶) [work] ##########
+  [字段 title_original] 多色花瓶上的复杂场景 [S1 L191]
+  [字段 what_it_encodes] 描绘的是当时的历史事件，或者超自然，或神话故事（图5.11） [S1 L191]
+  [limit] 本章未给该瓶的高度、出土与馆藏；图 5.11 图注另标 600—900 年，不并入正文引文。
+  --- evd-maya-polychrome-vase-001 [title_original @ L191] 引文: 多色花瓶上的复杂场景
+  --- evd-maya-polychrome-vase-002 [what_it_encodes @ L191] 引文: 描绘的是当时的历史事件，或者超自然，或神话故事（图5.11）
+
+########## teotihuacan-pottery-molds (特奥蒂瓦坎陶土模具) [work] ##########
+  [字段 title_original] 大量已经出土的模具表明，特奥蒂瓦坎的陶工生产了各种各样的物品 [S1 L187]
+  [字段 visual_features] 从杯子、盘子、大小不同的圆柱形花瓶到海豹雕像和一些小雕像等 [S1 L187]
+  [字段 what_it_encodes] 容器种类和大小各不相同 [S1 L187]
+  [limit] 「一个作坊 15,000 多个模具」一句已由既有卡取证，本卡只取 L187 剩余三句，不重复引用。
+  --- evd-teotihuacan-pottery-molds-001 [title_original @ L187] 引文: 大量已经出土的模具表明，特奥蒂瓦坎的陶工生产了各种各样的物品
+  --- evd-teotihuacan-pottery-molds-002 [visual_features @ L187] 引文: 从杯子、盘子、大小不同的圆柱形花瓶到海豹雕像和一些小雕像等
+  --- evd-teotihuacan-pottery-molds-003 [what_it_encodes @ L187] 引文: 容器种类和大小各不相同
+
+########## dog-sled (木质狗拉雪橇) [work] ##########
+  [字段 title_original] 他们还制造了一种由北极地区的特种犬拉动的木质雪橇 [S1 L213]
+  [limit] 本章只此一句，未给橇体结构、犬种与载重；多塞特文化一条另见既有 thule-culture 卡，本批不重复取证。
+  --- evd-dog-sled-001 [title_original @ L213] 引文: 他们还制造了一种由北极地区的特种犬拉动的木质雪橇
+
+########## chinese-arts-and-crafts (《中国工艺：历史、技艺与形式》) [publication] ##########
+  [字段 title_original] 杭间和郭秋惠的《中国工艺：历史、技艺与形式》（Chinese Arts & Crafts: History, Techniques and Forms） [S1 L211]
+  [字段 contents] 提供了其他关于中国手工艺品的信息 [S1 L211]
+  [字段 bibliographic_boundary] 这本书是关于中国工艺品的宝贵文献来源 [S1 L211]
+  [limit] 本章未给版次、页码与具体征引段落；作者名的中译按本章照录。
+  --- evd-chinese-arts-and-crafts-001 [title_original @ L211] 引文: 杭间和郭秋惠的《中国工艺：历史、技艺与形式》（Chinese Arts & Crafts: History, Techniques and Forms）
+  --- evd-chinese-arts-and-crafts-002 [contents @ L211] 引文: 提供了其他关于中国手工艺品的信息
+  --- evd-chinese-arts-and-crafts-003 [bibliographic_boundary @ L211] 引文: 这本书是关于中国工艺品的宝贵文献来源
+
+########## habib-medieval-india-technology (《中世纪印度科技 650—1750》) [publication] ##########
+  [字段 title_original] 伊尔凡·哈比布（Irfan Habib）的《中世纪印度科技650—1750》（Technology in Medieval Indiac 650—1750） [S1 L215]
+  [字段 contents] 是早期印度科技信息的有用文献来源 [S1 L215]
+  [limit] 原文英文书名作「Medieval Indiac」多一 c，照录不改；本章未给版次与页码。
+  --- evd-habib-medieval-india-technology-001 [title_original @ L215] 引文: 伊尔凡·哈比布（Irfan Habib）的《中世纪印度科技650—1750》（Technology in Medieval Indiac 650—1750）
+  --- evd-habib-medieval-india-technology-002 [contents @ L215] 引文: 是早期印度科技信息的有用文献来源
+
+########## vanina-urban-crafts (《中世纪印度的城市手工业和工匠》) [publication] ##########
+  [字段 title_original] 尤金尼亚·瓦里纳（Eugenia Varina）的《中世纪印度的城市手工业和工匠：十三至十八世纪》（Urban Crafts and Craftsmen in Medieval India: Thirteenth-Eighteenth Centuries） [S1 L215]
+  [limit] 本章只以「也是如此」带过，未给该书内容要点；作者名的两种转写（Varina/Vanina）照录本章正文。
+  --- evd-vanina-urban-crafts-001 [title_original @ L215] 引文: 尤金尼亚·瓦里纳（Eugenia Varina）的《中世纪印度的城市手工业和工匠：十三至十八世纪》（Urban Crafts and Craftsmen in Medieval India: Thirteenth-Eighteenth Centuries）
+
+########## blier-royal-arts-africa (《非洲皇家艺术：形式的威严》) [publication] ##########
+  [字段 title_original] 苏珊娜·普莱斯顿·布莉尔（Suzanne Preston Blier）的《非洲皇家艺术：形式的威严》（The Royal Arts of Africa: The Majesty of Form） [S1 L215]
+  [字段 contents] 对早期的非洲艺术作了精彩的叙述 [S1 L215]
+  [limit] 本章未给版次与页码；「精彩」是本章评语，保留为评价不加引号外推。
+  --- evd-blier-royal-arts-africa-001 [title_original @ L215] 引文: 苏珊娜·普莱斯顿·布莉尔（Suzanne Preston Blier）的《非洲皇家艺术：形式的威严》（The Royal Arts of Africa: The Majesty of Form）
+  --- evd-blier-royal-arts-africa-002 [contents @ L215] 引文: 对早期的非洲艺术作了精彩的叙述
+
+########## perani-smith-visual-arts-africa (《非洲视觉艺术：性别、权力和生命轮回仪式》) [publication] ##########
+  [字段 title_original] 朱迪斯·佩兰尼（Judith Perani）和弗雷德·T.史密斯(Fred T. Smith)的《非洲视觉艺术：性别、权力和生命轮回仪式》 [S1 L215]
+  [limit] 本章只列书名，未给内容要点与版次；书名后半在本行随换行处截断，不跨行拼接。
+  --- evd-perani-smith-visual-arts-africa-001 [title_original @ L215] 引文: 朱迪斯·佩兰尼（Judith Perani）和弗雷德·T.史密斯(Fred T. Smith)的《非洲视觉艺术：性别、权力和生命轮回仪式》
+
+########## miller-art-of-mesoamerica (《中美洲艺术——从奥尔梅克文明到阿兹特克文明》) [publication] ##########
+  [字段 title_original] 玛丽·艾伦·米勒（Mary Ellen Miller）的《中美洲艺术——从奥尔梅克文明到阿兹特克文明·修订版》（The Art of Mesoamerica from Olmec to Aztec, Rev. ed.） [S1 L217]
+  [字段 contents] 都是拉丁美洲手工艺领域的有用文献来源 [S1 L217]
+  [limit] 「都是」同时指涉本句两书，本卡只取与该书对应的前半，不把它读作单书评语。
+  --- evd-miller-art-of-mesoamerica-001 [title_original @ L217] 引文: 玛丽·艾伦·米勒（Mary Ellen Miller）的《中美洲艺术——从奥尔梅克文明到阿兹特克文明·修订版》（The Art of Mesoamerica from Olmec to Aztec, Rev. ed.）
+  --- evd-miller-art-of-mesoamerica-002 [contents @ L217] 引文: 都是拉丁美洲手工艺领域的有用文献来源
+
+########## stone-miller-art-of-andes (《安第斯艺术——从查文文化到印加文化》) [publication] ##########
+  [字段 title_original] 丽贝卡·斯通·米勒（Rebecca Stone Miller）的《安第斯艺术——从查文文化到印加文化·第二版》（Art of the Andes from Chavin to Inca, 2nd ed.） [S1 L217]
+  [limit] 本章只列书名与版次；未给内容要点，不据书名推该书论点。
+  --- evd-stone-miller-art-of-andes-001 [title_original @ L217] 引文: 丽贝卡·斯通·米勒（Rebecca Stone Miller）的《安第斯艺术——从查文文化到印加文化·第二版》（Art of the Andes from Chavin to Inca, 2nd ed.）
+
+########## salinas-flores-tecnologia (《前哥伦布时期的墨西哥科技与设计》) [publication] ##########
+  [字段 title_original] 奥斯卡·萨利纳斯·弗洛里斯（Oscar Salinas Flores）在《前哥伦布时期的墨西哥科技与设计》（Tecnología y Diseño en el México Prehispánico） [S1 L217]
+  [字段 contents] 则从设计师的角度审视了前哥伦布时期的墨西哥手工艺领域 [S1 L217]
+  [limit] 本章未给版次与页码；「设计师的角度」是本章对该书取向的概括。
+  --- evd-salinas-flores-tecnologia-001 [title_original @ L217] 引文: 奥斯卡·萨利纳斯·弗洛里斯（Oscar Salinas Flores）在《前哥伦布时期的墨西哥科技与设计》（Tecnología y Diseño en el México Prehispánico）
+  --- evd-salinas-flores-tecnologia-002 [contents @ L217] 引文: 则从设计师的角度审视了前哥伦布时期的墨西哥手工艺领域

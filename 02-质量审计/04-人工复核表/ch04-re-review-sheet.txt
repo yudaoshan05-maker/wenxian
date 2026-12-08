@@ -1,0 +1,741 @@
+
+########## monastic-labor-stance (修道会对体力劳动与技术的态度) [concept] ##########
+  [字段 thesis] 修道会对于体力劳动和科学技术的态度则有所不同 [S1 L19]
+  [字段 constitutive_terms] 虽然本笃会（Benedictine order）强调人类劳作同冥想及礼拜仪式诵读之间的兼容性 [S1 L19]
+  [字段 context] 但是12世纪具有远见卓识的西多会（Cistercian order）却因采用机械装置组合而声名远播 [S1 L19]
+  [limit] 本章未给两会章程、院规文本与具体装置清单；不作教派教义的系统概括。
+  --- evd-monastic-labor-stance-001 [thesis @ L19] 引文: 修道会对于体力劳动和科学技术的态度则有所不同
+  --- evd-monastic-labor-stance-002 [constitutive_terms @ L19] 引文: 虽然本笃会（Benedictine order）强调人类劳作同冥想及礼拜仪式诵读之间的兼容性
+  --- evd-monastic-labor-stance-003 [context @ L19] 引文: 但是12世纪具有远见卓识的西多会（Cistercian order）却因采用机械装置组合而声名远播
+
+########## lewis-mumford (刘易斯·芒福德) [person] ##########
+  [字段 occupation] 刘易斯·芒福德认为时钟是中世纪后期的重大发明 [S1 L21]
+  [字段 representative_works] 他在《技术与文明》一书中提到13世纪晚期就有了机械钟表的记录 [S1 L21]
+  [字段 contribution_scope] 芒福德写道，时间的可量化，因此有利于非连续时段内体力劳动的商品化 [S1 L21]
+  [limit] 本章未给生卒年与国籍；只转录本章转述的三点，不概括其整体技术哲学。
+  --- evd-lewis-mumford-001 [occupation @ L21] 引文: 刘易斯·芒福德认为时钟是中世纪后期的重大发明
+  --- evd-lewis-mumford-002 [representative_works @ L21] 引文: 他在《技术与文明》一书中提到13世纪晚期就有了机械钟表的记录
+  --- evd-lewis-mumford-003 [contribution_scope @ L21] 引文: 芒福德写道，时间的可量化，因此有利于非连续时段内体力劳动的商品化
+
+########## technology-and-civilization (《技术与文明》) [publication] ##########
+  [字段 title_original] 《技术与文明》 [S1 L21]
+  [字段 contents] 13世纪晚期就有了机械钟表的记录，而现代时钟则于1370年在巴黎制作完成 [S1 L21]
+  [字段 bibliographic_boundary] 这一计算形式成为资本主义发展的必要条件，即通过可量化的体力劳动换取金钱和物品 [S1 L21]
+  [limit] 本章未给版本、译者与出版年；引用为转述而非原书页码。
+  --- evd-technology-and-civilization-001 [title_original @ L21] 引文: 《技术与文明》
+  --- evd-technology-and-civilization-002 [contents @ L21] 引文: 13世纪晚期就有了机械钟表的记录，而现代时钟则于1370年在巴黎制作完成
+  --- evd-technology-and-civilization-003 [bibliographic_boundary @ L21] 引文: 这一计算形式成为资本主义发展的必要条件，即通过可量化的体力劳动换取金钱和物品
+
+########## henri-pirenne (亨利·皮雷纳) [person] ##########
+  [字段 occupation] 亨利·皮雷纳（Henri Pirenne）认为，相比土地所有权的保障 [S1 L23]
+  [字段 contribution_scope] 这一阶层的存在具有很大的不确定性 [S1 L23]
+  [字段 representative_works] 《中世纪城市》（Medieval Cities）和《中世纪欧洲经济社会史》（Economic and Social History of Medieval Europe） [S1 L208]
+  [字段 nationality] 研究中世纪生活的法国伟大学者亨利·皮雷纳（Henri Pirenne） [S1 L208]
+  [limit] 本章未给生卒年；L208「法国伟大学者」为本书措辞，照录不改判断国籍归属。
+  --- evd-henri-pirenne-001 [occupation @ L23] 引文: 亨利·皮雷纳（Henri Pirenne）认为，相比土地所有权的保障
+  --- evd-henri-pirenne-002 [contribution_scope @ L23] 引文: 这一阶层的存在具有很大的不确定性
+  --- evd-henri-pirenne-003 [representative_works @ L208] 引文: 《中世纪城市》（Medieval Cities）和《中世纪欧洲经济社会史》（Economic and Social History of Medieval Europe）
+  --- evd-henri-pirenne-004 [nationality @ L208] 引文: 研究中世纪生活的法国伟大学者亨利·皮雷纳（Henri Pirenne）
+
+########## horse-collar (马匹颈圈) [work] ##########
+  [字段 title_original] 马匹颈圈最早起源于中国，第一款胸部颈圈马具于8世纪被引入欧洲 [S1 L25]
+  [字段 year] 第一款胸部颈圈马具于8世纪被引入欧洲 [S1 L25]
+  [字段 what_it_encodes] 颈圈是马具的最终形态，它可以让马匹使用全部力气拖拉重负 [S1 L25]
+  [limit] 本章未给实物图像与制作者；「三到四倍」的拖力增幅是本章引述的比较值，不另换算。
+  --- evd-horse-collar-001 [title_original @ L25] 引文: 马匹颈圈最早起源于中国，第一款胸部颈圈马具于8世纪被引入欧洲
+  --- evd-horse-collar-002 [year @ L25] 引文: 第一款胸部颈圈马具于8世纪被引入欧洲
+  --- evd-horse-collar-003 [what_it_encodes @ L25] 引文: 颈圈是马具的最终形态，它可以让马匹使用全部力气拖拉重负
+
+########## horseshoe (马蹄铁) [work] ##########
+  [字段 title_original] 另一项改善马匹作为役畜效率的发明便是马蹄铁 [S1 L27]
+  [字段 year] 但在10世纪左右得到广泛应用 [S1 L27]
+  [字段 what_it_encodes] 马蹄铁是指钉于马蹄上的承重铁片，用于防止因马蹄受伤而无法正常工作 [S1 L27]
+  [字段 medium] 马蹄铁是指钉于马蹄上的承重铁片 [S1 L27]
+  [limit] 本章未给最早实物与地域；只记「10世纪左右广泛应用」。
+  --- evd-horseshoe-001 [title_original @ L27] 引文: 另一项改善马匹作为役畜效率的发明便是马蹄铁
+  --- evd-horseshoe-002 [year @ L27] 引文: 但在10世纪左右得到广泛应用
+  --- evd-horseshoe-003 [what_it_encodes @ L27] 引文: 马蹄铁是指钉于马蹄上的承重铁片，用于防止因马蹄受伤而无法正常工作
+  --- evd-horseshoe-004 [medium @ L27] 引文: 马蹄铁是指钉于马蹄上的承重铁片
+
+########## stirrup (马镫) [work] ##########
+  [字段 title_original] 马镫和马具可能也是从中国传入欧洲的 [S1 L27]
+  [字段 visual_features] 马镫是悬挂在马鞍两侧的轻型框架或吊环，用于固定骑手脚部 [S1 L27]
+  [字段 what_it_encodes] 使骑手能够在投掷物品或者挥舞刀剑时将身体稳定地倚靠在马匹上 [S1 L27]
+  [limit] 本章用「可能」记传入路径，照录为不确定表述，不抬为定论。
+  --- evd-stirrup-001 [title_original @ L27] 引文: 马镫和马具可能也是从中国传入欧洲的
+  --- evd-stirrup-002 [visual_features @ L27] 引文: 马镫是悬挂在马鞍两侧的轻型框架或吊环，用于固定骑手脚部
+  --- evd-stirrup-003 [what_it_encodes @ L27] 引文: 使骑手能够在投掷物品或者挥舞刀剑时将身体稳定地倚靠在马匹上
+
+########## lynn-white (小林恩·怀特) [person] ##########
+  [字段 occupation] 历史学家小林恩·怀特（Lynn White Jr.）认为 [S1 L27]
+  [字段 contribution_scope] 中世纪时的马镫有助于马匹和骑手在作战中达到最完美的状态 [S1 L27]
+  [字段 representative_works] 《中世纪科技和社会变革》（Medieval Technology and Social Change）是一篇标准文本 [S1 L208]
+  [limit] 本章未给生卒年；「标准文本」为本书评价，照录。
+  --- evd-lynn-white-001 [occupation @ L27] 引文: 历史学家小林恩·怀特（Lynn White Jr.）认为
+  --- evd-lynn-white-002 [contribution_scope @ L27] 引文: 中世纪时的马镫有助于马匹和骑手在作战中达到最完美的状态
+  --- evd-lynn-white-003 [representative_works @ L208] 引文: 《中世纪科技和社会变革》（Medieval Technology and Social Change）是一篇标准文本
+
+########## adam-lucas (亚当·卢卡斯) [person] ##########
+  [字段 occupation] 历史学家亚当·卢卡斯曾写道，水磨最早于7世纪传入地中海地区 [S1 L180]
+  [字段 contribution_scope] 卢卡斯指出这些水磨的数量不仅比此前宣称的少 [S1 L72]
+  [字段 representative_works] 《古代和中世纪世界的工业轧机：中世纪欧洲工业革命调查》 [S1 L208]
+  [字段 education] 亚当·罗伯特·卢卡斯（Adam Robert Lucas）在他的文章 [S1 L208]
+  [limit] 本章未给任职机构；L208 与 L72/L180 姓名写法不同（Adam Robert Lucas / Adam Lucas），按同一人处理并照录两式。
+  --- evd-adam-lucas-001 [occupation @ L180] 引文: 历史学家亚当·卢卡斯曾写道，水磨最早于7世纪传入地中海地区
+  --- evd-adam-lucas-002 [contribution_scope @ L72] 引文: 卢卡斯指出这些水磨的数量不仅比此前宣称的少
+  --- evd-adam-lucas-003 [representative_works @ L208] 引文: 《古代和中世纪世界的工业轧机：中世纪欧洲工业革命调查》
+  --- evd-adam-lucas-004 [education @ L208] 引文: 亚当·罗伯特·卢卡斯（Adam Robert Lucas）在他的文章
+
+########## jean-gimpel (吉姆·佩尔) [person] ##########
+  [字段 occupation] 历史学家吉姆·佩尔称，事实上中世纪拥有自己的工业革命 [S1 L86]
+  [字段 contribution_scope] 工业化的出现对西欧自然环境造成了破坏性的影响 [S1 L78]
+  [字段 representative_works] 《大教堂建设者》（The Cathedral Builders） [S1 L208]
+  [limit] 本章未给生卒年；L208 译名作「珍·吉姆佩尔」，与正文「吉姆·佩尔」并存，两式照录。
+  --- evd-jean-gimpel-001 [occupation @ L86] 引文: 历史学家吉姆·佩尔称，事实上中世纪拥有自己的工业革命
+  --- evd-jean-gimpel-002 [contribution_scope @ L78] 引文: 工业化的出现对西欧自然环境造成了破坏性的影响
+  --- evd-jean-gimpel-003 [representative_works @ L208] 引文: 《大教堂建设者》（The Cathedral Builders）
+
+########## villard-de-honnecourt (维拉尔·德·奥内库尔) [person] ##########
+  [字段 birth_death] 维拉尔·德·奥内库尔（Villard de Honnecourt，约1200—1250年） [S1 L82]
+  [字段 occupation] 艺术家维拉尔·德·奥内库尔（Villard de Honnecourt，约1200—1250年）的视野更为开阔 [S1 L82]
+  [字段 representative_works] 13世纪艺术家维拉尔·德·奥内库尔（Villard de Honnecourt）的绘画集 [S1 L98]
+  [字段 contribution_scope] 维拉尔设想通过运用螺丝和杠杆制成升降重物的机器 [S1 L98]
+  [limit] 生卒年为本章所给「约」值，照录；未给国籍与师承。
+  --- evd-villard-de-honnecourt-001 [birth_death @ L82] 引文: 维拉尔·德·奥内库尔（Villard de Honnecourt，约1200—1250年）
+  --- evd-villard-de-honnecourt-002 [occupation @ L82] 引文: 艺术家维拉尔·德·奥内库尔（Villard de Honnecourt，约1200—1250年）的视野更为开阔
+  --- evd-villard-de-honnecourt-003 [representative_works @ L98] 引文: 13世纪艺术家维拉尔·德·奥内库尔（Villard de Honnecourt）的绘画集
+  --- evd-villard-de-honnecourt-004 [contribution_scope @ L98] 引文: 维拉尔设想通过运用螺丝和杠杆制成升降重物的机器
+
+########## villard-sketchbook (维拉尔绘画集) [publication] ##########
+  [字段 title_original] 维拉尔·德·奥内库尔（Villard de Honnecourt）的绘画集 [S1 L98]
+  [字段 author] 一个例子是13世纪艺术家维拉尔·德·奥内库尔（Villard de Honnecourt）的绘画集 [S1 L98]
+  [字段 contents] 他的素描描绘的内容从建筑平面图、立面图、装饰物、教会雕刻品、家具设计到机械装置 [S1 L98]
+  [字段 bibliographic_boundary] 并为安装在教堂内的装置绘制图纸，例如诵读福音书时头部会转向执事的机械鹰 [S1 L98]
+  [limit] 本章未给册数、收藏地与编年；L100 图注为「图 4.04：维拉尔·德·奥内库尔永动机」，图注照录但排除取证。
+  --- evd-villard-sketchbook-001 [title_original @ L98] 引文: 维拉尔·德·奥内库尔（Villard de Honnecourt）的绘画集
+  --- evd-villard-sketchbook-002 [author @ L98] 引文: 一个例子是13世纪艺术家维拉尔·德·奥内库尔（Villard de Honnecourt）的绘画集
+  --- evd-villard-sketchbook-003 [contents @ L98] 引文: 他的素描描绘的内容从建筑平面图、立面图、装饰物、教会雕刻品、家具设计到机械装置
+  --- evd-villard-sketchbook-004 [bibliographic_boundary @ L98] 引文: 并为安装在教堂内的装置绘制图纸，例如诵读福音书时头部会转向执事的机械鹰
+
+########## roger-bacon (罗吉尔·培根) [person] ##########
+  [字段 birth_death] 罗吉尔·培根（Roger Bacon，约1214—1294年） [S1 L82]
+  [字段 occupation] 英国哲学家和方济会修士罗吉尔·培根（Roger Bacon，约1214—1294年）也是如此 [S1 L82]
+  [字段 nationality] 英国哲学家和方济会修士 [S1 L82]
+  [字段 education] 培根还是第一个系统性讨论光学法则的中世纪作家罗伯特·格罗斯泰斯特（Robert Grosseteste, 1168—1253年）的学生 [S1 L84]
+  [字段 representative_works] 1250年培根发表了他的论著《论艺术和自然界的秘密以及论魔法荒诞的信》 [S1 L82]
+  [limit] 「很多学者认为培根是从书本中获得了大量知识」为本章转述的学界异议，照录不作定论。
+  --- evd-roger-bacon-001 [birth_death @ L82] 引文: 罗吉尔·培根（Roger Bacon，约1214—1294年）
+  --- evd-roger-bacon-002 [occupation @ L82] 引文: 英国哲学家和方济会修士罗吉尔·培根（Roger Bacon，约1214—1294年）也是如此
+  --- evd-roger-bacon-003 [nationality @ L82] 引文: 英国哲学家和方济会修士
+  --- evd-roger-bacon-004 [education @ L84] 引文: 培根还是第一个系统性讨论光学法则的中世纪作家罗伯特·格罗斯泰斯特（Robert Grosseteste, 1168—1253年）的学生
+  --- evd-roger-bacon-005 [representative_works @ L82] 引文: 1250年培根发表了他的论著《论艺术和自然界的秘密以及论魔法荒诞的信》
+
+########## epistola-de-secretis (《论艺术和自然界的秘密以及论魔法荒诞的信》) [publication] ##########
+  [字段 title_original] 《论艺术和自然界的秘密以及论魔法荒诞的信》（Epistola de Secretis Operibus Artis et Naturae, et de Nullitate Magiae） [S1 L82]
+  [字段 author] 培根发表了他的论著 [S1 L82]
+  [字段 publication_year] 1250年培根发表了他的论著 [S1 L82]
+  [字段 contents] 他预见了各式各样的未来机器，包括没有桨手的船只、取代动物的可快速移动的汽车、带有人工机翼的飞行机器 [S1 L82]
+  [limit] 本章未给版本与存世抄本；「最后一种成分用密语表示」照录其表述。
+  --- evd-epistola-de-secretis-001 [title_original @ L82] 引文: 《论艺术和自然界的秘密以及论魔法荒诞的信》（Epistola de Secretis Operibus Artis et Naturae, et de Nullitate Magiae）
+  --- evd-epistola-de-secretis-002 [author @ L82] 引文: 培根发表了他的论著
+  --- evd-epistola-de-secretis-003 [publication_year @ L82] 引文: 1250年培根发表了他的论著
+  --- evd-epistola-de-secretis-004 [contents @ L82] 引文: 他预见了各式各样的未来机器，包括没有桨手的船只、取代动物的可快速移动的汽车、带有人工机翼的飞行机器
+
+########## robert-grosseteste (罗伯特·格罗斯泰斯特) [person] ##########
+  [字段 birth_death] 罗伯特·格罗斯泰斯特（Robert Grosseteste, 1168—1253年） [S1 L84]
+  [字段 occupation] 第一个系统性讨论光学法则的中世纪作家罗伯特·格罗斯泰斯特 [S1 L84]
+  [字段 contribution_scope] 第一个系统性讨论光学法则 [S1 L84]
+  [limit] 本章只给「第一个系统性讨论光学法则」一语，未给著作与主教职衔；不据此外推。
+  --- evd-robert-grosseteste-001 [birth_death @ L84] 引文: 罗伯特·格罗斯泰斯特（Robert Grosseteste, 1168—1253年）
+  --- evd-robert-grosseteste-002 [occupation @ L84] 引文: 第一个系统性讨论光学法则的中世纪作家罗伯特·格罗斯泰斯特
+  --- evd-robert-grosseteste-003 [contribution_scope @ L84] 引文: 第一个系统性讨论光学法则
+
+########## medieval-eyeglasses (中世纪眼镜) [work] ##########
+  [字段 title_original] 中世纪最重要的一项发明是眼镜，它的设计基础是光学 [S1 L84]
+  [字段 year] 1286年左右，眼镜在意大利比萨已十分常见，但它的发明者无从知晓 [S1 L84]
+  [字段 visual_features] 两片凸透镜或水晶石都由金属框架包绕，并由一个薄薄的金属拱连接起来放置于鼻梁上 [S1 L84]
+  [字段 what_it_encodes] 这项发明的核心是镜架而非镜片 [S1 L84]
+  [limit] 本章明言「发明者无从知晓」，照录不补；「第一张图像」为 1352 年的主教休像。
+  --- evd-medieval-eyeglasses-001 [title_original @ L84] 引文: 中世纪最重要的一项发明是眼镜，它的设计基础是光学
+  --- evd-medieval-eyeglasses-002 [year @ L84] 引文: 1286年左右，眼镜在意大利比萨已十分常见，但它的发明者无从知晓
+  --- evd-medieval-eyeglasses-003 [visual_features @ L84] 引文: 两片凸透镜或水晶石都由金属框架包绕，并由一个薄薄的金属拱连接起来放置于鼻梁上
+  --- evd-medieval-eyeglasses-004 [what_it_encodes @ L84] 引文: 这项发明的核心是镜架而非镜片
+
+########## treadle-loom (踏板梭织机) [work] ##########
+  [字段 title_original] 这些地区用踏板梭织机取代简单的纺织机 [S1 L49]
+  [字段 what_it_encodes] 机械化初期要求纺织工人更为自由，由此造成与行会间的冲突 [S1 L49]
+  [字段 year] 在12世纪的整个欧洲 [S1 L49]
+  [limit] 本章未给机具构造与图样；只记「取代简单纺织机」与传播世纪。
+  --- evd-treadle-loom-001 [title_original @ L49] 引文: 这些地区用踏板梭织机取代简单的纺织机
+  --- evd-treadle-loom-002 [what_it_encodes @ L49] 引文: 机械化初期要求纺织工人更为自由，由此造成与行会间的冲突
+  --- evd-treadle-loom-003 [year @ L49] 引文: 在12世纪的整个欧洲
+
+########## spinning-wheel (纺轮) [work] ##########
+  [字段 title_original] 用纺轮取代了圈线杆或纺纱杆 [S1 L49]
+  [字段 what_it_encodes] 这些杆在末端分开，夹着待纺成线的亚麻或羊毛 [S1 L49]
+  [字段 year] 这些新工艺在12世纪的整个欧洲迅速传播 [S1 L49]
+  [limit] 本章未给形制与图样；「圈线杆」与「纺纱杆」为同物异译，照录并列。
+  --- evd-spinning-wheel-001 [title_original @ L49] 引文: 用纺轮取代了圈线杆或纺纱杆
+  --- evd-spinning-wheel-002 [what_it_encodes @ L49] 引文: 这些杆在末端分开，夹着待纺成线的亚麻或羊毛
+  --- evd-spinning-wheel-003 [year @ L49] 引文: 这些新工艺在12世纪的整个欧洲迅速传播
+
+########## london-air-pollution (伦敦早期人为大气污染) [concept] ##########
+  [字段 thesis] 伦敦是世界上第一个遭受人为大气污染的城市，污染源主要是来自石灰窑中的煤炭烟尘 [S1 L80]
+  [字段 context] 污染源主要是来自石灰窑中的煤炭烟尘 [S1 L80]
+  [字段 evolution] 这推动了防污染法规的设立，法规禁止在窑炉中使用海煤，虽然该法规并未成功执行 [S1 L80]
+  [limit] 「第一个」为本章引佩尔的判断，照录不作独立考证；未给污染物测定数据。
+  --- evd-london-air-pollution-001 [thesis @ L80] 引文: 伦敦是世界上第一个遭受人为大气污染的城市，污染源主要是来自石灰窑中的煤炭烟尘
+  --- evd-london-air-pollution-002 [context @ L80] 引文: 污染源主要是来自石灰窑中的煤炭烟尘
+  --- evd-london-air-pollution-003 [evolution @ L80] 引文: 这推动了防污染法规的设立，法规禁止在窑炉中使用海煤，虽然该法规并未成功执行
+
+########## pollution-act-1388 (1388 年英国反污染法案) [event] ##########
+  [字段 date] 1388年，英国议会通过了第一个国家性反污染法案 [S1 L80]
+  [字段 result] 禁止人们将垃圾丢弃在河道里，或者直接将垃圾丢弃在城市公共场所任之腐烂 [S1 L80]
+  [字段 cause] 人们也不得不同工业水污染作斗争，污染主要来自两大行业——牲畜屠宰业和皮革制作业 [S1 L80]
+  [limit] 本章未给法案名称与条文编号；「规定人们必须把垃圾丢弃在城外」照录。
+  --- evd-pollution-act-1388-001 [date @ L80] 引文: 1388年，英国议会通过了第一个国家性反污染法案
+  --- evd-pollution-act-1388-002 [result @ L80] 引文: 禁止人们将垃圾丢弃在河道里，或者直接将垃圾丢弃在城市公共场所任之腐烂
+  --- evd-pollution-act-1388-003 [cause @ L80] 引文: 人们也不得不同工业水污染作斗争，污染主要来自两大行业——牲畜屠宰业和皮革制作业
+
+########## guild-apprentice-ladder (行会学徒晋升阶梯) [procedure] ##########
+  [字段 action_name] 当学徒完全掌握工作技能就能成为雇佣工 [S1 L39]
+  [字段 process_steps] 接下来是雇佣工，他们按日取酬；然后是10到12岁的学徒，他们依附于雇佣工并受其合法监护 [S1 L39]
+  [字段 constraints] 这些大师工匠把绝大部分工作留给雇佣工完成，并且让雇佣工几乎无法在行会内部有所晋升 [S1 L43]
+  [limit] L39 末「表面上雇佣工也可以成为大师，但这并不」后接本章标注的缺字，照录残句且不补字。
+  --- evd-guild-apprentice-ladder-001 [action_name @ L39] 引文: 当学徒完全掌握工作技能就能成为雇佣工
+  --- evd-guild-apprentice-ladder-002 [process_steps @ L39] 引文: 接下来是雇佣工，他们按日取酬；然后是10到12岁的学徒，他们依附于雇佣工并受其合法监护
+  --- evd-guild-apprentice-ladder-003 [constraints @ L43] 引文: 这些大师工匠把绝大部分工作留给雇佣工完成，并且让雇佣工几乎无法在行会内部有所晋升
+
+########## iron-farm-tools (铁制农具) [work] ##########
+  [字段 title_original] 铁还被应用于简单器具的制作，如锄头、干草叉以及斧头 [S1 L33]
+  [字段 medium] 重型轮铧犁的铁制刀刃取代了地中海耕犁的木齿 [S1 L33]
+  [字段 what_it_encodes] 农用工具的创新连同新型作物及家畜育种技术一道带来了农业生产的巨大突破 [S1 L33]
+  [limit] 本章明言「它们的发明者或设计者都无从知晓」，照录不补人名。
+  --- evd-iron-farm-tools-001 [title_original @ L33] 引文: 铁还被应用于简单器具的制作，如锄头、干草叉以及斧头
+  --- evd-iron-farm-tools-002 [medium @ L33] 引文: 重型轮铧犁的铁制刀刃取代了地中海耕犁的木齿
+  --- evd-iron-farm-tools-003 [what_it_encodes @ L33] 引文: 农用工具的创新连同新型作物及家畜育种技术一道带来了农业生产的巨大突破
+
+########## portable-cupboard (可移动橱柜与衣橱) [work] ##########
+  [字段 title_original] 另一种实用物件是可移动的橱柜或衣橱 [S1 L61]
+  [字段 visual_features] 表面绘有丰富的图案，部分由金箔装饰 [S1 L61]
+  [字段 what_it_encodes] 床头柜和橱柜是为数不多的几种不用于彰显社会地位的家具 [S1 L63]
+  [limit] 本章未给尺寸、藏地与具体年代；图注 4.02 只涉床头柜，不用于本卡。
+  --- evd-portable-cupboard-001 [title_original @ L61] 引文: 另一种实用物件是可移动的橱柜或衣橱
+  --- evd-portable-cupboard-002 [visual_features @ L61] 引文: 表面绘有丰富的图案，部分由金箔装饰
+  --- evd-portable-cupboard-003 [what_it_encodes @ L63] 引文: 床头柜和橱柜是为数不多的几种不用于彰显社会地位的家具
+
+########## heavy-trebuchet (重型投石机) [work] ##########
+  [字段 title_original] 这些匠人建造了大型围攻机器，如抛石机、投石机和弩炮 [S1 L68]
+  [字段 what_it_encodes] 重型投石机是抛石机的一个变种，在低轨道上投掷高速弹丸 [S1 L70]
+  [字段 format] 旨在摧毁城墙而非越过城墙 [S1 L70]
+  [limit] 本章未给尺寸、配重与图样；与抛石机（C208）为变种关系而非同指。
+  --- evd-heavy-trebuchet-001 [title_original @ L68] 引文: 这些匠人建造了大型围攻机器，如抛石机、投石机和弩炮
+  --- evd-heavy-trebuchet-002 [what_it_encodes @ L70] 引文: 重型投石机是抛石机的一个变种，在低轨道上投掷高速弹丸
+  --- evd-heavy-trebuchet-003 [format @ L70] 引文: 旨在摧毁城墙而非越过城墙
+
+########## ballista-medieval (弩炮) [work] ##########
+  [字段 title_original] 如抛石机、投石机和弩炮 [S1 L68]
+  [字段 what_it_encodes] 弩炮将弹丸置于一个碗形容器内，可以一次投掷许多小弹丸，而不是单一的大型物体 [S1 L70]
+  [字段 visual_features] 将弹丸置于一个碗形容器内 [S1 L70]
+  [limit] 本章未给尺寸与图样；与投石机的差别在本章只作一句对比。
+  --- evd-ballista-medieval-001 [title_original @ L68] 引文: 如抛石机、投石机和弩炮
+  --- evd-ballista-medieval-002 [what_it_encodes @ L70] 引文: 弩炮将弹丸置于一个碗形容器内，可以一次投掷许多小弹丸，而不是单一的大型物体
+  --- evd-ballista-medieval-003 [visual_features @ L70] 引文: 将弹丸置于一个碗形容器内
+
+########## watermill-industrial-milling (水磨的工业碾磨用途) [procedure] ##########
+  [字段 action_name] 中世纪工程师进一步开发了罗马水磨的潜力 [S1 L76]
+  [字段 process_steps] 通过在水磨操作过程中加入凸轮、曲柄及杵锤等新的机械发明得以实现 [S1 L76]
+  [字段 outputs] 西欧将水磨用于生产17种不同产品的生产，包括麦芽、呢绒、皮革、大麻、铁、木材、丝绸、橄榄油、矿石、电线及颜料等 [S1 L76]
+  [limit] 「17 种」为本章引卢卡斯的计数，列举为「等」字未尽的开放清单，不补足第 12—17 项。
+  --- evd-watermill-industrial-milling-001 [action_name @ L76] 引文: 中世纪工程师进一步开发了罗马水磨的潜力
+  --- evd-watermill-industrial-milling-002 [process_steps @ L76] 引文: 通过在水磨操作过程中加入凸轮、曲柄及杵锤等新的机械发明得以实现
+  --- evd-watermill-industrial-milling-003 [outputs @ L76] 引文: 西欧将水磨用于生产17种不同产品的生产，包括麦芽、呢绒、皮革、大麻、铁、木材、丝绸、橄榄油、矿石、电线及颜料等
+
+########## cathedral-crusade (「教堂的十字军东征」) [concept] ##########
+  [字段 thesis] 教堂建筑黄金时代，有时亦称为“教堂的十字军东征”（cathedral crusade） [S1 L90]
+  [字段 context] 最早始于12世纪，持续时间超过150年 [S1 L90]
+  [字段 constitutive_terms] 这一时期建造的大教堂包括巴黎圣母院（Notre-Dame de Paris）、沙特尔大教堂（Chartres）及鲁昂大教堂（Rouen） [S1 L90]
+  [limit] 「有时亦称为」表明为或称而非定名，照录；所列三座教堂各建专卡，不在本卡重复取证。
+  --- evd-cathedral-crusade-001 [thesis @ L90] 引文: 教堂建筑黄金时代，有时亦称为“教堂的十字军东征”（cathedral crusade）
+  --- evd-cathedral-crusade-002 [context @ L90] 引文: 最早始于12世纪，持续时间超过150年
+  --- evd-cathedral-crusade-003 [constitutive_terms @ L90] 引文: 这一时期建造的大教堂包括巴黎圣母院（Notre-Dame de Paris）、沙特尔大教堂（Chartres）及鲁昂大教堂（Rouen）
+
+########## cathedral-drawing-room (大教堂绘图室放样流程) [procedure] ##########
+  [字段 action_name] 建筑师在绘图室绘制建筑方案，屋内地板由石灰覆盖，建筑师可在此之上绘制拱顶的某一部分或其他的建筑部件 [S1 L92]
+  [字段 process_steps] 随后木匠按照原绘画尺寸制作木质模板，用于石刻部件 [S1 L92]
+  [字段 constraints] 由于特殊的绘制过程，建筑草稿无法流传下来，但其中一些以其他形式得以保存 [S1 L98]
+  [limit] 本章未给绘图室实例与工具清单；「按原绘画尺寸」指 1:1 放样，照录不改写为比例制。
+  --- evd-cathedral-drawing-room-001 [action_name @ L92] 引文: 建筑师在绘图室绘制建筑方案，屋内地板由石灰覆盖，建筑师可在此之上绘制拱顶的某一部分或其他的建筑部件
+  --- evd-cathedral-drawing-room-002 [process_steps @ L92] 引文: 随后木匠按照原绘画尺寸制作木质模板，用于石刻部件
+  --- evd-cathedral-drawing-room-003 [constraints @ L98] 引文: 由于特殊的绘制过程，建筑草稿无法流传下来，但其中一些以其他形式得以保存
+
+########## kells-book (《凯尔经》) [publication] ##########
+  [字段 title_original] 令人印象最为深刻的一本图书是《凯尔经》 [S1 L114]
+  [字段 publication_year] 这本书可能于8世纪在苏格兰爱奥那（Iona）岛上的修道院编撰完成，并于一个世纪后传入凯尔斯的爱尔兰修道院 [S1 L114]
+  [字段 contents] 这本福音书介绍马太福音的Chi Rho Iota那页，以复杂且精巧的大写字母为特色 [S1 L114]
+  [字段 bibliographic_boundary] 其复杂程度堪比伊斯兰教的地毯（彩图7） [S1 L114]
+  [limit] 编撰年代本章用「可能」，照录为不确定；未给册数、尺寸与今藏地。
+  --- evd-kells-book-001 [title_original @ L114] 引文: 令人印象最为深刻的一本图书是《凯尔经》
+  --- evd-kells-book-002 [publication_year @ L114] 引文: 这本书可能于8世纪在苏格兰爱奥那（Iona）岛上的修道院编撰完成，并于一个世纪后传入凯尔斯的爱尔兰修道院
+  --- evd-kells-book-003 [contents @ L114] 引文: 这本福音书介绍马太福音的Chi Rho Iota那页，以复杂且精巧的大写字母为特色
+  --- evd-kells-book-004 [bibliographic_boundary @ L114] 引文: 其复杂程度堪比伊斯兰教的地毯（彩图7）
+
+########## celtic-gospel-illumination (凯尔特福音书饰稿传统) [concept] ##########
+  [字段 thesis] 在《凯尔经》《杜若经》（Book of Durrow）和《林迪斯法恩福音书》（Lindisfarne Gospels）等其他凯尔特福音书中，饰稿员达到了他们艺术水平的顶峰 [S1 L114]
+  [字段 context] 这些大写字母与插图结合，书页上的文字用小写字母书写并辅以装饰 [S1 L114]
+  [字段 constitutive_terms] 《凯尔经》《杜若经》（Book of Durrow）和《林迪斯法恩福音书》（Lindisfarne Gospels） [S1 L114]
+  [limit] 《杜若经》与《林迪斯法恩福音书》在本章仅此一处列名，无独立形制与年代陈述，按 ch07 名录口径不各建空壳卡，合并为本概念卡取证。
+  --- evd-celtic-gospel-illumination-001 [thesis @ L114] 引文: 在《凯尔经》《杜若经》（Book of Durrow）和《林迪斯法恩福音书》（Lindisfarne Gospels）等其他凯尔特福音书中，饰稿员达到了他们艺术水平的顶峰
+  --- evd-celtic-gospel-illumination-002 [context @ L114] 引文: 这些大写字母与插图结合，书页上的文字用小写字母书写并辅以装饰
+  --- evd-celtic-gospel-illumination-003 [constitutive_terms @ L114] 引文: 《凯尔经》《杜若经》（Book of Durrow）和《林迪斯法恩福音书》（Lindisfarne Gospels）
+
+########## books-of-hours (《祈祷书》) [publication] ##########
+  [字段 title_original] 被称为《祈祷书》（Books of Hours）的私人祷告书变得越来越受欢迎 [S1 L118]
+  [字段 publication_year] 13世纪晚期开始，随着个人读写能力的提升和财富的增加 [S1 L118]
+  [字段 contents] 这些祷告书包含每日每时诵读的宗教文章、祷告词以及圣徒日历 [S1 L118]
+  [字段 bibliographic_boundary] 从传播天主教教义到提供私人服务，这种转变促使修道院之外的书写编辑室出现 [S1 L118]
+  [limit] 本章未给具体抄本、册数与定价；「13 世纪晚期开始」为接受度上升的起点，非某一种书的成书年。
+  --- evd-books-of-hours-001 [title_original @ L118] 引文: 被称为《祈祷书》（Books of Hours）的私人祷告书变得越来越受欢迎
+  --- evd-books-of-hours-002 [publication_year @ L118] 引文: 13世纪晚期开始，随着个人读写能力的提升和财富的增加
+  --- evd-books-of-hours-003 [contents @ L118] 引文: 这些祷告书包含每日每时诵读的宗教文章、祷告词以及圣徒日历
+  --- evd-books-of-hours-004 [bibliographic_boundary @ L118] 引文: 从传播天主教教义到提供私人服务，这种转变促使修道院之外的书写编辑室出现
+
+########## tres-riches-heures (《贝里公爵的豪华时祷书》) [publication] ##########
+  [字段 title_original] 《贝里公爵的豪华时祷书》（Les Très Riches Heures du Duc de Berry）这一杰作 [S1 L123]
+  [字段 publication_year] 1412 至 1416 年间他们创作了《贝里公爵的豪华时祷书》 [S1 L123]
+  [字段 contents] 每个月份的插画中都有一个天文图表，描述星座和月相 [S1 L123]
+  [字段 bibliographic_boundary] 他们没能在去世前完成该著作（图 4.05） [S1 L123]
+  [limit] 正文记创作期 1412—1416，图 4.05 图注记 1485—1489 年，两说并存照录不合并；图注本身排除取证，另记于 limits。
+  --- evd-tres-riches-heures-001 [title_original @ L123] 引文: 《贝里公爵的豪华时祷书》（Les Très Riches Heures du Duc de Berry）这一杰作
+  --- evd-tres-riches-heures-002 [publication_year @ L123] 引文: 1412 至 1416 年间他们创作了《贝里公爵的豪华时祷书》
+  --- evd-tres-riches-heures-003 [contents @ L123] 引文: 每个月份的插画中都有一个天文图表，描述星座和月相
+  --- evd-tres-riches-heures-004 [bibliographic_boundary @ L123] 引文: 他们没能在去世前完成该著作（图 4.05）
+
+########## limbourg-brothers (林堡兄弟) [family] ##########
+  [字段 lineage_origin] 来自荷兰林堡家（Limbourgs）的三兄弟 [S1 L123]
+  [字段 members] 贝里公爵招募了来自荷兰林堡家（Limbourgs）的三兄弟在其书写室工作 [S1 L123]
+  [字段 duration] 1412 至 1416 年间他们创作了 [S1 L123]
+  [limit] 本章未给三人姓名、生卒年与分工；「三兄弟」为其成员计数，不补姓名。
+  --- evd-limbourg-brothers-001 [lineage_origin @ L123] 引文: 来自荷兰林堡家（Limbourgs）的三兄弟
+  --- evd-limbourg-brothers-002 [members @ L123] 引文: 贝里公爵招募了来自荷兰林堡家（Limbourgs）的三兄弟在其书写室工作
+  --- evd-limbourg-brothers-003 [duration @ L123] 引文: 1412 至 1416 年间他们创作了
+
+########## duc-de-berry-scriptorium (贝里公爵书写室) [institution] ##########
+  [字段 official_name] 15 世纪早期法国贝里公爵（Duc du Berry）开办的书写室 [S1 L123]
+  [字段 institution_type] 贝里公爵（Duc du Berry）开办的书写室便是一个很好的例子 [S1 L123]
+  [字段 active_period] 15 世纪早期 [S1 L123]
+  [字段 location] 15 世纪早期法国 [S1 L123]
+  [字段 collections] 来自荷兰林堡家（Limbourgs）的三兄弟在其书写室工作 [S1 L123]
+  [limit] 本章未给地址、规模与存续终点；L118 的「修道院之外的书写编辑室」为同类机构的泛称，本卡只取专指贝里公爵者。
+  --- evd-duc-de-berry-scriptorium-001 [official_name @ L123] 引文: 15 世纪早期法国贝里公爵（Duc du Berry）开办的书写室
+  --- evd-duc-de-berry-scriptorium-002 [institution_type @ L123] 引文: 贝里公爵（Duc du Berry）开办的书写室便是一个很好的例子
+  --- evd-duc-de-berry-scriptorium-003 [active_period @ L123] 引文: 15 世纪早期
+  --- evd-duc-de-berry-scriptorium-004 [location @ L123] 引文: 15 世纪早期法国
+  --- evd-duc-de-berry-scriptorium-005 [collections @ L123] 引文: 来自荷兰林堡家（Limbourgs）的三兄弟在其书写室工作
+
+########## half-uncial (半安色尔字体) [term] ##########
+  [字段 term_original] 半安色尔字体（half-uncial） [S1 L125]
+  [字段 definition] 这种字体在基准线上下有上升和下降的笔触 [S1 L125]
+  [字段 scope_note] 约3世纪左右出现了两种新样式 [S1 L125]
+  [limit] 本章未给字样图版与使用地域；与「安色尔字体」（ch03 已建）为并行两体，不合并。
+  --- evd-half-uncial-001 [term_original @ L125] 引文: 半安色尔字体（half-uncial）
+  --- evd-half-uncial-002 [definition @ L125] 引文: 这种字体在基准线上下有上升和下降的笔触
+  --- evd-half-uncial-003 [scope_note @ L125] 引文: 约3世纪左右出现了两种新样式
+
+########## charlemagne (查理曼大帝) [person] ##########
+  [字段 occupation] 这一字体是在法兰克国王查理曼大帝（Charlemagne）的支持下创造的 [S1 L125]
+  [字段 nationality] 法兰克国王查理曼大帝（Charlemagne） [S1 L125]
+  [字段 contribution_scope] 查理曼大帝推动了一种易读新型字体的发展，旨在取代从罗马时代开始使用的、容易混淆且不易书写的字体 [S1 L125]
+  [字段 birth_death] 查理曼大帝从750到900年这一时期内将中欧国家统一在一个政治联邦下 [S1 L125]
+  [limit] 本章未给生卒年；L125 的「750 到 900 年」为本章所述其统一的时段，非其生卒，故 birth_death 只作时段证据并在此标注口径边界。
+  --- evd-charlemagne-001 [occupation @ L125] 引文: 这一字体是在法兰克国王查理曼大帝（Charlemagne）的支持下创造的
+  --- evd-charlemagne-002 [nationality @ L125] 引文: 法兰克国王查理曼大帝（Charlemagne）
+  --- evd-charlemagne-003 [contribution_scope @ L125] 引文: 查理曼大帝推动了一种易读新型字体的发展，旨在取代从罗马时代开始使用的、容易混淆且不易书写的字体
+  --- evd-charlemagne-004 [birth_death @ L125] 引文: 查理曼大帝从750到900年这一时期内将中欧国家统一在一个政治联邦下
+
+########## kelmscott-press (凯姆斯科特出版社) [institution] ##########
+  [字段 official_name] 他主管的凯姆斯科特（Kelmscott）出版社 [S1 L123]
+  [字段 active_period] 在 19 世纪晚期 [S1 L123]
+  [字段 publishing_roles] 在 19 世纪晚期就从早期设计中吸取了大量养分 [S1 L123]
+  [limit] 本章未给创办年、社址与书目；「19 世纪晚期」照录。
+  --- evd-kelmscott-press-001 [official_name @ L123] 引文: 他主管的凯姆斯科特（Kelmscott）出版社
+  --- evd-kelmscott-press-002 [active_period @ L123] 引文: 在 19 世纪晚期
+  --- evd-kelmscott-press-003 [publishing_roles @ L123] 引文: 在 19 世纪晚期就从早期设计中吸取了大量养分
+
+########## william-morris (威廉·莫里斯) [person] ##########
+  [字段 occupation] 不仅包括工艺美术设计师，如威廉·莫里斯 [S1 L123]
+  [字段 associated_institutions] 凯姆斯科特（Kelmscott）出版社 [S1 L123]
+  [字段 contribution_scope] 从早期设计中吸取了大量养分 [S1 L123]
+  [limit] 本章未给生卒年；L94—L96 处「威廉·莫里斯(William」与「Morris)」被跨行断开，本卡不取该断句，只用 L123 行内完整称呼。
+  --- evd-william-morris-001 [occupation @ L123] 引文: 不仅包括工艺美术设计师，如威廉·莫里斯
+  --- evd-william-morris-002 [associated_institutions @ L123] 引文: 凯姆斯科特（Kelmscott）出版社
+  --- evd-william-morris-003 [contribution_scope @ L123] 引文: 从早期设计中吸取了大量养分
+
+########## illuminated-manuscript-legacy (泥金写本对后世书籍设计的启示) [concept] ##########
+  [字段 thesis] 一些泥金手绘本，如《贝里公爵的豪华时祷书》，也像古腾堡版本的《圣经》一样成为首批印制书的模板 [S1 L123]
+  [字段 influence] 还包括书籍设计师和印刷商，如布鲁斯·罗杰（Bruce Rogers）和波特伦·格罗夫纳·古德休（Bertram Grosvenor Goodhue） [S1 L123]
+  [字段 context] 后者的印刷文本附以手绘装饰，后来人们运用木刻雕版技术将这些装饰物随文本一起印刷 [S1 L123]
+  [limit] 布鲁斯·罗杰与古德休在本章仅此一处列名，无独立陈述，不各建空壳卡，合并于本卡 constitutive 位置取证。
+  --- evd-illuminated-manuscript-legacy-001 [thesis @ L123] 引文: 一些泥金手绘本，如《贝里公爵的豪华时祷书》，也像古腾堡版本的《圣经》一样成为首批印制书的模板
+  --- evd-illuminated-manuscript-legacy-002 [influence @ L123] 引文: 还包括书籍设计师和印刷商，如布鲁斯·罗杰（Bruce Rogers）和波特伦·格罗夫纳·古德休（Bertram Grosvenor Goodhue）
+  --- evd-illuminated-manuscript-legacy-003 [context @ L123] 引文: 后者的印刷文本附以手绘装饰，后来人们运用木刻雕版技术将这些装饰物随文本一起印刷
+
+########## scriptorium-division (缮写室工种分工) [procedure] ##########
+  [字段 action_name] 大部分书籍在修道院的写作室或缮写室（scriptoria）中制作，那里有人员的基本分工 [S1 L112]
+  [字段 process_steps] 除了抄写员——花费大量时间按照预定格式制作手写文本的修士和修女，饰稿员或插图师负责绘制装饰和文本配图 [S1 L112]
+  [字段 outputs] 另外，第三类工种——作家（scrittore），兼有编辑和书稿制作负责人的职责 [S1 L112]
+  [字段 quality_checks] 作家的另一项任务则是排版及指出哪些地方需要添加配图 [S1 L112]
+  [limit] 本章另记「中世纪晚期，女性以作者、抄写员、艺术家或赞助人的身份参与到图书的编撰过程中」（L116），仅此一句无第二处支撑，故不另立女性参与专卡，在此如实登记为待补缺口。
+  --- evd-scriptorium-division-001 [action_name @ L112] 引文: 大部分书籍在修道院的写作室或缮写室（scriptoria）中制作，那里有人员的基本分工
+  --- evd-scriptorium-division-002 [process_steps @ L112] 引文: 除了抄写员——花费大量时间按照预定格式制作手写文本的修士和修女，饰稿员或插图师负责绘制装饰和文本配图
+  --- evd-scriptorium-division-003 [outputs @ L112] 引文: 另外，第三类工种——作家（scrittore），兼有编辑和书稿制作负责人的职责
+  --- evd-scriptorium-division-004 [quality_checks @ L112] 引文: 作家的另一项任务则是排版及指出哪些地方需要添加配图
+
+########## gothic-inspiration-modern (大教堂营造对现代设计的影响) [concept] ##########
+  [字段 thesis] 作为德国包豪斯的第一位代表人物，格罗皮乌斯在学院宣言中把教堂视作匠人间为了崇高的目标合作的典范 [S1 L96]
+  [字段 influence] 该管理技巧对未来大型项目设计团队的管理具有重要贡献 [S1 L96]
+  [字段 context] 匠人会感到强烈的使命感，这一点在为民间客户雕刻、制作家具或其他装饰物件的过程中无法感受到 [S1 L96]
+  [limit] L94—L96 的「威廉·莫里斯(William」/「Morris) 和沃尔特·格罗皮乌斯 (Walter Gropius)」为跨行断开，不拼接复原；本卡只取 L96 行内完整句。
+  --- evd-gothic-inspiration-modern-001 [thesis @ L96] 引文: 作为德国包豪斯的第一位代表人物，格罗皮乌斯在学院宣言中把教堂视作匠人间为了崇高的目标合作的典范
+  --- evd-gothic-inspiration-modern-002 [influence @ L96] 引文: 该管理技巧对未来大型项目设计团队的管理具有重要贡献
+  --- evd-gothic-inspiration-modern-003 [context @ L96] 引文: 匠人会感到强烈的使命感，这一点在为民间客户雕刻、制作家具或其他装饰物件的过程中无法感受到
+
+########## inn-signs (客栈招牌) [concept] ##########
+  [字段 thesis] 客栈老板参考了名门贵族开设的客栈带有家徽标志的做法 [S1 L135]
+  [字段 context] 因此，有些客栈取名为红色狮子（the Red Lion）、绿色的龙（the Green Dragon）或国王的力量（the King's Arms） [S1 L135]
+  [字段 evolution] 由于使用的标志逐渐远离其原意，这些标志指称的机构名称和标志形象也愈发多样 [S1 L135]
+  [limit] 本章未给具体客栈的地址与年代；标志绘制者的姓名未给，只记「数量不多的标志绘制者需要承接和创作整个城镇中的所有标志」。
+  --- evd-inn-signs-001 [thesis @ L135] 引文: 客栈老板参考了名门贵族开设的客栈带有家徽标志的做法
+  --- evd-inn-signs-002 [context @ L135] 引文: 因此，有些客栈取名为红色狮子（the Red Lion）、绿色的龙（the Green Dragon）或国王的力量（the King's Arms）
+  --- evd-inn-signs-003 [evolution @ L135] 引文: 由于使用的标志逐渐远离其原意，这些标志指称的机构名称和标志形象也愈发多样
+
+########## muhammad (穆罕默德) [person] ##########
+  [字段 occupation] 世界主要宗教之一的伊斯兰教创始人是先知穆罕默德（Muhammad） [S1 L141]
+  [字段 contribution_scope] 他于610年昭示了宗教经典《古兰经》(Koran) [S1 L141]
+  [字段 representative_works] 穆罕默德启示录以阿拉伯语记载，随后阿拉伯语成为伊斯兰教的正式语言 [S1 L141]
+  [limit] 本章未给生卒年与出生地；「610 年」为昭示之年，不作生卒使用。
+  --- evd-muhammad-001 [occupation @ L141] 引文: 世界主要宗教之一的伊斯兰教创始人是先知穆罕默德（Muhammad）
+  --- evd-muhammad-002 [contribution_scope @ L141] 引文: 他于610年昭示了宗教经典《古兰经》(Koran)
+  --- evd-muhammad-003 [representative_works @ L141] 引文: 穆罕默德启示录以阿拉伯语记载，随后阿拉伯语成为伊斯兰教的正式语言
+
+########## koran (《古兰经》) [publication] ##########
+  [字段 title_original] 宗教经典《古兰经》(Koran) [S1 L141]
+  [字段 publication_year] 他于610年昭示了 [S1 L141]
+  [字段 contents] 随后阿拉伯语成为伊斯兰教的正式语言 [S1 L141]
+  [字段 bibliographic_boundary] 抄写员最初将《古兰经》抄在用动物毛皮制成的皮纸上 [S1 L149]
+  [limit] 本章未给卷次、章数与定本年代；「610 年昭示」照录为宗教纪年表述，不作成书年。
+  --- evd-koran-001 [title_original @ L141] 引文: 宗教经典《古兰经》(Koran)
+  --- evd-koran-002 [publication_year @ L141] 引文: 他于610年昭示了
+  --- evd-koran-003 [contents @ L141] 引文: 随后阿拉伯语成为伊斯兰教的正式语言
+  --- evd-koran-004 [bibliographic_boundary @ L149] 引文: 抄写员最初将《古兰经》抄在用动物毛皮制成的皮纸上
+
+########## kufic (库法体) [term] ##########
+  [字段 term_original] 最初的字体被称为库法体（Kufic，因库法城得名，位于现今伊拉克地区） [S1 L151]
+  [字段 definition] 其行笔刚劲有力、棱角突出 [S1 L151]
+  [字段 scope_note] 并作为建筑碑文字体被广泛使用 [S1 L151]
+  [字段 related_terms] 同时，它也是最早被用于书写《古兰经》书稿的字体 [S1 L151]
+  [limit] 本章未给字样图版与分期；得名城「库法」照录为现今伊拉克地区。
+  --- evd-kufic-001 [term_original @ L151] 引文: 最初的字体被称为库法体（Kufic，因库法城得名，位于现今伊拉克地区）
+  --- evd-kufic-002 [definition @ L151] 引文: 其行笔刚劲有力、棱角突出
+  --- evd-kufic-003 [scope_note @ L151] 引文: 并作为建筑碑文字体被广泛使用
+  --- evd-kufic-004 [related_terms @ L151] 引文: 同时，它也是最早被用于书写《古兰经》书稿的字体
+
+########## ibn-muqlah (伊本·穆格莱) [person] ##########
+  [字段 birth_death] 伊本·穆格莱（Ibn Muqlah，约885—940年） [S1 L151]
+  [字段 occupation] 作为阿拉伯三大书法家之首的伊本·穆格莱 [S1 L151]
+  [字段 contribution_scope] 他建立了一套有序且通用的规则来替代更私人化的书法风格 [S1 L151]
+  [字段 representative_works] 编撰了六种行草风格书写字体，史称“六种笔法”（al aqlam al-sitta） [S1 L151]
+  [limit] 生卒年为本章所给「约」值；本章明言「他并没有发明新字体，而是创造了抄写现存手稿的方法」，照录不抬为字体发明者。
+  --- evd-ibn-muqlah-001 [birth_death @ L151] 引文: 伊本·穆格莱（Ibn Muqlah，约885—940年）
+  --- evd-ibn-muqlah-002 [occupation @ L151] 引文: 作为阿拉伯三大书法家之首的伊本·穆格莱
+  --- evd-ibn-muqlah-003 [contribution_scope @ L151] 引文: 他建立了一套有序且通用的规则来替代更私人化的书法风格
+  --- evd-ibn-muqlah-004 [representative_works @ L151] 引文: 编撰了六种行草风格书写字体，史称“六种笔法”（al aqlam al-sitta）
+
+########## six-pens (六种笔法) [term] ##########
+  [字段 term_original] 史称“六种笔法”（al aqlam al-sitta） [S1 L151]
+  [字段 definition] 编撰了六种行草风格书写字体 [S1 L151]
+  [字段 broader_terms] 他的六种基本书写风格都受制于同一标准，而这一标准一直延续到现在 [S1 L151]
+  [limit] 本章未逐一列出六体名称；不据「六」字补名。
+  --- evd-six-pens-001 [term_original @ L151] 引文: 史称“六种笔法”（al aqlam al-sitta）
+  --- evd-six-pens-002 [definition @ L151] 引文: 编撰了六种行草风格书写字体
+  --- evd-six-pens-003 [broader_terms @ L151] 引文: 他的六种基本书写风格都受制于同一标准，而这一标准一直延续到现在
+
+########## ibn-al-bawwab (伊本·巴瓦卜) [person] ##########
+  [字段 birth_death] 伊本·巴瓦卜（Ibn al-Bawwab）的挑战（10世纪—1022年） [S1 L153]
+  [字段 occupation] 伊本·巴瓦卜将高贵和典雅的笔触融入阿拉伯书法中 [S1 L153]
+  [字段 contribution_scope] 这要归功于学者体（muhaqqaq）和雷哈尼体（rayhan）的发明 [S1 L153]
+  [字段 education] 这是一位曾跟随伊本·巴瓦卜学习的杰出女性书法家 [S1 L153]
+  [limit] 生卒只见卒年 1022 与「10 世纪」起，照录不全补；education 一条为反向证据（本特·艾巴瑞从学于他），入卡时按反向关系读。
+  --- evd-ibn-al-bawwab-001 [birth_death @ L153] 引文: 伊本·巴瓦卜（Ibn al-Bawwab）的挑战（10世纪—1022年）
+  --- evd-ibn-al-bawwab-002 [occupation @ L153] 引文: 伊本·巴瓦卜将高贵和典雅的笔触融入阿拉伯书法中
+  --- evd-ibn-al-bawwab-003 [contribution_scope @ L153] 引文: 这要归功于学者体（muhaqqaq）和雷哈尼体（rayhan）的发明
+  --- evd-ibn-al-bawwab-004 [education @ L153] 引文: 这是一位曾跟随伊本·巴瓦卜学习的杰出女性书法家
+
+########## yaqut-al-mustasimi (雅古特·穆斯泰阿绥米) [person] ##########
+  [字段 birth_death] 雅古特·穆斯泰阿绥米（Yaqut al-Mustasimi，13世纪早期—1298年） [S1 L153]
+  [字段 occupation] 雅古特·穆斯泰阿绥米通常被称为书法家“苏丹” [S1 L153]
+  [字段 contribution_scope] 他在遵循伊本·穆格莱的几何原理和伊本·巴瓦卜的优雅美学的基础上，对书写工具进行了改良 [S1 L153]
+  [字段 representative_works] 直到今天，他的书法作品也被认为是重要的书写风格模版 [S1 L153]
+  [limit] 本章未给供职机构；其改良对象为「盖兰（qalam，译者注：伊斯兰书法使用的蘸水笔）或书法笔的笔尖」，该器物本章仅此一句，不另立器物卡。
+  --- evd-yaqut-al-mustasimi-001 [birth_death @ L153] 引文: 雅古特·穆斯泰阿绥米（Yaqut al-Mustasimi，13世纪早期—1298年）
+  --- evd-yaqut-al-mustasimi-002 [occupation @ L153] 引文: 雅古特·穆斯泰阿绥米通常被称为书法家“苏丹”
+  --- evd-yaqut-al-mustasimi-003 [contribution_scope @ L153] 引文: 他在遵循伊本·穆格莱的几何原理和伊本·巴瓦卜的优雅美学的基础上，对书写工具进行了改良
+  --- evd-yaqut-al-mustasimi-004 [representative_works @ L153] 引文: 直到今天，他的书法作品也被认为是重要的书写风格模版
+
+########## bint-al-ibari (本特·艾巴瑞) [person] ##########
+  [字段 birth_death] 本特·艾巴瑞（Bint Al-‘Ibari，？—1178年） [S1 L153]
+  [字段 occupation] 杰出女性书法家 [S1 L153]
+  [字段 education] 曾跟随伊本·巴瓦卜学习 [S1 L153]
+  [字段 representative_works] 据说其《古兰经》抄写复本达数千卷 [S1 L153]
+  [limit] 生年本章作「？」，照录不补；抄本「数千卷」本章冠以「据说」，为传闻性数量，不作精确计数。
+  --- evd-bint-al-ibari-001 [birth_death @ L153] 引文: 本特·艾巴瑞（Bint Al-‘Ibari，？—1178年）
+  --- evd-bint-al-ibari-002 [occupation @ L153] 引文: 杰出女性书法家
+  --- evd-bint-al-ibari-003 [education @ L153] 引文: 曾跟随伊本·巴瓦卜学习
+  --- evd-bint-al-ibari-004 [representative_works @ L153] 引文: 据说其《古兰经》抄写复本达数千卷
+
+########## muhaqqaq-rayhan (学者体与雷哈尼体) [term] ##########
+  [字段 term_original] 学者体（muhaqqaq）和雷哈尼体（rayhan） [S1 L153]
+  [字段 definition] 学者体（muhaqqaq）和雷哈尼体（rayhan）的发明 [S1 L153]
+  [字段 scope_note] 前者通常被用于抄写《古兰经》 [S1 L153]
+  [limit] 本章未分别定义两体笔法；「前者」指学者体，照录其指代关系。
+  --- evd-muhaqqaq-rayhan-001 [term_original @ L153] 引文: 学者体（muhaqqaq）和雷哈尼体（rayhan）
+  --- evd-muhaqqaq-rayhan-002 [definition @ L153] 引文: 学者体（muhaqqaq）和雷哈尼体（rayhan）的发明
+  --- evd-muhaqqaq-rayhan-003 [scope_note @ L153] 引文: 前者通常被用于抄写《古兰经》
+
+########## abu-bakr-sadiq (艾布·伯克尔（萨迪克）) [person] ##########
+  [字段 birth_death] 艾布·伯克尔（Abu Bakr，生卒年不详） [S1 L155]
+  [字段 occupation] 人称“萨迪克”（Sandal，译者注：忠贞者）的艾布·伯克尔（Abu Bakr，生卒年不详） [S1 L155]
+  [字段 contribution_scope] 所做的几何及植物图案装饰在丰富性及复杂度方面都达到了较高水平 [S1 L155]
+  [limit] 本章明言生卒年不详，照录不补；「萨迪克」为称号，与姓名并存，不合并改写。
+  --- evd-abu-bakr-sadiq-001 [birth_death @ L155] 引文: 艾布·伯克尔（Abu Bakr，生卒年不详）
+  --- evd-abu-bakr-sadiq-002 [occupation @ L155] 引文: 人称“萨迪克”（Sandal，译者注：忠贞者）的艾布·伯克尔（Abu Bakr，生卒年不详）
+  --- evd-abu-bakr-sadiq-003 [contribution_scope @ L155] 引文: 所做的几何及植物图案装饰在丰富性及复杂度方面都达到了较高水平
+
+########## kamal-behzad (卡马尔·博扎德) [person] ##########
+  [字段 birth_death] 卡马尔·博扎德（Kamal ud-DinBehzad, 1450—1535 年） [S1 L155]
+  [字段 occupation] 赫拉特学院最著名的艺术家是卡马尔·博扎德（Kamal ud-DinBehzad, 1450—1535 年） [S1 L155]
+  [字段 contribution_scope] 他在袖珍画中加入现实主义元素，并对后世袖珍画家产生了重要影响 [S1 L160]
+  [limit] 原文姓名连写作「Kamal ud-DinBehzad」（无空格），照录不改拼；L160 承接 L157—L159 的图片区，两句分属两处行号。
+  --- evd-kamal-behzad-001 [birth_death @ L155] 引文: 卡马尔·博扎德（Kamal ud-DinBehzad, 1450—1535 年）
+  --- evd-kamal-behzad-002 [occupation @ L155] 引文: 赫拉特学院最著名的艺术家是卡马尔·博扎德（Kamal ud-DinBehzad, 1450—1535 年）
+  --- evd-kamal-behzad-003 [contribution_scope @ L160] 引文: 他在袖珍画中加入现实主义元素，并对后世袖珍画家产生了重要影响
+
+########## herat-academy (赫拉特书法与袖珍画学院) [institution] ##########
+  [字段 official_name] 一所著名的书法和袖珍画学院 [S1 L155]
+  [字段 institution_type] 书法和袖珍画学院 [S1 L155]
+  [字段 active_period] 从14世纪晚期到16世纪早期 [S1 L155]
+  [字段 location] 在呼罗珊（Khurasan，在现今伊朗）的赫拉特建立 [S1 L155]
+  [字段 collections] 伊斯兰教袖珍画绘制在诗歌集而非宗教手稿上，描绘了日常生活场景 [S1 L155]
+  [limit] 本章未给学院章程与师承谱系；「呼罗珊」照录其现今所属为伊朗。
+  --- evd-herat-academy-001 [official_name @ L155] 引文: 一所著名的书法和袖珍画学院
+  --- evd-herat-academy-002 [institution_type @ L155] 引文: 书法和袖珍画学院
+  --- evd-herat-academy-003 [active_period @ L155] 引文: 从14世纪晚期到16世纪早期
+  --- evd-herat-academy-004 [location @ L155] 引文: 在呼罗珊（Khurasan，在现今伊朗）的赫拉特建立
+  --- evd-herat-academy-005 [collections @ L155] 引文: 伊斯兰教袖珍画绘制在诗歌集而非宗教手稿上，描绘了日常生活场景
+
+########## arabic-script-system (阿拉伯语书写体系) [term] ##########
+  [字段 term_original] 阿拉伯语有着视觉丰富的书写体系 [S1 L141]
+  [字段 definition] 其中包含由粗硬直线和曲线组成的字母 [S1 L141]
+  [字段 scope_note] 阿拉伯语的书写源自阿拉姆语字母表 [S1 L141]
+  [字段 broader_terms] 该字母表于公元前850年左右出现在现今的叙利亚地区 [S1 L141]
+  [limit] 本章未给字母数与音位对应表；「公元前 850 年左右」为其源字母表的出现年，非阿拉伯书体成形年。
+  --- evd-arabic-script-system-001 [term_original @ L141] 引文: 阿拉伯语有着视觉丰富的书写体系
+  --- evd-arabic-script-system-002 [definition @ L141] 引文: 其中包含由粗硬直线和曲线组成的字母
+  --- evd-arabic-script-system-003 [scope_note @ L141] 引文: 阿拉伯语的书写源自阿拉姆语字母表
+  --- evd-arabic-script-system-004 [broader_terms @ L141] 引文: 该字母表于公元前850年左右出现在现今的叙利亚地区
+
+########## islamic-calligraphy-status (书法家的宗教地位) [concept] ##########
+  [字段 thesis] 书法家对穆斯林来说是一种神圣的职业 [S1 L145]
+  [字段 context] 它的起源同穆罕默德获得《古兰经》联系在一起 [S1 L145]
+  [字段 evolution] 因此，相比其他艺术家，包括部分女性在内的书法家群体在伊斯兰社会中享有崇高的社会地位 [S1 L145]
+  [limit] 本章未给具体书家品秩与俸给记录；「包括部分女性在内」照录，不据此推断性别比例。
+  --- evd-islamic-calligraphy-status-001 [thesis @ L145] 引文: 书法家对穆斯林来说是一种神圣的职业
+  --- evd-islamic-calligraphy-status-002 [context @ L145] 引文: 它的起源同穆罕默德获得《古兰经》联系在一起
+  --- evd-islamic-calligraphy-status-003 [evolution @ L145] 引文: 因此，相比其他艺术家，包括部分女性在内的书法家群体在伊斯兰社会中享有崇高的社会地位
+
+########## calligrapher-training (书法学徒训练) [procedure] ##########
+  [字段 action_name] 学徒书写员会被传授关于墨和颜料的神秘配比 [S1 L147]
+  [字段 process_steps] 他们还需要学习如何端坐及呼吸，以便更好地掌握书写工具 [S1 L147]
+  [字段 outputs] 他们还要学习与阿拉伯字母相关的文学经典和数字符号 [S1 L147]
+  [limit] 本章未给学徒年限与考核方式；「神秘配比」为本书措辞，照录不释为具体配方。
+  --- evd-calligrapher-training-001 [action_name @ L147] 引文: 学徒书写员会被传授关于墨和颜料的神秘配比
+  --- evd-calligrapher-training-002 [process_steps @ L147] 引文: 他们还需要学习如何端坐及呼吸，以便更好地掌握书写工具
+  --- evd-calligrapher-training-003 [outputs @ L147] 引文: 他们还要学习与阿拉伯字母相关的文学经典和数字符号
+
+########## calligraphy-on-objects (建筑与器物上的书法铭文) [concept] ##########
+  [字段 thesis] 许多书法家也精通建筑物铭文设计 [S1 L162]
+  [字段 context] 这时他们需要考虑工匠在硬质材料，如石头、砖块、陶瓷或泥灰上做工的需要 [S1 L162]
+  [字段 constitutive_terms] 书法铭文还出现在各种物件上，如瓷砖、清真寺灯具、铜笔盒、木质墓门甚至钢剑刃上 [S1 L162]
+  [limit] 本章未给具体建筑与器物实例的年代与藏地；所列器物为「等」式列举，不补足。
+  --- evd-calligraphy-on-objects-001 [thesis @ L162] 引文: 许多书法家也精通建筑物铭文设计
+  --- evd-calligraphy-on-objects-002 [context @ L162] 引文: 这时他们需要考虑工匠在硬质材料，如石头、砖块、陶瓷或泥灰上做工的需要
+  --- evd-calligraphy-on-objects-003 [constitutive_terms @ L162] 引文: 书法铭文还出现在各种物件上，如瓷砖、清真寺灯具、铜笔盒、木质墓门甚至钢剑刃上
+
+########## shazi (沙兹) [person] ##########
+  [字段 birth_death] 沙兹（Shazi，生卒年不详） [S1 L166]
+  [字段 occupation] 艺术家沙兹（Shazi，生卒年不详）也在盒子上签名并注有日期 [S1 L166]
+  [字段 contribution_scope] 从而成为伊斯兰装饰艺术署名的第一人 [S1 L166]
+  [limit] 本章明言生卒年不详，照录不补；未给地域与作坊。
+  --- evd-shazi-001 [birth_death @ L166] 引文: 沙兹（Shazi，生卒年不详）
+  --- evd-shazi-002 [occupation @ L166] 引文: 艺术家沙兹（Shazi，生卒年不详）也在盒子上签名并注有日期
+  --- evd-shazi-003 [contribution_scope @ L166] 引文: 从而成为伊斯兰装饰艺术署名的第一人
+
+########## islamic-metal-pen-box (伊斯兰金属笔盒) [work] ##########
+  [字段 title_original] 例如13世纪出自波斯或阿富汗的金属笔盒 [S1 L166]
+  [字段 creator] 也在盒子上签名并注有日期 [S1 L166]
+  [字段 year] 例如13世纪 [S1 L166]
+  [字段 visual_features] 其内部绘有用库法体书写的、装饰形式统一的赞颂所有者的短句 [S1 L166]
+  [limit] 本章未给尺寸与今藏地；「波斯或阿富汗」为产地的未定选项，照录不选定其一。
+  --- evd-islamic-metal-pen-box-001 [title_original @ L166] 引文: 例如13世纪出自波斯或阿富汗的金属笔盒
+  --- evd-islamic-metal-pen-box-002 [creator @ L166] 引文: 也在盒子上签名并注有日期
+  --- evd-islamic-metal-pen-box-003 [year @ L166] 引文: 例如13世纪
+  --- evd-islamic-metal-pen-box-004 [visual_features @ L166] 引文: 其内部绘有用库法体书写的、装饰形式统一的赞颂所有者的短句
+
+########## albarello (阿尔巴雷洛罐) [work] ##########
+  [字段 title_original] 其典型作品是药罐（albarello，译者注：阿尔巴雷洛罐） [S1 L176]
+  [字段 what_it_encodes] 这最初是一种药店用来装药膏和草药的马略卡陶罐（majolica） [S1 L176]
+  [字段 visual_features] 摩尔陶罐造型极其饱满，但仅采用阿拉伯书法进行装饰 [S1 L176]
+  [limit] 本章未给高度与窑口；意大利样式的装饰差异本章另述，与本卡的摩尔样式并列而非同一。
+  --- evd-albarello-001 [title_original @ L176] 引文: 其典型作品是药罐（albarello，译者注：阿尔巴雷洛罐）
+  --- evd-albarello-002 [what_it_encodes @ L176] 引文: 这最初是一种药店用来装药膏和草药的马略卡陶罐（majolica）
+  --- evd-albarello-003 [visual_features @ L176] 引文: 摩尔陶罐造型极其饱满，但仅采用阿拉伯书法进行装饰
+
+########## lustreware (光瓷) [term] ##########
+  [字段 term_original] 称作“光瓷” [S1 L172]
+  [字段 definition] 表面有金属光泽的釉瓷可以产生虹彩效果 [S1 L172]
+  [字段 scope_note] 它在9世纪后十分流行 [S1 L172]
+  [limit] 本章未给釉料配方与产地分布；「9 世纪后」为流行起点，非发明年。
+  --- evd-lustreware-001 [term_original @ L172] 引文: 称作“光瓷”
+  --- evd-lustreware-002 [definition @ L172] 引文: 表面有金属光泽的釉瓷可以产生虹彩效果
+  --- evd-lustreware-003 [scope_note @ L172] 引文: 它在9世纪后十分流行
+
+########## epigraphic-ware (铭文器) [term] ##########
+  [字段 term_original] 史称“铭文器”（epigraphic ware） [S1 L172]
+  [字段 definition] 用阿拉伯铭文进行装饰的陶器风格特征鲜明 [S1 L172]
+  [字段 scope_note] 在9世纪到11世纪 [S1 L172]
+  [limit] 本章未给器形与代表藏品；与光瓷为并行两类，不合并。
+  --- evd-epigraphic-ware-001 [term_original @ L172] 引文: 史称“铭文器”（epigraphic ware）
+  --- evd-epigraphic-ware-002 [definition @ L172] 引文: 用阿拉伯铭文进行装饰的陶器风格特征鲜明
+  --- evd-epigraphic-ware-003 [scope_note @ L172] 引文: 在9世纪到11世纪
+
+########## fritware (彩釉) [term] ##########
+  [字段 term_original] 引入一种被称为“彩釉”的新型釉料 [S1 L174]
+  [字段 definition] 彩釉由一种覆盖碱釉的硬白膏体制成 [S1 L174]
+  [字段 scope_note] 容易与其亮色相互协调 [S1 L174]
+  [limit] 本章未给烧成温度与化学组成；「硬白膏体」为本书措辞，不作胎土定名。
+  --- evd-fritware-001 [term_original @ L174] 引文: 引入一种被称为“彩釉”的新型釉料
+  --- evd-fritware-002 [definition @ L174] 引文: 彩釉由一种覆盖碱釉的硬白膏体制成
+  --- evd-fritware-003 [scope_note @ L174] 引文: 容易与其亮色相互协调
+
+########## seljuk-dynasty (塞尔柱王朝) [polity] ##########
+  [字段 polity_name] 从11世纪到13世纪的塞尔柱（Seljuk）统治时期 [S1 L166]
+  [字段 period] 塞尔柱帝国（1040—1157年） [S1 L172]
+  [字段 territory] 统治区域包含波斯、伊拉克、叙利亚、巴勒斯坦、安纳托利亚以及小亚细亚穆斯林地区 [S1 L174]
+  [字段 historiographic_note] 也被称为伊斯兰艺术的黄金时代 [S1 L166]
+  [字段 craft_organization] 王朝吸引了这些地区的匠人和陶工，他们为陶瓷业带来了新的灵感 [S1 L174]
+  [limit] L166 记「11 世纪到 13 世纪」，L172 记「1040—1157 年」，两说并存照录不合并。
+  --- evd-seljuk-dynasty-001 [polity_name @ L166] 引文: 从11世纪到13世纪的塞尔柱（Seljuk）统治时期
+  --- evd-seljuk-dynasty-002 [period @ L172] 引文: 塞尔柱帝国（1040—1157年）
+  --- evd-seljuk-dynasty-003 [territory @ L174] 引文: 统治区域包含波斯、伊拉克、叙利亚、巴勒斯坦、安纳托利亚以及小亚细亚穆斯林地区
+  --- evd-seljuk-dynasty-004 [historiographic_note @ L166] 引文: 也被称为伊斯兰艺术的黄金时代
+  --- evd-seljuk-dynasty-005 [craft_organization @ L174] 引文: 王朝吸引了这些地区的匠人和陶工，他们为陶瓷业带来了新的灵感
+
+########## abbasid-dynasty (阿拔斯王朝) [polity] ##########
+  [字段 polity_name] 阿拔斯王朝（the Abassid dynasty） [S1 L172]
+  [字段 period] 750至1258年 [S1 L172]
+  [字段 economic_basis] 同中国进行了大量贸易，这毫无疑问使其在一定程度上受到中国陶瓷的影响 [S1 L172]
+  [字段 capital_or_centers] 850年，巴格达哈里发委任他们编著了包含大量插图的《精巧装置之书》（Book of Ingenious Devices） [S1 L182]
+  [limit] 本章未给行政制度与疆域图；「塞尔柱帝国（1040—1157 年）的阿拔斯王朝」为本章的从属表述，照录其原句关系。
+  --- evd-abbasid-dynasty-001 [polity_name @ L172] 引文: 阿拔斯王朝（the Abassid dynasty）
+  --- evd-abbasid-dynasty-002 [period @ L172] 引文: 750至1258年
+  --- evd-abbasid-dynasty-003 [economic_basis @ L172] 引文: 同中国进行了大量贸易，这毫无疑问使其在一定程度上受到中国陶瓷的影响
+  --- evd-abbasid-dynasty-004 [capital_or_centers @ L182] 引文: 850年，巴格达哈里发委任他们编著了包含大量插图的《精巧装置之书》（Book of Ingenious Devices）
+
+########## banu-musa (巴努·穆萨兄弟) [family] ##########
+  [字段 members] 巴努·穆萨兄弟——贾法尔·穆罕默德·伊本·穆萨伊本·夏奇拉（Jafar Muhammad ibn Musa ibn Shakir,约803—873年）、艾哈迈德·伊本·穆萨伊本·夏奇拉（Ahmad ibn Musa ibn Shakir,803—873年） [S1 L180]
+  [字段 duration] 9世纪的巴努·穆萨兄弟 [S1 L180]
+  [字段 lineage_origin] 他们收集了希腊、中国、印度及波斯早期数学家、科学家和工程师创作的文本 [S1 L182]
+  [limit] 本章未给父名谱系与任职；三人姓名原文为阿拉伯语转写，照录不改拼；「奥哈桑」为本书译名。
+  --- evd-banu-musa-001 [members @ L180] 引文: 巴努·穆萨兄弟——贾法尔·穆罕默德·伊本·穆萨伊本·夏奇拉（Jafar Muhammad ibn Musa ibn Shakir,约803—873年）、艾哈迈德·伊本·穆萨伊本·夏奇拉（Ahmad ibn Musa ibn Shakir,803—873年）
+  --- evd-banu-musa-002 [duration @ L180] 引文: 9世纪的巴努·穆萨兄弟
+  --- evd-banu-musa-003 [lineage_origin @ L182] 引文: 他们收集了希腊、中国、印度及波斯早期数学家、科学家和工程师创作的文本
+
+########## conical-valve (锥形阀) [term] ##########
+  [字段 term_original] 人类历史上首次有记载的锥形阀作为控制装置 [S1 L184]
+  [字段 definition] 应用人类历史上首次有记载的锥形阀作为控制装置 [S1 L184]
+  [字段 scope_note] 为了实现这一效果，他们需要精通空气静力学和液体静力压 [S1 L184]
+  [limit] 「首次有记载」为本章判断，照录；未给阀体尺寸与图样。
+  --- evd-conical-valve-001 [term_original @ L184] 引文: 人类历史上首次有记载的锥形阀作为控制装置
+  --- evd-conical-valve-002 [definition @ L184] 引文: 应用人类历史上首次有记载的锥形阀作为控制装置
+  --- evd-conical-valve-003 [scope_note @ L184] 引文: 为了实现这一效果，他们需要精通空气静力学和液体静力压
+
+########## automatic-fountain (自动喷水器) [work] ##########
+  [字段 title_original] 《精巧装置之书》描述了许多自动喷水器，而此前希腊先辈很少关注这些 [S1 L186]
+  [字段 creator] 兄弟几人还预想了首个风力驱动的喷泉 [S1 L186]
+  [字段 what_it_encodes] 其中一个喷水器可以交替喷出盾形或百合花形的水流 [S1 L186]
+  [字段 visual_features] 而其拥有两个喷头的改良喷水器可以调节水从单一喷口喷出或者以盾牌的形状喷出 [S1 L186]
+  [limit] 本章未给实物存世情况；「首个」为本章对风力驱动喷泉的判断，照录。
+  --- evd-automatic-fountain-001 [title_original @ L186] 引文: 《精巧装置之书》描述了许多自动喷水器，而此前希腊先辈很少关注这些
+  --- evd-automatic-fountain-002 [creator @ L186] 引文: 兄弟几人还预想了首个风力驱动的喷泉
+  --- evd-automatic-fountain-003 [what_it_encodes @ L186] 引文: 其中一个喷水器可以交替喷出盾形或百合花形的水流
+  --- evd-automatic-fountain-004 [visual_features @ L186] 引文: 而其拥有两个喷头的改良喷水器可以调节水从单一喷口喷出或者以盾牌的形状喷出
+
+########## hydraulic-organ (水力风琴) [work] ##########
+  [字段 title_original] 一种是水力驱动的风琴 [S1 L188]
+  [字段 creator] 巴努·穆萨兄弟还构思了一些乐器 [S1 L188]
+  [字段 what_it_encodes] 通过升起的针脚在不同气缸间进行转换来演奏 [S1 L188]
+  [字段 format] 直到19世纪晚期，这还是最基本的机械奏乐方式 [S1 L188]
+  [limit] 本章未给音域与管数；「直到 19 世纪晚期」为本章所述其机制沿用的下界。
+  --- evd-hydraulic-organ-001 [title_original @ L188] 引文: 一种是水力驱动的风琴
+  --- evd-hydraulic-organ-002 [creator @ L188] 引文: 巴努·穆萨兄弟还构思了一些乐器
+  --- evd-hydraulic-organ-003 [what_it_encodes @ L188] 引文: 通过升起的针脚在不同气缸间进行转换来演奏
+  --- evd-hydraulic-organ-004 [format @ L188] 引文: 直到19世纪晚期，这还是最基本的机械奏乐方式
+
+########## automatic-flute (自动长笛) [work] ##########
+  [字段 title_original] 另一种是通过蒸汽产生声音的自动长笛 [S1 L188]
+  [字段 creator] 一些乐器 [S1 L188]
+  [字段 what_it_encodes] 音乐家能够通过调节设备来发出不同的音调 [S1 L188]
+  [limit] 本章未给构造与图样；与水力风琴为同段并列的两器，不合并。
+  --- evd-automatic-flute-001 [title_original @ L188] 引文: 另一种是通过蒸汽产生声音的自动长笛
+  --- evd-automatic-flute-002 [creator @ L188] 引文: 一些乐器
+  --- evd-automatic-flute-003 [what_it_encodes @ L188] 引文: 音乐家能够通过调节设备来发出不同的音调
+
+########## castle-clock (城堡水钟) [work] ##########
+  [字段 title_original] 水钟是最实用的装置之一，尤其是城堡时钟 [S1 L202]
+  [字段 creator] 作者艾尔·加扎利（al-Jazari, 1136—1206年） [S1 L198]
+  [字段 what_it_encodes] 它显示了十二宫、太阳及月亮的运行轨道 [S1 L202]
+  [字段 visual_features] 并且还有一个新月状尖头指针，它可以穿过顶部的闸门，使得包含人像的暗门每个小时自动开关一次 [S1 L202]
+  [字段 format] 白天和夜晚的时长可以人工设定，当凸轮轴移动杠杆时，五个乐师自动会演奏音乐（图4.08） [S1 L202]
+  [limit] L202 的「（图 4.08）」为图注指向，图注行本身排除取证；未给钟体尺寸与今藏地。
+  --- evd-castle-clock-001 [title_original @ L202] 引文: 水钟是最实用的装置之一，尤其是城堡时钟
+  --- evd-castle-clock-002 [creator @ L198] 引文: 作者艾尔·加扎利（al-Jazari, 1136—1206年）
+  --- evd-castle-clock-003 [what_it_encodes @ L202] 引文: 它显示了十二宫、太阳及月亮的运行轨道
+  --- evd-castle-clock-004 [visual_features @ L202] 引文: 并且还有一个新月状尖头指针，它可以穿过顶部的闸门，使得包含人像的暗门每个小时自动开关一次
+  --- evd-castle-clock-005 [format @ L202] 引文: 白天和夜晚的时长可以人工设定，当凸轮轴移动杠杆时，五个乐师自动会演奏音乐（图4.08）
+
+########## norman-rubin (诺曼·鲁宾) [person] ##########
+  [字段 occupation] 正如诺曼·鲁宾（Norman A. Rubin）提到的，金属器制造通常有一种家族传统 [S1 L168]
+  [字段 contribution_scope] 金属器制造通常有一种家族传统 [S1 L168]
+  [字段 representative_works] 《伊斯兰金工》（“Islamic Metalwork”） [S1 L208]
+  [limit] 本章未给生卒年与任职；L208 作「Norman Rubin」、L168 作「Norman A. Rubin」，两式照录。
+  --- evd-norman-rubin-001 [occupation @ L168] 引文: 正如诺曼·鲁宾（Norman A. Rubin）提到的，金属器制造通常有一种家族传统
+  --- evd-norman-rubin-002 [contribution_scope @ L168] 引文: 金属器制造通常有一种家族传统
+  --- evd-norman-rubin-003 [representative_works @ L208] 引文: 《伊斯兰金工》（“Islamic Metalwork”）
+
+########## jazari-device-classes (《精巧机械装置知识》的六大类装置) [concept] ##########
+  [字段 thesis] 这本书详细介绍了各式装置，主要分为六大类水钟和蜡烛钟、饮水器和类似物品、采血和受洗所用的水罐和水盆、可喷射不同形状水柱的喷泉和永久性出屑槽设备、提水机器以及其他各种设备 [S1 L202]
+  [字段 context] 每个装置旁都有相关说明和插图 [S1 L202]
+  [字段 influence] 学者们认为这本书的价值在于它是唯一一本对装置结构进行详细介绍的书籍 [S1 L202]
+  [limit] 本章未逐一展开六类中的具体装置名；「唯一一本」为本章引学界评价，照录不抬为绝对判断。
+  --- evd-jazari-device-classes-001 [thesis @ L202] 引文: 这本书详细介绍了各式装置，主要分为六大类水钟和蜡烛钟、饮水器和类似物品、采血和受洗所用的水罐和水盆、可喷射不同形状水柱的喷泉和永久性出屑槽设备、提水机器以及其他各种设备
+  --- evd-jazari-device-classes-002 [context @ L202] 引文: 每个装置旁都有相关说明和插图
+  --- evd-jazari-device-classes-003 [influence @ L202] 引文: 学者们认为这本书的价值在于它是唯一一本对装置结构进行详细介绍的书籍
+
+########## jazari-craft-identity (加扎利的匠人身份与其装置观) [concept] ##########
+  [字段 thesis] 与其说艾尔·加扎利是工程师，不如说他是手工艺人 [S1 L202]
+  [字段 context] 他的装置考虑到了实验和错误的可能，并没有严格遵循力学定理 [S1 L202]
+  [字段 evolution] 他因用纸张做出装置的模型和发明机械零件而出名，这些机械零件同他的机械设计不可分离 [S1 L202]
+  [limit] 本章末另引罗森海姆对阿拉伯发明家实践取向的评价，该句为转述而非直接证据，仅登记于报告不另立卡。
+  --- evd-jazari-craft-identity-001 [thesis @ L202] 引文: 与其说艾尔·加扎利是工程师，不如说他是手工艺人
+  --- evd-jazari-craft-identity-002 [context @ L202] 引文: 他的装置考虑到了实验和错误的可能，并没有严格遵循力学定理
+  --- evd-jazari-craft-identity-003 [evolution @ L202] 引文: 他因用纸张做出装置的模型和发明机械零件而出名，这些机械零件同他的机械设计不可分离

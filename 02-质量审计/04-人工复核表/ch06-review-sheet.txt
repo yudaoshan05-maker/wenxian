@@ -1,0 +1,638 @@
+
+########## renaissance-continuity-debate (文艺复兴与中世纪非断裂说) [concept] ##########
+  [字段 thesis] 中世纪时期与文艺复兴所代表的现代性观念之间的关系并非如人们之前想象的那么遥远。[S1 L7]
+  [字段 context] 诚然，文艺复兴期间（据估计从13至15世纪期间兴起，结束于17世纪左右）出现了重大的科技突破。[S1 L7]
+  [字段 evolution] 印刷术发明后，古典文学开始复兴，并进而影响到了生活的各个方面。[S1 L9]
+  [字段 critique] 另一对欧洲文艺复兴认识的重要转变是“文艺复兴”这一术语可以用于欧洲西部和中部地区，而不仅限于意大利。[S1 L15]
+  [limit] 本章只转述「许多学者」的质疑，未给出具体学者姓名或文献；不外推为分期定论。
+  --- evd-renaissance-continuity-debate-001 [thesis @ L7] 引文: 中世纪时期与文艺复兴所代表的现代性观念之间的关系并非如人们之前想象的那么遥远
+  --- evd-renaissance-continuity-debate-002 [context @ L7] 引文: 诚然，文艺复兴期间（据估计从13至15世纪期间兴起，结束于17世纪左右）出现了重大的科技突破
+  --- evd-renaissance-continuity-debate-003 [evolution @ L9] 引文: 印刷术发明后，古典文学开始复兴，并进而影响到了生活的各个方面
+  --- evd-renaissance-continuity-debate-004 [critique @ L15] 引文: 另一对欧洲文艺复兴认识的重要转变是“文艺复兴”这一术语可以用于欧洲西部和中部地区，而不仅限于意大利
+
+########## bacon-mechanical-arts (培根的机械艺术观) [concept] ##########
+  [字段 thesis] 他提出人类应当重视对自然的观察，而非将自己在世上的行为捆绑在对神学的理解上。[S1 L21]
+  [字段 constitutive_terms] 阿诺德·佩斯（Anold Pacey）认为培根的著作引导人们关注机械工具，将其视为人类进程和生产活动的象征。[S1 L21]
+  [字段 influence] 机器的象征含义也开始影响人们对于劳动力的思考，即如果有更高效的生产系统来组织劳动力，那么生产力也可以进一步提高。[S1 L21]
+  [字段 context] 他在引言中区分了两种情况，一种是将科学理论应用到实践中却失效，一种是机械艺术“不断地得到发展，并变得愈加完善”。[S1 L23]
+  [limit] 本章把佩斯的论断作为转述引入，未给佩斯著作的完整书目；「机械艺术」的界定以本章为限。
+  --- evd-bacon-mechanical-arts-001 [thesis @ L21] 引文: 他提出人类应当重视对自然的观察，而非将自己在世上的行为捆绑在对神学的理解上
+  --- evd-bacon-mechanical-arts-002 [constitutive_terms @ L21] 引文: 阿诺德·佩斯（Anold Pacey）认为培根的著作引导人们关注机械工具，将其视为人类进程和生产活动的象征
+  --- evd-bacon-mechanical-arts-003 [influence @ L21] 引文: 机器的象征含义也开始影响人们对于劳动力的思考，即如果有更高效的生产系统来组织劳动力，那么生产力也可以进一步提高
+  --- evd-bacon-mechanical-arts-004 [context @ L23] 引文: 他在引言中区分了两种情况，一种是将科学理论应用到实践中却失效，一种是机械艺术“不断地得到发展，并变得愈加完善”
+
+########## galileo-scaling-theory (伽利略的机械比例理论) [concept] ##########
+  [字段 thesis] 伽利略解决了一个切中要害且困扰机械制造和设计人员的难题——比例问题。[S1 L29]
+  [字段 constitutive_terms] 通过对木梁的数学分析，伽利略证明了随着木梁规格的增大，其自身重量相对于其承重力的增长更快，最终不能承载任何负荷。[S1 L29]
+  [字段 evolution] 之后，他将此发现总结为适用于任何机械和结构形式的平衡理论。[S1 L29]
+  [字段 influence] 伽利略理论的特殊重要性体现在，它为机械设计提供了坚实的理论基础，解决了迄今为止仅存于设计图纸或模型阶段的机械可行性评估问题。[S1 L29]
+  [字段 context] 这些著作基本上是对现存设备的描述，但也包含了对仅存于想象中的设备描述，如不少作者预言过的永动机。[S1 L27]
+  [limit] 本章未给伽利略著作的完整书名、出版年或公式；「平衡理论」是本章的概括用语，不外推为现代材料力学结论。
+  --- evd-galileo-scaling-theory-001 [thesis @ L29] 引文: 伽利略解决了一个切中要害且困扰机械制造和设计人员的难题——比例问题
+  --- evd-galileo-scaling-theory-002 [constitutive_terms @ L29] 引文: 通过对木梁的数学分析，伽利略证明了随着木梁规格的增大，其自身重量相对于其承重力的增长更快，最终不能承载任何负荷
+  --- evd-galileo-scaling-theory-003 [evolution @ L29] 引文: 之后，他将此发现总结为适用于任何机械和结构形式的平衡理论
+  --- evd-galileo-scaling-theory-004 [influence @ L29] 引文: 伽利略理论的特殊重要性体现在，它为机械设计提供了坚实的理论基础，解决了迄今为止仅存于设计图纸或模型阶段的机械可行性评估问题
+  --- evd-galileo-scaling-theory-005 [context @ L27] 引文: 这些著作基本上是对现存设备的描述，但也包含了对仅存于想象中的设备描述，如不少作者预言过的永动机
+
+########## petty-division-of-labor (劳动分工早于工厂系统) [concept] ##########
+  [字段 thesis] 对发展于工业革命时期的工厂系统来说，劳动分工至关重要，而劳动分工早在其广泛应用于英国工厂系统的一百多年前就已经存在了。[S1 L31]
+  [字段 constitutive_terms] 作为政府数据搜集的支持者，佩蒂组织了一项对爱尔兰的详细调查，他根据人们的技术和专业分配了相应的工作。[S1 L31]
+  [字段 critique] 这不仅包括调查员，也包括调查工具的生产、体现在工坊中的生产工序被拆分为多个分别行动，每部分由不同的工匠专门负责。[S1 L31]
+  [字段 context] 中世纪的地方政治主义瓦解，随着食品、香料和奢侈品贸易在大陆上的延伸，经济整合的趋势不断推进。[S1 L33]
+  [limit] 本章未给佩蒂调查的年份、报告书名或工匠人数；「一百多年」是本章的估计，不外推为精确年代。
+  --- evd-petty-division-of-labor-001 [thesis @ L31] 引文: 对发展于工业革命时期的工厂系统来说，劳动分工至关重要，而劳动分工早在其广泛应用于英国工厂系统的一百多年前就已经存在了
+  --- evd-petty-division-of-labor-002 [constitutive_terms @ L31] 引文: 作为政府数据搜集的支持者，佩蒂组织了一项对爱尔兰的详细调查，他根据人们的技术和专业分配了相应的工作
+  --- evd-petty-division-of-labor-003 [critique @ L31] 引文: 这不仅包括调查员，也包括调查工具的生产、体现在工坊中的生产工序被拆分为多个分别行动，每部分由不同的工匠专门负责
+  --- evd-petty-division-of-labor-004 [context @ L33] 引文: 中世纪的地方政治主义瓦解，随着食品、香料和奢侈品贸易在大陆上的延伸，经济整合的趋势不断推进
+
+########## disegno-concept (素描（disegno）作为心智力) [concept] ##########
+  [字段 thesis] 文艺复兴时期看待艺术天赋或专业的核心在于素描（意大利语，disegno）或者绘画。[S1 L41]
+  [字段 constitutive_terms] 素描的含义远非绘画能力所可涵盖，这是一种通过对自然、人体和动植物的协调和比例进行观察而获得的心智力。[S1 L41]
+  [字段 evolution] 他认为，素描表达了一种判断力品质，从衣着的选择到田间的劳作，它展现出了所有的人类行为。[S1 L43]
+  [字段 context] 文艺复兴中的艺术群体非常重视手工技艺和绘画艺术，因此，对于掌握物品比例的概念和对于手工技巧的掌握都是同样重要的。[S1 L47]
+  [字段 influence] 文艺复兴时期对绘画水平的高要求吸引了更多的艺术家参与到了设计过程，这就是后来制造商在工厂生产产品时寻找艺术家作图指导的原因。[S1 L49]
+  [limit] 本章未给 disegno 的意大利语词源或瓦萨里/汉兰达著作书目；「后来制造商」是本章的前瞻性论断，未举例证。
+  --- evd-disegno-concept-001 [thesis @ L41] 引文: 文艺复兴时期看待艺术天赋或专业的核心在于素描（意大利语，disegno）或者绘画
+  --- evd-disegno-concept-002 [constitutive_terms @ L41] 引文: 素描的含义远非绘画能力所可涵盖，这是一种通过对自然、人体和动植物的协调和比例进行观察而获得的心智力
+  --- evd-disegno-concept-003 [evolution @ L43] 引文: 他认为，素描表达了一种判断力品质，从衣着的选择到田间的劳作，它展现出了所有的人类行为
+  --- evd-disegno-concept-004 [context @ L47] 引文: 文艺复兴中的艺术群体非常重视手工技艺和绘画艺术，因此，对于掌握物品比例的概念和对于手工技巧的掌握都是同样重要的
+  --- evd-disegno-concept-005 [influence @ L49] 引文: 文艺复兴时期对绘画水平的高要求吸引了更多的艺术家参与到了设计过程，这就是后来制造商在工厂生产产品时寻找艺术家作图指导的原因
+
+########## verrocchio-candlestick (韦罗基奥铜质灯台) [work] ##########
+  [字段 title_original] 梅蒂奇家族是佛罗伦萨的主要艺术赞助人，他们还有一件更为重要的委托任务，即1468年为领主宫的一个小教堂制造铜质灯台（图6.01）。[S1 L53]
+  [字段 creator] 在文艺复兴时期的佛罗伦萨，安德烈亚·韦罗基奥（Andrea del Verrocchio, 1435—1488年）开设的工坊是最为全能的工坊之一。[S1 L53]
+  [字段 medium] 通过融化蜡质并浇铸铜液来铸造灯台的各个部分，在铜液冷却之后打磨并组装在一起。[S1 L55]
+  [字段 visual_features] 在外层上蜡后进行浮雕装饰，并且在底部用蜡质塑造文字——这可能由字体专家来完成[S1 L55]
+  [字段 what_it_encodes] 这是为了纪念“科莱奥尼战争”（Colleoni War）的结束，佛罗伦萨在意大利半岛上树立的权威标志。[S1 L53]
+  [limit] 本章未明言灯台的具体制作者姓名（只把委托系于韦罗基奥工坊），也未给尺寸、现存收藏地；「失蜡法」是本章工序的描述，非本章用词。sub_type 留空进 work.lighting 池。
+  --- evd-verrocchio-candlestick-001 [title_original @ L53] 引文: 梅蒂奇家族是佛罗伦萨的主要艺术赞助人，他们还有一件更为重要的委托任务，即1468年为领主宫的一个小教堂制造铜质灯台（图6.01）
+  --- evd-verrocchio-candlestick-002 [creator @ L53] 引文: 在文艺复兴时期的佛罗伦萨，安德烈亚·韦罗基奥（Andrea del Verrocchio, 1435—1488年）开设的工坊是最为全能的工坊之一
+  --- evd-verrocchio-candlestick-003 [medium @ L55] 引文: 通过融化蜡质并浇铸铜液来铸造灯台的各个部分，在铜液冷却之后打磨并组装在一起
+  --- evd-verrocchio-candlestick-004 [visual_features @ L55] 引文: 在外层上蜡后进行浮雕装饰，并且在底部用蜡质塑造文字——这可能由字体专家来完成
+  --- evd-verrocchio-candlestick-005 [what_it_encodes @ L53] 引文: 这是为了纪念“科莱奥尼战争”（Colleoni War）的结束，佛罗伦萨在意大利半岛上树立的权威标志
+
+########## leonardo-workshop-role (达·芬奇的工坊与工程师角色) [person] ##########
+  [字段 birth_death] 李奥纳多·达·芬奇（1452—1519年）是韦罗基奥众多年轻学徒中的一个，他在15岁左右进入了工坊。[S1 L64]
+  [字段 occupation] 在寄给公爵的申请信中，达·芬奇评价自己是一位有经验的建筑师、军事工程师和液压工程师。[S1 L66]
+  [字段 associated_institutions] 1472年，达·芬奇加入了佛罗伦萨画师行会，但仍在波拉约洛的工坊中待了五年，之后才于1481年开始独立工作。[S1 L64]
+  [字段 contribution_scope] 达·芬奇在15世纪90年代的大部分技术创新针对的是纺织品制造的机器。[S1 L70]
+  [字段 representative_works] 一些图纸中详细地呈现了机械设备的工作情况，而还有一部分图纸对于未来飞行器、直升机、降落伞、潜水艇和汽车的描述就笼统得多（图6.02）。[S1 L72]
+  [limit] 本章未给具体画作名称、手稿编号或工程实现案例；「领先第一批工业设计师几个世纪」是本章评价，未采为字段。L68 顾问角色写入 desc，不另设字段以免超出受控字段组。
+  --- evd-leonardo-workshop-role-001 [birth_death @ L64] 引文: 李奥纳多·达·芬奇（1452—1519年）是韦罗基奥众多年轻学徒中的一个，他在15岁左右进入了工坊
+  --- evd-leonardo-workshop-role-002 [occupation @ L66] 引文: 在寄给公爵的申请信中，达·芬奇评价自己是一位有经验的建筑师、军事工程师和液压工程师
+  --- evd-leonardo-workshop-role-003 [associated_institutions @ L64] 引文: 1472年，达·芬奇加入了佛罗伦萨画师行会，但仍在波拉约洛的工坊中待了五年，之后才于1481年开始独立工作
+  --- evd-leonardo-workshop-role-004 [contribution_scope @ L70] 引文: 达·芬奇在15世纪90年代的大部分技术创新针对的是纺织品制造的机器
+  --- evd-leonardo-workshop-role-005 [representative_works @ L72] 引文: 一些图纸中详细地呈现了机械设备的工作情况，而还有一部分图纸对于未来飞行器、直升机、降落伞、潜水艇和汽车的描述就笼统得多（图6.02）
+
+########## venetian-arsenal-production (威尼斯军械厂水道生产线) [procedure] ##########
+  [字段 action_name] 军械厂采用了领先的工业化手段，例如劳动力分配、采用标准件制造，甚至建成了一条水道生产线——船只主体在水道中移动，依序完成各制造阶段的工作。[S1 L80]
+  [字段 process_steps] 与之前先建造船身不同，它采用了新式的三步工序来提高效率：第一步是建造框架；第二步是用木板覆盖船身，再建造船舱；第三步是将军械厂制造的各类部件送到各个建造区域中进行安装。[S1 L82]
+  [字段 inputs] 船只顺着水道移动，在建造的各个阶段有补给源源不断地送到，方便工人的工作。[S1 L82]
+  [字段 outputs] 在最高效的生产时期，军械厂能够在一天之内交付一艘建成的海军船只。[S1 L82]
+  [limit] 本章未给军械厂的平面图、船型尺寸或 16,000 人的统计来源；「早于亨利·福特数个世纪」是本章类比，未采为字段。sub_type 留空进 procedure.shipbuilding 池。
+  --- evd-venetian-arsenal-production-001 [action_name @ L80] 引文: 军械厂采用了领先的工业化手段，例如劳动力分配、采用标准件制造，甚至建成了一条水道生产线——船只主体在水道中移动，依序完成各制造阶段的工作
+  --- evd-venetian-arsenal-production-002 [process_steps @ L82] 引文: 与之前先建造船身不同，它采用了新式的三步工序来提高效率：第一步是建造框架；第二步是用木板覆盖船身，再建造船舱；第三步是将军械厂制造的各类部件送到各个建造区域中进行安装
+  --- evd-venetian-arsenal-production-003 [inputs @ L82] 引文: 船只顺着水道移动，在建造的各个阶段有补给源源不断地送到，方便工人的工作
+  --- evd-venetian-arsenal-production-004 [outputs @ L82] 引文: 在最高效的生产时期，军械厂能够在一天之内交付一艘建成的海军船只
+
+########## cassone-chest (卡索奈长箱) [work] ##########
+  [字段 title_original] 例如卡索奈长箱（cassone）或木质婚礼匣子，在文艺复兴时期的家庭中是很常见的家具物件（彩图11）。[S1 L74]
+  [字段 format] 卡索奈长箱一般成对出现，通常由上一辈流传给下一辈[S1 L74]
+  [字段 visual_features] 大部分情况下，这是为新婚夫妻准备的，上面绘着他们的纹章和一幅叙事性的绘画——这一般是由一位艺术家来完成，以确保细节上的精准。[S1 L74]
+  [字段 what_it_encodes] 绘画的主题可能选择古代历史或现代事件，例如薄伽丘（Boccaccio）的《十日谈》（Decameron）。[S1 L74]
+  [limit] 本章未给具体藏品、尺寸或年代范围；「经典样式」指本章所述的古典图案经由印刷图形设计传播，未举例证。
+  --- evd-cassone-chest-001 [title_original @ L74] 引文: 例如卡索奈长箱（cassone）或木质婚礼匣子，在文艺复兴时期的家庭中是很常见的家具物件（彩图11）
+  --- evd-cassone-chest-002 [format @ L74] 引文: 卡索奈长箱一般成对出现，通常由上一辈流传给下一辈
+  --- evd-cassone-chest-003 [visual_features @ L74] 引文: 大部分情况下，这是为新婚夫妻准备的，上面绘着他们的纹章和一幅叙事性的绘画——这一般是由一位艺术家来完成，以确保细节上的精准
+  --- evd-cassone-chest-004 [what_it_encodes @ L74] 引文: 绘画的主题可能选择古代历史或现代事件，例如薄伽丘（Boccaccio）的《十日谈》（Decameron）
+
+########## murano-glass-industry (慕拉诺玻璃产业) [institution] ##########
+  [字段 official_name] 慕拉诺（Murano）是现在威尼斯的一座小岛，曾是这个行业的中心。[S1 L76]
+  [字段 institution_type] 到16世纪末，在慕拉诺的七千多人口中，几乎有半数人都参与到了玻璃品制作中。[S1 L78]
+  [字段 location] 除了家具设计以外，意大利在玻璃物品的设计和生产上也相当出众。[S1 L76]
+  [字段 active_period] 最初，阿拉伯玻璃器皿影响力很大，但是慕拉诺的玻璃匠在16世纪研发出了自己的特色式样[S1 L78]
+  [limit] 本章未给工坊名、行会章程、具体器型或藏品；「近半数」是本章给出的比例，无统计来源。以地名代称产业中心，不是正式机构名。
+  --- evd-murano-glass-industry-001 [official_name @ L76] 引文: 慕拉诺（Murano）是现在威尼斯的一座小岛，曾是这个行业的中心
+  --- evd-murano-glass-industry-002 [institution_type @ L78] 引文: 到16世纪末，在慕拉诺的七千多人口中，几乎有半数人都参与到了玻璃品制作中
+  --- evd-murano-glass-industry-003 [location @ L76] 引文: 除了家具设计以外，意大利在玻璃物品的设计和生产上也相当出众
+  --- evd-murano-glass-industry-004 [active_period @ L78] 引文: 最初，阿拉伯玻璃器皿影响力很大，但是慕拉诺的玻璃匠在16世纪研发出了自己的特色式样
+
+########## caravel (卡拉维尔轻帆船) [work] ##########
+  [字段 title_original] 15 到 17 世纪期间，葡萄牙崛起成为世界上航海大国的主要原因之一是他们设计出了一种轻型帆船“卡拉维尔”（caravel）[S1 L95]
+  [字段 creator] 这是葡萄牙王子以及航海家亨利（Henry）用来探索非洲海岸的原创发明（图 6.03）。[S1 L95]
+  [字段 format] 卡拉维尔轻帆船是一种阔体船只，配有两到三根桅杆，采用了三角形船帆。[S1 L95]
+  [字段 what_it_encodes] 在中世纪时期，船体设计的变革就已经发生了，划桨船发展到了可以利用风力的桅杆船。[S1 L95]
+  [limit] 本章未给船长、吨位、帆装图或考古证据；「原创发明」是本章归属说法，不外推为全球首创。sub_type 留空进 work.transport 池。
+  --- evd-caravel-001 [title_original @ L95] 引文: 15 到 17 世纪期间，葡萄牙崛起成为世界上航海大国的主要原因之一是他们设计出了一种轻型帆船“卡拉维尔”（caravel）
+  --- evd-caravel-002 [creator @ L95] 引文: 这是葡萄牙王子以及航海家亨利（Henry）用来探索非洲海岸的原创发明（图 6.03）
+  --- evd-caravel-003 [format @ L95] 引文: 卡拉维尔轻帆船是一种阔体船只，配有两到三根桅杆，采用了三角形船帆
+  --- evd-caravel-004 [what_it_encodes @ L95] 引文: 在中世纪时期，船体设计的变革就已经发生了，划桨船发展到了可以利用风力的桅杆船
+
+########## carrack (克拉克大帆船) [work] ##########
+  [字段 title_original] 到了15世纪末期，卡拉维尔轻帆船被克拉克（carrack）大帆船所取代[S1 L97]
+  [字段 format] 新型船只吨位更大、操作更复杂，配备有三到四根桅杆[S1 L97]
+  [字段 what_it_encodes] 设计主要用来适应印度航线和横跨大西洋等远途航行。[S1 L97]
+  [字段 visual_features] 为了制造克拉克大帆船，葡萄牙船舶设计师融合了已知船只类型的各方面设计，加入了一种更先进的新式帆索具帮助船只在大风大浪中保持稳定。[S1 L97]
+  [limit] 本章未给吨位数值、船体图或帆索具名称；「融合已知船只类型」未列具体船型。sub_type 留空进 work.transport 池。
+  --- evd-carrack-001 [title_original @ L97] 引文: 到了15世纪末期，卡拉维尔轻帆船被克拉克（carrack）大帆船所取代
+  --- evd-carrack-002 [format @ L97] 引文: 新型船只吨位更大、操作更复杂，配备有三到四根桅杆
+  --- evd-carrack-003 [what_it_encodes @ L97] 引文: 设计主要用来适应印度航线和横跨大西洋等远途航行
+  --- evd-carrack-004 [visual_features @ L97] 引文: 为了制造克拉克大帆船，葡萄牙船舶设计师融合了已知船只类型的各方面设计，加入了一种更先进的新式帆索具帮助船只在大风大浪中保持稳定
+
+########## vargueno-cabinet (西班牙雕花立橱) [work] ##########
+  [字段 title_original] 出现在16世纪的“雕花立橱”（vargueño）是一种放置在木架子上的橱柜[S1 L101]
+  [字段 medium] 他们使用精致的骨质、象牙、乌木或黄杨木制作出呈现几何图形的镶嵌物。[S1 L101]
+  [字段 what_it_encodes] 它体现出了穆迪哈尔人（Mudejar，译者注：中世纪西班牙基督教国王复国后允许留在西班牙的穆斯林）的设计风格[S1 L101]
+  [字段 visual_features] 西班牙王室奢华的生活方式是鼓动他们参与对外贸易的原因之一，这在西班牙的家具设计上也有体现。[S1 L101]
+  [limit] 本章未给具体藏品、尺寸或工匠姓名；「穆迪哈尔人」释义取自本章译者注。L106 修士椅按门槛降为 hold，只在本卡 desc 留痕。
+  --- evd-vargueno-cabinet-001 [title_original @ L101] 引文: 出现在16世纪的“雕花立橱”（vargueño）是一种放置在木架子上的橱柜
+  --- evd-vargueno-cabinet-002 [medium @ L101] 引文: 他们使用精致的骨质、象牙、乌木或黄杨木制作出呈现几何图形的镶嵌物
+  --- evd-vargueno-cabinet-003 [what_it_encodes @ L101] 引文: 它体现出了穆迪哈尔人（Mudejar，译者注：中世纪西班牙基督教国王复国后允许留在西班牙的穆斯林）的设计风格
+  --- evd-vargueno-cabinet-004 [visual_features @ L101] 引文: 西班牙王室奢华的生活方式是鼓动他们参与对外贸易的原因之一，这在西班牙的家具设计上也有体现
+
+########## dutch-east-india-company (荷兰东印度公司) [institution] ##########
+  [字段 official_name] 1602年，荷兰东印度公司（East India Company）成立[S1 L110]
+  [字段 institution_type] 它是第一家发行股票的公司。[S1 L110]
+  [字段 active_period] 由荷兰政府授权其垄断了亚洲地区的殖民经营活动。[S1 L110]
+  [字段 collections] 一些观点认为，这也是第一家拥有发动战争、条约谈判、铸印钱币和建立殖民地等国家权力的大型公司。[S1 L110]
+  [limit] 本章未给公司荷兰文全称、章程或股本数额；「一些观点认为」是转述，不抬为定论。与英国东印度公司（1600）为不同实体，另卡。
+  --- evd-dutch-east-india-company-001 [official_name @ L110] 引文: 1602年，荷兰东印度公司（East India Company）成立
+  --- evd-dutch-east-india-company-002 [institution_type @ L110] 引文: 它是第一家发行股票的公司
+  --- evd-dutch-east-india-company-003 [active_period @ L110] 引文: 由荷兰政府授权其垄断了亚洲地区的殖民经营活动
+  --- evd-dutch-east-india-company-004 [collections @ L110] 引文: 一些观点认为，这也是第一家拥有发动战争、条约谈判、铸印钱币和建立殖民地等国家权力的大型公司
+
+########## fluyt (荷兰快速平底船) [work] ##########
+  [字段 title_original] 为了在海外贸易中抢得先机，荷兰发明了快速平底船（fluitschip），这是15世纪后期到19世纪间船舶设计中最伟大的创新。[S1 L110]
+  [字段 format] 快速平底船采用了长窄造型，安装有三根桅杆，单层甲板下面设计有大型货仓[S1 L110]
+  [字段 visual_features] 相比于笨重的葡萄牙克拉克帆船兼具的贸易和战争双重用途，荷兰船只设计的主要用途就是装货。[S1 L110]
+  [字段 what_it_encodes] 快速平底船因为要运输谷物、木材等大宗货物而特别设计了货舱，其功能类似于今天的大型油轮。[S1 L110]
+  [limit] 本章未给船体尺寸、载重吨位或船型图；「最伟大的创新」「类似于今天的大型油轮」是本章评价与类比，不外推。sub_type 留空进 work.transport 池。
+  --- evd-fluyt-001 [title_original @ L110] 引文: 为了在海外贸易中抢得先机，荷兰发明了快速平底船（fluitschip），这是15世纪后期到19世纪间船舶设计中最伟大的创新
+  --- evd-fluyt-002 [format @ L110] 引文: 快速平底船采用了长窄造型，安装有三根桅杆，单层甲板下面设计有大型货仓
+  --- evd-fluyt-003 [visual_features @ L110] 引文: 相比于笨重的葡萄牙克拉克帆船兼具的贸易和战争双重用途，荷兰船只设计的主要用途就是装货
+  --- evd-fluyt-004 [what_it_encodes @ L110] 引文: 快速平底船因为要运输谷物、木材等大宗货物而特别设计了货舱，其功能类似于今天的大型油轮
+
+########## cellini-salt-cellar (塞里尼盐罐) [work] ##########
+  [字段 title_original] 1540年，塞里尼抵达法国时，他随身带了一只原为红衣主教伊波利托·艾斯特（Ippolito d'Este）设计盐罐的陶土模具[S1 L118]
+  [字段 creator] 他本人在佛罗伦萨学艺，但是在罗马教皇铸币厂任职设计师和铸模师，并在负责了几项教皇克勉七世（Clement VII）硬币和奖章的委托后成名。[S1 L118]
+  [字段 medium] 他在1540到1543年间为国王完成了这件黄金珐琅质地的作品（彩图12）。[S1 L118]
+  [字段 visual_features] 海神手中握着三叉戟，下方是船型无盖的盛盐器；“土地”旁的一个带有盖子的微型爱奥尼亚神殿，里面装着胡椒。[S1 L118]
+  [字段 what_it_encodes] 盐罐装饰中蕴含着丰富的故事元素，这也说明它的主要目的是取悦国王。[S1 L120]
+  [limit] 本章未给尺寸、重量或现存收藏地；「微型雕刻技艺里程碑」是本章评价，未采为字段。盐罐的两个主形象与四季四风的完整清单写入 desc。
+  --- evd-cellini-salt-cellar-001 [title_original @ L118] 引文: 1540年，塞里尼抵达法国时，他随身带了一只原为红衣主教伊波利托·艾斯特（Ippolito d'Este）设计盐罐的陶土模具
+  --- evd-cellini-salt-cellar-002 [creator @ L118] 引文: 他本人在佛罗伦萨学艺，但是在罗马教皇铸币厂任职设计师和铸模师，并在负责了几项教皇克勉七世（Clement VII）硬币和奖章的委托后成名
+  --- evd-cellini-salt-cellar-003 [medium @ L118] 引文: 他在1540到1543年间为国王完成了这件黄金珐琅质地的作品（彩图12）
+  --- evd-cellini-salt-cellar-004 [visual_features @ L118] 引文: 海神手中握着三叉戟，下方是船型无盖的盛盐器；“土地”旁的一个带有盖子的微型爱奥尼亚神殿，里面装着胡椒
+  --- evd-cellini-salt-cellar-005 [what_it_encodes @ L120] 引文: 盐罐装饰中蕴含着丰富的故事元素，这也说明它的主要目的是取悦国王
+
+########## colbert-state-manufacturing (科博特的国家制造体系) [concept] ##########
+  [字段 thesis] 不同于路易的奢淫无度，科博特的管理方法是国家经济主义的一个经典案例，他在17世纪实施的政策加强了对本土经济的控制。[S1 L122]
+  [字段 constitutive_terms] 科博特遵从了弗朗西斯一世设立皇家赞助工厂的做法，但是他把生产体系当作一种扩大国际贸易的方式，其目的并不是满足王室的私欲。[S1 L122]
+  [字段 context] 经过深思熟虑，科博特设立并发布了一系列标准和法规，旨在将法国的产品质量保持在较高的水准上。[S1 L126]
+  [字段 influence] 科博特针对数百种产品发布了精确而详细的指南，并且成立了专门的监察组织贯彻自己的规章制度，制造业因此承担了巨额的开支。[S1 L126]
+  [字段 critique] 结果是产量提高、贸易扩大、新的永久性产业成型了，但这一粗放的法国体系在孵化创新方面难有建树；而正是由于创新，英国在一个世纪之后成了世界制造的领先国家。[S1 L126]
+  [limit] 本章未给法规名称、年份或监察机构编制；科博特本人按 person.official 缺口不建人物卡，只见本卡与相关卡的 context。
+  --- evd-colbert-state-manufacturing-001 [thesis @ L122] 引文: 不同于路易的奢淫无度，科博特的管理方法是国家经济主义的一个经典案例，他在17世纪实施的政策加强了对本土经济的控制
+  --- evd-colbert-state-manufacturing-002 [constitutive_terms @ L122] 引文: 科博特遵从了弗朗西斯一世设立皇家赞助工厂的做法，但是他把生产体系当作一种扩大国际贸易的方式，其目的并不是满足王室的私欲
+  --- evd-colbert-state-manufacturing-003 [context @ L126] 引文: 经过深思熟虑，科博特设立并发布了一系列标准和法规，旨在将法国的产品质量保持在较高的水准上
+  --- evd-colbert-state-manufacturing-004 [influence @ L126] 引文: 科博特针对数百种产品发布了精确而详细的指南，并且成立了专门的监察组织贯彻自己的规章制度，制造业因此承担了巨额的开支
+  --- evd-colbert-state-manufacturing-005 [critique @ L126] 引文: 结果是产量提高、贸易扩大、新的永久性产业成型了，但这一粗放的法国体系在孵化创新方面难有建树；而正是由于创新，英国在一个世纪之后成了世界制造的领先国家
+
+########## gobelins-manufactory (哥白林皇家家具工厂) [institution] ##########
+  [字段 official_name] 1667年，哥白林厂的地位被提升为“皇家家具工厂之冠”（Manufacture Royale des Meubles de la Couronne）。[S1 L128]
+  [字段 institution_type] 三年之后，在路易十四的要求下，科博特将原先生产挂毯的哥白林（Gobelins）厂改造成了家具工厂。[S1 L128]
+  [字段 active_period] 查尔斯·勒·布朗（Charles Le Brun, 1619—1690年）在1663年任主事。[S1 L128]
+  [字段 collections] 勒·布朗是工匠群体的管理者，织工、细木工、金匠、银匠等为凡尔赛宫等皇家宫殿和公共建筑制造出了全系列的奢华家具和其他室内物件（彩图13）。[S1 L130]
+  [limit] 本章未给厂址、工匠人数或产品目录；「collections」在此指承制对象与产品系列，不是博物馆馆藏，属受控字段的宽义用法。L130 另记方丹《新研究》与勒·布朗设计的小圆桌等，按门槛不另建卡。
+  --- evd-gobelins-manufactory-001 [official_name @ L128] 引文: 1667年，哥白林厂的地位被提升为“皇家家具工厂之冠”（Manufacture Royale des Meubles de la Couronne）
+  --- evd-gobelins-manufactory-002 [institution_type @ L128] 引文: 三年之后，在路易十四的要求下，科博特将原先生产挂毯的哥白林（Gobelins）厂改造成了家具工厂
+  --- evd-gobelins-manufactory-003 [active_period @ L128] 引文: 查尔斯·勒·布朗（Charles Le Brun, 1619—1690年）在1663年任主事
+  --- evd-gobelins-manufactory-004 [collections @ L130] 引文: 勒·布朗是工匠群体的管理者，织工、细木工、金匠、银匠等为凡尔赛宫等皇家宫殿和公共建筑制造出了全系列的奢华家具和其他室内物件（彩图13）
+
+########## boulle-style (布勒风格) [term] ##########
+  [字段 term_original] 他在镶嵌内饰上的技艺，被称作“布勒风格”（boulle，或buhl），席卷了欧洲大陆，在18到19世纪期间受到广泛模仿。[S1 L134]
+  [字段 definition] 布勒风格的特点是精致的表层装饰，使用黄铜和玳瑁镶嵌处理——这种技艺最早出自16世纪的意大利工匠（图6.04）。[S1 L134]
+  [字段 scope_note] 布勒的风格受到了热烈的欢迎，在随后的几代人中，任何在黑色或红色底板上带有铜质镶嵌的家具都被称为“布勒风格”。[S1 L134]
+  [字段 related_terms] 在路易十四充足的资金支持下，勒·布朗的工匠们能够制造出装饰豪华、洋溢着法国巴洛克风格的作品。[S1 L134]
+  [limit] 本章未给布勒图录的出版年、具体藏品编号；「20世纪20年代把巴洛克搬上流水线」是本章后续影响叙述，写入 desc 不单设字段。
+  --- evd-boulle-style-001 [term_original @ L134] 引文: 他在镶嵌内饰上的技艺，被称作“布勒风格”（boulle，或buhl），席卷了欧洲大陆，在18到19世纪期间受到广泛模仿
+  --- evd-boulle-style-002 [definition @ L134] 引文: 布勒风格的特点是精致的表层装饰，使用黄铜和玳瑁镶嵌处理——这种技艺最早出自16世纪的意大利工匠（图6.04）
+  --- evd-boulle-style-003 [scope_note @ L134] 引文: 布勒的风格受到了热烈的欢迎，在随后的几代人中，任何在黑色或红色底板上带有铜质镶嵌的家具都被称为“布勒风格”
+  --- evd-boulle-style-004 [related_terms @ L134] 引文: 在路易十四充足的资金支持下，勒·布朗的工匠们能够制造出装饰豪华、洋溢着法国巴洛克风格的作品
+
+########## english-wool-domestic-industry (英国羊毛出口与家庭手工业转型) [concept] ##########
+  [字段 thesis] 在现代工业崛起之前，英国的主要出口货物是羊毛衣物，但是到了16世纪就被半成品织物所取代。[S1 L144]
+  [字段 evolution] 在17世纪早期，出口的货物是未经染色的衣物，而到了17世纪末期，几乎所有的衣物都在本国染色后被送往国外成品市场进行销售。[S1 L144]
+  [字段 constitutive_terms] 这个行业中的主体是为国内个体纺织成品生产商供应生羊毛的商人。[S1 L146]
+  [字段 context] 家庭手工业在中世纪时期已经存在，但是16世纪的经济扩张将其规模散布到英国更广阔的农村地区。[S1 L146]
+  [字段 critique] 他们主要来自农村地区，不受行会管辖。[S1 L146]
+  [limit] 本章未给出口量、产值或具体行会名称；「至17世纪末英国成了欧洲羊毛成衣的最大出口国」是本章结论，写入 desc 不单设字段。
+  --- evd-english-wool-domestic-industry-001 [thesis @ L144] 引文: 在现代工业崛起之前，英国的主要出口货物是羊毛衣物，但是到了16世纪就被半成品织物所取代
+  --- evd-english-wool-domestic-industry-002 [evolution @ L144] 引文: 在17世纪早期，出口的货物是未经染色的衣物，而到了17世纪末期，几乎所有的衣物都在本国染色后被送往国外成品市场进行销售
+  --- evd-english-wool-domestic-industry-003 [constitutive_terms @ L146] 引文: 这个行业中的主体是为国内个体纺织成品生产商供应生羊毛的商人
+  --- evd-english-wool-domestic-industry-004 [context @ L146] 引文: 家庭手工业在中世纪时期已经存在，但是16世纪的经济扩张将其规模散布到英国更广阔的农村地区
+  --- evd-english-wool-domestic-industry-005 [critique @ L146] 引文: 他们主要来自农村地区，不受行会管辖
+
+########## british-east-india-company (英国东印度公司) [institution] ##########
+  [字段 official_name] 东印度公司是其中最成功、延续时间最长的公司。[S1 L148]
+  [字段 active_period] 它成立于1600年，起初是为了在东亚、东南亚和印度（1757年成为英国殖民地）建立贸易关系。[S1 L148]
+  [字段 parent_institution] 16世纪中期，政府成立了一系列公司，开始在波罗的海区域、俄国、土耳其和非洲经营贸易事务。[S1 L148]
+  [字段 collections] 东印度公司还与中国开展了贸易。[S1 L148]
+  [limit] 本章未给公司全称、特许状日期或股本；「collections」在此指经营范围而非馆藏，属受控字段宽义用法。与 C281 荷兰东印度公司不合并。
+  --- evd-british-east-india-company-001 [official_name @ L148] 引文: 东印度公司是其中最成功、延续时间最长的公司
+  --- evd-british-east-india-company-002 [active_period @ L148] 引文: 它成立于1600年，起初是为了在东亚、东南亚和印度（1757年成为英国殖民地）建立贸易关系
+  --- evd-british-east-india-company-003 [parent_institution @ L148] 引文: 16世纪中期，政府成立了一系列公司，开始在波罗的海区域、俄国、土耳其和非洲经营贸易事务
+  --- evd-british-east-india-company-004 [collections @ L148] 引文: 东印度公司还与中国开展了贸易
+
+########## nonesuch-chest (英国无双柜) [work] ##########
+  [字段 title_original] 这些储物箱通常被称为“无双柜”（nonesuch chests），因亨利八世1541年建成的“无双宫”（Nonesuch Palace）得名[S1 L154]
+  [字段 visual_features] 其镶嵌形式模仿了建筑的风格，并引领了所有家具的镶嵌技巧。[S1 L154]
+  [字段 what_it_encodes] 模仿自意大利原型的储藏箱或是从德国进口，或是由居住在英国的德国工人制造。[S1 L154]
+  [字段 format] 与哥白林厂只为路易十四、王室和政府生产家具不同，英国的家具制造面向的是口味各不相同的广大个人市场。[S1 L154]
+  [limit] 本章未给柜体尺寸、藏品编号或图版；「format」在此承接市场面向而非物理形制，属受控字段宽义用法，已在 limits 说明。
+  --- evd-nonesuch-chest-001 [title_original @ L154] 引文: 这些储物箱通常被称为“无双柜”（nonesuch chests），因亨利八世1541年建成的“无双宫”（Nonesuch Palace）得名
+  --- evd-nonesuch-chest-002 [visual_features @ L154] 引文: 其镶嵌形式模仿了建筑的风格，并引领了所有家具的镶嵌技巧
+  --- evd-nonesuch-chest-003 [what_it_encodes @ L154] 引文: 模仿自意大利原型的储藏箱或是从德国进口，或是由居住在英国的德国工人制造
+  --- evd-nonesuch-chest-004 [format @ L154] 引文: 与哥白林厂只为路易十四、王室和政府生产家具不同，英国的家具制造面向的是口味各不相同的广大个人市场
+
+########## drawer-chest-tallboys (英国抽屉柜与高脚橱柜) [work] ##########
+  [字段 title_original] 1620年的另一项重要创新是简洁的抽屉柜。[S1 L158]
+  [字段 format] 这也是一种新式家具，框架加高后插入带把手的长方形抽屉，扩大了传统橱柜的储藏空间。[S1 L158]
+  [字段 visual_features] 到了本世纪80年代，整个橱柜空间全部换成了抽屉。[S1 L158]
+  [字段 what_it_encodes] 另外，人们还将橱柜的高度翻倍以增加空间，这种双层衣柜在英国被称之为“高脚橱柜”（tallboys），在美国被称之为“高脚抽屉柜”（highbys）。[S1 L158]
+  [limit] 本章未给尺寸、木材或藏品；「橱柜用轮子或其他形式的平台支撑起来」写入 desc 未单设字段。L156/L160 的软垫椅、伸缩桌、卧椅与书写桌按门槛并入本卡背景，不逐件建卡。
+  --- evd-drawer-chest-tallboys-001 [title_original @ L158] 引文: 1620年的另一项重要创新是简洁的抽屉柜
+  --- evd-drawer-chest-tallboys-002 [format @ L158] 引文: 这也是一种新式家具，框架加高后插入带把手的长方形抽屉，扩大了传统橱柜的储藏空间
+  --- evd-drawer-chest-tallboys-003 [visual_features @ L158] 引文: 到了本世纪80年代，整个橱柜空间全部换成了抽屉
+  --- evd-drawer-chest-tallboys-004 [what_it_encodes @ L158] 引文: 另外，人们还将橱柜的高度翻倍以增加空间，这种双层衣柜在英国被称之为“高脚橱柜”（tallboys），在美国被称之为“高脚抽屉柜”（highbys）
+
+########## gutenberg-movable-type (古腾堡活字印刷体系) [procedure] ##########
+  [字段 action_name] 而德国美因茨（Mainz）的约翰·古腾堡（Johann Gutenberg, 1398—1468年）在15世纪中期设计出了一种类似的、利用浮刻字母版进行印刷的方法。[S1 L168]
+  [字段 process_steps] 他将问题拆分成了以下三点：一是需要可大量生产的、非手工制造的耐用活字；二是需要一种强大的机械，可以将纸张均匀地按压到凸文活字上；三是需要一种稳定的稠厚油墨。[S1 L176]
+  [字段 inputs] 古腾堡的金匠天赋被用来雕刻每个字母的钢材凸模。[S1 L176]
+  [字段 materials_used] 为了取代木刻雕版印刷工使用的稀薄水性墨水，古腾堡发明了一种利用亚麻籽油和灯烟制作的浓墨水，并应用到了印刷机上。[S1 L180]
+  [字段 constraints] 正如中国的活字印刷术由雕版印刷术改进而来，古腾堡也是受到了欧洲早期雕版印刷的影响。[S1 L168]
+  [limit] 本章未给活字合金配比、印刷机图或专利文书；「constraints」在此承接技术前提而非工艺限制，属受控字段宽义用法。Textura 字体与红字印刷按门槛并入其他卡或 desc。
+  --- evd-gutenberg-movable-type-001 [action_name @ L168] 引文: 而德国美因茨（Mainz）的约翰·古腾堡（Johann Gutenberg, 1398—1468年）在15世纪中期设计出了一种类似的、利用浮刻字母版进行印刷的方法
+  --- evd-gutenberg-movable-type-002 [process_steps @ L176] 引文: 他将问题拆分成了以下三点：一是需要可大量生产的、非手工制造的耐用活字；二是需要一种强大的机械，可以将纸张均匀地按压到凸文活字上；三是需要一种稳定的稠厚油墨
+  --- evd-gutenberg-movable-type-003 [inputs @ L176] 引文: 古腾堡的金匠天赋被用来雕刻每个字母的钢材凸模
+  --- evd-gutenberg-movable-type-004 [materials_used @ L180] 引文: 为了取代木刻雕版印刷工使用的稀薄水性墨水，古腾堡发明了一种利用亚麻籽油和灯烟制作的浓墨水，并应用到了印刷机上
+  --- evd-gutenberg-movable-type-005 [constraints @ L168] 引文: 正如中国的活字印刷术由雕版印刷术改进而来，古腾堡也是受到了欧洲早期雕版印刷的影响
+
+########## gutenberg-bible (古腾堡《圣经》（四十二行本）) [publication] ##########
+  [字段 title_original] 之后，福斯特与皮特达成共同印刷《圣经》的协议[S1 L188]
+  [字段 publication_year] 并使其于1455年问世。[S1 L188]
+  [字段 publisher] 这是奠定两人在欧洲印刷业主要地位的第一家合伙公司。[S1 L188]
+  [字段 contents] 这本书设计精美，每页设计了两个42行的分栏，两个分栏在栏边留出了很大的空白。[S1 L190]
+  [字段 bibliographic_boundary] 另外，书中所有的姓名缩写和其他例外的元素都要靠手工印刷，这种技术被称为“红字印刷”（rubrication）。[S1 L190]
+  [limit] 本章未给现存册数、收藏地或完整的印刷史争议；「四十二行本」是据本章版式描述拟的称谓，不是本章原名。福斯特—舍弗合伙公司按门槛不另建机构卡，已并入本卡 publisher 与 desc（L192 书目）。
+  --- evd-gutenberg-bible-001 [title_original @ L188] 引文: 之后，福斯特与皮特达成共同印刷《圣经》的协议
+  --- evd-gutenberg-bible-002 [publication_year @ L188] 引文: 并使其于1455年问世
+  --- evd-gutenberg-bible-003 [publisher @ L188] 引文: 这是奠定两人在欧洲印刷业主要地位的第一家合伙公司
+  --- evd-gutenberg-bible-004 [contents @ L190] 引文: 这本书设计精美，每页设计了两个42行的分栏，两个分栏在栏边留出了很大的空白
+  --- evd-gutenberg-bible-005 [bibliographic_boundary @ L190] 引文: 另外，书中所有的姓名缩写和其他例外的元素都要靠手工印刷，这种技术被称为“红字印刷”（rubrication）
+
+########## intaglio-printmaking (凹雕术（铜版印刷）) [procedure] ##########
+  [字段 action_name] 就在古腾堡用活字创造自己的印刷体系时，另一项多重文字图画印刷方法，即雕刻铜版印刷术在德国莱茵兰和意大利北部两地独立出现。[S1 L194]
+  [字段 process_steps] 工匠们在图形和文字的金属雕版技术上已经非常成熟，他们开始在铜版基础上研磨凹线来制作新式雕版，将油烟当作墨水涂抹上去，再用纸张拓下字迹。[S1 L194]
+  [字段 materials_used] 在意大利，雕版术脱胎于金匠技艺和一种镶嵌乌银的技术，它将铜、银和硫化铅共同加热后倒入金属板的凹刻槽中。[S1 L196]
+  [字段 outputs] 铜版印刷术的最初产品是纸牌，但是之后这项技术也被应用到了书籍制作里的细线图画上。[S1 L196]
+  [字段 constraints] 这项技术叫作“凹雕术”（intaglio），与浮雕术用凸面印刷的方法正好相反。[S1 L194]
+  [limit] 本章未给发明者姓名（明言不得而知）、年代只给「1400年前后」的造纸背景；「constraints」在此承接与凸版相反的工艺判据，属宽义用法。
+  --- evd-intaglio-printmaking-001 [action_name @ L194] 引文: 就在古腾堡用活字创造自己的印刷体系时，另一项多重文字图画印刷方法，即雕刻铜版印刷术在德国莱茵兰和意大利北部两地独立出现
+  --- evd-intaglio-printmaking-002 [process_steps @ L194] 引文: 工匠们在图形和文字的金属雕版技术上已经非常成熟，他们开始在铜版基础上研磨凹线来制作新式雕版，将油烟当作墨水涂抹上去，再用纸张拓下字迹
+  --- evd-intaglio-printmaking-003 [materials_used @ L196] 引文: 在意大利，雕版术脱胎于金匠技艺和一种镶嵌乌银的技术，它将铜、银和硫化铅共同加热后倒入金属板的凹刻槽中
+  --- evd-intaglio-printmaking-004 [outputs @ L196] 引文: 铜版印刷术的最初产品是纸牌，但是之后这项技术也被应用到了书籍制作里的细线图画上
+  --- evd-intaglio-printmaking-005 [constraints @ L194] 引文: 这项技术叫作“凹雕术”（intaglio），与浮雕术用凸面印刷的方法正好相反
+
+########## nuremberg-chronicle (《纽伦堡纪事》) [publication] ##########
+  [字段 title_original] 15世纪晚期，最出名的一本插图书是1493年出版的《纽伦堡纪事》（Liber Chronicarium）。[S1 L202]
+  [字段 author] 六百页的《纽伦堡纪事》是哈特曼·斯科德（Hartmann Schedel）对从创世纪开始的世界历史的宏伟叙述[S1 L202]
+  [字段 publisher] 其出版商是位于纽伦堡的安东·克伯格（Anton Koberger，约1440/1445—1513年）公司，它是15世纪至16世纪最大的印刷商。[S1 L202]
+  [字段 contents] 共使用645块原创雕版组成了1,800多幅木刻插图。[S1 L202]
+  [字段 bibliographic_boundary] 克伯格雇用了一位能力强而名声小的纽伦堡祭坛用品印刷匠麦克·乌戈穆特（Micheal Wohlgemut, 1434—1519年）以及其继子威尔海姆·普莱登沃夫（Wihelm Pleydenwurff，约1460—1494年）来描绘插图、制作雕版以及准备印刷木版。[S1 L202]
+  [limit] 本章沿用拉丁书名 Liber Chronicarium（常见著录为 Liber Chronicarum），不擅自改正；未给现存册数或收藏地。
+  --- evd-nuremberg-chronicle-001 [title_original @ L202] 引文: 15世纪晚期，最出名的一本插图书是1493年出版的《纽伦堡纪事》（Liber Chronicarium）
+  --- evd-nuremberg-chronicle-002 [author @ L202] 引文: 六百页的《纽伦堡纪事》是哈特曼·斯科德（Hartmann Schedel）对从创世纪开始的世界历史的宏伟叙述
+  --- evd-nuremberg-chronicle-003 [publisher @ L202] 引文: 其出版商是位于纽伦堡的安东·克伯格（Anton Koberger，约1440/1445—1513年）公司，它是15世纪至16世纪最大的印刷商
+  --- evd-nuremberg-chronicle-004 [contents @ L202] 引文: 共使用645块原创雕版组成了1,800多幅木刻插图
+  --- evd-nuremberg-chronicle-005 [bibliographic_boundary @ L202] 引文: 克伯格雇用了一位能力强而名声小的纽伦堡祭坛用品印刷匠麦克·乌戈穆特（Micheal Wohlgemut, 1434—1519年）以及其继子威尔海姆·普莱登沃夫（Wihelm Pleydenwurff，约1460—1494年）来描绘插图、制作雕版以及准备印刷木版
+
+########## koberger-firm (安东·克伯格印刷公司) [institution] ##########
+  [字段 official_name] 其出版商是位于纽伦堡的安东·克伯格（Anton Koberger，约1440/1445—1513年）公司[S1 L202]
+  [字段 institution_type] 它是15世纪至16世纪最大的印刷商。[S1 L202]
+  [字段 collections] 克伯格公司拥有24家出版社，雇用工匠数目超过100人，包括排字工人、校审、印刷工、彩饰工和装订工等。[S1 L202]
+  [字段 publishing_roles] 考虑到经济因素，在展示著名历史人物或城市风景时，工匠们制作的雕版都是可以重复利用的（图6.05）。[S1 L202]
+  [limit] 本章未给公司成立年、资本或所在地详细地址；「collections」在此承接生产规模与工种，不是馆藏，属受控字段宽义用法。
+  --- evd-koberger-firm-001 [official_name @ L202] 引文: 其出版商是位于纽伦堡的安东·克伯格（Anton Koberger，约1440/1445—1513年）公司
+  --- evd-koberger-firm-002 [institution_type @ L202] 引文: 它是15世纪至16世纪最大的印刷商
+  --- evd-koberger-firm-003 [collections @ L202] 引文: 克伯格公司拥有24家出版社，雇用工匠数目超过100人，包括排字工人、校审、印刷工、彩饰工和装订工等
+  --- evd-koberger-firm-004 [publishing_roles @ L202] 引文: 考虑到经济因素，在展示著名历史人物或城市风景时，工匠们制作的雕版都是可以重复利用的（图6.05）
+
+########## luther-ninety-five-theses (九十五条论纲与印刷传播) [event] ##########
+  [字段 date] 1517年，路德在维滕堡城堡教堂（Castle Church in Wittenberg）门上钉上了具有鼓动性的“九十五条论纲”（Ninety-five Theses）。[S1 L206]
+  [字段 participants] 改革中一个主要人物是德国牧师和学者马丁·路德（Martin Luther），他质疑教堂的种种行径，领导了对权威的反抗活动。[S1 L206]
+  [字段 cause] 一些学者认为，印刷业在德国的传播很大程度上助推了宗教改革[S1 L206]
+  [字段 result] 之后，复印件被大量印刷并传播开来，将本可能只是一次地方的事件扩大成了影响深远的大争议。[S1 L206]
+  [limit] 本章未给论纲全文、印数或印刷者姓名；「一些学者认为」是转述性归因，不抬为定论。克拉纳赫工坊与路德画像按门槛并入 desc，不另建卡。
+  --- evd-luther-ninety-five-theses-001 [date @ L206] 引文: 1517年，路德在维滕堡城堡教堂（Castle Church in Wittenberg）门上钉上了具有鼓动性的“九十五条论纲”（Ninety-five Theses）
+  --- evd-luther-ninety-five-theses-002 [participants @ L206] 引文: 改革中一个主要人物是德国牧师和学者马丁·路德（Martin Luther），他质疑教堂的种种行径，领导了对权威的反抗活动
+  --- evd-luther-ninety-five-theses-003 [cause @ L206] 引文: 一些学者认为，印刷业在德国的传播很大程度上助推了宗教改革
+  --- evd-luther-ninety-five-theses-004 [result @ L206] 引文: 之后，复印件被大量印刷并传播开来，将本可能只是一次地方的事件扩大成了影响深远的大争议
+
+########## roman-type-sweynheym-pannartz (斯温海姆—帕纳茨罗马字体) [term] ##########
+  [字段 term_original] 他们两人将罗马碑文里的大写字母和意大利作家发现的圆形小草书体结合起来，形成了罗马字体的第一个示例。[S1 L312]
+  [字段 definition] 斯温海姆和帕纳茨没有用突出的德国Textura字体，转而根据意大利作家的人文主义写作选择字体。[S1 L312]
+  [字段 scope_note] 伴随着新罗马字体的使用，意大利、法国和英国的一些书籍中还使用着哥特体，特别是大学课本和法律方面的书籍。[S1 L314]
+  [字段 related_terms] 这些作家过去一直受到用卡洛林（Carolingian）小草书体书写手稿的影响，且错认为卡洛林小草书体是在古典罗马文本中所发现的字母副本。[S1 L312]
+  [字段 broader_terms] 德国印刷匠和排版师继承了德国抄写员的书法传统，而非依托罗马或卡洛林风格的设计。[S1 L314]
+  [limit] 本章明言意大利作家「错认为」卡洛林小草书体是古典罗马字母副本，不替其改正、不外推为字体史定论；未给字模样本或字号。
+  --- evd-roman-type-sweynheym-pannartz-001 [term_original @ L312] 引文: 他们两人将罗马碑文里的大写字母和意大利作家发现的圆形小草书体结合起来，形成了罗马字体的第一个示例
+  --- evd-roman-type-sweynheym-pannartz-002 [definition @ L312] 引文: 斯温海姆和帕纳茨没有用突出的德国Textura字体，转而根据意大利作家的人文主义写作选择字体
+  --- evd-roman-type-sweynheym-pannartz-003 [scope_note @ L314] 引文: 伴随着新罗马字体的使用，意大利、法国和英国的一些书籍中还使用着哥特体，特别是大学课本和法律方面的书籍
+  --- evd-roman-type-sweynheym-pannartz-004 [related_terms @ L312] 引文: 这些作家过去一直受到用卡洛林（Carolingian）小草书体书写手稿的影响，且错认为卡洛林小草书体是在古典罗马文本中所发现的字母副本
+  --- evd-roman-type-sweynheym-pannartz-005 [broader_terms @ L314] 引文: 德国印刷匠和排版师继承了德国抄写员的书法传统，而非依托罗马或卡洛林风格的设计
+
+########## jenson-roman-type (简森罗马字模) [term] ##########
+  [字段 term_original] 《福音护教论》（De Evangelica Praeparatione）制作了被一些学者认为是有史以来最为出众的字体（图6.07）。[S1 L360]
+  [字段 definition] 其原因之一是，简森将字体设计构建于排版印刷的原则上，而非基于早期的手抄本。[S1 L360]
+  [字段 broader_terms] 这是对手抄传统的一次重要突破，最终推动了字体设计和印刷排版从手抄传统中独立出来。[S1 L360]
+  [字段 scope_note] 其结果是书籍的排版设计加入留白后变得简洁干净，不似之前充斥着装饰元素。[S1 L360]
+  [limit] 「有史以来最为出众」是本章转述的学者评价，不抬为定论；本章未给字模样本、字号或 1470 年的完整句（被书影行截断）。term_original 引文因断句缺主语，已在字段值补出「简森为尤西比乌斯」的所指。
+  --- evd-jenson-roman-type-001 [term_original @ L360] 引文: 《福音护教论》（De Evangelica Praeparatione）制作了被一些学者认为是有史以来最为出众的字体（图6.07）
+  --- evd-jenson-roman-type-002 [definition @ L360] 引文: 其原因之一是，简森将字体设计构建于排版印刷的原则上，而非基于早期的手抄本
+  --- evd-jenson-roman-type-003 [broader_terms @ L360] 引文: 这是对手抄传统的一次重要突破，最终推动了字体设计和印刷排版从手抄传统中独立出来
+  --- evd-jenson-roman-type-004 [scope_note @ L360] 引文: 其结果是书籍的排版设计加入留白后变得简洁干净，不似之前充斥着装饰元素
+
+########## aldine-press (阿尔丁出版社) [institution] ##########
+  [字段 official_name] 他在1494年成立了阿尔丁（Aldine）出版社[S1 L362]
+  [字段 institution_type] 成功应用印刷手段推广经典文学读物的威尼斯印刷大亨阿尔都斯·马努蒂乌斯（Aldus Manutius, 1450—1515年）在将罗马字体作为出版业规范推广到德国之外地区的工作中投入了很大努力。[S1 L362]
+  [字段 publishing_roles] 在1502年出版了一系列希腊和罗马著名作者的作品，如亚里士多德（Aristotle）、忒俄克里托斯（Theocritus）、阿里斯多芬（Aristophanes）、维吉尔（Virgil）、茹韦纳尔（Juvenal）、修昔底德斯（Thucydides）和索福克勒斯（Sophocles）。[S1 L362]
+  [字段 collections] 但是阿尔都斯并没有把自己限制在古典文学领域。[S1 L362]
+  [limit] 本章未给出版社地址、资本或书目总数；「collections」在此承接出版范围而非馆藏，属受控字段宽义用法。
+  --- evd-aldine-press-001 [official_name @ L362] 引文: 他在1494年成立了阿尔丁（Aldine）出版社
+  --- evd-aldine-press-002 [institution_type @ L362] 引文: 成功应用印刷手段推广经典文学读物的威尼斯印刷大亨阿尔都斯·马努蒂乌斯（Aldus Manutius, 1450—1515年）在将罗马字体作为出版业规范推广到德国之外地区的工作中投入了很大努力
+  --- evd-aldine-press-003 [publishing_roles @ L362] 引文: 在1502年出版了一系列希腊和罗马著名作者的作品，如亚里士多德（Aristotle）、忒俄克里托斯（Theocritus）、阿里斯多芬（Aristophanes）、维吉尔（Virgil）、茹韦纳尔（Juvenal）、修昔底德斯（Thucydides）和索福克勒斯（Sophocles）
+  --- evd-aldine-press-004 [collections @ L362] 引文: 但是阿尔都斯并没有把自己限制在古典文学领域
+
+########## italic-type-griffo (格里夫斜体字) [term] ##########
+  [字段 term_original] 格里夫是斜体字字体设计与制作的第一人[S1 L369]
+  [字段 definition] 这种字体由教皇官邸或档案馆手写的尚书院草体（cancelleresca corsiva）或宫廷草体（chancery cursive）发展而来。[S1 L369]
+  [字段 scope_note] 然而，当代斜体字只会用来作为罗马字体的辅助，不会被用作印刷品的主要字体。[S1 L369]
+  [字段 related_terms] 阿尔都斯可能是口袋书的发明人，他曾印制了一系列完全用斜体字印刷的口袋书，可能是因为字母被压缩后可以在一页中承载更多内容。[S1 L369]
+  [limit] 本章未给斜体字模样本、切制年份；「可能是口袋书的发明人」是本章的谨慎措辞，不外推为定论。
+  --- evd-italic-type-griffo-001 [term_original @ L369] 引文: 格里夫是斜体字字体设计与制作的第一人
+  --- evd-italic-type-griffo-002 [definition @ L369] 引文: 这种字体由教皇官邸或档案馆手写的尚书院草体（cancelleresca corsiva）或宫廷草体（chancery cursive）发展而来
+  --- evd-italic-type-griffo-003 [scope_note @ L369] 引文: 然而，当代斜体字只会用来作为罗马字体的辅助，不会被用作印刷品的主要字体
+  --- evd-italic-type-griffo-004 [related_terms @ L369] 引文: 阿尔都斯可能是口袋书的发明人，他曾印制了一系列完全用斜体字印刷的口袋书，可能是因为字母被压缩后可以在一页中承载更多内容
+
+########## hypnerotomachia-poliphili (《寻爱绮梦》) [publication] ##########
+  [字段 title_original] 如文艺复兴时期作家弗兰西斯科·克罗纳（Francesco Colonna）的《寻爱绮梦》（Hypnerotomachia Poliphili，图6.08）[S1 L371]
+  [字段 author] 文艺复兴时期作家弗兰西斯科·克罗纳（Francesco Colonna）[S1 L371]
+  [字段 contents] 这本书讲述了普力菲罗（Poliphilus）在古代城市的游历，书中详实记录了古城废墟和历史碑文。[S1 L371]
+  [字段 edition] 这是阿尔都斯出版的唯一一本插图丰富的图书，与他出版的其他大量希腊和罗马文学作品相比，这本书更让人好奇。[S1 L371]
+  [字段 bibliographic_boundary] 《寻爱绮梦》的简洁排版为插图本设定了一种新的优雅标准，取代了德国书卷厚重的设计。[S1 L415]
+  [limit] 本章未给出版年（图版注作 1499 年，正文未明言）、页数或现存册数；「海豚与锚」徽章与「愈急愈缓」格言因跨断句不取证。
+  --- evd-hypnerotomachia-poliphili-001 [title_original @ L371] 引文: 如文艺复兴时期作家弗兰西斯科·克罗纳（Francesco Colonna）的《寻爱绮梦》（Hypnerotomachia Poliphili，图6.08）
+  --- evd-hypnerotomachia-poliphili-002 [author @ L371] 引文: 文艺复兴时期作家弗兰西斯科·克罗纳（Francesco Colonna）
+  --- evd-hypnerotomachia-poliphili-003 [contents @ L371] 引文: 这本书讲述了普力菲罗（Poliphilus）在古代城市的游历，书中详实记录了古城废墟和历史碑文
+  --- evd-hypnerotomachia-poliphili-004 [edition @ L371] 引文: 这是阿尔都斯出版的唯一一本插图丰富的图书，与他出版的其他大量希腊和罗马文学作品相比，这本书更让人好奇
+  --- evd-hypnerotomachia-poliphili-005 [bibliographic_boundary @ L415] 引文: 《寻爱绮梦》的简洁排版为插图本设定了一种新的优雅标准，取代了德国书卷厚重的设计
+
+########## tory-champ-fleury (《鲜花遍野》) [publication] ##########
+  [字段 title_original] 《鲜花遍野》是以字体为主题的第一份理论文本[S1 L425]
+  [字段 author] 1529年，托里完成了一件重要的字体创作——《鲜花遍野》（Champ Fleury）[S1 L425]
+  [字段 publication_year] 这很可能是促使弗朗西斯一世在1530年任命他为“国王印刷匠”的原因。[S1 L425]
+  [字段 contents] 第二，他重新审视了罗马字体的发展历史，对比研究了字体与人体的比例[S1 L511]
+  [字段 bibliographic_boundary] 背景设置为花饰方框，并且运用打点版画技术制作出了白点构成的精致花纹图案（图6.10）。[S1 L511]
+  [limit] 本章未给出版地、页数或印数；托里的三项主张中第一项因跨断句只取行内残句无法取证，已在本卡 limits 说明，不编造复原。
+  --- evd-tory-champ-fleury-001 [title_original @ L425] 引文: 《鲜花遍野》是以字体为主题的第一份理论文本
+  --- evd-tory-champ-fleury-002 [author @ L425] 引文: 1529年，托里完成了一件重要的字体创作——《鲜花遍野》（Champ Fleury）
+  --- evd-tory-champ-fleury-003 [publication_year @ L425] 引文: 这很可能是促使弗朗西斯一世在1530年任命他为“国王印刷匠”的原因
+  --- evd-tory-champ-fleury-004 [contents @ L511] 引文: 第二，他重新审视了罗马字体的发展历史，对比研究了字体与人体的比例
+  --- evd-tory-champ-fleury-005 [bibliographic_boundary @ L511] 引文: 背景设置为花饰方框，并且运用打点版画技术制作出了白点构成的精致花纹图案（图6.10）
+
+########## romain-du-roi (皇家罗马字体) [term] ##########
+  [字段 term_original] 新的字母表叫作“皇家罗马字体”（Romain du roi），字模设计由字型雕刻师菲利普·格朗让（Philippe Grandjean, 1666—1714年）完成。[S1 L554]
+  [字段 definition] 委员会研究讨论出来一套严格的字母设计规则。[S1 L554]
+  [字段 scope_note] 格朗让拿到的铜质雕版是在学院派的栅格网约束下制作出来的，与早期模仿书法制作的字模已经大不相同（图6.12）。[S1 L554]
+  [字段 broader_terms] 到了1692年，他的继任者路易十四召集了一批学者，由尼古拉斯·加宗（Nicolas Jaugeon，生卒年不详）领导，为出版社设计新字体。[S1 L554]
+  [字段 related_terms] 格朗让能够凭借自己的经验完成从纸质到铜版上的转换，使得最终的形式克服了原始绘图的生硬与刻板。[S1 L554]
+  [limit] 本章未给字母表样本、字号数或正式颁布年份；网格数值只在 desc 概述，不落证据行。皇家印刷局（1640 年设立）按门槛不另建机构卡。
+  --- evd-romain-du-roi-001 [term_original @ L554] 引文: 新的字母表叫作“皇家罗马字体”（Romain du roi），字模设计由字型雕刻师菲利普·格朗让（Philippe Grandjean, 1666—1714年）完成
+  --- evd-romain-du-roi-002 [definition @ L554] 引文: 委员会研究讨论出来一套严格的字母设计规则
+  --- evd-romain-du-roi-003 [scope_note @ L554] 引文: 格朗让拿到的铜质雕版是在学院派的栅格网约束下制作出来的，与早期模仿书法制作的字模已经大不相同（图6.12）
+  --- evd-romain-du-roi-004 [broader_terms @ L554] 引文: 到了1692年，他的继任者路易十四召集了一批学者，由尼古拉斯·加宗（Nicolas Jaugeon，生卒年不详）领导，为出版社设计新字体
+  --- evd-romain-du-roi-005 [related_terms @ L554] 引文: 格朗让能够凭借自己的经验完成从纸质到铜版上的转换，使得最终的形式克服了原始绘图的生硬与刻板
+
+########## printing-entrepreneur (印刷商作为第一批制造业企业家) [concept] ##########
+  [字段 thesis] 兼具图书印刷和销售的欧洲印刷商是引领潮流的第一批制造业企业家。[S1 L597]
+  [字段 constitutive_terms] 他们的印刷工厂规模较小，劳动分工极大提高了可重复商品的大规模生产效率。[S1 L597]
+  [字段 context] 15世纪末期，相当数量的印刷匠在欧洲大陆上的企业经营很成功，他们用古代和现代文字印制了三万到三万五千种图书，而重印数高达一千五百万本到两千万本。[S1 L595]
+  [字段 influence] 图书市场化后，会计、分销、零售和存货管理方面也出现了创新方式，这比其他产品的市场化领先多年，也为其奠定了借鉴基础。[S1 L597]
+  [字段 critique] 图书印刷对于传播古典文学以及16世纪早期宗教改革中宣传挑战教义的观念都至关重要。[S1 L595]
+  [limit] 品种数与重印数是本章给出的估计区间，无统计来源，不外推为精确数据；「第一批」是本章的历史定位判断。
+  --- evd-printing-entrepreneur-001 [thesis @ L597] 引文: 兼具图书印刷和销售的欧洲印刷商是引领潮流的第一批制造业企业家
+  --- evd-printing-entrepreneur-002 [constitutive_terms @ L597] 引文: 他们的印刷工厂规模较小，劳动分工极大提高了可重复商品的大规模生产效率
+  --- evd-printing-entrepreneur-003 [context @ L595] 引文: 15世纪末期，相当数量的印刷匠在欧洲大陆上的企业经营很成功，他们用古代和现代文字印制了三万到三万五千种图书，而重印数高达一千五百万本到两千万本
+  --- evd-printing-entrepreneur-004 [influence @ L597] 引文: 图书市场化后，会计、分销、零售和存货管理方面也出现了创新方式，这比其他产品的市场化领先多年，也为其奠定了借鉴基础
+  --- evd-printing-entrepreneur-005 [critique @ L595] 引文: 图书印刷对于传播古典文学以及16世纪早期宗教改革中宣传挑战教义的观念都至关重要
+
+########## london-gazette (《伦敦宪报》) [publication] ##########
+  [字段 title_original] 英国第一份真正意义上的报纸是《伦敦宪报》（London Gazette）[S1 L603]
+  [字段 publication_year] 于1666年开始发行。[S1 L603]
+  [字段 contents] 在英国，小幅新闻传单被称为“库朗特”（coranto），用于登载有报道价值的事件。[S1 L603]
+  [字段 edition] 其第一个正规名称是“新闻周报”（The Weekly News），于1622年首次出现[S1 L603]
+  [字段 bibliographic_boundary] 尽管新闻传单或阔幅说明书在15世纪末期已经出现，但最古老的正式报纸《通告——报道或新闻报》（Avisa Relation oder Zeitung）在德国的沃尔芬比特尔（Wolfenbüttel）发行，时间可能要追溯到1604年。[S1 L603]
+  [limit] 本章未给刊期、发行人或现存档案；「可能要追溯到1604年」是本章的谨慎措辞，不外推为确定创刊年。17 世纪 40–50 年代的名称变迁见 desc，不单设字段。
+  --- evd-london-gazette-001 [title_original @ L603] 引文: 英国第一份真正意义上的报纸是《伦敦宪报》（London Gazette）
+  --- evd-london-gazette-002 [publication_year @ L603] 引文: 于1666年开始发行
+  --- evd-london-gazette-003 [contents @ L603] 引文: 在英国，小幅新闻传单被称为“库朗特”（coranto），用于登载有报道价值的事件
+  --- evd-london-gazette-004 [edition @ L603] 引文: 其第一个正规名称是“新闻周报”（The Weekly News），于1622年首次出现
+  --- evd-london-gazette-005 [bibliographic_boundary @ L603] 引文: 尽管新闻传单或阔幅说明书在15世纪末期已经出现，但最古老的正式报纸《通告——报道或新闻报》（Avisa Relation oder Zeitung）在德国的沃尔芬比特尔（Wolfenbüttel）发行，时间可能要追溯到1604年
+
+########## ottoman-empire (奥斯曼帝国) [polity] ##########
+  [字段 polity_form] 在15世纪和16世纪，奥斯曼帝国是世界上最强大的国家之一，部分原因是因统治者在战争和武力征服中投入了大量资源。[S1 L609]
+  [字段 polity_name] “奥斯曼”（Ottoman）一词来自奥斯曼（Osmen，土耳其君主，他在13世纪末建立了这个帝国）。[S1 L609]
+  [字段 territory] 在其巅峰时期，帝国版图覆盖了欧洲东南部安纳托利亚的大部分地区、乌克兰中东部大部分地区和包含埃及在内的部分北非地区。[S1 L609]
+  [字段 capital_or_centers] 奥斯曼军队于1453年占领君士坦丁堡，将其改名为伊斯坦布尔并定都于此[S1 L611]
+  [字段 ruling_structure] 在扩张初期，奥斯曼和其臣子采用了伊斯兰帝国的经济和社会机构设置，并融合了拜占庭帝国和中亚土耳其帝国中的相应机构。[S1 L611]
+  [字段 craft_organization] 贸易商和工匠自发组成行会，设立了质量和价格标准来规范成员的行为。[S1 L619]
+  [字段 historiographic_note] 尽管一度曾被认为其功能仅是执行政府政策，但最近的研究表明，行会与苏丹的联系大部分是非正式的、私人的关系。[S1 L619]
+  [limit] 本章未给人口、税制或行政层级细目；「最近的研究表明」未给出处，不抬为定论。穆罕默德二世、巴耶济德二世、塞利姆一世等人物按门槛并入 desc，不逐人建卡。
+  --- evd-ottoman-empire-001 [polity_form @ L609] 引文: 在15世纪和16世纪，奥斯曼帝国是世界上最强大的国家之一，部分原因是因统治者在战争和武力征服中投入了大量资源
+  --- evd-ottoman-empire-002 [polity_name @ L609] 引文: “奥斯曼”（Ottoman）一词来自奥斯曼（Osmen，土耳其君主，他在13世纪末建立了这个帝国）
+  --- evd-ottoman-empire-003 [territory @ L609] 引文: 在其巅峰时期，帝国版图覆盖了欧洲东南部安纳托利亚的大部分地区、乌克兰中东部大部分地区和包含埃及在内的部分北非地区
+  --- evd-ottoman-empire-004 [capital_or_centers @ L611] 引文: 奥斯曼军队于1453年占领君士坦丁堡，将其改名为伊斯坦布尔并定都于此
+  --- evd-ottoman-empire-005 [ruling_structure @ L611] 引文: 在扩张初期，奥斯曼和其臣子采用了伊斯兰帝国的经济和社会机构设置，并融合了拜占庭帝国和中亚土耳其帝国中的相应机构
+  --- evd-ottoman-empire-006 [craft_organization @ L619] 引文: 贸易商和工匠自发组成行会，设立了质量和价格标准来规范成员的行为
+  --- evd-ottoman-empire-007 [historiographic_note @ L619] 引文: 尽管一度曾被认为其功能仅是执行政府政策，但最近的研究表明，行会与苏丹的联系大部分是非正式的、私人的关系
+
+########## topkapi-palace (托普卡皮宫殿) [building] ##########
+  [字段 building_type] 这是一座宏伟的建筑，类似于一座小型城池，里面有无数的房屋、庭院和花园。[S1 L615]
+  [字段 built_when] 在其最伟大的成就中，值得一提的仅有1465年建成的托普卡皮宫殿（Topkapi Palace）。[S1 L615]
+  [字段 scale] 在鼎盛时期，有接近四千人居住于此。[S1 L615]
+  [字段 structure] 和欧洲著名天主教堂或北非凯鲁万大清真寺（Mosque of Uqba）一样，托普卡皮宫殿征用了大量能工巧匠来完成石工、木工和其他基础建设工作。[S1 L615]
+  [字段 material] 路易十四成立了自己的工厂来生产宫殿所需的家具和装饰品，而穆罕默德从中国进口了大量的陶瓷器，委托法国工匠生产了大部分宫殿家具。[S1 L615]
+  [limit] 本章未给平面图、建筑面积或营建年代跨度；「material」在此承接陈设与家具来源而非建筑结构材料，属受控字段宽义用法。泰姬陵与凡尔赛宫的类比见 desc。
+  --- evd-topkapi-palace-001 [building_type @ L615] 引文: 这是一座宏伟的建筑，类似于一座小型城池，里面有无数的房屋、庭院和花园
+  --- evd-topkapi-palace-002 [built_when @ L615] 引文: 在其最伟大的成就中，值得一提的仅有1465年建成的托普卡皮宫殿（Topkapi Palace）
+  --- evd-topkapi-palace-003 [scale @ L615] 引文: 在鼎盛时期，有接近四千人居住于此
+  --- evd-topkapi-palace-004 [structure @ L615] 引文: 和欧洲著名天主教堂或北非凯鲁万大清真寺（Mosque of Uqba）一样，托普卡皮宫殿征用了大量能工巧匠来完成石工、木工和其他基础建设工作
+  --- evd-topkapi-palace-005 [material @ L615] 引文: 路易十四成立了自己的工厂来生产宫殿所需的家具和装饰品，而穆罕默德从中国进口了大量的陶瓷器，委托法国工匠生产了大部分宫殿家具
+
+########## ehl-i-hiref (才艺人协会（Ehl-i-Hiref）) [institution] ##########
+  [字段 official_name] 在他的资助下，“才艺人协会”的许多皇家艺人和工匠团体（Ehl-i-Hiref）在宫廷中繁盛起来。[S1 L621]
+  [字段 institution_type] 这些团体与工匠行会相互独立，但两者都对苏莱曼直接负责。[S1 L621]
+  [字段 active_period] 1526年左右的记录显示有40个团体，包含了600多位成员，到了17世纪，人数达到了2,000人。[S1 L621]
+  [字段 parent_institution] 苏莱曼大帝会视察他们的工作，对杰出的成就授予奖项。[S1 L621]
+  [字段 collections] 他们用黄金、白银、玉、象牙和镶嵌木制作出了丰富的产品，包括了武器装备、家具、挂毯以及陶瓷瓶和瓷砖。[S1 L623]
+  [limit] 本章未给章程、作坊位置或预算；「collections」在此承接产品范围而非馆藏，属受控字段宽义用法。L623 的工种清单写入 desc 未单设字段。
+  --- evd-ehl-i-hiref-001 [official_name @ L621] 引文: 在他的资助下，“才艺人协会”的许多皇家艺人和工匠团体（Ehl-i-Hiref）在宫廷中繁盛起来
+  --- evd-ehl-i-hiref-002 [institution_type @ L621] 引文: 这些团体与工匠行会相互独立，但两者都对苏莱曼直接负责
+  --- evd-ehl-i-hiref-003 [active_period @ L621] 引文: 1526年左右的记录显示有40个团体，包含了600多位成员，到了17世纪，人数达到了2,000人
+  --- evd-ehl-i-hiref-004 [parent_institution @ L621] 引文: 苏莱曼大帝会视察他们的工作，对杰出的成就授予奖项
+  --- evd-ehl-i-hiref-005 [collections @ L623] 引文: 他们用黄金、白银、玉、象牙和镶嵌木制作出了丰富的产品，包括了武器装备、家具、挂毯以及陶瓷瓶和瓷砖
+
+########## saz-style (saz 装饰风格) [term] ##########
+  [字段 term_original] 埃辛·阿提（Esin Atil）描述了一种被称为“saz”的16世纪早期精美的装饰风格。[S1 L625]
+  [字段 definition] “saz”风格来自一类绘画作品，受中国和亚洲内陆的影响。[S1 L625]
+  [字段 scope_note] 其装饰表现的是神话鸟兽被一种大花朵长叶子的植物所包裹的内容，绘画表现力非常逼真。[S1 L625]
+  [字段 broader_terms] 各种风格的图案从皇家画室或画坊不断涌现，艺术家为手稿设计装饰主题，之后移植到其他物品上，如陶瓷水瓶、挂毯和纺织品等。[S1 L625]
+  [字段 related_terms] 另一种装饰风格是由库鲁的徒弟卡拉·梅米（Kara Memi, 1520—1566年）在16世纪40年代创造的。[S1 L625]
+  [limit] 本章未给作品图版编号或藏品；saz 的语源未说明。沙阿·库鲁 1520 年入画室、1545 年任首席画师等履历写入 desc，不逐条落字段。
+  --- evd-saz-style-001 [term_original @ L625] 引文: 埃辛·阿提（Esin Atil）描述了一种被称为“saz”的16世纪早期精美的装饰风格
+  --- evd-saz-style-002 [definition @ L625] 引文: “saz”风格来自一类绘画作品，受中国和亚洲内陆的影响
+  --- evd-saz-style-003 [scope_note @ L625] 引文: 其装饰表现的是神话鸟兽被一种大花朵长叶子的植物所包裹的内容，绘画表现力非常逼真
+  --- evd-saz-style-004 [broader_terms @ L625] 引文: 各种风格的图案从皇家画室或画坊不断涌现，艺术家为手稿设计装饰主题，之后移植到其他物品上，如陶瓷水瓶、挂毯和纺织品等
+  --- evd-saz-style-005 [related_terms @ L625] 引文: 另一种装饰风格是由库鲁的徒弟卡拉·梅米（Kara Memi, 1520—1566年）在16世纪40年代创造的
+
+########## iznik-tiles (伊兹尼克瓷砖生产) [procedure] ##########
+  [字段 action_name] 到了16世纪，一座位于安纳托利亚的小镇伊兹尼克（Iznik）因其陶瓷和搪瓷产品而闻名于世。[S1 L629]
+  [字段 inputs] 小镇受到了塞利姆一世的青睐，他将七百位工匠送往伊斯坦布尔和伊兹尼克去开发本土陶瓷，将其用来与皇室精英们喜爱的中国和波斯陶瓷竞争。[S1 L629]
+  [字段 materials_used] 这种风格使用了几种华美亮丽的颜色，从开始的松绿色到后来的绿色，再到珊瑚红和硬蓝色。[S1 L629]
+  [字段 outputs] 随着陶工们为奥斯曼帝国宫殿、清真寺和其他大型建筑大量生产瓷砖，其生产规模随之扩大。[S1 L629]
+  [字段 constraints] 因皇室下令将最好的工坊移至伊斯坦布尔，这种衰落也就变得不可逆转。[S1 L629]
+  [limit] 本章未给窑炉结构、釉料配方或工匠名册；「constraints」在此承接生产条件的变化而非工艺限制，属受控字段宽义用法。苏丹艾哈迈德清真寺（1609—1616）仅作应用例，见 desc。
+  --- evd-iznik-tiles-001 [action_name @ L629] 引文: 到了16世纪，一座位于安纳托利亚的小镇伊兹尼克（Iznik）因其陶瓷和搪瓷产品而闻名于世
+  --- evd-iznik-tiles-002 [inputs @ L629] 引文: 小镇受到了塞利姆一世的青睐，他将七百位工匠送往伊斯坦布尔和伊兹尼克去开发本土陶瓷，将其用来与皇室精英们喜爱的中国和波斯陶瓷竞争
+  --- evd-iznik-tiles-003 [materials_used @ L629] 引文: 这种风格使用了几种华美亮丽的颜色，从开始的松绿色到后来的绿色，再到珊瑚红和硬蓝色
+  --- evd-iznik-tiles-004 [outputs @ L629] 引文: 随着陶工们为奥斯曼帝国宫殿、清真寺和其他大型建筑大量生产瓷砖，其生产规模随之扩大
+  --- evd-iznik-tiles-005 [constraints @ L629] 引文: 因皇室下令将最好的工坊移至伊斯坦布尔，这种衰落也就变得不可逆转
+
+########## tughra (图格拉（Tughra）) [term] ##########
+  [字段 term_original] 另外，官员使用的书法是社会传播的重要形式，图格拉（Tughra）等同于玉玺图章或皇家印章。[S1 L669]
+  [字段 definition] 在阿拉伯语中，图格拉的意思是“封闭的花园”，它发源于苏莱曼统治时期。[S1 L669]
+  [字段 scope_note] 它标志着苏丹或其他受封徽章官员的权威。[S1 L669]
+  [字段 related_terms] 仅为皇家服务的皇室抄写员被称为“tughrakesh”，他们为每个公文文件设计一种新的图格拉。[S1 L669]
+  [字段 broader_terms] 从16世纪到19世纪，字母周围经常为繁茂的植物所环绕，这代表了穆斯林书法家的美学倾向，即他们宁愿装饰而非简化文字。[S1 L675]
+  [limit] 本章未给图格拉的构图法则或具体释读；「封闭的花园」是本章给出的词义，不另作语源考订。L675 前一百年演变写入 desc。
+  --- evd-tughra-001 [term_original @ L669] 引文: 另外，官员使用的书法是社会传播的重要形式，图格拉（Tughra）等同于玉玺图章或皇家印章
+  --- evd-tughra-002 [definition @ L669] 引文: 在阿拉伯语中，图格拉的意思是“封闭的花园”，它发源于苏莱曼统治时期
+  --- evd-tughra-003 [scope_note @ L669] 引文: 它标志着苏丹或其他受封徽章官员的权威
+  --- evd-tughra-004 [related_terms @ L669] 引文: 仅为皇家服务的皇室抄写员被称为“tughrakesh”，他们为每个公文文件设计一种新的图格拉
+  --- evd-tughra-005 [broader_terms @ L675] 引文: 从16世纪到19世纪，字母周围经常为繁茂的植物所环绕，这代表了穆斯林书法家的美学倾向，即他们宁愿装饰而非简化文字
+
+########## muteferrika-press (穆特菲卡出版社) [institution] ##########
+  [字段 official_name] 在伊斯兰政府的资助下，第一份印刷品于1729年由易卜拉欣·穆特菲卡（Ibrahim Muteferrika, 1674—1745年）设立于伊斯坦布尔的出版社出版。[S1 L683]
+  [字段 institution_type] 之后，艾哈迈德三世允许了他的印刷活动，前提是只能出版非宗教内容的书籍。[S1 L683]
+  [字段 active_period] 到1743年，他已经出版了17种图书，其中一些图书包含了多卷书册[S1 L687]
+  [字段 publishing_roles] 威廉·J.沃森（William J Watson）写道，穆特菲卡希望自己的图书有功用，因此他把精力主要集中在历史、科学、政治和语言方面。[S1 L687]
+  [字段 collections] 例如世界地图集、土耳其语的阿拉伯词典、土耳其人的海事历史以及美洲大陆的发现历史——伊斯兰的第一本插画图书（图6.18）[S1 L687]
+  [limit] 本章未给出版社名称、地址或印刷设备；「宗教领袖反对」的具体人物与法理论辩未展开。「collections」在此承接出版目录而非馆藏，属宽义用法。穆特菲卡本人按门槛不另建人物卡。
+  --- evd-muteferrika-press-001 [official_name @ L683] 引文: 在伊斯兰政府的资助下，第一份印刷品于1729年由易卜拉欣·穆特菲卡（Ibrahim Muteferrika, 1674—1745年）设立于伊斯坦布尔的出版社出版
+  --- evd-muteferrika-press-002 [institution_type @ L683] 引文: 之后，艾哈迈德三世允许了他的印刷活动，前提是只能出版非宗教内容的书籍
+  --- evd-muteferrika-press-003 [active_period @ L687] 引文: 到1743年，他已经出版了17种图书，其中一些图书包含了多卷书册
+  --- evd-muteferrika-press-004 [publishing_roles @ L687] 引文: 威廉·J.沃森（William J Watson）写道，穆特菲卡希望自己的图书有功用，因此他把精力主要集中在历史、科学、政治和语言方面
+  --- evd-muteferrika-press-005 [collections @ L687] 引文: 例如世界地图集、土耳其语的阿拉伯词典、土耳其人的海事历史以及美洲大陆的发现历史——伊斯兰的第一本插画图书（图6.18）
+
+########## utility-of-printing (《印刷的效用》) [publication] ##########
+  [字段 title_original] 一篇标题为《印刷的效用》（The Utility of Printing）的论文强调了保存政府文档的必要性[S1 L685]
+  [字段 author] 在穆特菲卡呈给苏丹的请愿书中，一篇标题为《印刷的效用》（The Utility of Printing）的论文[S1 L685]
+  [字段 contents] 以及艺术和科学类的知识需要通过图书来保存，以防战争对其的破坏。[S1 L685]
+  [字段 edition] 他还单独论述了词典的作用，即帮助土耳其语使用者学习阿拉伯文。[S1 L685]
+  [字段 bibliographic_boundary] 作为进一步的论证，他批评了欧洲人早先印刷的阿拉伯文书籍。[S1 L685]
+  [limit] 本章未给论文的原文语言、篇幅、刊行年或是否单独出版；「请愿书中的一篇论文」是本章的表述，不擅自当作独立刊本。
+  --- evd-utility-of-printing-001 [title_original @ L685] 引文: 一篇标题为《印刷的效用》（The Utility of Printing）的论文强调了保存政府文档的必要性
+  --- evd-utility-of-printing-002 [author @ L685] 引文: 在穆特菲卡呈给苏丹的请愿书中，一篇标题为《印刷的效用》（The Utility of Printing）的论文
+  --- evd-utility-of-printing-003 [contents @ L685] 引文: 以及艺术和科学类的知识需要通过图书来保存，以防战争对其的破坏
+  --- evd-utility-of-printing-004 [edition @ L685] 引文: 他还单独论述了词典的作用，即帮助土耳其语使用者学习阿拉伯文
+  --- evd-utility-of-printing-005 [bibliographic_boundary @ L685] 引文: 作为进一步的论证，他批评了欧洲人早先印刷的阿拉伯文书籍
+
+########## meggs-history-graphic-design (《平面设计史》) [publication] ##########
+  [字段 title_original] A History of Graphic Design, 3rd ed.[S1 L732]
+  [字段 author] Meggs, Philip.[S1 L732]
+  [字段 publication_year] 1998 (c. 1983)[S1 L732]
+  [字段 bibliographic_boundary] New York: John Wiley & Sons[S1 L732]
+  [字段 contents] 菲利普·梅格斯（Philip Meggs）的《平面设计史》（A History of Graphic Design）是欧洲印刷历史的主要资料来源[S1 L714]
+  [limit] 本机无该书全文，只有本章转述与书目行；不得据本卡承接一手证据。文献卡 role=reference。
+  --- evd-meggs-history-graphic-design-001 [title_original @ L732] 引文: A History of Graphic Design, 3rd ed.
+  --- evd-meggs-history-graphic-design-002 [author @ L732] 引文: Meggs, Philip.
+  --- evd-meggs-history-graphic-design-003 [publication_year @ L732] 引文: 1998 (c. 1983)
+  --- evd-meggs-history-graphic-design-004 [bibliographic_boundary @ L732] 引文: New York: John Wiley & Sons
+  --- evd-meggs-history-graphic-design-005 [contents @ L714] 引文: 菲利普·梅格斯（Philip Meggs）的《平面设计史》（A History of Graphic Design）是欧洲印刷历史的主要资料来源
+
+########## steinberg-five-hundred-years (《印刷业五百年》) [publication] ##########
+  [字段 title_original] Five Hundred Years of Printing, 3rd ed.[S1 L736]
+  [字段 author] Steinberg, S. H.[S1 L736]
+  [字段 publication_year] 1974 (c. 1955)[S1 L736]
+  [字段 bibliographic_boundary] Harmondsworth: Penguin[S1 L736]
+  [字段 contents] S.H. 斯坦伯格（S. H. Steinberg）的《印刷业五百年》（Five Hundred Years of Printing）[S1 L714]
+  [limit] 本机无该书全文；「同样还有」只表明与梅格斯等并列为资料来源，不扩大为本章逐条引用。文献卡 role=reference。
+  --- evd-steinberg-five-hundred-years-001 [title_original @ L736] 引文: Five Hundred Years of Printing, 3rd ed.
+  --- evd-steinberg-five-hundred-years-002 [author @ L736] 引文: Steinberg, S. H.
+  --- evd-steinberg-five-hundred-years-003 [publication_year @ L736] 引文: 1974 (c. 1955)
+  --- evd-steinberg-five-hundred-years-004 [bibliographic_boundary @ L736] 引文: Harmondsworth: Penguin
+  --- evd-steinberg-five-hundred-years-005 [contents @ L714] 引文: S.H. 斯坦伯格（S. H. Steinberg）的《印刷业五百年》（Five Hundred Years of Printing）
+
+########## updike-printing-types (《印刷字体历史、样式和运用的研究》) [publication] ##########
+  [字段 title_original] Printing Types: Their History, Forms, and Use.[S1 L740]
+  [字段 author] Updike, Daniel Berkeley.[S1 L740]
+  [字段 publication_year] 1922[S1 L740]
+  [字段 bibliographic_boundary] Cambridge, MA: Harvard University Press[S1 L740]
+  [字段 contents] 和丹尼尔·伯克利·厄普代克（Daniel Berkeley Updike）的《印刷字体历史、样式和运用的研究》（Printing Types: Their History, Forms, and Use.）[S1 L714]
+  [limit] 本机无该书全文；文献综述中译名与书目英文题名略有出入，两者照录不统一改写。文献卡 role=reference。
+  --- evd-updike-printing-types-001 [title_original @ L740] 引文: Printing Types: Their History, Forms, and Use.
+  --- evd-updike-printing-types-002 [author @ L740] 引文: Updike, Daniel Berkeley.
+  --- evd-updike-printing-types-003 [publication_year @ L740] 引文: 1922
+  --- evd-updike-printing-types-004 [bibliographic_boundary @ L740] 引文: Cambridge, MA: Harvard University Press
+  --- evd-updike-printing-types-005 [contents @ L714] 引文: 和丹尼尔·伯克利·厄普代克（Daniel Berkeley Updike）的《印刷字体历史、样式和运用的研究》（Printing Types: Their History, Forms, and Use.）
+
+########## pacey-technology-world-civilization (《世界文明中的科技》) [publication] ##########
+  [字段 title_original] Technology in World Civilization.[S1 L734]
+  [字段 author] Pacey, Arnold.[S1 L734]
+  [字段 publication_year] 1991[S1 L734]
+  [字段 bibliographic_boundary] Cambridge, MA, and London: MIT Press[S1 L734]
+  [字段 contents] 阿诺德·佩西（Arnold Pacey）的《世界文明中的科技》（Technology in World Civilization）[S1 L714]
+  [limit] 本机无该书全文；C269 转述的佩西论断不能据本卡升格为一手引文。文献卡 role=reference。
+  --- evd-pacey-technology-world-civilization-001 [title_original @ L734] 引文: Technology in World Civilization.
+  --- evd-pacey-technology-world-civilization-002 [author @ L734] 引文: Pacey, Arnold.
+  --- evd-pacey-technology-world-civilization-003 [publication_year @ L734] 引文: 1991
+  --- evd-pacey-technology-world-civilization-004 [bibliographic_boundary @ L734] 引文: Cambridge, MA, and London: MIT Press
+  --- evd-pacey-technology-world-civilization-005 [contents @ L714] 引文: 阿诺德·佩西（Arnold Pacey）的《世界文明中的科技》（Technology in World Civilization）
+
+########## lucie-smith-furniture-history (《家具简史》) [publication] ##########
+  [字段 title_original] Furniture: A Concise History.[S1 L730]
+  [字段 author] Lucie-Smith, Edward.[S1 L730]
+  [字段 publication_year] 1979[S1 L730]
+  [字段 bibliographic_boundary] New York and Toronto: Oxford University Press[S1 L730]
+  [字段 contents] 爱德华·卢西·史密斯（Edward Lucie-Smith）的《家具简史》（Furniture: A Concise History）包含了这段时期内欧洲家具历史的丰富内容。[S1 L714]
+  [limit] 本机无该书全文；L101 的转述不能直接回填为本书的原文引文。文献卡 role=reference。
+  --- evd-lucie-smith-furniture-history-001 [title_original @ L730] 引文: Furniture: A Concise History.
+  --- evd-lucie-smith-furniture-history-002 [author @ L730] 引文: Lucie-Smith, Edward.
+  --- evd-lucie-smith-furniture-history-003 [publication_year @ L730] 引文: 1979
+  --- evd-lucie-smith-furniture-history-004 [bibliographic_boundary @ L730] 引文: New York and Toronto: Oxford University Press
+  --- evd-lucie-smith-furniture-history-005 [contents @ L714] 引文: 爱德华·卢西·史密斯（Edward Lucie-Smith）的《家具简史》（Furniture: A Concise History）包含了这段时期内欧洲家具历史的丰富内容
+
+########## yardeni-hebrew-script (《希伯来手稿——历史、古文学、手抄风格、书法和设计》) [publication] ##########
+  [字段 title_original] Yardeni, Ada. The Book of Hebrew Script:[S1 L746]
+  [字段 author] 艾达·亚德尼（Ada Yardeni）[S1 L714]
+  [字段 publication_year] 2002[S1 L748]
+  [字段 bibliographic_boundary] Design. London: The British Library[S1 L748]
+  [字段 contents] 在《希伯来手稿——历史、古文学、手抄风格、书法和设计》（The Book of Hebrew Script: History, Palaeography, Script Styles, Calligraphy & Design）中探讨了希伯来文的印刷[S1 L714]
+  [limit] 书目行 OCR 断裂，完整副题只能从 L714 的中译与英文括注得知，不据此伪造一条连续书目引文；本机无该书全文。文献卡 role=reference。
+  --- evd-yardeni-hebrew-script-001 [title_original @ L746] 引文: Yardeni, Ada. The Book of Hebrew Script:
+  --- evd-yardeni-hebrew-script-002 [author @ L714] 引文: 艾达·亚德尼（Ada Yardeni）
+  --- evd-yardeni-hebrew-script-003 [publication_year @ L748] 引文: 2002
+  --- evd-yardeni-hebrew-script-004 [bibliographic_boundary @ L748] 引文: Design. London: The British Library
+  --- evd-yardeni-hebrew-script-005 [contents @ L714] 引文: 在《希伯来手稿——历史、古文学、手抄风格、书法和设计》（The Book of Hebrew Script: History, Palaeography, Script Styles, Calligraphy & Design）中探讨了希伯来文的印刷

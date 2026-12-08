@@ -1,0 +1,2054 @@
+
+########## crystal-palace-as-model (水晶宫作为各国设计改革的样板) [concept] ##########
+  [字段 thesis] 英国的批评家以及其他人在水晶宫展览期间产生了很多质疑，但对于即将进入产业化时代的其他国家而言，它仍然是一座重要的里程碑 [S1 L7]
+  [字段 context] 19世纪后期最为高度发展的设计文化是在英国 [S1 L7]
+  [字段 influence] 英国思想家的著作对于数量不断提升的法国、德国、奥地利及其他地区的思考者有着强烈影响 [S1 L7]
+  [limit] 本章未给英国设计著作的外译种数与传播量；「最发达」为本章判断。
+  --- evd-crystal-palace-as-model-001 [thesis @ L7] 引文: 英国的批评家以及其他人在水晶宫展览期间产生了很多质疑，但对于即将进入产业化时代的其他国家而言，它仍然是一座重要的里程碑
+  --- evd-crystal-palace-as-model-002 [context @ L7] 引文: 19世纪后期最为高度发展的设计文化是在英国
+  --- evd-crystal-palace-as-model-003 [influence @ L7] 引文: 英国思想家的著作对于数量不断提升的法国、德国、奥地利及其他地区的思考者有着强烈影响
+
+########## south-kensington-museum-exemplar (南肯辛顿博物馆作为建馆范例) [concept] ##########
+  [字段 thesis] 南肯辛顿博物馆的成立，同样成为遍及欧洲和更多地方试图改善本国产品而开设工业或装饰艺术博物馆的运动的范例 [S1 L7]
+  [字段 influence] 另外，亨利·科尔对于设计学校联盟的指导也激励了其他国家在本国创办类似的学校 [S1 L7]
+  [limit] 本章未给接受范例的具体国家清单与年份；馆本体另有旧卡，本卡只记「作为范例」这一层。
+  --- evd-south-kensington-museum-exemplar-001 [thesis @ L7] 引文: 南肯辛顿博物馆的成立，同样成为遍及欧洲和更多地方试图改善本国产品而开设工业或装饰艺术博物馆的运动的范例
+  --- evd-south-kensington-museum-exemplar-002 [influence @ L7] 引文: 另外，亨利·科尔对于设计学校联盟的指导也激励了其他国家在本国创办类似的学校
+
+########## napoleon-iii (拿破仑三世) [person] ##########
+  [字段 occupation] 1852年，拿破仑三世被正式宣布为第二共和国皇帝 [S1 L13]
+  [字段 contribution_scope] 他大力推动公共建设，支持铁路建设，鼓励创建能够为企业家、受支持的发明家提供贷款的机构，并监督现代巴黎的重建工作 [S1 L13]
+  [字段 representative_works] 在拿破仑三世的指导下，法国1855年组织了该国的第一次世界博览会 [S1 L15]
+  [limit] 本章未给生卒年与政变细节（仅 L34 提「已经被政变推翻」）；不补。
+  --- evd-napoleon-iii-001 [occupation @ L13] 引文: 1852年，拿破仑三世被正式宣布为第二共和国皇帝
+  --- evd-napoleon-iii-002 [contribution_scope @ L13] 引文: 他大力推动公共建设，支持铁路建设，鼓励创建能够为企业家、受支持的发明家提供贷款的机构，并监督现代巴黎的重建工作
+  --- evd-napoleon-iii-003 [representative_works @ L15] 引文: 在拿破仑三世的指导下，法国1855年组织了该国的第一次世界博览会
+
+########## second-empire-industrial-policy (第二帝国的产业政策) [concept] ##########
+  [字段 thesis] 皇帝想要使法国成为强大的工业力量，这个国家以前从未像在他统治期间这样经历如此充满活力的经济扩张 [S1 L13]
+  [字段 context] 他对穷人同样怀有同情心，创建了各种各样的社会福利机构，其中包括推动为劳动人民提供清洁住处的建设 [S1 L13]
+  [limit] 本章未给预算、法律与机构名录；「同情心」为本章叙事的评价语。
+  --- evd-second-empire-industrial-policy-001 [thesis @ L13] 引文: 皇帝想要使法国成为强大的工业力量，这个国家以前从未像在他统治期间这样经历如此充满活力的经济扩张
+  --- evd-second-empire-industrial-policy-002 [context @ L13] 引文: 他对穷人同样怀有同情心，创建了各种各样的社会福利机构，其中包括推动为劳动人民提供清洁住处的建设
+
+########## paris-exposition-1855 (1855 年巴黎世界博览会) [event] ##########
+  [字段 date] 法国1855年组织了该国的第一次世界博览会 [S1 L15]
+  [字段 cause] 它与水晶宫展览不同，皇帝支持展览具有艺术特色 [S1 L15]
+  [字段 result] 并且展览宣示着法国作为一种文明力量的强烈意识 [S1 L15]
+  [limit] 本章未给展期、场馆与参观人数；「第一次」指法国自办。
+  --- evd-paris-exposition-1855-001 [date @ L15] 引文: 法国1855年组织了该国的第一次世界博览会
+  --- evd-paris-exposition-1855-002 [cause @ L15] 引文: 它与水晶宫展览不同，皇帝支持展览具有艺术特色
+  --- evd-paris-exposition-1855-003 [result @ L15] 引文: 并且展览宣示着法国作为一种文明力量的强烈意识
+
+########## leon-de-laborde (里奥·德·拉贝德) [person] ##########
+  [字段 occupation] 一位水晶宫展览批评家 [S1 L15]
+  [字段 contribution_scope] 在书中，他抱怨法国装饰艺术与工业生产的隔离，并提出很多改进措施以挽救这种状况 [S1 L15]
+  [字段 representative_works] 在一部不朽著作《关于艺术与产业的联合》（De l'Union des Arts et de l'Industrie）中探讨了应用艺术对于产业发展的贡献 [S1 L15]
+  [limit] 本章未给其生卒年与职务；「不朽著作」为本章评语。
+  --- evd-leon-de-laborde-001 [occupation @ L15] 引文: 一位水晶宫展览批评家
+  --- evd-leon-de-laborde-002 [contribution_scope @ L15] 引文: 在书中，他抱怨法国装饰艺术与工业生产的隔离，并提出很多改进措施以挽救这种状况
+  --- evd-leon-de-laborde-003 [representative_works @ L15] 引文: 在一部不朽著作《关于艺术与产业的联合》（De l'Union des Arts et de l'Industrie）中探讨了应用艺术对于产业发展的贡献
+
+########## laborde-union-arts-industrie (《关于艺术与产业的联合》) [publication] ##########
+  [字段 title_original] 《关于艺术与产业的联合》（De l'Union des Arts et de l'Industrie） [S1 L15]
+  [字段 publication_year] 1856年，在展览之后 [S1 L15]
+  [字段 contents] 最后，为激励民族产品，他要求政府开办机器的示范性工厂 [S1 L24]
+  [limit] 本章未给出版者与页数；书名法文照录。
+  --- evd-laborde-union-arts-industrie-001 [title_original @ L15] 引文: 《关于艺术与产业的联合》（De l'Union des Arts et de l'Industrie）
+  --- evd-laborde-union-arts-industrie-002 [publication_year @ L15] 引文: 1856年，在展览之后
+  --- evd-laborde-union-arts-industrie-003 [contents @ L24] 引文: 最后，为激励民族产品，他要求政府开办机器的示范性工厂
+
+########## laborde-design-education-program (拉贝德的设计教育方案) [concept] ##########
+  [字段 thesis] 对在校儿童的制图教育、年轻人的工作室培训和能够服务于多达24,000名学生的大量应用艺术高级学校的开办予以着重强调 [S1 L17]
+  [字段 context] 他还要求政府通过发行出版物、发展剧院与露天展示，并开展一项雄心勃勃的城市设计项目 [S1 L17]
+  [字段 constitutive_terms] 拉贝德所拥护的工业美学是以材料的诚实和那些与英国的普金和科尔的言论极为相似的事实为基础 [S1 L24]
+  [limit] 本章未给该方案的实施结果；「24 000 名」为书中提出的规模，非实际招生。
+  --- evd-laborde-design-education-program-001 [thesis @ L17] 引文: 对在校儿童的制图教育、年轻人的工作室培训和能够服务于多达24,000名学生的大量应用艺术高级学校的开办予以着重强调
+  --- evd-laborde-design-education-program-002 [context @ L17] 引文: 他还要求政府通过发行出版物、发展剧院与露天展示，并开展一项雄心勃勃的城市设计项目
+  --- evd-laborde-design-education-program-003 [constitutive_terms @ L24] 引文: 拉贝德所拥护的工业美学是以材料的诚实和那些与英国的普金和科尔的言论极为相似的事实为基础
+
+########## baron-haussmann (奥斯曼男爵) [person] ##########
+  [字段 birth_death] 巴恩·乔治－欧仁·奥斯曼（Baron George-Eugène Hausmann, 1809—1891年） [S1 L26]
+  [字段 contribution_scope] 这位官员以查尔斯·加尼叶歌剧院（Charles Garnier's Opera）为标志建筑建立起了一座现代化都市 [S1 L26]
+  [字段 critique] 奥斯曼将各社会阶层隔离成不同的居住区，引进了一套有着可以关闭干线以阻止民间骚乱的宽阔林荫大道系统 [S1 L26]
+  [limit] 本章拼作 Hausmann（通行 Haussmann），照录；未给工程分期与经费。
+  --- evd-baron-haussmann-001 [birth_death @ L26] 引文: 巴恩·乔治－欧仁·奥斯曼（Baron George-Eugène Hausmann, 1809—1891年）
+  --- evd-baron-haussmann-002 [contribution_scope @ L26] 引文: 这位官员以查尔斯·加尼叶歌剧院（Charles Garnier's Opera）为标志建筑建立起了一座现代化都市
+  --- evd-baron-haussmann-003 [critique @ L26] 引文: 奥斯曼将各社会阶层隔离成不同的居住区，引进了一套有着可以关闭干线以阻止民间骚乱的宽阔林荫大道系统
+
+########## bon-marche (蓬马歇百货) [institution] ##########
+  [字段 official_name] 如蓬马歇（Bon Marché）、罗浮宫（Louvre）、普兰当（Printemps）等纷纷开业 [S1 L28]
+  [字段 institution_type] 用钢铁和玻璃构建起现代化室内的蓬马歇 [S1 L28]
+  [字段 publishing_roles] 为将消费者吸引进店里，他们举办音乐会、展览及其他活动 [S1 L28]
+  [limit] 本章未给开业年与建筑师分工细节；图 11.01 的楼梯图为书影，不作取证。
+  --- evd-bon-marche-001 [official_name @ L28] 引文: 如蓬马歇（Bon Marché）、罗浮宫（Louvre）、普兰当（Printemps）等纷纷开业
+  --- evd-bon-marche-002 [institution_type @ L28] 引文: 用钢铁和玻璃构建起现代化室内的蓬马歇
+  --- evd-bon-marche-003 [publishing_roles @ L28] 引文: 为将消费者吸引进店里，他们举办音乐会、展览及其他活动
+
+########## department-store (百货商店作为文化—商业融合体) [concept] ##########
+  [字段 thesis] 这些商店引领了文化与商业的融合 [S1 L28]
+  [字段 constitutive_terms] 它们通过起到商品汇集节点的作用而促成了中产阶级生活方式的形成 [S1 L28]
+  [limit] 本章未给各店营业额与顾客构成；以巴黎三家为实例。
+  --- evd-department-store-001 [thesis @ L28] 引文: 这些商店引领了文化与商业的融合
+  --- evd-department-store-002 [constitutive_terms @ L28] 引文: 它们通过起到商品汇集节点的作用而促成了中产阶级生活方式的形成
+
+########## louis-charles-boileau (路易－查尔斯·布洛瓦) [person] ##########
+  [字段 birth_death] 路易斯－查尔斯·布洛瓦（Louis-Charles Boileau, 1837—1914年） [S1 L28]
+  [字段 contribution_scope] 与后来的埃菲尔铁塔工程师古斯塔夫·埃菲尔（Gustave Eifel, 1832—1923年）合作设计的 [S1 L28]
+  [limit] 本章未给其独立作品；与埃菲尔的分工未细分。
+  --- evd-louis-charles-boileau-001 [birth_death @ L28] 引文: 路易斯－查尔斯·布洛瓦（Louis-Charles Boileau, 1837—1914年）
+  --- evd-louis-charles-boileau-002 [contribution_scope @ L28] 引文: 与后来的埃菲尔铁塔工程师古斯塔夫·埃菲尔（Gustave Eifel, 1832—1923年）合作设计的
+
+########## gustave-eiffel (古斯塔夫·埃菲尔) [person] ##########
+  [字段 birth_death] 古斯塔夫·埃菲尔（Gustave Eifel, 1832—1923年） [S1 L28]
+  [字段 representative_works] 由工程师亚历山大-古斯塔夫·埃菲尔（Alexandre-Gustave Eifel）构想的高耸铁塔 [S1 L36]
+  [limit] 本章拼作 Eifel（两处一致），通行 Eiffel，照录；未给其桥梁工程。
+  --- evd-gustave-eiffel-001 [birth_death @ L28] 引文: 古斯塔夫·埃菲尔（Gustave Eifel, 1832—1923年）
+  --- evd-gustave-eiffel-002 [representative_works @ L36] 引文: 由工程师亚历山大-古斯塔夫·埃菲尔（Alexandre-Gustave Eifel）构想的高耸铁塔
+
+########## paris-exposition-1867 (1867 年巴黎世界博览会) [event] ##########
+  [字段 date] 在 1867 年的世界博览会中 [S1 L30]
+  [字段 cause] 拿破仑三世对于贫民生活的担忧非常明显 [S1 L30]
+  [字段 result] 展览上有针对廉价的住房、家具和厨房用具、工具、衣服和书籍的新设计 [S1 L30]
+  [字段 associated_works] 一些示范性房屋被建起来 [S1 L30]
+  [limit] 本章未给展期与场馆；「500 家」公司数为同段所记，本卡不并入字段。
+  --- evd-paris-exposition-1867-001 [date @ L30] 引文: 在 1867 年的世界博览会中
+  --- evd-paris-exposition-1867-002 [cause @ L30] 引文: 拿破仑三世对于贫民生活的担忧非常明显
+  --- evd-paris-exposition-1867-003 [result @ L30] 引文: 展览上有针对廉价的住房、家具和厨房用具、工具、衣服和书籍的新设计
+  --- evd-paris-exposition-1867-004 [associated_works @ L30] 引文: 一些示范性房屋被建起来
+
+########## paul-greenhalgh (保罗·格林哈尔希) [person] ##########
+  [字段 occupation] 如历史学家保罗·格林哈尔希（Paul Greenhalgh）所注意到的 [S1 L30]
+  [字段 contribution_scope] 展览中对于为劳动阶级而设计的强调将焦点从对风格的质疑转向了设计的社会目的 [S1 L30]
+  [字段 critique] 格林哈尔希指出，1867年之后的每一次法国展览都包含廉价设计展示 [S1 L30]
+  [limit] 本章未给其著作名与出版年；本卡记的是本章转述的论断，不代其原文。
+  --- evd-paul-greenhalgh-001 [occupation @ L30] 引文: 如历史学家保罗·格林哈尔希（Paul Greenhalgh）所注意到的
+  --- evd-paul-greenhalgh-002 [contribution_scope @ L30] 引文: 展览中对于为劳动阶级而设计的强调将焦点从对风格的质疑转向了设计的社会目的
+  --- evd-paul-greenhalgh-003 [critique @ L30] 引文: 格林哈尔希指出，1867年之后的每一次法国展览都包含廉价设计展示
+
+########## paris-exposition-1878 (1878 年巴黎世界博览会) [event] ##########
+  [字段 date] 策划了另一场将于1878年举办的世界展览 [S1 L34]
+  [字段 cause] 为修复这些事件形成的关于法国对于世界的重要性的断言所造成的伤害 [S1 L34]
+  [字段 result] 当时，建筑、装饰艺术以及美术品被展示出来，以此试图恢复法国民族的骄傲 [S1 L34]
+  [limit] 本章未给展期与参观数；「机器画廊」既有 1878 年与 1889 年两处，本卡只取 1878。
+  --- evd-paris-exposition-1878-001 [date @ L34] 引文: 策划了另一场将于1878年举办的世界展览
+  --- evd-paris-exposition-1878-002 [cause @ L34] 引文: 为修复这些事件形成的关于法国对于世界的重要性的断言所造成的伤害
+  --- evd-paris-exposition-1878-003 [result @ L34] 引文: 当时，建筑、装饰艺术以及美术品被展示出来，以此试图恢复法国民族的骄傲
+
+########## galerie-des-machines-1878 (1878 年「机器画廊」) [building] ##########
+  [字段 building_type] 巨大的用铁和玻璃构成的“机器画廊”（Galerie des Machines） [S1 L34]
+  [字段 structure] 它有着看起来无数排的蒸汽机、发电机，以及第一个水力电梯 [S1 L34]
+  [limit] 本章未给跨度、设计师与存续；1889 年另有「机械馆」（Galerie des Machines），两者同名不同届，本卡只记 1878。
+  --- evd-galerie-des-machines-1878-001 [building_type @ L34] 引文: 巨大的用铁和玻璃构成的“机器画廊”（Galerie des Machines）
+  --- evd-galerie-des-machines-1878-002 [structure @ L34] 引文: 它有着看起来无数排的蒸汽机、发电机，以及第一个水力电梯
+
+########## eiffel-tower (埃菲尔铁塔) [building] ##########
+  [字段 built_when] 在为庆祝法国大革命一百周年而举办的1889年博览会上 [S1 L36]
+  [字段 structure] 由15,000个铁制构件构成的984英尺高的埃菲尔铁塔是在现场被组装起来 [S1 L36]
+  [字段 scale] 它作为世界最高建筑的记录保持了40年 [S1 L36]
+  [字段 current_state] 电梯将公众带到了几个高度层级 [S1 L36]
+  [limit] 本章未给塔重与工程期限；图 11.02 为书影，不作取证。
+  --- evd-eiffel-tower-001 [built_when @ L36] 引文: 在为庆祝法国大革命一百周年而举办的1889年博览会上
+  --- evd-eiffel-tower-002 [structure @ L36] 引文: 由15,000个铁制构件构成的984英尺高的埃菲尔铁塔是在现场被组装起来
+  --- evd-eiffel-tower-003 [scale @ L36] 引文: 它作为世界最高建筑的记录保持了40年
+  --- evd-eiffel-tower-004 [current_state @ L36] 引文: 电梯将公众带到了几个高度层级
+
+########## ferdinand-dutert (费尔南德·杜特) [person] ##########
+  [字段 birth_death] 由建筑师费尔南德·杜特（Ferdinand Dutert, 1845—1906年） [S1 L36]
+  [字段 contribution_scope] 和工程师维克多·康泰明（Victor Contamin, 1840—1895年）合作设计的巨大的机械馆（Galerie des Machines） [S1 L36]
+  [limit] 本章未给该馆跨度与用钢量；与其合作的康泰明见同句。
+  --- evd-ferdinand-dutert-001 [birth_death @ L36] 引文: 由建筑师费尔南德·杜特（Ferdinand Dutert, 1845—1906年）
+  --- evd-ferdinand-dutert-002 [contribution_scope @ L36] 引文: 和工程师维克多·康泰明（Victor Contamin, 1840—1895年）合作设计的巨大的机械馆（Galerie des Machines）
+
+########## victor-contamin (维克多·康泰明) [person] ##########
+  [字段 birth_death] 工程师维克多·康泰明（Victor Contamin, 1840—1895年） [S1 L36]
+  [字段 contribution_scope] 合作设计的巨大的机械馆 [S1 L36]
+  [limit] 本章未给其结构计算细节；只作合作者一端。
+  --- evd-victor-contamin-001 [birth_death @ L36] 引文: 工程师维克多·康泰明（Victor Contamin, 1840—1895年）
+  --- evd-victor-contamin-002 [contribution_scope @ L36] 引文: 合作设计的巨大的机械馆
+
+########## schneider-et-cie (施耐德公司) [institution] ##########
+  [字段 official_name] 施耐德公司（Schneider et Cie） [S1 L42]
+  [字段 active_period] 该公司由阿道夫（Adolphe）和欧仁·施耐德（Eugène Schneider）兄弟于1836年成立 [S1 L42]
+  [字段 institution_type] 公司管理非常高效，将不断涌现的新产品合并为千变万化的组织结构 [S1 L42]
+  [limit] 本章未给总部、资本与雇员数；与克虏伯的比较为本章所设。
+  --- evd-schneider-et-cie-001 [official_name @ L42] 引文: 施耐德公司（Schneider et Cie）
+  --- evd-schneider-et-cie-002 [active_period @ L42] 引文: 该公司由阿道夫（Adolphe）和欧仁·施耐德（Eugène Schneider）兄弟于1836年成立
+  --- evd-schneider-et-cie-003 [institution_type @ L42] 引文: 公司管理非常高效，将不断涌现的新产品合并为千变万化的组织结构
+
+########## schneider-brothers (施耐德兄弟) [person] ##########
+  [字段 occupation] 由阿道夫（Adolphe）和欧仁·施耐德（Eugène Schneider）兄弟于1836年成立 [S1 L42]
+  [字段 contribution_scope] 施耐德兄弟购买了乐魁索（Le Creusot）的一家铸造厂，开始生产蒸汽机车和铁轨方面的产品 [S1 L44]
+  [limit] 本章未给二人生卒年与分掌；本章常以「施耐德公司」为主语，本卡只收兄弟二人的共同行为。
+  --- evd-schneider-brothers-001 [occupation @ L42] 引文: 由阿道夫（Adolphe）和欧仁·施耐德（Eugène Schneider）兄弟于1836年成立
+  --- evd-schneider-brothers-002 [contribution_scope @ L44] 引文: 施耐德兄弟购买了乐魁索（Le Creusot）的一家铸造厂，开始生产蒸汽机车和铁轨方面的产品
+
+########## le-creusot (乐魁索) [place] ##########
+  [字段 modern_name] 施耐德兄弟购买了乐魁索（Le Creusot）的一家铸造厂 [S1 L44]
+  [字段 related_events] 这些由施耐德工程师们建造的蒸汽机为照亮公司在乐魁索（Le Creusot）的主要工作室和办公室提供了足够动力 [S1 L54]
+  [limit] 本章未给其行政隶属与人口；两处出现均在施耐德语境中。
+  --- evd-le-creusot-001 [modern_name @ L44] 引文: 施耐德兄弟购买了乐魁索（Le Creusot）的一家铸造厂
+  --- evd-le-creusot-002 [related_events @ L54] 引文: 这些由施耐德工程师们建造的蒸汽机为照亮公司在乐魁索（Le Creusot）的主要工作室和办公室提供了足够动力
+
+########## schneider-laboratory (施耐德公司实验室) [institution] ##########
+  [字段 official_name] 他创办了监督公司现有产品质量以及考证工程师对新产品所提出的建议的实验室 [S1 L48]
+  [字段 institution_type] 实验室的一个主要目的是追随美国的做法，将生产工序标准化 [S1 L48]
+  [limit] 本章未给实验室规模与人员；「约」为原文约数。
+  --- evd-schneider-laboratory-001 [official_name @ L48] 引文: 他创办了监督公司现有产品质量以及考证工程师对新产品所提出的建议的实验室
+  --- evd-schneider-laboratory-002 [institution_type @ L48] 引文: 实验室的一个主要目的是追随美国的做法，将生产工序标准化
+
+########## corliss-steam-engine (科里斯蒸汽机) [work] ##########
+  [字段 title_original] 施耐德公司在1889年的博览会上因为它的两个巨大的科里斯蒸汽机获得了一枚金牌 [S1 L54]
+  [字段 year] 该蒸汽机在1876年费城的一百周年博览会上首次展出 [S1 L54]
+  [字段 visual_features] 科里斯蒸汽机是截至当时最大的发动机 [S1 L54]
+  [limit] 本章未给功率与制造者；「最大的发动机」为当时判断。
+  --- evd-corliss-steam-engine-001 [title_original @ L54] 引文: 施耐德公司在1889年的博览会上因为它的两个巨大的科里斯蒸汽机获得了一枚金牌
+  --- evd-corliss-steam-engine-002 [year @ L54] 引文: 该蒸汽机在1876年费城的一百周年博览会上首次展出
+  --- evd-corliss-steam-engine-003 [visual_features @ L54] 引文: 科里斯蒸汽机是截至当时最大的发动机
+
+########## illustrated-press-educational-mission (画报的教育使命) [concept] ##########
+  [字段 context] 对于画报逐渐增长的兴趣，如英国的《便士杂志》（Penny Magazine） [S1 L60]
+  [字段 influence] 在法国同样明显，在这里，一系列插图杂志在19世纪30年代初期的法国出现了 [S1 L60]
+  [字段 thesis] 所有这些出版物都有着宽泛的教育目标 [S1 L60]
+  [limit] 《环球杂志》（Le Magazin Universel）与《家庭博物馆》（Musée des Familles）在本章仅列名，未单独立卡；「教育目标」为本章概括。
+  --- evd-illustrated-press-educational-mission-001 [context @ L60] 引文: 对于画报逐渐增长的兴趣，如英国的《便士杂志》（Penny Magazine）
+  --- evd-illustrated-press-educational-mission-002 [influence @ L60] 引文: 在法国同样明显，在这里，一系列插图杂志在19世纪30年代初期的法国出现了
+  --- evd-illustrated-press-educational-mission-003 [thesis @ L60] 引文: 所有这些出版物都有着宽泛的教育目标
+
+########## magasin-pittoresque (《如画杂志》) [publication] ##########
+  [字段 title_original] 法国最早的月刊《如画杂志》（Magasin Pittoresque） [S1 L60]
+  [字段 publication_year] 19世纪30年代初期 [S1 L60]
+  [字段 contents] 其特色文章主题是关于科学发现、旅行和其他开启大众对于世界想象的主题 [S1 L60]
+  [字段 bibliographic_boundary] 但第二年后，编辑们为了改善法文版的质量，开始与法国艺术家合作 [S1 L60]
+  [limit] 本章未给停刊年、期数与发行量；「法国最早」照录原文。
+  --- evd-magasin-pittoresque-001 [title_original @ L60] 引文: 法国最早的月刊《如画杂志》（Magasin Pittoresque）
+  --- evd-magasin-pittoresque-002 [publication_year @ L60] 引文: 19世纪30年代初期
+  --- evd-magasin-pittoresque-003 [contents @ L60] 引文: 其特色文章主题是关于科学发现、旅行和其他开启大众对于世界想象的主题
+  --- evd-magasin-pittoresque-004 [bibliographic_boundary @ L60] 引文: 但第二年后，编辑们为了改善法文版的质量，开始与法国艺术家合作
+
+########## edouard-charton (艾多德·查顿) [person] ##########
+  [字段 birth_death] 艾多德·查顿（Édouard Charton, 1807—1890年） [S1 L60]
+  [字段 contribution_scope] 1860年，艾多德·查顿（Édouard Charton）开始出版《世界旅行》（Tour du Monde） [S1 L62]
+  [字段 representative_works] 《如画杂志》（Magasin Pittoresque） [S1 L60]
+  [limit] 本章未给其职务、政治身份与编辑方针；两处出现均为创办/出版行为。
+  --- evd-edouard-charton-001 [birth_death @ L60] 引文: 艾多德·查顿（Édouard Charton, 1807—1890年）
+  --- evd-edouard-charton-002 [contribution_scope @ L62] 引文: 1860年，艾多德·查顿（Édouard Charton）开始出版《世界旅行》（Tour du Monde）
+  --- evd-edouard-charton-003 [representative_works @ L60] 引文: 《如画杂志》（Magasin Pittoresque）
+
+########## l-illustration (《插图》) [publication] ##########
+  [字段 title_original] 《插图》（L'Illustration） [S1 L62]
+  [字段 publication_year] 始于 1843 年 [S1 L62]
+  [字段 contents] 一种画报的后续形式出现了 [S1 L62]
+  [字段 bibliographic_boundary] 被众多刊物中的《画报》（Journal Illustré）、《世界画报》（Le Monde Illustré）、《巴黎画报》（Paris Illustré）、《插图年代》（L'Année Illustré）所追随 [S1 L62]
+  [limit] 「1833 至 1893 年间」是本章给画报后续形式的时间跨度，不等于本刊存续期；四个追随刊物仅列名，未单独立卡。
+  --- evd-l-illustration-001 [title_original @ L62] 引文: 《插图》（L'Illustration）
+  --- evd-l-illustration-002 [publication_year @ L62] 引文: 始于 1843 年
+  --- evd-l-illustration-003 [contents @ L62] 引文: 一种画报的后续形式出现了
+  --- evd-l-illustration-004 [bibliographic_boundary @ L62] 引文: 被众多刊物中的《画报》（Journal Illustré）、《世界画报》（Le Monde Illustré）、《巴黎画报》（Paris Illustré）、《插图年代》（L'Année Illustré）所追随
+
+########## tour-du-monde (《世界旅行》) [publication] ##########
+  [字段 title_original] 《世界旅行》（Tour du Monde） [S1 L62]
+  [字段 publisher] 1860年，艾多德·查顿（Édouard Charton）开始出版 [S1 L62]
+  [字段 contents] 一份由法国最知名艺术家刻版的新式旅行画报 [S1 L62]
+  [limit] 本章未给刊期、卷数与刻版师名单；「新式」为本章措辞。
+  --- evd-tour-du-monde-001 [title_original @ L62] 引文: 《世界旅行》（Tour du Monde）
+  --- evd-tour-du-monde-002 [publisher @ L62] 引文: 1860年，艾多德·查顿（Édouard Charton）开始出版
+  --- evd-tour-du-monde-003 [contents @ L62] 引文: 一份由法国最知名艺术家刻版的新式旅行画报
+
+########## gil-blas (《吉尔·布拉斯》插图本) [work] ##########
+  [字段 title_original] 《吉尔·布拉斯》（Gil Blas） [S1 L64]
+  [字段 creator] 该书有让·吉吉斯（Jean Gigoux, 1806—1894年）所画的600幅插图 [S1 L64]
+  [字段 visual_features] 其中首部以复杂插图为特色的书籍是西班牙人拉泽里·德·托马斯（Lazarillo de Tormes）的小说 [S1 L64]
+  [limit] 本章把《吉尔·布拉斯》的作者写作「拉泽里·德·托马斯」并附《小癞子》原名，属原书排印/翻译问题，不更正、不合并两书；未给出版年与出版者。
+  --- evd-gil-blas-001 [title_original @ L64] 引文: 《吉尔·布拉斯》（Gil Blas）
+  --- evd-gil-blas-002 [creator @ L64] 引文: 该书有让·吉吉斯（Jean Gigoux, 1806—1894年）所画的600幅插图
+  --- evd-gil-blas-003 [visual_features @ L64] 引文: 其中首部以复杂插图为特色的书籍是西班牙人拉泽里·德·托马斯（Lazarillo de Tormes）的小说
+
+########## jean-gigoux (让·吉吉斯) [person] ##########
+  [字段 birth_death] 让·吉吉斯（Jean Gigoux, 1806—1894年） [S1 L64]
+  [字段 occupation] 他因为给马格森·皮特里斯克（Magasin Pittoresque）所画的插图而首次得到公众关注 [S1 L64]
+  [字段 contribution_scope] 吉吉斯为《吉尔·布拉斯》刻的木版启发了塞万提斯（Miguel Cervantes）小说《堂·吉诃德》（Don Quichotte）在1836年的出版 [S1 L64]
+  [limit] 「马格森·皮特里斯克」是《如画杂志》的音译变体，照录；本章未给其师承与其他作品。
+  --- evd-jean-gigoux-001 [birth_death @ L64] 引文: 让·吉吉斯（Jean Gigoux, 1806—1894年）
+  --- evd-jean-gigoux-002 [occupation @ L64] 引文: 他因为给马格森·皮特里斯克（Magasin Pittoresque）所画的插图而首次得到公众关注
+  --- evd-jean-gigoux-003 [contribution_scope @ L64] 引文: 吉吉斯为《吉尔·布拉斯》刻的木版启发了塞万提斯（Miguel Cervantes）小说《堂·吉诃德》（Don Quichotte）在1836年的出版
+
+########## don-quichotte-1836 (1836 年《堂·吉诃德》插图本) [work] ##########
+  [字段 title_original] 塞万提斯（Miguel Cervantes）小说《堂·吉诃德》（Don Quichotte）在1836年的出版 [S1 L64]
+  [字段 creator] 该书有托尼·约翰诺（Tony Johannot, 1803—1852年）绘制的接近800幅插图 [S1 L64]
+  [字段 visual_features] 这个数字几乎很少再有任何其他插图师比得上了 [S1 L64]
+  [limit] 「销售相当好」见 L64 后句，因与本卡三字段同句群未再取；本章未给印数与售价。
+  --- evd-don-quichotte-1836-001 [title_original @ L64] 引文: 塞万提斯（Miguel Cervantes）小说《堂·吉诃德》（Don Quichotte）在1836年的出版
+  --- evd-don-quichotte-1836-002 [creator @ L64] 引文: 该书有托尼·约翰诺（Tony Johannot, 1803—1852年）绘制的接近800幅插图
+  --- evd-don-quichotte-1836-003 [visual_features @ L64] 引文: 这个数字几乎很少再有任何其他插图师比得上了
+
+########## tony-johannot (托尼·约翰诺) [person] ##########
+  [字段 birth_death] 托尼·约翰诺（Tony Johannot, 1803—1852年） [S1 L64]
+  [字段 occupation] 约翰诺是法国最受欢迎的插图师 [S1 L64]
+  [字段 contribution_scope] 他的成就对于恢复木刻作为一种插图技术的传统有很大贡献 [S1 L64]
+  [字段 representative_works] 托尼·约翰诺为塞万提斯的《堂·吉诃德》所画海报 [S1 L66]
+  [limit] 「最受欢迎」为本章判断；L66 的海报在图 11.03 图注中标为石版，图注不作取证，卡内不写版种。
+  --- evd-tony-johannot-001 [birth_death @ L64] 引文: 托尼·约翰诺（Tony Johannot, 1803—1852年）
+  --- evd-tony-johannot-002 [occupation @ L64] 引文: 约翰诺是法国最受欢迎的插图师
+  --- evd-tony-johannot-003 [contribution_scope @ L64] 引文: 他的成就对于恢复木刻作为一种插图技术的传统有很大贡献
+  --- evd-tony-johannot-004 [representative_works @ L66] 引文: 托尼·约翰诺为塞万提斯的《堂·吉诃德》所画海报
+
+########## illustrated-book-illustrators (插图师群体) [concept] ##########
+  [字段 thesis] 这些期刊的出版以及需要无数木刻板的普及版小说，为大量插图师提供了工作机会 [S1 L64]
+  [字段 constitutive_terms] 他们的画作主要是通过木版或石版进行再生产 [S1 L64]
+  [字段 context] 如西莱斯廷·南途锐（Celestin Nanteuil, 1813—1873年），一位维克多·雨果（Victor Hugo）的朋友以及雨果与塞万提斯和丹尼尔·笛福（Daniel Defoe）作品的石版画制作者 [S1 L64]
+  [字段 evolution] 丹尼斯·拉菲特（Denis Rafet, 1804—1860年），也是一位石版画家 [S1 L64]
+  [字段 critique] J.J.格兰维尔（J.J.Grandville, 1803—1847年），给《格列佛游记》（Gulliver's Travels）和《拉封丹寓言》（Fables of La Fontaine）做过木版画插图 [S1 L64]
+  [字段 influence] 还有保罗·加瓦尔尼（Paul Gavarni, 1804—1866年），他的木版插图像法国其他插图师一样在为一些经典版作品增色 [S1 L64]
+  [limit] 四人各只有一句（人名＋版种＋代表作），不足「≥2 句 + ≥3 字段」的独立立卡门槛，故合为一卡记群体与分工；「拉菲特」原文作 Rafet，照录。
+  --- evd-illustrated-book-illustrators-001 [thesis @ L64] 引文: 这些期刊的出版以及需要无数木刻板的普及版小说，为大量插图师提供了工作机会
+  --- evd-illustrated-book-illustrators-002 [constitutive_terms @ L64] 引文: 他们的画作主要是通过木版或石版进行再生产
+  --- evd-illustrated-book-illustrators-003 [context @ L64] 引文: 如西莱斯廷·南途锐（Celestin Nanteuil, 1813—1873年），一位维克多·雨果（Victor Hugo）的朋友以及雨果与塞万提斯和丹尼尔·笛福（Daniel Defoe）作品的石版画制作者
+  --- evd-illustrated-book-illustrators-004 [evolution @ L64] 引文: 丹尼斯·拉菲特（Denis Rafet, 1804—1860年），也是一位石版画家
+  --- evd-illustrated-book-illustrators-005 [critique @ L64] 引文: J.J.格兰维尔（J.J.Grandville, 1803—1847年），给《格列佛游记》（Gulliver's Travels）和《拉封丹寓言》（Fables of La Fontaine）做过木版画插图
+  --- evd-illustrated-book-illustrators-006 [influence @ L64] 引文: 还有保罗·加瓦尔尼（Paul Gavarni, 1804—1866年），他的木版插图像法国其他插图师一样在为一些经典版作品增色
+
+########## book-illustration-as-promotion (以插图作图书促销) [concept] ##########
+  [字段 thesis] 那些由受欢迎的艺术家绘制插图的书经常以分部的形式销售，在书店的玻璃窗前和路边上用小海报做广告 [S1 L66]
+  [字段 context] 这些海报的特色是放大书中的插图作为主题 [S1 L66]
+  [字段 critique] 尽管这些插图明显提升了读者的阅读体验，但并没有营造出像海报那样的强烈印象 [S1 L66]
+  [字段 evolution] 这种把插图用作图书促销手段的做法在19世纪50年代中期以后逐渐减少 [S1 L66]
+  [limit] 本章未给「分部销售」的价格与发行办法；递减原因未在本节说明。
+  --- evd-book-illustration-as-promotion-001 [thesis @ L66] 引文: 那些由受欢迎的艺术家绘制插图的书经常以分部的形式销售，在书店的玻璃窗前和路边上用小海报做广告
+  --- evd-book-illustration-as-promotion-002 [context @ L66] 引文: 这些海报的特色是放大书中的插图作为主题
+  --- evd-book-illustration-as-promotion-003 [critique @ L66] 引文: 尽管这些插图明显提升了读者的阅读体验，但并没有营造出像海报那样的强烈印象
+  --- evd-book-illustration-as-promotion-004 [evolution @ L66] 引文: 这种把插图用作图书促销手段的做法在19世纪50年代中期以后逐渐减少
+
+########## jules-cheret (朱尔斯·谢雷特) [person] ##########
+  [字段 birth_death] 朱尔斯·谢雷特（Jules Chéret, 1836—1932年） [S1 L68]
+  [字段 occupation] 人们普遍认为这位艺术家第一次界定了现代画报的风格特征 [S1 L68]
+  [字段 education] 作为一名印刷工的儿子，在1856年去英格兰之前，还是个孩子的时候，谢雷特就在一个石版工那里做学徒 [S1 L74]
+  [字段 associated_institutions] 1866年回到巴黎后，谢雷特在赞助人香水制造商尤金·雷米尔的支持下建立起了自己的石印业务 [S1 L74]
+  [字段 representative_works] 但他为19世纪80至90年代时蒙马特尔地区繁荣发展的音乐厅、夜总会以及化装舞会所画的海报得到了更多的认可 [S1 L74]
+  [字段 contribution_scope] 直到1888年时，谢雷特都是用三种颜色绘画，但在此之后他再也没用过少于四种或五种颜色 [S1 L76]
+  [limit] 本卡由本章精读重立，并回并第 9 章 L245 的旧卡来源与证据（旧卡只记「蹩脚设计」一句评价）；「海报之王」（L86）与近 1000 幅的估数为本章措辞，未入字段。
+  --- evd-jules-cheret-001 [birth_death @ L68] 引文: 朱尔斯·谢雷特（Jules Chéret, 1836—1932年）
+  --- evd-jules-cheret-002 [occupation @ L68] 引文: 人们普遍认为这位艺术家第一次界定了现代画报的风格特征
+  --- evd-jules-cheret-003 [education @ L74] 引文: 作为一名印刷工的儿子，在1856年去英格兰之前，还是个孩子的时候，谢雷特就在一个石版工那里做学徒
+  --- evd-jules-cheret-004 [associated_institutions @ L74] 引文: 1866年回到巴黎后，谢雷特在赞助人香水制造商尤金·雷米尔的支持下建立起了自己的石印业务
+  --- evd-jules-cheret-005 [representative_works @ L74] 引文: 但他为19世纪80至90年代时蒙马特尔地区繁荣发展的音乐厅、夜总会以及化装舞会所画的海报得到了更多的认可
+  --- evd-jules-cheret-006 [contribution_scope @ L76] 引文: 直到1888年时，谢雷特都是用三种颜色绘画，但在此之后他再也没用过少于四种或五种颜色
+
+########## imprimerie-chaix (柴思公司) [institution] ##########
+  [字段 official_name] 柴思公司（Imprimerie Chaix） [S1 L76]
+  [字段 institution_type] 一个印刷商 [S1 L76]
+  [字段 publishing_roles] 对于柴思和其他生产海报的石版印刷企业来说，海报的字体经常是后来添加的 [S1 L76]
+  [limit] 本章未给其创立年、地址与规模；穆涅、鲍朗格（亨利·盖瑞）、皮恩三名同事仅列名，未单独立卡。
+  --- evd-imprimerie-chaix-001 [official_name @ L76] 引文: 柴思公司（Imprimerie Chaix）
+  --- evd-imprimerie-chaix-002 [institution_type @ L76] 引文: 一个印刷商
+  --- evd-imprimerie-chaix-003 [publishing_roles @ L76] 引文: 对于柴思和其他生产海报的石版印刷企业来说，海报的字体经常是后来添加的
+
+########## poster-lettering-added-later (海报字体的后加作业) [procedure] ##########
+  [字段 action_name] 艺术家最可能的做法是将空间留出来让其他人补充字体 [S1 L76]
+  [字段 constraints] 不管是在谢雷特还是其他艺术家的海报上面，这种情况从来都不特殊，而且经常是令人很难应付的 [S1 L76]
+  [字段 quality_checks] 劳特累克海报中的文字部分看起来也是后来添加的、粗糙地叠印在画面上，从而破坏了整体视觉效果 [S1 L86]
+  [limit] 本章未给补字工种、字体来源与分工合同；本卡记「作业方式＋后果」，不涉及具体印刷机的工序参数。
+  --- evd-poster-lettering-added-later-001 [action_name @ L76] 引文: 艺术家最可能的做法是将空间留出来让其他人补充字体
+  --- evd-poster-lettering-added-later-002 [constraints @ L76] 引文: 不管是在谢雷特还是其他艺术家的海报上面，这种情况从来都不特殊，而且经常是令人很难应付的
+  --- evd-poster-lettering-added-later-003 [quality_checks @ L86] 引文: 劳特累克海报中的文字部分看起来也是后来添加的、粗糙地叠印在画面上，从而破坏了整体视觉效果
+
+########## poster-as-art-form (海报作为艺术形式的确立) [concept] ##########
+  [字段 context] 1880年，谢雷特的海报被小说家和批评家于思曼（J.K.Huysmans）注意到了 [S1 L78]
+  [字段 critique] 他发现这些海报要比他在沙龙上看到的学院派绘画好 [S1 L78]
+  [字段 thesis] 谢雷特随后的声誉鹊起一方面是由于从美术革命者到使美术民主化的双重尝试，另一方面是因为推动了流行艺术的发展 [S1 L78]
+  [字段 evolution] 1884年，批评家欧内斯特·马德隆（Ernest Maindron）在《美术报》（Gazette des Beaux-Arts）上发表了他在法国的第一篇关于海报的评论文章 [S1 L78]
+  [字段 influence] 两年后，他出版了一部关于现代海报的书《插图海报》（Les Afches Illustrés），这本书在19世纪90年代激起了从法国到欧洲大陆其他国家，一直到美国的海报收藏风潮 [S1 L78]
+  [limit] 于思曼与马德隆在本章各只有一句到两句，未单独立卡；《插图海报》书名原文作 Les Afches Illustrés（疑为 Affiches 之误），照录。
+  --- evd-poster-as-art-form-001 [context @ L78] 引文: 1880年，谢雷特的海报被小说家和批评家于思曼（J.K.Huysmans）注意到了
+  --- evd-poster-as-art-form-002 [critique @ L78] 引文: 他发现这些海报要比他在沙龙上看到的学院派绘画好
+  --- evd-poster-as-art-form-003 [thesis @ L78] 引文: 谢雷特随后的声誉鹊起一方面是由于从美术革命者到使美术民主化的双重尝试，另一方面是因为推动了流行艺术的发展
+  --- evd-poster-as-art-form-004 [evolution @ L78] 引文: 1884年，批评家欧内斯特·马德隆（Ernest Maindron）在《美术报》（Gazette des Beaux-Arts）上发表了他在法国的第一篇关于海报的评论文章
+  --- evd-poster-as-art-form-005 [influence @ L78] 引文: 两年后，他出版了一部关于现代海报的书《插图海报》（Les Afches Illustrés），这本书在19世纪90年代激起了从法国到欧洲大陆其他国家，一直到美国的海报收藏风潮
+
+########## cherettes (「可人儿」（chérettes）) [term] ##########
+  [字段 term_original] 通常被称作“可人儿”（chérettes） [S1 L80]
+  [字段 definition] 成为“美好年代”（Belle Epoque）热情的代表 [S1 L80]
+  [字段 scope_note] 他们在19世纪晚期的法国促成了一个神奇女人形象的形成，此时，这个国家依然是一个父权国家，没有几个女性在家庭之外具有公众作用 [S1 L80]
+  [字段 related_terms] 在19世纪的法国绘画传统中，男性艺术家为公众的审视而表现女性 [S1 L80]
+  [字段 evidence_basis] 尽管这或许意味着如同男性性幻想的一种男性对于放纵感官刺激的想象 [S1 L80]
+  [limit] 「心灵/性幻想」一句是本章的解释性判断，照录并标为 evidence_basis，不转为定论；「美好年代」在本章只作为该词组的语境出现，未单独立卡。
+  --- evd-cherettes-001 [term_original @ L80] 引文: 通常被称作“可人儿”（chérettes）
+  --- evd-cherettes-002 [definition @ L80] 引文: 成为“美好年代”（Belle Epoque）热情的代表
+  --- evd-cherettes-003 [scope_note @ L80] 引文: 他们在19世纪晚期的法国促成了一个神奇女人形象的形成，此时，这个国家依然是一个父权国家，没有几个女性在家庭之外具有公众作用
+  --- evd-cherettes-004 [related_terms @ L80] 引文: 在19世纪的法国绘画传统中，男性艺术家为公众的审视而表现女性
+  --- evd-cherettes-005 [evidence_basis @ L80] 引文: 尽管这或许意味着如同男性性幻想的一种男性对于放纵感官刺激的想象
+
+########## toulouse-lautrec (亨利·德·图拉索·劳特累克) [person] ##########
+  [字段 birth_death] 皮埃尔·伯纳德·亨利·德·图拉索·劳特累克（Pierre Bonnard Henri de Toulouse-Lautrec, 1864—1901年） [S1 L86]
+  [字段 representative_works] 劳特累克以杰出艺人如珍妮·阿芙莉（Jane Avril）、依薇·吉尔伯特（Yvette Guilbert）和阿里斯蒂德·布里昂（Aristide Bruant）为角色的海报 [S1 L86]
+  [字段 contribution_scope] 劳特累克使用了一些谢雷特探索出来的技术效果，如点画法 [S1 L86]
+  [limit] 本章把 Pierre Bonnard 与 Lautrec 之名连写为一人，照录不拆；浮世绘影响见 L86，本库另有第 7 章浮世绘卡，本章不重复立卡。
+  --- evd-toulouse-lautrec-001 [birth_death @ L86] 引文: 皮埃尔·伯纳德·亨利·德·图拉索·劳特累克（Pierre Bonnard Henri de Toulouse-Lautrec, 1864—1901年）
+  --- evd-toulouse-lautrec-002 [representative_works @ L86] 引文: 劳特累克以杰出艺人如珍妮·阿芙莉（Jane Avril）、依薇·吉尔伯特（Yvette Guilbert）和阿里斯蒂德·布里昂（Aristide Bruant）为角色的海报
+  --- evd-toulouse-lautrec-003 [contribution_scope @ L86] 引文: 劳特累克使用了一些谢雷特探索出来的技术效果，如点画法
+
+########## moulin-rouge-poster-1891 (《红磨坊》海报) [work] ##########
+  [字段 title_original] 1891年为《红磨坊》所画的 [S1 L86]
+  [字段 creator] 劳特累克的第一张海报 [S1 L86]
+  [字段 what_it_encodes] 但在《红磨坊》海报中他让点彩部分与其他顾客的纯黑剪影形成对比 [S1 L86]
+  [limit] 红磨坊场所本身（蒙马特尔夜总会、拉·古留与「无骨人瓦伦汀」为招牌）在本章只有一句，未单独立卡；图 11.04 图注不作取证。
+  --- evd-moulin-rouge-poster-1891-001 [title_original @ L86] 引文: 1891年为《红磨坊》所画的
+  --- evd-moulin-rouge-poster-1891-002 [creator @ L86] 引文: 劳特累克的第一张海报
+  --- evd-moulin-rouge-poster-1891-003 [what_it_encodes @ L86] 引文: 但在《红磨坊》海报中他让点彩部分与其他顾客的纯黑剪影形成对比
+
+########## theophile-steinlen (泰奥菲勒-亚历山大·斯泰因勒) [person] ##########
+  [字段 birth_death] 泰奥菲勒-亚历山大·斯泰因勒（Théophile-Alexandre Steinlen, 1859—1901年） [S1 L92]
+  [字段 birthplace] 年轻时候的他就从瑞士来到了巴黎 [S1 L92]
+  [字段 occupation] 作为一名社会主义者，他同情被压榨和压迫者 [S1 L92]
+  [字段 associated_institutions] 他在为石版画印刷商查尔斯·沃尼（Charles Verneau）所画的海报上描绘了这样的角色 [S1 L92]
+  [字段 contribution_scope] 展现出了巴黎社会类型中从劳动者到富人的一个横截面 [S1 L92]
+  [字段 representative_works] 把她画在1894年为吉略特兄弟公司消毒牛奶的海报上 [S1 L92]
+  [limit] 本章未给其生年籍贯与巴黎住所；沃尼（Charles Verneau）仅作为石印商出现，未单独立卡；1905 年彻让大夫动物诊所海报仅一句，未立卡。
+  --- evd-theophile-steinlen-001 [birth_death @ L92] 引文: 泰奥菲勒-亚历山大·斯泰因勒（Théophile-Alexandre Steinlen, 1859—1901年）
+  --- evd-theophile-steinlen-002 [birthplace @ L92] 引文: 年轻时候的他就从瑞士来到了巴黎
+  --- evd-theophile-steinlen-003 [occupation @ L92] 引文: 作为一名社会主义者，他同情被压榨和压迫者
+  --- evd-theophile-steinlen-004 [associated_institutions @ L92] 引文: 他在为石版画印刷商查尔斯·沃尼（Charles Verneau）所画的海报上描绘了这样的角色
+  --- evd-theophile-steinlen-005 [contribution_scope @ L92] 引文: 展现出了巴黎社会类型中从劳动者到富人的一个横截面
+  --- evd-theophile-steinlen-006 [representative_works @ L92] 引文: 把她画在1894年为吉略特兄弟公司消毒牛奶的海报上
+
+########## steinlen-milk-poster (吉略特兄弟消毒牛奶海报) [work] ##########
+  [字段 title_original] 1894年为吉略特兄弟公司消毒牛奶的海报 [S1 L92]
+  [字段 creator] 斯泰因勒经常让他的小女儿柯莱特做模特 [S1 L92]
+  [字段 visual_features] 在给吉略特的海报上，他还画了三只弓着背乞求一口牛奶的猫 [S1 L92]
+  [limit] 图 11.05 图注标为 1895 年，与正文 1894 年不一致，两说并存、不合并；图注不作取证。
+  --- evd-steinlen-milk-poster-001 [title_original @ L92] 引文: 1894年为吉略特兄弟公司消毒牛奶的海报
+  --- evd-steinlen-milk-poster-002 [creator @ L92] 引文: 斯泰因勒经常让他的小女儿柯莱特做模特
+  --- evd-steinlen-milk-poster-003 [visual_features @ L92] 引文: 在给吉略特的海报上，他还画了三只弓着背乞求一口牛奶的猫
+
+########## racist-poster-imagery (海报中的种族主义形象) [concept] ##########
+  [字段 thesis] 大量法国海报画家还表现了种族主义主题，尤其是被夸张描画的黑人 [S1 L97]
+  [字段 context] 他们在为从咖啡到眼镜的所有东西的广告中作为陪衬，否则就是被表现为在红磨坊或其他夜总会中有着异国风情的演员 [S1 L97]
+  [字段 constitutive_terms] 深色和白色的对比同样可以在艺术家J．布沙尔（J. Boichard，生卒年不详）的一张海报上看到，一个深肤色的人物与他所指向的洗衣店的白色形成了对比 [S1 L97]
+  [字段 critique] 享有特权的白人因为有着第一等级的肤色而侮辱其他除了白色以外的任何东西 [S1 L97]
+  [limit] 「黑人摔跤手或杂技演员、一群祖鲁人、戴黑人面具的白人歌手」（L97）为本卡同句群列举，未再单列字段；布沙尔（J. Boichard）仅一句，未单独立卡；末句是本章的批判语，照录不代原作者认领。彩图 36 未取。
+  --- evd-racist-poster-imagery-001 [thesis @ L97] 引文: 大量法国海报画家还表现了种族主义主题，尤其是被夸张描画的黑人
+  --- evd-racist-poster-imagery-002 [context @ L97] 引文: 他们在为从咖啡到眼镜的所有东西的广告中作为陪衬，否则就是被表现为在红磨坊或其他夜总会中有着异国风情的演员
+  --- evd-racist-poster-imagery-003 [constitutive_terms @ L97] 引文: 深色和白色的对比同样可以在艺术家J．布沙尔（J. Boichard，生卒年不详）的一张海报上看到，一个深肤色的人物与他所指向的洗衣店的白色形成了对比
+  --- evd-racist-poster-imagery-004 [critique @ L97] 引文: 享有特权的白人因为有着第一等级的肤色而侮辱其他除了白色以外的任何东西
+
+########## deutscher-zollverein (德意志关税同盟) [institution] ##########
+  [字段 official_name] 德意志关税同盟（Deutscher Zollverein or Customs Union） [S1 L101]
+  [字段 active_period] 1834年，德意志联邦成员的大部分州除奥地利和其他几个州之外 [S1 L101]
+  [字段 institution_type] 没有政治统一的要求而只是因为经济合作的原因 [S1 L101]
+  [limit] 本章未给同盟的条约文本、成员数与存续下限；「1871 年成为国家」是德国而非同盟的时间点。
+  --- evd-deutscher-zollverein-001 [official_name @ L101] 引文: 德意志关税同盟（Deutscher Zollverein or Customs Union）
+  --- evd-deutscher-zollverein-002 [active_period @ L101] 引文: 1834年，德意志联邦成员的大部分州除奥地利和其他几个州之外
+  --- evd-deutscher-zollverein-003 [institution_type @ L101] 引文: 没有政治统一的要求而只是因为经济合作的原因
+
+########## zollverein-exhibition-strategy (关税同盟的参展策略) [concept] ##########
+  [字段 context] 与在水晶宫后开始准备举办自己的国际博览会的法国不同 [S1 L101]
+  [字段 thesis] 关税同盟州把他们自己限定于参加其他国家的展览 [S1 L101]
+  [字段 critique] 他们一起在水晶宫进行了展览，但除了一些加农炮和来自皇家工厂的瓷器外，他们没有什么可以展出 [S1 L101]
+  [limit] 「没有什么可以展出」是本章对 1851 年联展的评断；本章未给展品清单与面积。
+  --- evd-zollverein-exhibition-strategy-001 [context @ L101] 引文: 与在水晶宫后开始准备举办自己的国际博览会的法国不同
+  --- evd-zollverein-exhibition-strategy-002 [thesis @ L101] 引文: 关税同盟州把他们自己限定于参加其他国家的展览
+  --- evd-zollverein-exhibition-strategy-003 [critique @ L101] 引文: 他们一起在水晶宫进行了展览，但除了一些加农炮和来自皇家工厂的瓷器外，他们没有什么可以展出
+
+########## german-industrial-transition (德国工业化与财富转移) [concept] ##########
+  [字段 thesis] 在水晶宫展览到国家统一的1871年间的20年里，他们在经济发展、走向工业化和城市化进程方面取得了相当大的进步 [S1 L101]
+  [字段 context] 财富不断从农业转向制造业，从贵族转移到了正在崛起中的中产阶级 [S1 L101]
+  [limit] 本章未给增长率、铁路里程与城市人口数据；「相当大」为本章措辞。
+  --- evd-german-industrial-transition-001 [thesis @ L101] 引文: 在水晶宫展览到国家统一的1871年间的20年里，他们在经济发展、走向工业化和城市化进程方面取得了相当大的进步
+  --- evd-german-industrial-transition-002 [context @ L101] 引文: 财富不断从农业转向制造业，从贵族转移到了正在崛起中的中产阶级
+
+########## borsig-locomotive-works (博西格机车厂) [institution] ##########
+  [字段 official_name] 奥古斯都·博西格（August Borsig）的机车厂 [S1 L101]
+  [字段 institution_type] 这个时期最成功的企业之一 [S1 L101]
+  [字段 active_period] 这家企业到1858年时已经生产了1,000辆火车机车 [S1 L101]
+  [limit] 博西格本人只随厂名出现，未单独立卡；本章未给厂址、雇工与产品型号。
+  --- evd-borsig-locomotive-works-001 [official_name @ L101] 引文: 奥古斯都·博西格（August Borsig）的机车厂
+  --- evd-borsig-locomotive-works-002 [institution_type @ L101] 引文: 这个时期最成功的企业之一
+  --- evd-borsig-locomotive-works-003 [active_period @ L101] 引文: 这家企业到1858年时已经生产了1,000辆火车机车
+
+########## kunstgewerbe (「实用艺术」（Kunstgewerbe）) [term] ##########
+  [字段 term_original] “实用艺术”（Kunstgewerbe） [S1 L103]
+  [字段 definition] 这个术语在德国关于如何在世界市场进行有效竞争的讨论中被广泛使用 [S1 L103]
+  [字段 scope_note] 在19世纪60年代 [S1 L103]
+  [limit] 本章只给术语的使用时段与语境，未给其德文构词与英译对应；「英国研究」的出处与作者未具名。
+  --- evd-kunstgewerbe-001 [term_original @ L103] 引文: “实用艺术”（Kunstgewerbe）
+  --- evd-kunstgewerbe-002 [definition @ L103] 引文: 这个术语在德国关于如何在世界市场进行有效竞争的讨论中被广泛使用
+  --- evd-kunstgewerbe-003 [scope_note @ L103] 引文: 在19世纪60年代
+
+########## british-design-study-1886 (1886 年英国设计制度研究) [concept] ##########
+  [字段 thesis] 1886年的一份关于英国发展的研究注意到了国家艺术学校——设计学院的建立 [S1 L103]
+  [字段 context] 英国仍然是主要典范 [S1 L103]
+  [字段 constitutive_terms] 南肯辛顿博物馆的成立，边远地区的艺术学校和博物馆所具有的创造力 [S1 L103]
+  [字段 evolution] 设计奖项和设计竞赛的设立 [S1 L103]
+  [字段 influence] 对于德国当时的状况而言，所有这些举措看起来都很具实用性 [S1 L103]
+  [limit] 该研究在本书中无作者、书名与页码，不代拟；本卡只记其列举的举措。
+  --- evd-british-design-study-1886-001 [thesis @ L103] 引文: 1886年的一份关于英国发展的研究注意到了国家艺术学校——设计学院的建立
+  --- evd-british-design-study-1886-002 [context @ L103] 引文: 英国仍然是主要典范
+  --- evd-british-design-study-1886-003 [constitutive_terms @ L103] 引文: 南肯辛顿博物馆的成立，边远地区的艺术学校和博物馆所具有的创造力
+  --- evd-british-design-study-1886-004 [evolution @ L103] 引文: 设计奖项和设计竞赛的设立
+  --- evd-british-design-study-1886-005 [influence @ L103] 引文: 对于德国当时的状况而言，所有这些举措看起来都很具实用性
+
+########## grunderzeit (「创建期」（Gründerzeit）) [term] ##########
+  [字段 term_original] 一个被称作是“创建期”（Gründerzeit）的经济繁荣时期 [S1 L105]
+  [字段 definition] 这也是一个大量的新公司成立的时期 [S1 L105]
+  [字段 context] 德国在1870至1871年“普法战争”（Franco-Prussian War）中的对法胜利，以及德意志民族在后面几年里表现出的创造力 [S1 L105]
+  [limit] 本章未给该期的起止年与投机泡沫破灭的时间；「创造力」为本章措辞。
+  --- evd-grunderzeit-001 [term_original @ L105] 引文: 一个被称作是“创建期”（Gründerzeit）的经济繁荣时期
+  --- evd-grunderzeit-002 [definition @ L105] 引文: 这也是一个大量的新公司成立的时期
+  --- evd-grunderzeit-003 [context @ L105] 引文: 德国在1870至1871年“普法战争”（Franco-Prussian War）中的对法胜利，以及德意志民族在后面几年里表现出的创造力
+
+########## deutsche-kunst-und-kunstindustrie-ausstellung-1876 (1876 年德国艺术与工业博览会) [event] ##########
+  [字段 date] 在1876年组织了“德国艺术与工业博览会”（Die Deutsche Kunst und Kunstindustrie-Ausstellung） [S1 L105]
+  [字段 cause] 为改善德国在应用艺术方面的状况 [S1 L105]
+  [字段 result] 这次博览会提出了一个强有力的观点，即文艺复兴对这一意图提供了良好的基础 [S1 L105]
+  [字段 source_basis] 德国板块在同一年的费城百年纪念博览会上的糟糕表现加强了这个观点 [S1 L105]
+  [limit] 主办方「巴伐利亚应用艺术协会（Bayerischer Kunstgewerbeverein）」在本章只有这一句，未单独立卡；森佩尔理论见本库既有第 6/7 章人物卡，本章只作转述、不扩。
+  --- evd-deutsche-kunst-und-kunstindustrie-ausstellung-1876-001 [date @ L105] 引文: 在1876年组织了“德国艺术与工业博览会”（Die Deutsche Kunst und Kunstindustrie-Ausstellung）
+  --- evd-deutsche-kunst-und-kunstindustrie-ausstellung-1876-002 [cause @ L105] 引文: 为改善德国在应用艺术方面的状况
+  --- evd-deutsche-kunst-und-kunstindustrie-ausstellung-1876-003 [result @ L105] 引文: 这次博览会提出了一个强有力的观点，即文艺复兴对这一意图提供了良好的基础
+  --- evd-deutsche-kunst-und-kunstindustrie-ausstellung-1876-004 [source_basis @ L105] 引文: 德国板块在同一年的费城百年纪念博览会上的糟糕表现加强了这个观点
+
+########## german-applied-arts-school-campaign (德国应用艺术学校推广运动) [concept] ##########
+  [字段 thesis] 到1876年，应用艺术学校已经在慕尼黑（Munich）和德累斯顿（Dresden）成立 [S1 L107]
+  [字段 context] 一次与“德国艺术与工业博览会”（German Art and Industry Exhibition）相配合的大会认为，艺术学校应该设立在所有的工业区里 [S1 L107]
+  [字段 evolution] 与会者提倡为手工艺人开设类似于“英国技工协会”（Mechanics’ Institutes in Britain）的夜校 [S1 L107]
+  [字段 influence] 应用艺术协会应该在德国所有主要城市中创建，以此激励艺术家、工匠及其赞助人 [S1 L107]
+  [limit] 本章未给大会名称、与会人数与决议文本；两所学校只列名，未单独立卡。
+  --- evd-german-applied-arts-school-campaign-001 [thesis @ L107] 引文: 到1876年，应用艺术学校已经在慕尼黑（Munich）和德累斯顿（Dresden）成立
+  --- evd-german-applied-arts-school-campaign-002 [context @ L107] 引文: 一次与“德国艺术与工业博览会”（German Art and Industry Exhibition）相配合的大会认为，艺术学校应该设立在所有的工业区里
+  --- evd-german-applied-arts-school-campaign-003 [evolution @ L107] 引文: 与会者提倡为手工艺人开设类似于“英国技工协会”（Mechanics’ Institutes in Britain）的夜校
+  --- evd-german-applied-arts-school-campaign-004 [influence @ L107] 引文: 应用艺术协会应该在德国所有主要城市中创建，以此激励艺术家、工匠及其赞助人
+
+########## deutsche-kunstgewerbeverein (德国应用艺术协会) [institution] ##########
+  [字段 official_name] “德国应用艺术协会”（Deutsche Kunstgewerbeverein） [S1 L107]
+  [字段 active_period] 到1886年时该倡议实现了 [S1 L107]
+  [字段 institution_type] 拥有41个成员协会 [S1 L107]
+  [limit] 本章未给其章程、会址与与各地方协会的隶属关系；「成员协会」的层级未说明。
+  --- evd-deutsche-kunstgewerbeverein-001 [official_name @ L107] 引文: “德国应用艺术协会”（Deutsche Kunstgewerbeverein）
+  --- evd-deutsche-kunstgewerbeverein-002 [active_period @ L107] 引文: 到1886年时该倡议实现了
+  --- evd-deutsche-kunstgewerbeverein-003 [institution_type @ L107] 引文: 拥有41个成员协会
+
+########## applied-art-museum-network (德国应用艺术博物馆网) [concept] ##########
+  [字段 thesis] 遵循着伦敦南肯辛顿博物馆的先例，应用艺术博物馆的建立也在逐步进行 [S1 L109]
+  [字段 context] 从统一之前的19世纪60年代开始，博物馆开始在所有主要城市中建立起来，包括柏林、慕尼黑、莱比锡和科隆 [S1 L109]
+  [字段 influence] 德国应用艺术博物馆的负责人，如柏林的艺术史学家尤利乌斯·莱辛（Julius Lessing, 1843—1908年）和汉堡的贾斯特斯·布里克曼（Justus Brinckmann, 1843—1915年），在德国应用艺术的全国讨论中起着重要作用 [S1 L109]
+  [limit] 四座博物馆只列城市名，未单独立卡；布里克曼在本章仅随此句出现，未单独立卡；「范例价值」是本章对当时理论的转述。
+  --- evd-applied-art-museum-network-001 [thesis @ L109] 引文: 遵循着伦敦南肯辛顿博物馆的先例，应用艺术博物馆的建立也在逐步进行
+  --- evd-applied-art-museum-network-002 [context @ L109] 引文: 从统一之前的19世纪60年代开始，博物馆开始在所有主要城市中建立起来，包括柏林、慕尼黑、莱比锡和科隆
+  --- evd-applied-art-museum-network-003 [influence @ L109] 引文: 德国应用艺术博物馆的负责人，如柏林的艺术史学家尤利乌斯·莱辛（Julius Lessing, 1843—1908年）和汉堡的贾斯特斯·布里克曼（Justus Brinckmann, 1843—1915年），在德国应用艺术的全国讨论中起着重要作用
+
+########## julius-lessing (尤利乌斯·莱辛) [person] ##########
+  [字段 birth_death] 尤利乌斯·莱辛（Julius Lessing, 1843—1908年） [S1 L109]
+  [字段 occupation] 柏林的艺术史学家 [S1 L109]
+  [字段 contribution_scope] 莱辛反对历史经典对于现代设计的作用，相反，他坚持认为对于应用艺术家的灵感而言，他们所应当注意的是现代工业生产流程而不是历史 [S1 L109]
+  [limit] 「据施瓦茨」是本章的二手转述（L109 同句），本卡照录其归属；莱辛本人的著作未在本书具名。
+  --- evd-julius-lessing-001 [birth_death @ L109] 引文: 尤利乌斯·莱辛（Julius Lessing, 1843—1908年）
+  --- evd-julius-lessing-002 [occupation @ L109] 引文: 柏林的艺术史学家
+  --- evd-julius-lessing-003 [contribution_scope @ L109] 引文: 莱辛反对历史经典对于现代设计的作用，相反，他坚持认为对于应用艺术家的灵感而言，他们所应当注意的是现代工业生产流程而不是历史
+
+########## kunstgewerbe-journals (德国应用艺术期刊) [concept] ##########
+  [字段 thesis] 应用艺术博物馆的影响被几份关于应用艺术的杂志扩大了 [S1 L109]
+  [字段 context] 如《应用艺术文丛》（Kunstgewerbeblatt）和《艺术与工业》（Kunst und Gewerbe） [S1 L109]
+  [字段 influence] 其编辑大部分出身于博物馆工作人员 [S1 L109]
+  [字段 evolution] 类似关于产品形式的讨论还来自于与许多博物馆有联系的应用艺术学校 [S1 L109]
+  [limit] 两份期刊在本章仅列名，未单独立卡；本章未给刊期、发行量与编辑姓名。
+  --- evd-kunstgewerbe-journals-001 [thesis @ L109] 引文: 应用艺术博物馆的影响被几份关于应用艺术的杂志扩大了
+  --- evd-kunstgewerbe-journals-002 [context @ L109] 引文: 如《应用艺术文丛》（Kunstgewerbeblatt）和《艺术与工业》（Kunst und Gewerbe）
+  --- evd-kunstgewerbe-journals-003 [influence @ L109] 引文: 其编辑大部分出身于博物馆工作人员
+  --- evd-kunstgewerbe-journals-004 [evolution @ L109] 引文: 类似关于产品形式的讨论还来自于与许多博物馆有联系的应用艺术学校
+
+########## german-neo-renaissance-furniture (德国新文艺复兴风格家具) [concept] ##########
+  [字段 thesis] 在19世纪80年代期间，家具行业生产了大量新文艺复兴风格的家具 [S1 L111]
+  [字段 context] 以满足富裕的德国中产阶级企业家，这些企业家在“创建期”时建立起了自己的产业 [S1 L111]
+  [字段 influence] 他们的城市套房和乡村别墅需要各类陈设 [S1 L111]
+  [字段 critique] 即使是收入稍低的中产阶级也能够获得便宜的此类风格的玻璃器皿和其他物品 [S1 L111]
+  [limit] 本章未给具体厂商、产量与价格；「新文艺复兴风格」的判断标准未在本节说明。
+  --- evd-german-neo-renaissance-furniture-001 [thesis @ L111] 引文: 在19世纪80年代期间，家具行业生产了大量新文艺复兴风格的家具
+  --- evd-german-neo-renaissance-furniture-002 [context @ L111] 引文: 以满足富裕的德国中产阶级企业家，这些企业家在“创建期”时建立起了自己的产业
+  --- evd-german-neo-renaissance-furniture-003 [influence @ L111] 引文: 他们的城市套房和乡村别墅需要各类陈设
+  --- evd-german-neo-renaissance-furniture-004 [critique @ L111] 引文: 即使是收入稍低的中产阶级也能够获得便宜的此类风格的玻璃器皿和其他物品
+
+########## john-heskett (约翰·海斯科特) [person] ##########
+  [字段 occupation] 历史学者约翰·海斯科特（John Heskett） [S1 L113]
+  [字段 contribution_scope] 在技术进步和对一种适宜的视觉风格的寻求中，许多德国产品类别都存在着巨大的分歧 [S1 L113]
+  [字段 representative_works] 他引家具业作为例子，该行业依然是小规模，以手工艺为基础的 [S1 L113]
+  [limit] 本章未给其国籍、任职与著作名；引语是本章的转述，不代原作者认领观点。
+  --- evd-john-heskett-001 [occupation @ L113] 引文: 历史学者约翰·海斯科特（John Heskett）
+  --- evd-john-heskett-002 [contribution_scope @ L113] 引文: 在技术进步和对一种适宜的视觉风格的寻求中，许多德国产品类别都存在着巨大的分歧
+  --- evd-john-heskett-003 [representative_works @ L113] 引文: 他引家具业作为例子，该行业依然是小规模，以手工艺为基础的
+
+########## machine-shop-vs-guild (机器工厂与传统行会的冲突) [concept] ##########
+  [字段 thesis] 机械化的工厂有时雇佣没有生产经验的工匠 [S1 L113]
+  [字段 context] 而机械化带来了许多改变，这严重威胁着密切关联的手工艺行会 [S1 L113]
+  [字段 critique] 因为一个已经被英国制造商所公认的问题是这些工匠对于视觉形式的强调妨碍了他们对结构和目标的注意 [S1 L113]
+  [字段 evolution] 但是，历史风格总是被机器产品的急切需要所修正 [S1 L113]
+  [limit] 「一个已经被英国制造商所公认的问题」是本章的归因，未具名出处；本章未给行会数量与破产记录。
+  --- evd-machine-shop-vs-guild-001 [thesis @ L113] 引文: 机械化的工厂有时雇佣没有生产经验的工匠
+  --- evd-machine-shop-vs-guild-002 [context @ L113] 引文: 而机械化带来了许多改变，这严重威胁着密切关联的手工艺行会
+  --- evd-machine-shop-vs-guild-003 [critique @ L113] 引文: 因为一个已经被英国制造商所公认的问题是这些工匠对于视觉形式的强调妨碍了他们对结构和目标的注意
+  --- evd-machine-shop-vs-guild-004 [evolution @ L113] 引文: 但是，历史风格总是被机器产品的急切需要所修正
+
+########## siemens-halske (西门子-哈尔斯克公司) [institution] ##########
+  [字段 official_name] 西门子-哈尔斯克（Siemens & Halske）公司 [S1 L115]
+  [字段 active_period] 西门子－哈尔斯克公司成立于1847年，最初是一个电机领域里的小工厂 [S1 L115]
+  [字段 institution_type] 在新兴的电力设备和武器装备领域里建立起了世界性的领导权 [S1 L115]
+  [limit] 原文两处分别写作「西门子-哈尔斯克」与「西门子－哈尔斯克」（半角/全角连接号不同），照录；「19时期后期」亦为原文排印，未改。
+  --- evd-siemens-halske-001 [official_name @ L115] 引文: 西门子-哈尔斯克（Siemens & Halske）公司
+  --- evd-siemens-halske-002 [active_period @ L115] 引文: 西门子－哈尔斯克公司成立于1847年，最初是一个电机领域里的小工厂
+  --- evd-siemens-halske-003 [institution_type @ L115] 引文: 在新兴的电力设备和武器装备领域里建立起了世界性的领导权
+
+########## werner-siemens (维纳·西门子) [person] ##########
+  [字段 birth_death] 维纳·西门子（Werner Siemens, 1816—1892年） [S1 L115]
+  [字段 occupation] 工程师及创办人之一 [S1 L115]
+  [字段 representative_works] 发明了发电机，这开启了廉价电力的时代 [S1 L115]
+  [limit] 本章未给其教育、专利号与其他发明；「开启廉价电力的时代」为本章判断。
+  --- evd-werner-siemens-001 [birth_death @ L115] 引文: 维纳·西门子（Werner Siemens, 1816—1892年）
+  --- evd-werner-siemens-002 [occupation @ L115] 引文: 工程师及创办人之一
+  --- evd-werner-siemens-003 [representative_works @ L115] 引文: 发明了发电机，这开启了廉价电力的时代
+
+########## siemens-telephone-production (西门子的电话机批量生产) [concept] ##########
+  [字段 thesis] 1877年，西门子－哈尔斯克接到了一份为德国生产以亚历山大·格雷厄姆·贝尔（Alexander Graham Bell）发明的电话机原型为基础的电话机订单 [S1 L115]
+  [字段 context] 作为批量化生产的早期拥护者 [S1 L115]
+  [字段 influence] 他们能够每天生产多达200部电话机 [S1 L115]
+  [字段 evolution] 却没有将注意力集中于这个产品 [S1 L115]
+  [limit] 「德国第一个电话局」（1881）一句并入本卡 evolution 的对照，未单独立卡；本章未给产量年份序列与型号。
+  --- evd-siemens-telephone-production-001 [thesis @ L115] 引文: 1877年，西门子－哈尔斯克接到了一份为德国生产以亚历山大·格雷厄姆·贝尔（Alexander Graham Bell）发明的电话机原型为基础的电话机订单
+  --- evd-siemens-telephone-production-002 [context @ L115] 引文: 作为批量化生产的早期拥护者
+  --- evd-siemens-telephone-production-003 [influence @ L115] 引文: 他们能够每天生产多达200部电话机
+  --- evd-siemens-telephone-production-004 [evolution @ L115] 引文: 却没有将注意力集中于这个产品
+
+########## siemens-electric-tram (西门子第一辆有轨电车) [work] ##########
+  [字段 title_original] 公司建造了第一辆有轨电车 [S1 L121]
+  [字段 year] 1881 年 [S1 L121]
+  [字段 what_it_encodes] 随后在城市电力交通设计方面起到了巨大作用 [S1 L121]
+  [limit] 图 11.06 图注标 1882 年，与正文 1881 年不一致，两说并存不合并；图注不作取证。
+  --- evd-siemens-electric-tram-001 [title_original @ L121] 引文: 公司建造了第一辆有轨电车
+  --- evd-siemens-electric-tram-002 [year @ L121] 引文: 1881 年
+  --- evd-siemens-electric-tram-003 [what_it_encodes @ L121] 引文: 随后在城市电力交通设计方面起到了巨大作用
+
+########## berlin-electric-street-lighting (柏林第一批电力路灯) [event] ##########
+  [字段 date] 1883 年 [S1 L121]
+  [字段 location] 在柏林安装了第一批电力路灯 [S1 L121]
+  [字段 result] 他们在灯具领域同样重要 [S1 L121]
+  [limit] 本章未给路灯数量、灯型与供电方式；「第一批」照录。
+  --- evd-berlin-electric-street-lighting-001 [date @ L121] 引文: 1883 年
+  --- evd-berlin-electric-street-lighting-002 [location @ L121] 引文: 在柏林安装了第一批电力路灯
+  --- evd-berlin-electric-street-lighting-003 [result @ L121] 引文: 他们在灯具领域同样重要
+
+########## krupp (克虏伯公司) [institution] ##########
+  [字段 official_name] 克虏伯公司 [S1 L123]
+  [字段 active_period] 始于1812年的一家钢铁厂 [S1 L123]
+  [字段 institution_type] 到19世纪末时演变为世界上最大的几家武器装备制造商之一 [S1 L123]
+  [limit] 本章未给公司法律形式、雇工总数与厂区面积；「世界上最大的几家」为本章判断。
+  --- evd-krupp-001 [official_name @ L123] 引文: 克虏伯公司
+  --- evd-krupp-002 [active_period @ L123] 引文: 始于1812年的一家钢铁厂
+  --- evd-krupp-003 [institution_type @ L123] 引文: 到19世纪末时演变为世界上最大的几家武器装备制造商之一
+
+########## alfred-krupp (阿尔弗雷德·克虏伯) [person] ##########
+  [字段 occupation] 他的儿子阿尔弗雷德继续着公司的钢铁生意 [S1 L123]
+  [字段 contribution_scope] 1843年在维也纳附近开设了一家工厂以生产桌上使用的钢制餐具，开设于埃森（Essen）的工厂生产钢弹簧和机器零件 [S1 L123]
+  [字段 representative_works] 他的六磅加农炮在水晶宫博览会上轰动一时 [S1 L123]
+  [limit] 本章未给其生卒年；父名弗里德里克（Friedrich Krupp）仅见于继承一句，未单独立卡；「轰动一时」为本章措辞。
+  --- evd-alfred-krupp-001 [occupation @ L123] 引文: 他的儿子阿尔弗雷德继续着公司的钢铁生意
+  --- evd-alfred-krupp-002 [contribution_scope @ L123] 引文: 1843年在维也纳附近开设了一家工厂以生产桌上使用的钢制餐具，开设于埃森（Essen）的工厂生产钢弹簧和机器零件
+  --- evd-alfred-krupp-003 [representative_works @ L123] 引文: 他的六磅加农炮在水晶宫博览会上轰动一时
+
+########## krupp-cannon (50 吨级加农炮) [work] ##########
+  [字段 year] 在1867年的巴黎世界博览会上 [S1 L127]
+  [字段 title_original] 能发射1,000磅重炮弹的50吨级加农炮 [S1 L127]
+  [字段 what_it_encodes] 这是世界上有史以来最大的大炮 [S1 L127]
+  [limit] 「有史以来最大」是 1867 年的当时判断；高射炮先驱（L127 末句）未单独立卡。
+  --- evd-krupp-cannon-001 [year @ L127] 引文: 在1867年的巴黎世界博览会上
+  --- evd-krupp-cannon-002 [title_original @ L127] 引文: 能发射1,000磅重炮弹的50吨级加农炮
+  --- evd-krupp-cannon-003 [what_it_encodes @ L127] 引文: 这是世界上有史以来最大的大炮
+
+########## krupp-seamless-wheel (无缝钢火车车轮) [work] ##########
+  [字段 title_original] 他最成功的产品是无缝钢火车车轮 [S1 L125]
+  [字段 what_it_encodes] 该产品使他进入了欧洲工业家前列 [S1 L125]
+  [字段 visual_features] 它比当时现有的钢车轮更结实，弥补了外部铁轮与内沿焊接时的不足 [S1 L125]
+  [limit] 本章未给工艺细节、专利与产量；「最成功」为本章判断。
+  --- evd-krupp-seamless-wheel-001 [title_original @ L125] 引文: 他最成功的产品是无缝钢火车车轮
+  --- evd-krupp-seamless-wheel-002 [what_it_encodes @ L125] 引文: 该产品使他进入了欧洲工业家前列
+  --- evd-krupp-seamless-wheel-003 [visual_features @ L125] 引文: 它比当时现有的钢车轮更结实，弥补了外部铁轮与内沿焊接时的不足
+
+########## krupp-weapons-business (克虏伯的武器生意) [concept] ##########
+  [字段 thesis] 在这一年，阿尔弗雷德开始生产武器装备，在火枪筒上获得了竞争性优势 [S1 L123]
+  [字段 context] 1859年，普鲁士军方预定了超过300门这种加农炮 [S1 L123]
+  [字段 influence] 装备着他们的前装式铜炮的法军无法对抗普鲁士陆军的钢制后膛炮，还有重型迫击炮，这都是由克虏伯公司提供的 [S1 L127]
+  [字段 evolution] 随着1871年普鲁士在普法战争中的胜利，几乎全世界的国家都在寻找克虏伯公司的武器 [S1 L127]
+  [limit] 「血与铁」比「演讲和决议」更有力的说法（L127 首句）未单独立卡；本章未给订单金额与出口国清单。
+  --- evd-krupp-weapons-business-001 [thesis @ L123] 引文: 在这一年，阿尔弗雷德开始生产武器装备，在火枪筒上获得了竞争性优势
+  --- evd-krupp-weapons-business-002 [context @ L123] 引文: 1859年，普鲁士军方预定了超过300门这种加农炮
+  --- evd-krupp-weapons-business-003 [influence @ L127] 引文: 装备着他们的前装式铜炮的法军无法对抗普鲁士陆军的钢制后膛炮，还有重型迫击炮，这都是由克虏伯公司提供的
+  --- evd-krupp-weapons-business-004 [evolution @ L127] 引文: 随着1871年普鲁士在普法战争中的胜利，几乎全世界的国家都在寻找克虏伯公司的武器
+
+########## krupp-rnd-department (克虏伯的研发部门主张) [concept] ##########
+  [字段 context] 在与威廉一世（Kaiser Wilhelm I）和德国政府的辩论中 [S1 L129]
+  [字段 thesis] 克虏伯认为他需要保持一个大型的研究和开发部门 [S1 L129]
+  [字段 influence] 以此保持普鲁士在武器设计上的霸权 [S1 L129]
+  [limit] 本章未给该部门的规模、人员与成果清单；「辩论」的具体场合未说明。
+  --- evd-krupp-rnd-department-001 [context @ L129] 引文: 在与威廉一世（Kaiser Wilhelm I）和德国政府的辩论中
+  --- evd-krupp-rnd-department-002 [thesis @ L129] 引文: 克虏伯认为他需要保持一个大型的研究和开发部门
+  --- evd-krupp-rnd-department-003 [influence @ L129] 引文: 以此保持普鲁士在武器设计上的霸权
+
+########## krupp-shipbuilding (克虏伯的造船转向) [concept] ##########
+  [字段 context] 当威廉二世1888年登上王位后 [S1 L129]
+  [字段 thesis] 他想建立一支与英国相比拟的海军，这促使阿尔弗雷德的儿子弗里茨（Fritz）将船舶建造列入了公司产品的名单 [S1 L129]
+  [字段 evolution] 在1896年购买基尔造船厂（Kiel shipyard）之后，阿尔弗雷德开启了一项船舶建造项目 [S1 L129]
+  [字段 influence] 该项目在接下来的世纪的头几年得以成熟 [S1 L129]
+  [limit] 基尔造船厂与弗里茨本人各只有一句，未单独立卡；本章未给船厂产能与造船舶型。
+  --- evd-krupp-shipbuilding-001 [context @ L129] 引文: 当威廉二世1888年登上王位后
+  --- evd-krupp-shipbuilding-002 [thesis @ L129] 引文: 他想建立一支与英国相比拟的海军，这促使阿尔弗雷德的儿子弗里茨（Fritz）将船舶建造列入了公司产品的名单
+  --- evd-krupp-shipbuilding-003 [evolution @ L129] 引文: 在1896年购买基尔造船厂（Kiel shipyard）之后，阿尔弗雷德开启了一项船舶建造项目
+  --- evd-krupp-shipbuilding-004 [influence @ L129] 引文: 该项目在接下来的世纪的头几年得以成熟
+
+########## north-german-lloyd (北部德国劳埃德公司) [institution] ##########
+  [字段 official_name] 北部德国劳埃德公司（North German Lloyd） [S1 L131]
+  [字段 institution_type] 德国两个主要的跨大西洋船舶公司 [S1 L131]
+  [字段 active_period] 到此时都没有显示出建造大型客船的兴趣 [S1 L131]
+  [limit] 汉堡－美国公司（Hamburg-Amerika Line）与伏尔甘船厂（Vulcan Shipyards）仅随此段列名，未单独立卡；本章未给船队规模与航线。
+  --- evd-north-german-lloyd-001 [official_name @ L131] 引文: 北部德国劳埃德公司（North German Lloyd）
+  --- evd-north-german-lloyd-002 [institution_type @ L131] 引文: 德国两个主要的跨大西洋船舶公司
+  --- evd-north-german-lloyd-003 [active_period @ L131] 引文: 到此时都没有显示出建造大型客船的兴趣
+
+########## kaiser-wilhelm-der-grosse (威廉大王号) [work] ##########
+  [字段 title_original] 被命名为威廉大王号（Kaiser Wilhelm der Grosse） [S1 L131]
+  [字段 year] 当该船在1897年下水时 [S1 L131]
+  [字段 visual_features] 是当时世界上最大最长的船舶 [S1 L131]
+  [字段 what_it_encodes] 虽然不如布鲁塞尔的大东方号（Great Eastern）大，但大东方号在德国的船舶建成时已退役 [S1 L131]
+  [字段 creator] 向什切青（Stettin）的伏尔甘船厂（Vulcan Shipyards）预订了德国的第一艘大型远洋客轮 [S1 L131]
+  [limit] 本章把「大东方号」系于布鲁塞尔，照录不更正；「德国的远洋客轮与英国争霸」一层并入 desc，未另立概念卡。
+  --- evd-kaiser-wilhelm-der-grosse-001 [title_original @ L131] 引文: 被命名为威廉大王号（Kaiser Wilhelm der Grosse）
+  --- evd-kaiser-wilhelm-der-grosse-002 [year @ L131] 引文: 当该船在1897年下水时
+  --- evd-kaiser-wilhelm-der-grosse-003 [visual_features @ L131] 引文: 是当时世界上最大最长的船舶
+  --- evd-kaiser-wilhelm-der-grosse-004 [what_it_encodes @ L131] 引文: 虽然不如布鲁塞尔的大东方号（Great Eastern）大，但大东方号在德国的船舶建成时已退役
+  --- evd-kaiser-wilhelm-der-grosse-005 [creator @ L131] 引文: 向什切青（Stettin）的伏尔甘船厂（Vulcan Shipyards）预订了德国的第一艘大型远洋客轮
+
+########## johann-poppe (约翰·波佩) [person] ##########
+  [字段 birth_death] 约翰·波佩（Johann Poppe, 1837—1915年） [S1 L133]
+  [字段 occupation] 著名建筑师 [S1 L133]
+  [字段 contribution_scope] 波佩在柏林为公共建筑所做的设计，比如不莱梅自来水厂和城市图书馆，让他拥有了杰出的职业生涯 [S1 L133]
+  [字段 representative_works] 他还为1890年的西北德国贸易与工艺博览会（Nordwestdeutsche Gewerbe und Industrieausstellung）设计了场馆建筑，这次博览会是当时德国最大的工业博览会 [S1 L133]
+  [字段 associated_institutions] 波佩是北部德国劳埃德远洋公司1881年至1907年间远洋客轮的首席室内设计师 [S1 L133]
+  [limit] 「在柏林为公共建筑所做的设计」与「不莱梅自来水厂」分属两地，本章并置于一句，照录不调；本章未给其教育、事务所与作品清单。
+  --- evd-johann-poppe-001 [birth_death @ L133] 引文: 约翰·波佩（Johann Poppe, 1837—1915年）
+  --- evd-johann-poppe-002 [occupation @ L133] 引文: 著名建筑师
+  --- evd-johann-poppe-003 [contribution_scope @ L133] 引文: 波佩在柏林为公共建筑所做的设计，比如不莱梅自来水厂和城市图书馆，让他拥有了杰出的职业生涯
+  --- evd-johann-poppe-004 [representative_works @ L133] 引文: 他还为1890年的西北德国贸易与工艺博览会（Nordwestdeutsche Gewerbe und Industrieausstellung）设计了场馆建筑，这次博览会是当时德国最大的工业博览会
+  --- evd-johann-poppe-005 [associated_institutions @ L133] 引文: 波佩是北部德国劳埃德远洋公司1881年至1907年间远洋客轮的首席室内设计师
+
+########## bremen-baroque (「不莱梅的巴洛克」) [term] ##########
+  [字段 term_original] “不莱梅的巴洛克”（Bremen Baroque） [S1 L135]
+  [字段 definition] 以充满了丰富装饰的巨大台柱、镀金栏杆和大型雕塑的室内设计为特征 [S1 L135]
+  [字段 scope_note] 尽管他的室内设计最初受到了远洋客船上的富有乘客的欢迎，但这些人自1900年后开始变少 [S1 L135]
+  [字段 related_terms] 由于部分地受到“青年风格”（Jugend stil）的影响，波佩的室内设计被看作是浮夸并过于华丽了 [S1 L135]
+  [limit] 「青年风格」原文写作 Jugend stil（分写），照录；本章未给该风格的建筑先例与影响范围。
+  --- evd-bremen-baroque-001 [term_original @ L135] 引文: “不莱梅的巴洛克”（Bremen Baroque）
+  --- evd-bremen-baroque-002 [definition @ L135] 引文: 以充满了丰富装饰的巨大台柱、镀金栏杆和大型雕塑的室内设计为特征
+  --- evd-bremen-baroque-003 [scope_note @ L135] 引文: 尽管他的室内设计最初受到了远洋客船上的富有乘客的欢迎，但这些人自1900年后开始变少
+  --- evd-bremen-baroque-004 [related_terms @ L135] 引文: 由于部分地受到“青年风格”（Jugend stil）的影响，波佩的室内设计被看作是浮夸并过于华丽了
+
+########## steamship-interior-design (远洋客轮的室内设计专业化) [concept] ##########
+  [字段 thesis] 波佩的一个创新是将一等餐厅放置在客船的中心 [S1 L135]
+  [字段 context] 它的高度大约有两到三层甲板高 [S1 L135]
+  [字段 evolution] 借助巨大的天窗采光 [S1 L135]
+  [字段 influence] 作为公司第一位非海军的卓越建筑师负责整艘船的内部设计 [S1 L133]
+  [limit] 本章未给造船师与室内设计师的分工制度、图纸与合同；「第一位」照录。
+  --- evd-steamship-interior-design-001 [thesis @ L135] 引文: 波佩的一个创新是将一等餐厅放置在客船的中心
+  --- evd-steamship-interior-design-002 [context @ L135] 引文: 它的高度大约有两到三层甲板高
+  --- evd-steamship-interior-design-003 [evolution @ L135] 引文: 借助巨大的天窗采光
+  --- evd-steamship-interior-design-004 [influence @ L133] 引文: 作为公司第一位非海军的卓越建筑师负责整艘船的内部设计
+
+########## austro-hungarian-empire (奥匈帝国（双元帝国）) [polity] ##########
+  [字段 polity_name] 奥匈帝国（Austro-Hungarian Empire） [S1 L139]
+  [字段 period] 1867年，匈牙利获得了与奥地利帝国相等的地位 [S1 L139]
+  [字段 territory] 包括匈牙利人、捷克人和罗马尼亚人及其他民族 [S1 L139]
+  [字段 ruling_structure] 此后，二者的联盟被称作双元帝国（Dual Monarchy） [S1 L139]
+  [字段 economic_basis] 农业依然是国家经济支柱 [S1 L141]
+  [limit] 本章未给帝国人口、疆域面积与宪政条文；「双元」的财政与关税安排未展开。
+  --- evd-austro-hungarian-empire-001 [polity_name @ L139] 引文: 奥匈帝国（Austro-Hungarian Empire）
+  --- evd-austro-hungarian-empire-002 [period @ L139] 引文: 1867年，匈牙利获得了与奥地利帝国相等的地位
+  --- evd-austro-hungarian-empire-003 [territory @ L139] 引文: 包括匈牙利人、捷克人和罗马尼亚人及其他民族
+  --- evd-austro-hungarian-empire-004 [ruling_structure @ L139] 引文: 此后，二者的联盟被称作双元帝国（Dual Monarchy）
+  --- evd-austro-hungarian-empire-005 [economic_basis @ L141] 引文: 农业依然是国家经济支柱
+
+########## austro-prussian-war-1866 (1866 年奥普战争) [event] ##########
+  [字段 date] 1866 年 [S1 L139]
+  [字段 cause] “奥－普战争”（Austro-Prussian War）的失利 [S1 L139]
+  [字段 result] 奥地利被排除在德意志联邦（German Confederation）之外 [S1 L139]
+  [limit] 本章未给战场、兵力与和约条款；战争与双元制之间的因果是本章的叙述顺序，非明言因果。
+  --- evd-austro-prussian-war-1866-001 [date @ L139] 引文: 1866 年
+  --- evd-austro-prussian-war-1866-002 [cause @ L139] 引文: “奥－普战争”（Austro-Prussian War）的失利
+  --- evd-austro-prussian-war-1866-003 [result @ L139] 引文: 奥地利被排除在德意志联邦（German Confederation）之外
+
+########## austrian-industrial-lag (帝国的工业滞后) [concept] ##########
+  [字段 thesis] 与英国、法国和德意志各州相比几乎没有工业活动 [S1 L141]
+  [字段 context] 虽然奥地利已经有了一定的工业化发展，但主要是由一些小型和中型企业组成 [S1 L141]
+  [字段 evolution] 工业化直到1890年之后才开始在奥地利扩展 [S1 L141]
+  [字段 critique] 在捷克，除了少量例外，包括作为支柱企业的制造武器的斯柯达厂（Škoda）和在比尔森（Pilsen）的重型机器厂外，几乎没有工业化 [S1 L141]
+  [limit] 「几乎没有」为本章判断；本章未给各国工业产值对比数据。
+  --- evd-austrian-industrial-lag-001 [thesis @ L141] 引文: 与英国、法国和德意志各州相比几乎没有工业活动
+  --- evd-austrian-industrial-lag-002 [context @ L141] 引文: 虽然奥地利已经有了一定的工业化发展，但主要是由一些小型和中型企业组成
+  --- evd-austrian-industrial-lag-003 [evolution @ L141] 引文: 工业化直到1890年之后才开始在奥地利扩展
+  --- evd-austrian-industrial-lag-004 [critique @ L141] 引文: 在捷克，除了少量例外，包括作为支柱企业的制造武器的斯柯达厂（Škoda）和在比尔森（Pilsen）的重型机器厂外，几乎没有工业化
+
+########## austrian-industrial-growth (奥地利的经济先行) [concept] ##########
+  [字段 thesis] 奥地利没有加入德意志关税同盟，但这并没有阻碍该国经济发展 [S1 L145]
+  [字段 influence] 事实上它发展得比关税同盟成员更迅速，尤其是在铁、煤和纺织品方面 [S1 L145]
+  [字段 evolution] 到1835年时，所有对私人企业的限制都被解除了 [S1 L145]
+  [limit] 本章未给产值、关税税率与企业数量；「更迅速」为本章比较判断。
+  --- evd-austrian-industrial-growth-001 [thesis @ L145] 引文: 奥地利没有加入德意志关税同盟，但这并没有阻碍该国经济发展
+  --- evd-austrian-industrial-growth-002 [influence @ L145] 引文: 事实上它发展得比关税同盟成员更迅速，尤其是在铁、煤和纺织品方面
+  --- evd-austrian-industrial-growth-003 [evolution @ L145] 引文: 到1835年时，所有对私人企业的限制都被解除了
+
+########## michael-thonet (迈克尔·索耐特) [person] ##########
+  [字段 birth_death] 迈克尔·索耐特（Michael Thonet, 1796—1871年） [S1 L145]
+  [字段 occupation] 作为受训于德国“莱茵之舞”（Bopped-am-Rheine）风格的传统细木工 [S1 L145]
+  [字段 contribution_scope] 索耐特1830年开始将木材弯成弧形作为切割板材的替代方式 [S1 L145]
+  [字段 representative_works] 他获得了关于弯曲木材方法的专利 [S1 L147]
+  [limit] 「莱茵之舞」（Bopped-am-Rheine）为原文排印，疑指莱茵地区风格，照录不更正；比德迈风格另有第 8 章卡，本章不重复立卡。
+  --- evd-michael-thonet-001 [birth_death @ L145] 引文: 迈克尔·索耐特（Michael Thonet, 1796—1871年）
+  --- evd-michael-thonet-002 [occupation @ L145] 引文: 作为受训于德国“莱茵之舞”（Bopped-am-Rheine）风格的传统细木工
+  --- evd-michael-thonet-003 [contribution_scope @ L145] 引文: 索耐特1830年开始将木材弯成弧形作为切割板材的替代方式
+  --- evd-michael-thonet-004 [representative_works @ L147] 引文: 他获得了关于弯曲木材方法的专利
+
+########## thonet-bentwood-process (索耐特的弯木工艺) [procedure] ##########
+  [字段 action_name] 将木材弯成弧形作为切割板材的替代方式 [S1 L145]
+  [字段 process_steps] 他开始是将木板条放在胶中煮沸以软化 [S1 L145]
+  [字段 outputs] 由此能够将木条塑造成富有表现力的形式 [S1 L145]
+  [字段 quality_checks] 到1842年，他已经将椅子上所需的独立构件从10个减少到了5个，由此降低了椅子的生产成本 [S1 L145]
+  [limit] 本章未给煮沸时长、模具材料与压力参数；「胶中煮沸」照录，不作工艺复原。
+  --- evd-thonet-bentwood-process-001 [action_name @ L145] 引文: 将木材弯成弧形作为切割板材的替代方式
+  --- evd-thonet-bentwood-process-002 [process_steps @ L145] 引文: 他开始是将木板条放在胶中煮沸以软化
+  --- evd-thonet-bentwood-process-003 [outputs @ L145] 引文: 由此能够将木条塑造成富有表现力的形式
+  --- evd-thonet-bentwood-process-004 [quality_checks @ L145] 引文: 到1842年，他已经将椅子上所需的独立构件从10个减少到了5个，由此降低了椅子的生产成本
+
+########## gebruder-thonet (格布鲁德·索耐特公司) [institution] ##########
+  [字段 official_name] “格布鲁德·索耐特”（Gebrüder Thonet） [S1 L147]
+  [字段 active_period] 下一年里，他创建了一家公司 [S1 L147]
+  [字段 institution_type] 建立起活跃的出口生意 [S1 L149]
+  [字段 location] 他鼓励索耐特在维也纳开设工作室 [S1 L147]
+  [limit] 「以他儿子的名字命名」照录；本章未给公司资本、厂址数与出口额。
+  --- evd-gebruder-thonet-001 [official_name @ L147] 引文: “格布鲁德·索耐特”（Gebrüder Thonet）
+  --- evd-gebruder-thonet-002 [active_period @ L147] 引文: 下一年里，他创建了一家公司
+  --- evd-gebruder-thonet-003 [institution_type @ L149] 引文: 建立起活跃的出口生意
+  --- evd-gebruder-thonet-004 [location @ L147] 引文: 他鼓励索耐特在维也纳开设工作室
+
+########## thonet-chair-no14 (索耐特第 14 号椅) [work] ##########
+  [字段 title_original] 第14号椅（图11.08） [S1 L162]
+  [字段 year] 在1859年及以后的时间里 [S1 L162]
+  [字段 visual_features] 它包含有6块弯曲木板，10个螺丝钉，以及两个垫圈 [S1 L162]
+  [字段 what_it_encodes] 其在索耐特的作品中被称为“第一把消费者的椅子” [S1 L162]
+  [limit] 图 11.08 图注系年 1859，与正文「1859 年及以后」一致；4,000 万把的销量见同段末句，未入字段。
+  --- evd-thonet-chair-no14-001 [title_original @ L162] 引文: 第14号椅（图11.08）
+  --- evd-thonet-chair-no14-002 [year @ L162] 引文: 在1859年及以后的时间里
+  --- evd-thonet-chair-no14-003 [visual_features @ L162] 引文: 它包含有6块弯曲木板，10个螺丝钉，以及两个垫圈
+  --- evd-thonet-chair-no14-004 [what_it_encodes @ L162] 引文: 其在索耐特的作品中被称为“第一把消费者的椅子”
+
+########## thonet-mass-production (索耐特的批量生产组织) [concept] ##########
+  [字段 thesis] 1857年，格布鲁德·索耐特公司开设了他们的第一个没有雇用工匠和细木工的工厂 [S1 L151]
+  [字段 context] 取而代之的是训练当地工人组装一系列不同但有关联的部件，工人顺利完成工作取决于计时和团队合作 [S1 L151]
+  [字段 evolution] 用许多拧在一起的小构件组装成椅子的思路是家居产品工业化的早期尝试 [S1 L160]
+  [字段 influence] 到1860年，最初的工厂每年能够生产出50,000件家具 [S1 L160]
+  [字段 critique] 与比德迈风格家具不一样，格布鲁德·索耐特公司最大的市场不是家庭而是咖啡馆和饭店 [S1 L160]
+  [limit] L151 句末「男性从事重体力工作如切割、弯曲以及一些」为跨页断句，与 L158 的「组装，而女性和孩子则负责打磨…」不相拼接，本卡只取完整句；惠特尼毛瑟枪的类比见 L160，未展开。
+  --- evd-thonet-mass-production-001 [thesis @ L151] 引文: 1857年，格布鲁德·索耐特公司开设了他们的第一个没有雇用工匠和细木工的工厂
+  --- evd-thonet-mass-production-002 [context @ L151] 引文: 取而代之的是训练当地工人组装一系列不同但有关联的部件，工人顺利完成工作取决于计时和团队合作
+  --- evd-thonet-mass-production-003 [evolution @ L160] 引文: 用许多拧在一起的小构件组装成椅子的思路是家居产品工业化的早期尝试
+  --- evd-thonet-mass-production-004 [influence @ L160] 引文: 到1860年，最初的工厂每年能够生产出50,000件家具
+  --- evd-thonet-mass-production-005 [critique @ L160] 引文: 与比德迈风格家具不一样，格布鲁德·索耐特公司最大的市场不是家庭而是咖啡馆和饭店
+
+########## thonet-export-strategy (索耐特的出口策略) [concept] ##########
+  [字段 thesis] 由于这些椅子可以以独立构件运输，然后在接收地组装，这些椅子非常适宜于出口 [S1 L149]
+  [字段 context] 尽管在法国处于统治地位的是18世纪的波旁风格（Bourbons），但是公司的椅子在1855年的巴黎世界博览会上获得的好评使海外订单大幅增加 [S1 L149]
+  [字段 influence] 格布鲁德·索耐特公司将他们的椅子推向了广大的公众 [S1 L149]
+  [limit] 本章未给出口国清单、关税与运费；「非常适宜于出口」为本章判断。
+  --- evd-thonet-export-strategy-001 [thesis @ L149] 引文: 由于这些椅子可以以独立构件运输，然后在接收地组装，这些椅子非常适宜于出口
+  --- evd-thonet-export-strategy-002 [context @ L149] 引文: 尽管在法国处于统治地位的是18世纪的波旁风格（Bourbons），但是公司的椅子在1855年的巴黎世界博览会上获得的好评使海外订单大幅增加
+  --- evd-thonet-export-strategy-003 [influence @ L149] 引文: 格布鲁德·索耐特公司将他们的椅子推向了广大的公众
+
+########## thonet-patent-expiry (弯木专利期满与同业竞争) [concept] ##########
+  [字段 thesis] 在1852至1869年间，索耐特的专利赋予他的公司以生产曲木家具的独家权利 [S1 L164]
+  [字段 context] 不过一旦专利过期，其他维也纳公司如贾科布公司（Jacob）和约瑟夫·科恩（Joseph Kohn）以及奥地利原创曲木家具公司（Original Austrian Bentwood Furniture Company）就会拷贝索耐特的设计 [S1 L164]
+  [字段 influence] 到1893年，有超过50家曲木家具公司遍及欧洲以及俄罗斯 [S1 L164]
+  [字段 critique] 索耐特通过引进附加设计、用其他材料制作，邀请公认的建筑师和设计师为他们生产独家产品，从而保持公司运营 [S1 L164]
+  [limit] 贾科布、科恩与奥地利原创曲木家具公司仅列名，未单独立卡；本章未给专利号与诉讼。
+  --- evd-thonet-patent-expiry-001 [thesis @ L164] 引文: 在1852至1869年间，索耐特的专利赋予他的公司以生产曲木家具的独家权利
+  --- evd-thonet-patent-expiry-002 [context @ L164] 引文: 不过一旦专利过期，其他维也纳公司如贾科布公司（Jacob）和约瑟夫·科恩（Joseph Kohn）以及奥地利原创曲木家具公司（Original Austrian Bentwood Furniture Company）就会拷贝索耐特的设计
+  --- evd-thonet-patent-expiry-003 [influence @ L164] 引文: 到1893年，有超过50家曲木家具公司遍及欧洲以及俄罗斯
+  --- evd-thonet-patent-expiry-004 [critique @ L164] 引文: 索耐特通过引进附加设计、用其他材料制作，邀请公认的建筑师和设计师为他们生产独家产品，从而保持公司运营
+
+########## vienna-weltausstellung-1873 (1873 年维也纳世界博览会) [event] ##########
+  [字段 date] 政府决定1873年在维也纳举办一次世界博览会 [S1 L168]
+  [字段 cause] 为了尝试与欧洲更为工业化的国家相竞争，并与亚洲国家建立关系 [S1 L168]
+  [字段 participants] 特别值得注意的是有来自近东和中东地区的国家，以及亚洲国家的广泛参与 [S1 L168]
+  [字段 result] 除了工业主场馆之外，还有为机械、美术和农业设立的独立场馆以及很多更小的场馆 [S1 L168]
+  [limit] 本章未给展期、参观人次与财务结果；「1873 年危机」未在本章出现。
+  --- evd-vienna-weltausstellung-1873-001 [date @ L168] 引文: 政府决定1873年在维也纳举办一次世界博览会
+  --- evd-vienna-weltausstellung-1873-002 [cause @ L168] 引文: 为了尝试与欧洲更为工业化的国家相竞争，并与亚洲国家建立关系
+  --- evd-vienna-weltausstellung-1873-003 [participants @ L168] 引文: 特别值得注意的是有来自近东和中东地区的国家，以及亚洲国家的广泛参与
+  --- evd-vienna-weltausstellung-1873-004 [result @ L168] 引文: 除了工业主场馆之外，还有为机械、美术和农业设立的独立场馆以及很多更小的场馆
+
+########## vienna-ringstrasse (维也纳环城大道建设) [concept] ##########
+  [字段 thesis] 博览会举办时恰逢维也纳引人注目的环城大道或环形林荫大道正处于建设之中 [S1 L170]
+  [字段 context] 城市里到处都是为城市中产阶级而建的公寓套房 [S1 L170]
+  [字段 evolution] 这也展示了新一代城市建筑，包括议会大厦、市政厅、国家歌剧院、美术学院，大学建筑和艺术与工业博物馆（Österreichischen Museum für Kunst und Industrie） [S1 L170]
+  [limit] 本章未给大道长度、规划者与建设年份区间；六座建筑只列名，除博物馆外未单独立卡。
+  --- evd-vienna-ringstrasse-001 [thesis @ L170] 引文: 博览会举办时恰逢维也纳引人注目的环城大道或环形林荫大道正处于建设之中
+  --- evd-vienna-ringstrasse-002 [context @ L170] 引文: 城市里到处都是为城市中产阶级而建的公寓套房
+  --- evd-vienna-ringstrasse-003 [evolution @ L170] 引文: 这也展示了新一代城市建筑，包括议会大厦、市政厅、国家歌剧院、美术学院，大学建筑和艺术与工业博物馆（Österreichischen Museum für Kunst und Industrie）
+
+########## osterreichisches-museum-fuer-kunst-und-industrie (奥地利艺术与工业博物馆) [institution] ##########
+  [字段 official_name] 艺术与工业博物馆（Österreichischen Museum für Kunst und Industrie） [S1 L170]
+  [字段 active_period] 他成为博物馆的最初负责人 [S1 L170]
+  [字段 institution_type] 在肯辛顿博物馆的影响之下 [S1 L170]
+  [limit] 本章称埃特尔伯格为该馆「建筑师」，与其「最初负责人」并见于一句，照录不裁断；本章未给建馆年、馆藏与规模。
+  --- evd-osterreichisches-museum-fuer-kunst-und-industrie-001 [official_name @ L170] 引文: 艺术与工业博物馆（Österreichischen Museum für Kunst und Industrie）
+  --- evd-osterreichisches-museum-fuer-kunst-und-industrie-002 [active_period @ L170] 引文: 他成为博物馆的最初负责人
+  --- evd-osterreichisches-museum-fuer-kunst-und-industrie-003 [institution_type @ L170] 引文: 在肯辛顿博物馆的影响之下
+
+########## rudolf-eitelberger (鲁道夫·埃特尔伯格) [person] ##########
+  [字段 occupation] 欧洲第一批艺术史教授之一 [S1 L170]
+  [字段 associated_institutions] 后者的建筑师是鲁道夫·埃特尔伯格（Rudolf Eitelberger） [S1 L170]
+  [字段 contribution_scope] 埃特尔伯格相信将历史上的美术典范作为现代工业艺术的一种资源的重要性 [S1 L172]
+  [limit] 本章未给其生卒年与著作；「期望艺术史的传统能够指引…」（L172）为施瓦茨的转述，本卡并置于 desc 未入字段。
+  --- evd-rudolf-eitelberger-001 [occupation @ L170] 引文: 欧洲第一批艺术史教授之一
+  --- evd-rudolf-eitelberger-002 [associated_institutions @ L170] 引文: 后者的建筑师是鲁道夫·埃特尔伯格（Rudolf Eitelberger）
+  --- evd-rudolf-eitelberger-003 [contribution_scope @ L172] 引文: 埃特尔伯格相信将历史上的美术典范作为现代工业艺术的一种资源的重要性
+
+########## kunstgewerbeschule-vienna (维也纳应用艺术学校) [institution] ##########
+  [字段 official_name] 应用艺术学校（Kunstgewerbeschule） [S1 L170]
+  [字段 active_period] 在博物馆建成之后的四年 [S1 L170]
+  [字段 institution_type] 作为它的附属建成 [S1 L170]
+  [limit] 本章未给课程、学制与教师名单；「英国的设计学校无疑是…指引来源」见同段末句，未入字段。
+  --- evd-kunstgewerbeschule-vienna-001 [official_name @ L170] 引文: 应用艺术学校（Kunstgewerbeschule）
+  --- evd-kunstgewerbeschule-vienna-002 [active_period @ L170] 引文: 在博物馆建成之后的四年
+  --- evd-kunstgewerbeschule-vienna-003 [institution_type @ L170] 引文: 作为它的附属建成
+
+########## lobmeyr (J. & L. 罗伯麦公司) [institution] ##########
+  [字段 official_name] J. & L. 罗伯麦（J. & L. Lobmeyr）公司 [S1 L174]
+  [字段 active_period] 一家由天才玻璃设计师约瑟夫·罗伯麦（Josef Lobmeyr, 1792—1855年）于1823年成立的玻璃制造厂 [S1 L174]
+  [字段 institution_type] 取了埃特尔伯格哲学的一家工业公司 [S1 L174]
+  [limit] 本章未给公司规模、雇工与产品目录；「取了埃特尔伯格哲学」为本章判断。
+  --- evd-lobmeyr-001 [official_name @ L174] 引文: J. & L. 罗伯麦（J. & L. Lobmeyr）公司
+  --- evd-lobmeyr-002 [active_period @ L174] 引文: 一家由天才玻璃设计师约瑟夫·罗伯麦（Josef Lobmeyr, 1792—1855年）于1823年成立的玻璃制造厂
+  --- evd-lobmeyr-003 [institution_type @ L174] 引文: 取了埃特尔伯格哲学的一家工业公司
+
+########## josef-lobmeyr (约瑟夫·罗伯麦) [person] ##########
+  [字段 birth_death] 约瑟夫·罗伯麦（Josef Lobmeyr, 1792—1855年） [S1 L174]
+  [字段 occupation] 天才玻璃设计师 [S1 L174]
+  [字段 contribution_scope] 1835年为费迪南皇帝（Emperor Ferdinand）生产了一个巨大的餐桌 [S1 L174]
+  [limit] 1848 年加冕宴会餐具委托见同段后句，未入字段；本章未给其学徒经历与工坊规模。
+  --- evd-josef-lobmeyr-001 [birth_death @ L174] 引文: 约瑟夫·罗伯麦（Josef Lobmeyr, 1792—1855年）
+  --- evd-josef-lobmeyr-002 [occupation @ L174] 引文: 天才玻璃设计师
+  --- evd-josef-lobmeyr-003 [contribution_scope @ L174] 引文: 1835年为费迪南皇帝（Emperor Ferdinand）生产了一个巨大的餐桌
+
+########## ludwig-lobmeyr (路德维格·罗伯麦) [person] ##########
+  [字段 birth_death] 路德维格（Ludwig, 1829—1917年） [S1 L174]
+  [字段 occupation] 同样是设计师的儿子 [S1 L174]
+  [字段 contribution_scope] 在他死后，路德维格成为负责人，继续为公司设计玻璃器 [S1 L174]
+  [limit] 原文未写其姓氏（承父名推得），本卡标题按父名连称作「路德维格·罗伯麦」，属编排需要，非原文；其兄约瑟夫（Josef, 1828—1864）另有一句，未单独立卡。
+  --- evd-ludwig-lobmeyr-001 [birth_death @ L174] 引文: 路德维格（Ludwig, 1829—1917年）
+  --- evd-ludwig-lobmeyr-002 [occupation @ L174] 引文: 同样是设计师的儿子
+  --- evd-ludwig-lobmeyr-003 [contribution_scope @ L174] 引文: 在他死后，路德维格成为负责人，继续为公司设计玻璃器
+
+########## theophilus-hansen (西奥菲勒斯·汉森) [person] ##########
+  [字段 birth_death] 西奥菲勒斯·汉森（Teophilus Hansen, 1813—1891 年） [S1 L176]
+  [字段 occupation] 丹麦建筑师 [S1 L176]
+  [字段 representative_works] 他是位于环城大道上的奥地利议会大厅的设计师 [S1 L176]
+  [字段 contribution_scope] 汉森成为维也纳新文艺复兴历史主义风格的杰出代表，这种风格又被称作维也纳风格 [S1 L176]
+  [limit] 原文拼作 Teophilus（少一个 h），照录；本章未给其教育、雅典作品与其他建筑。
+  --- evd-theophilus-hansen-001 [birth_death @ L176] 引文: 西奥菲勒斯·汉森（Teophilus Hansen, 1813—1891 年）
+  --- evd-theophilus-hansen-002 [occupation @ L176] 引文: 丹麦建筑师
+  --- evd-theophilus-hansen-003 [representative_works @ L176] 引文: 他是位于环城大道上的奥地利议会大厅的设计师
+  --- evd-theophilus-hansen-004 [contribution_scope @ L176] 引文: 汉森成为维也纳新文艺复兴历史主义风格的杰出代表，这种风格又被称作维也纳风格
+
+########## vienna-style (维也纳风格) [term] ##########
+  [字段 term_original] 又被称作维也纳风格 [S1 L176]
+  [字段 definition] 维也纳新文艺复兴历史主义风格的杰出代表 [S1 L176]
+  [字段 scope_note] 这可以从大型建筑的外形，室内设计中最小的细节，或者罗伯麦的玻璃器中看到 [S1 L176]
+  [limit] 本章只用一句界定，未给该风格的年代区间与谱系；「维也纳风格」与「维也纳分离派」不同，后者不在本章。
+  --- evd-vienna-style-001 [term_original @ L176] 引文: 又被称作维也纳风格
+  --- evd-vienna-style-002 [definition @ L176] 引文: 维也纳新文艺复兴历史主义风格的杰出代表
+  --- evd-vienna-style-003 [scope_note @ L176] 引文: 这可以从大型建筑的外形，室内设计中最小的细节，或者罗伯麦的玻璃器中看到
+
+########## friedrich-von-schmidt (弗里德里克·凡·施密特) [person] ##########
+  [字段 birth_death] 弗里德里克·凡·施密特（Friedrich von Schmidt, 1825—1891 年） [S1 L176]
+  [字段 occupation] 建筑师弗里德里克·凡·施密特 [S1 L176]
+  [字段 representative_works] 他用哥特复兴风格设计了一些维也纳建筑 [S1 L176]
+  [limit] 「建筑师弗里德里克·凡·施密特」一段与生卒年片段在原文相邻，本卡按不重叠各取一段；本章未给具体建筑名。
+  --- evd-friedrich-von-schmidt-001 [birth_death @ L176] 引文: 弗里德里克·凡·施密特（Friedrich von Schmidt, 1825—1891 年）
+  --- evd-friedrich-von-schmidt-002 [occupation @ L176] 引文: 建筑师弗里德里克·凡·施密特
+  --- evd-friedrich-von-schmidt-003 [representative_works @ L176] 引文: 他用哥特复兴风格设计了一些维也纳建筑
+
+########## josef-von-storck (约瑟夫·凡·施多尔克) [person] ##########
+  [字段 birth_death] 约瑟夫·凡·施多尔克（Josef von Storck, 1830—1902 年） [S1 L176]
+  [字段 occupation] 一位遵循埃特尔伯格形式思想（Kunstgewerbereform）的建筑师 [S1 L176]
+  [字段 contribution_scope] 他试图将来自于历史形式的灵感与一种现代情感结合起来 [S1 L176]
+  [limit] 本章未给其作品与职务；Kunstgewerbereform 原文连写，照录。
+  --- evd-josef-von-storck-001 [birth_death @ L176] 引文: 约瑟夫·凡·施多尔克（Josef von Storck, 1830—1902 年）
+  --- evd-josef-von-storck-002 [occupation @ L176] 引文: 一位遵循埃特尔伯格形式思想（Kunstgewerbereform）的建筑师
+  --- evd-josef-von-storck-003 [contribution_scope @ L176] 引文: 他试图将来自于历史形式的灵感与一种现代情感结合起来
+
+########## budapest-museum-of-applied-art (布达佩斯应用艺术博物馆) [institution] ##########
+  [字段 official_name] 布达佩斯应用艺术博物馆（Budapest Museum of Applied Art） [S1 L185]
+  [字段 active_period] 1872年 [S1 L185]
+  [字段 institution_type] 在伦敦肯辛顿博物馆、德国的许多应用艺术博物馆、米兰皇家工业博物馆、维也纳的奥地利应用艺术博物馆之后 [S1 L185]
+  [limit] 本章未给馆藏、馆舍与规模；四座先例馆只列名，除维也纳馆外未单独立卡。
+  --- evd-budapest-museum-of-applied-art-001 [official_name @ L185] 引文: 布达佩斯应用艺术博物馆（Budapest Museum of Applied Art）
+  --- evd-budapest-museum-of-applied-art-002 [active_period @ L185] 引文: 1872年
+  --- evd-budapest-museum-of-applied-art-003 [institution_type @ L185] 引文: 在伦敦肯辛顿博物馆、德国的许多应用艺术博物馆、米兰皇家工业博物馆、维也纳的奥地利应用艺术博物馆之后
+
+########## hungarian-national-school-of-arts-and-crafts (匈牙利国家艺术与手工艺学院) [institution] ##########
+  [字段 official_name] 国家艺术与手工艺学院（National School of Arts and Crafts） [S1 L185]
+  [字段 active_period] 于1880年成立 [S1 L185]
+  [字段 institution_type] （后为应用艺术学院，School of Applied Arts） [S1 L185]
+  [字段 collections] 开设的课程尽可能多地融入英国艺术与手工艺运动的精神，进而试图去创造现代匈牙利风格 [S1 L185]
+  [limit] `collections` 字段在此记课程内容，非馆藏；本章未给学制、教师与招生数。
+  --- evd-hungarian-national-school-of-arts-and-crafts-001 [official_name @ L185] 引文: 国家艺术与手工艺学院（National School of Arts and Crafts）
+  --- evd-hungarian-national-school-of-arts-and-crafts-002 [active_period @ L185] 引文: 于1880年成立
+  --- evd-hungarian-national-school-of-arts-and-crafts-003 [institution_type @ L185] 引文: （后为应用艺术学院，School of Applied Arts）
+  --- evd-hungarian-national-school-of-arts-and-crafts-004 [collections @ L185] 引文: 开设的课程尽可能多地融入英国艺术与手工艺运动的精神，进而试图去创造现代匈牙利风格
+
+########## jozsef-eotvos (约塞夫·巴郎·爱奥特沃斯) [person] ##########
+  [字段 birth_death] 约塞夫·巴郎·爱奥特沃斯·瓦萨罗斯纳莫尼（József Baron Eötvös de Vásárosnamény, 1813—1871年） [S1 L187]
+  [字段 occupation] 著名作家和政治家 [S1 L187]
+  [字段 contribution_scope] 他早在1865年就已经竭力主张匈牙利通过模仿欧洲如英国和法国先例，改革本国的艺术教育 [S1 L187]
+  [limit] 卒年 1871 与「1885 年主张」并见于本章，属本章叙述，不裁断；「只有工艺发展出美感的时候工业才能够繁荣」见同段，未入字段。
+  --- evd-jozsef-eotvos-001 [birth_death @ L187] 引文: 约塞夫·巴郎·爱奥特沃斯·瓦萨罗斯纳莫尼（József Baron Eötvös de Vásárosnamény, 1813—1871年）
+  --- evd-jozsef-eotvos-002 [occupation @ L187] 引文: 著名作家和政治家
+  --- evd-jozsef-eotvos-003 [contribution_scope @ L187] 引文: 他早在1865年就已经竭力主张匈牙利通过模仿欧洲如英国和法国先例，改革本国的艺术教育
+
+########## hungarian-applied-arts-society (匈牙利应用艺术协会) [institution] ##########
+  [字段 official_name] 匈牙利应用艺术协会（Hungarian Applied Arts Society） [S1 L187]
+  [字段 active_period] 1885年 [S1 L187]
+  [字段 publishing_roles] 在协会成立当年创办协会杂志《工业中的艺术》（Müvészi Ipar） [S1 L187]
+  [limit] 本章未给会员数、会址与章程；协会与博物馆、学院的关系未明言。
+  --- evd-hungarian-applied-arts-society-001 [official_name @ L187] 引文: 匈牙利应用艺术协会（Hungarian Applied Arts Society）
+  --- evd-hungarian-applied-arts-society-002 [active_period @ L187] 引文: 1885年
+  --- evd-hungarian-applied-arts-society-003 [publishing_roles @ L187] 引文: 在协会成立当年创办协会杂志《工业中的艺术》（Müvészi Ipar）
+
+########## muveszi-ipar (《工业中的艺术》) [publication] ##########
+  [字段 title_original] 《工业中的艺术》（Müvészi Ipar） [S1 L187]
+  [字段 publication_year] 在协会成立当年 [S1 L187]
+  [字段 contents] 以此推动艺术在工业中的应用 [S1 L187]
+  [字段 bibliographic_boundary] 杂志的一个战略目标是将应用艺术与匈牙利本土手工艺结合起来 [S1 L187]
+  [字段 edition] 杂志持续了9年 [S1 L187]
+  [limit] 「协会成立当年」据同句上文为 1885 年，本卡照录不换算；编辑姓名本章未给。
+  --- evd-muveszi-ipar-001 [title_original @ L187] 引文: 《工业中的艺术》（Müvészi Ipar）
+  --- evd-muveszi-ipar-002 [publication_year @ L187] 引文: 在协会成立当年
+  --- evd-muveszi-ipar-003 [contents @ L187] 引文: 以此推动艺术在工业中的应用
+  --- evd-muveszi-ipar-004 [bibliographic_boundary @ L187] 引文: 杂志的一个战略目标是将应用艺术与匈牙利本土手工艺结合起来
+  --- evd-muveszi-ipar-005 [edition @ L187] 引文: 杂志持续了9年
+
+########## magyar-iparmuveszet (《匈牙利应用艺术》) [publication] ##########
+  [字段 title_original] 《匈牙利应用艺术》（Magyar Iparművészvet） [S1 L187]
+  [字段 publication_year] 该杂志创办于1897年 [S1 L187]
+  [字段 bibliographic_boundary] 一直延续到1944年 [S1 L187]
+  [limit] 刊名原文作 Magyar Iparművészvet（疑为 Iparművészet 之误），照录不更正；本章未给主编与刊期。
+  --- evd-magyar-iparmuveszet-001 [title_original @ L187] 引文: 《匈牙利应用艺术》（Magyar Iparművészvet）
+  --- evd-magyar-iparmuveszet-002 [publication_year @ L187] 引文: 该杂志创办于1897年
+  --- evd-magyar-iparmuveszet-003 [bibliographic_boundary @ L187] 引文: 一直延续到1944年
+
+########## ganz-and-company (岗茨公司) [institution] ##########
+  [字段 official_name] 岗茨公司（Ganz & Company） [S1 L189]
+  [字段 institution_type] 一家重要的电气公司 [S1 L189]
+  [字段 collections] 生产了各式各样的电气产品，从电熨斗和咖啡店、饭店和住宅中的通风电扇到电钻、地板及鞋子打蜡机、雪茄打火机、烫发钳、烘盘机以及其他厨房用具 [S1 L189]
+  [limit] `collections` 在此记产品谱系，非馆藏；本章未给公司创立年、雇工与资本。
+  --- evd-ganz-and-company-001 [official_name @ L189] 引文: 岗茨公司（Ganz & Company）
+  --- evd-ganz-and-company-002 [institution_type @ L189] 引文: 一家重要的电气公司
+  --- evd-ganz-and-company-003 [collections @ L189] 引文: 生产了各式各样的电气产品，从电熨斗和咖啡店、饭店和住宅中的通风电扇到电钻、地板及鞋子打蜡机、雪茄打火机、烫发钳、烘盘机以及其他厨房用具
+
+########## karoly-zipernowsky (卡洛里·齐博洛夫斯基) [person] ##########
+  [字段 birth_death] 卡洛里·齐博洛夫斯基（Károly Zipernowsky, 1853—1942年） [S1 L189]
+  [字段 occupation] 一位约1878年加入到公司并开创电力部门的电气工程师 [S1 L189]
+  [字段 contribution_scope] 在他的领导下，该公司成为匈牙利交流电行业的开拓者 [S1 L189]
+  [limit] 米科萨·戴瑞（Miksa Déry）与奥托·布莱希（Ottó Bláthy）仅随变压器一句列名，未单独立卡。
+  --- evd-karoly-zipernowsky-001 [birth_death @ L189] 引文: 卡洛里·齐博洛夫斯基（Károly Zipernowsky, 1853—1942年）
+  --- evd-karoly-zipernowsky-002 [occupation @ L189] 引文: 一位约1878年加入到公司并开创电力部门的电气工程师
+  --- evd-karoly-zipernowsky-003 [contribution_scope @ L189] 引文: 在他的领导下，该公司成为匈牙利交流电行业的开拓者
+
+########## ganz-electrification (岗茨的电气化工程) [concept] ##########
+  [字段 thesis] 约在1885年，与另外两位电器工程师米科萨·戴瑞（Miksa Déry, 1854—1938年）和奥托·布莱希（Ottó Bláthy, 1860—1931年）一起，齐博洛夫斯基发明了用于长距离配电的变压器 [S1 L191]
+  [字段 context] 在之后的几十年里，岗茨公司利用他们自己的配件将几百个配电系统付诸使用 [S1 L191]
+  [字段 evolution] 1886年，他们建立了罗马-瑟其（Rome-Cerchi）发电厂，这是第一个供应大城市电力的发电厂 [S1 L191]
+  [字段 influence] 1890年，齐博洛夫斯基获得了一个电力发热工序的专利 [S1 L191]
+  [limit] 专利所含「电熨斗、厨具系列以及散热器」（L191）写入 desc，未单独立卡；本章未给电压制式与专利号。
+  --- evd-ganz-electrification-001 [thesis @ L191] 引文: 约在1885年，与另外两位电器工程师米科萨·戴瑞（Miksa Déry, 1854—1938年）和奥托·布莱希（Ottó Bláthy, 1860—1931年）一起，齐博洛夫斯基发明了用于长距离配电的变压器
+  --- evd-ganz-electrification-002 [context @ L191] 引文: 在之后的几十年里，岗茨公司利用他们自己的配件将几百个配电系统付诸使用
+  --- evd-ganz-electrification-003 [evolution @ L191] 引文: 1886年，他们建立了罗马-瑟其（Rome-Cerchi）发电厂，这是第一个供应大城市电力的发电厂
+  --- evd-ganz-electrification-004 [influence @ L191] 引文: 1890年，齐博洛夫斯基获得了一个电力发热工序的专利
+
+########## rome-cerchi-power-plant (罗马-瑟其发电厂) [building] ##########
+  [字段 building_type] 罗马-瑟其（Rome-Cerchi）发电厂 [S1 L191]
+  [字段 built_when] 1886年 [S1 L191]
+  [字段 scale] 这是第一个供应大城市电力的发电厂 [S1 L191]
+  [limit] 本章未给装机容量、燃料与厂址细节；「第一个」照录。
+  --- evd-rome-cerchi-power-plant-001 [building_type @ L191] 引文: 罗马-瑟其（Rome-Cerchi）发电厂
+  --- evd-rome-cerchi-power-plant-002 [built_when @ L191] 引文: 1886年
+  --- evd-rome-cerchi-power-plant-003 [scale @ L191] 引文: 这是第一个供应大城市电力的发电厂
+
+########## hungarian-electrical-exhibition-1894 (1894 年匈牙利电器设备展览) [event] ##########
+  [字段 date] 在1894年的匈牙利电器设备展览上 [S1 L191]
+  [字段 participants] 岗茨公司展示了许多电气产品 [S1 L191]
+  [字段 result] 其中的许多展览品类无论是在匈牙利还是其他地方都没有人见过 [S1 L191]
+  [limit] 本章未给展期、场馆与主办方；批评家的评价见同段后句，未入字段。
+  --- evd-hungarian-electrical-exhibition-1894-001 [date @ L191] 引文: 在1894年的匈牙利电器设备展览上
+  --- evd-hungarian-electrical-exhibition-1894-002 [participants @ L191] 引文: 岗茨公司展示了许多电气产品
+  --- evd-hungarian-electrical-exhibition-1894-003 [result @ L191] 引文: 其中的许多展览品类无论是在匈牙利还是其他地方都没有人见过
+
+########## electric-floor-polisher (电动地板打蜡机) [work] ##########
+  [字段 creator] 齐博洛夫斯基更感兴趣的是电动地板打蜡机不同寻常的设计与制作 [S1 L191]
+  [字段 visual_features] 它的速度虽然很高，却基本不怎么用电 [S1 L191]
+  [字段 what_it_encodes] 打蜡机上的刷子被设计适用于家具下面、拐角处，并能触及难以接近的区域 [S1 L191]
+  [limit] 本章未给功率、转速数值与专利归属；「更感兴趣」是本章对人物偏好的转述。
+  --- evd-electric-floor-polisher-001 [creator @ L191] 引文: 齐博洛夫斯基更感兴趣的是电动地板打蜡机不同寻常的设计与制作
+  --- evd-electric-floor-polisher-002 [visual_features @ L191] 引文: 它的速度虽然很高，却基本不怎么用电
+  --- evd-electric-floor-polisher-003 [what_it_encodes @ L191] 引文: 打蜡机上的刷子被设计适用于家具下面、拐角处，并能触及难以接近的区域
+
+########## high-speed-electric-train (时速 165 英里的电力火车方案) [concept] ##########
+  [字段 thesis] 在1891年的一篇文章中，齐博洛夫斯基展示了一个关于时速达165英里的电力火车计划 [S1 L193]
+  [字段 context] 蒸汽机车的速度限制在约每小时70英里，迫切需要一种更高速的火车 [S1 L193]
+  [字段 evolution] 他画出了能够容纳40名乘客的车厢的图纸 [S1 L193]
+  [字段 critique] 最终，由于各种困难，该计划并未变成现实 [S1 L193]
+  [limit] 「种种困难」本章未列举；文章出处未给刊名与页码。
+  --- evd-high-speed-electric-train-001 [thesis @ L193] 引文: 在1891年的一篇文章中，齐博洛夫斯基展示了一个关于时速达165英里的电力火车计划
+  --- evd-high-speed-electric-train-002 [context @ L193] 引文: 蒸汽机车的速度限制在约每小时70英里，迫切需要一种更高速的火车
+  --- evd-high-speed-electric-train-003 [evolution @ L193] 引文: 他画出了能够容纳40名乘客的车厢的图纸
+  --- evd-high-speed-electric-train-004 [critique @ L193] 引文: 最终，由于各种困难，该计划并未变成现实
+
+########## kálmán-kándó (卡曼·坎多) [person] ##########
+  [字段 birth_death] 卡曼·坎多（Kálmán Kándo, 1869—1931年） [S1 L193]
+  [字段 occupation] 工程师 [S1 L193]
+  [字段 contribution_scope] 岗茨公司通过提供电力机车头和为维尔提那拉运输公司（Valtinella line）安装整个电力系统，1902年在意大利设计了第一条电力铁路 [S1 L193]
+  [limit] 原文写作 Kándo（o 无重音），照录；本章未给其教育与其他工程。
+  --- evd-kálmán-kándó-001 [birth_death @ L193] 引文: 卡曼·坎多（Kálmán Kándo, 1869—1931年）
+  --- evd-kálmán-kándó-002 [occupation @ L193] 引文: 工程师
+  --- evd-kálmán-kándó-003 [contribution_scope @ L193] 引文: 岗茨公司通过提供电力机车头和为维尔提那拉运输公司（Valtinella line）安装整个电力系统，1902年在意大利设计了第一条电力铁路
+
+########## czech-national-revival (捷克民族复兴) [concept] ##########
+  [字段 thesis] 在19世纪的初期，一场被称作“民族复兴”（National Revival）的运动在这块领土上开始了 [S1 L197]
+  [字段 context] 除了捷克语言与捷克文化的复兴之外，还有一种创建工厂的声势 [S1 L197]
+  [字段 evolution] 在奥匈帝国倒台之后成为捷克斯洛伐克（Czechoslovakia） [S1 L197]
+  [字段 influence] 作为现代工业化进程的一部分，一条布拉格和维也纳之间的铁路在1845年开通 [S1 L197]
+  [limit] 本章未给复兴运动的组织、刊物与年代下限；1845 年铁路未单独立卡。
+  --- evd-czech-national-revival-001 [thesis @ L197] 引文: 在19世纪的初期，一场被称作“民族复兴”（National Revival）的运动在这块领土上开始了
+  --- evd-czech-national-revival-002 [context @ L197] 引文: 除了捷克语言与捷克文化的复兴之外，还有一种创建工厂的声势
+  --- evd-czech-national-revival-003 [evolution @ L197] 引文: 在奥匈帝国倒台之后成为捷克斯洛伐克（Czechoslovakia）
+  --- evd-czech-national-revival-004 [influence @ L197] 引文: 作为现代工业化进程的一部分，一条布拉格和维也纳之间的铁路在1845年开通
+
+########## emil-skoda (艾米·凡·斯柯达) [person] ##########
+  [字段 birth_death] 艾米·瑞特·凡·斯柯达（Emil Ritter von Škoda, 1839—1900年） [S1 L197]
+  [字段 occupation] 斯柯达是一名德国工程师和工业家 [S1 L197]
+  [字段 contribution_scope] 他将一个自己工作了三年的小机器厂转变为一个主要的军备生产企业 [S1 L197]
+  [字段 representative_works] 生产了一种给奥地利陆军的新型机枪（图11.10） [S1 L197]
+  [limit] 图 11.10 图注系年 1893，图注不作取证；本章未给厂址（比尔森见同段）。
+  --- evd-emil-skoda-001 [birth_death @ L197] 引文: 艾米·瑞特·凡·斯柯达（Emil Ritter von Škoda, 1839—1900年）
+  --- evd-emil-skoda-002 [occupation @ L197] 引文: 斯柯达是一名德国工程师和工业家
+  --- evd-emil-skoda-003 [contribution_scope @ L197] 引文: 他将一个自己工作了三年的小机器厂转变为一个主要的军备生产企业
+  --- evd-emil-skoda-004 [representative_works @ L197] 引文: 生产了一种给奥地利陆军的新型机枪（图11.10）
+
+########## skoda-works (斯柯达厂) [institution] ##########
+  [字段 official_name] 斯柯达厂（Škoda Works） [S1 L197]
+  [字段 active_period] 到1899年 [S1 L197]
+  [字段 institution_type] 在“一战”和“二战”期间，该公司是几个主要武器生产商之一 [S1 L197]
+  [limit] 本章未给合并后的规模、雇工与产品线；比尔森（Pilsen）作为重机厂所在地见 L141。
+  --- evd-skoda-works-001 [official_name @ L197] 引文: 斯柯达厂（Škoda Works）
+  --- evd-skoda-works-002 [active_period @ L197] 引文: 到1899年
+  --- evd-skoda-works-003 [institution_type @ L197] 引文: 在“一战”和“二战”期间，该公司是几个主要武器生产商之一
+
+########## president-car (「总裁」汽车) [work] ##########
+  [字段 title_original] “总裁”（Präsident） [S1 L203]
+  [字段 year] 1898年，该地区生产出了它的第一台汽车 [S1 L203]
+  [字段 creator] 制造出“总裁”的苏斯塔拉公司（Šustala and Company） [S1 L203]
+  [字段 visual_features] “总裁”看起来更像是一个不用马的车，而不是一辆汽车 [S1 L203]
+  [字段 what_it_encodes] 是中欧生产的第一辆汽车，也是世界最早的几辆车之一 [S1 L203]
+  [limit] 本章把「辉腾」系于本茨，照录不考；本章未给功率、车速与产量。
+  --- evd-president-car-001 [title_original @ L203] 引文: “总裁”（Präsident）
+  --- evd-president-car-002 [year @ L203] 引文: 1898年，该地区生产出了它的第一台汽车
+  --- evd-president-car-003 [creator @ L203] 引文: 制造出“总裁”的苏斯塔拉公司（Šustala and Company）
+  --- evd-president-car-004 [visual_features @ L203] 引文: “总裁”看起来更像是一个不用马的车，而不是一辆汽车
+  --- evd-president-car-005 [what_it_encodes @ L203] 引文: 是中欧生产的第一辆汽车，也是世界最早的几辆车之一
+
+########## sustala-and-company (苏斯塔拉公司) [institution] ##########
+  [字段 official_name] 苏斯塔拉公司（Šustala and Company） [S1 L203]
+  [字段 active_period] 是由伊格奈克·苏斯塔拉（Ignác Šustala, 1822—1891年）在1850年创办 [S1 L203]
+  [字段 institution_type] 制造四轮马车和车厢 [S1 L203]
+  [limit] 创办人伊格奈克·苏斯塔拉在本章只随此句出现，未单独立卡；本章未给厂址与雇工。
+  --- evd-sustala-and-company-001 [official_name @ L203] 引文: 苏斯塔拉公司（Šustala and Company）
+  --- evd-sustala-and-company-002 [active_period @ L203] 引文: 是由伊格奈克·苏斯塔拉（Ignác Šustala, 1822—1891年）在1850年创办
+  --- evd-sustala-and-company-003 [institution_type @ L203] 引文: 制造四轮马车和车厢
+
+########## hans-ledwinka (汉斯·路德维卡) [person] ##########
+  [字段 birth_death] 奥地利人汉斯·路德维卡（Austrian Hans Ledwinka, 1878—1967年） [S1 L205]
+  [字段 occupation] 曾为“总裁”工作的几位设计师 [S1 L205]
+  [字段 representative_works] 他后来成为泰脱拉77（Tatra 77）以及在公司“一战”后改名为泰脱拉公司后所生产其他车型的首席设计师 [S1 L205]
+  [字段 contribution_scope] 正是在这个项目上，路德维卡开始起步 [S1 L205]
+  [limit] 原文把「奥地利人」与英文名连写作「Austrian Hans Ledwinka」，照录；泰脱拉公司只随此句出现，未单独立卡。
+  --- evd-hans-ledwinka-001 [birth_death @ L205] 引文: 奥地利人汉斯·路德维卡（Austrian Hans Ledwinka, 1878—1967年）
+  --- evd-hans-ledwinka-002 [occupation @ L205] 引文: 曾为“总裁”工作的几位设计师
+  --- evd-hans-ledwinka-003 [representative_works @ L205] 引文: 他后来成为泰脱拉77（Tatra 77）以及在公司“一战”后改名为泰脱拉公司后所生产其他车型的首席设计师
+  --- evd-hans-ledwinka-004 [contribution_scope @ L205] 引文: 正是在这个项目上，路德维卡开始起步
+
+########## nesseldorfer-wagenbau (尼斯多夫马车制造厂) [institution] ##########
+  [字段 official_name] 尼斯多夫马车制造厂（Nesseldorfer Wagenbau-Fabrikgesellschaft） [S1 L205]
+  [字段 active_period] 这促使公司将名字改为 [S1 L205]
+  [字段 institution_type] 第一辆“总裁”被制造时公司正是用的这个名字 [S1 L205]
+  [limit] 更名年份本章未给；本卡与苏斯塔拉公司同指一家企业，因本章分两处命名而分列，待后续章节合并判断。
+  --- evd-nesseldorfer-wagenbau-001 [official_name @ L205] 引文: 尼斯多夫马车制造厂（Nesseldorfer Wagenbau-Fabrikgesellschaft）
+  --- evd-nesseldorfer-wagenbau-002 [active_period @ L205] 引文: 这促使公司将名字改为
+  --- evd-nesseldorfer-wagenbau-003 [institution_type @ L205] 引文: 第一辆“总裁”被制造时公司正是用的这个名字
+
+########## edmund-rumpler (艾德蒙·路普乐) [person] ##########
+  [字段 birth_death] 艾德蒙·路普乐（Edmund Rumpler, 1872—1940年） [S1 L205]
+  [字段 occupation] 另外一位与路德维卡一起工作于修正版“总裁”的设计师 [S1 L205]
+  [字段 representative_works] 后来在德国为阿德勒公司（Adler）设计了小型流线型汽车“药滴车”（Tropfenwagen） [S1 L205]
+  [limit] 阿德勒公司与「药滴车」只随此句出现，未单独立卡；本章未给其教育与其他作品。
+  --- evd-edmund-rumpler-001 [birth_death @ L205] 引文: 艾德蒙·路普乐（Edmund Rumpler, 1872—1940年）
+  --- evd-edmund-rumpler-002 [occupation @ L205] 引文: 另外一位与路德维卡一起工作于修正版“总裁”的设计师
+  --- evd-edmund-rumpler-003 [representative_works @ L205] 引文: 后来在德国为阿德勒公司（Adler）设计了小型流线型汽车“药滴车”（Tropfenwagen）
+
+########## italy-north-south-gap (意大利的南北差距与工业化条件) [concept] ##########
+  [字段 context] 在意大利1871年统一时，罗马被指定为意大利首都 [S1 L211]
+  [字段 thesis] 该国在南北方存在巨大差距，在经济更发达、教育水平更高的北部有如米兰和都灵这样将成为意大利工业化中心的城市 [S1 L211]
+  [字段 critique] 贫穷的南方则以农业占主导地位，深受高文盲率所困扰 [S1 L211]
+  [字段 influence] 总体而言，意大利在工业化上所面临的障碍比它的邻居——法国和德国更大 [S1 L211]
+  [字段 evolution] 但到19世纪末时，许多意大利公司取得了成功，工业化经济所需的基础工作已经铺设完成 [S1 L211]
+  [limit] 本章未给南北收入、识字率与人口数据；「障碍更大」为本章判断。
+  --- evd-italy-north-south-gap-001 [context @ L211] 引文: 在意大利1871年统一时，罗马被指定为意大利首都
+  --- evd-italy-north-south-gap-002 [thesis @ L211] 引文: 该国在南北方存在巨大差距，在经济更发达、教育水平更高的北部有如米兰和都灵这样将成为意大利工业化中心的城市
+  --- evd-italy-north-south-gap-003 [critique @ L211] 引文: 贫穷的南方则以农业占主导地位，深受高文盲率所困扰
+  --- evd-italy-north-south-gap-004 [influence @ L211] 引文: 总体而言，意大利在工业化上所面临的障碍比它的邻居——法国和德国更大
+  --- evd-italy-north-south-gap-005 [evolution @ L211] 引文: 但到19世纪末时，许多意大利公司取得了成功，工业化经济所需的基础工作已经铺设完成
+
+########## italian-arts-crafts-tradition (意大利艺术与手工艺传统的断裂) [concept] ##########
+  [字段 context] 自从该国返回到韦罗基奥（Verrocchio）、波拉尤洛（Pollaiolo）和达·芬奇的文艺复兴作坊之后 [S1 L213]
+  [字段 thesis] 意大利的艺术与手工艺传统或许是欧洲最为强大的 [S1 L213]
+  [字段 critique] 但这些作坊在文艺复兴期间所达到的应用艺术产品的高水平却在统一之前的几个世纪里并没有稳定地发展 [S1 L213]
+  [limit] 「或许」是本章的保留语气，照录；本章未给作坊名录与产品谱系。
+  --- evd-italian-arts-crafts-tradition-001 [context @ L213] 引文: 自从该国返回到韦罗基奥（Verrocchio）、波拉尤洛（Pollaiolo）和达·芬奇的文艺复兴作坊之后
+  --- evd-italian-arts-crafts-tradition-002 [thesis @ L213] 引文: 意大利的艺术与手工艺传统或许是欧洲最为强大的
+  --- evd-italian-arts-crafts-tradition-003 [critique @ L213] 引文: 但这些作坊在文艺复兴期间所达到的应用艺术产品的高水平却在统一之前的几个世纪里并没有稳定地发展
+
+########## risorgimento (「复兴运动」（Risorgimento）) [term] ##########
+  [字段 term_original] “复兴运动”（Risorgimento） [S1 L213]
+  [字段 definition] 对于统一的动力 [S1 L213]
+  [字段 scope_note] 对于19世纪60年代持续到80年代的工业文化在意大利的形成是一种很有价值的推动 [S1 L213]
+  [limit] 本章只就工业文化一层使用该词，未给其政治史分期与人物；「复兴运动」与 L213 首句的「返回到…作坊」不是同一事。
+  --- evd-risorgimento-001 [term_original @ L213] 引文: “复兴运动”（Risorgimento）
+  --- evd-risorgimento-002 [definition @ L213] 引文: 对于统一的动力
+  --- evd-risorgimento-003 [scope_note @ L213] 引文: 对于19世纪60年代持续到80年代的工业文化在意大利的形成是一种很有价值的推动
+
+########## italian-railway-system (意大利铁路系统与早期机械业) [concept] ##########
+  [字段 thesis] 意大利铁路系统的建立是意大利工业化进程的一个主要因素 [S1 L215]
+  [字段 context] 第一条铁路是由米兰的一些小工程公司所支持的 [S1 L215]
+  [字段 critique] 它们生产了一些铁路设备以及其他公司所需要的小机器，但它们的产品不能达到更大型机器或蒸汽机车的要求 [S1 L215]
+  [字段 influence] 此类公司有限的产品序列不能给予企业家多少选择，而只能购买国外机器以及额外的铁路设备 [S1 L215]
+  [limit] 本章未给铁路里程与投资额；「迈向现代化的标志」为本章措辞。
+  --- evd-italian-railway-system-001 [thesis @ L215] 引文: 意大利铁路系统的建立是意大利工业化进程的一个主要因素
+  --- evd-italian-railway-system-002 [context @ L215] 引文: 第一条铁路是由米兰的一些小工程公司所支持的
+  --- evd-italian-railway-system-003 [critique @ L215] 引文: 它们生产了一些铁路设备以及其他公司所需要的小机器，但它们的产品不能达到更大型机器或蒸汽机车的要求
+  --- evd-italian-railway-system-004 [influence @ L215] 引文: 此类公司有限的产品序列不能给予企业家多少选择，而只能购买国外机器以及额外的铁路设备
+
+########## italian-locomotive-production (意大利机车生产的自给) [concept] ##########
+  [字段 thesis] 在 1861 至 1884 年间，意大利铁路公司购买了1,296节机车，其中只有231节是在意大利制造的，还主要是在这段时间的后期 [S1 L217]
+  [字段 context] 两个主要供货商制造了意大利的机车 [S1 L217]
+  [字段 influence] 然而，在偏爱意大利产品的1885年内铁路法的激励下，市场不确定性因素减少 [S1 L217]
+  [字段 evolution] 到1900年，意大利的机车产品已经自给自足 [S1 L217]
+  [limit] 「跟欧洲任何国家的一样好」一句跨 L217/L223 断行，按不拼接规则只取 L217 段；未取 L223 半句。
+  --- evd-italian-locomotive-production-001 [thesis @ L217] 引文: 在 1861 至 1884 年间，意大利铁路公司购买了1,296节机车，其中只有231节是在意大利制造的，还主要是在这段时间的后期
+  --- evd-italian-locomotive-production-002 [context @ L217] 引文: 两个主要供货商制造了意大利的机车
+  --- evd-italian-locomotive-production-003 [influence @ L217] 引文: 然而，在偏爱意大利产品的1885年内铁路法的激励下，市场不确定性因素减少
+  --- evd-italian-locomotive-production-004 [evolution @ L217] 引文: 到1900年，意大利的机车产品已经自给自足
+
+########## ansaldo (安萨尔多厂) [institution] ##########
+  [字段 official_name] 安萨尔多（Ansaldo）厂 [S1 L217]
+  [字段 location] 桑佩多纳（Sampierdarena） [S1 L217]
+  [字段 institution_type] 生产了大部分 [S1 L217]
+  [limit] 图 11.11 图注系年 1880，图注不作取证；本章未给建厂年、雇工与产品型号。
+  --- evd-ansaldo-001 [official_name @ L217] 引文: 安萨尔多（Ansaldo）厂
+  --- evd-ansaldo-002 [location @ L217] 引文: 桑佩多纳（Sampierdarena）
+  --- evd-ansaldo-003 [institution_type @ L217] 引文: 生产了大部分
+
+########## pietarsa-works (皮塔萨厂) [institution] ##########
+  [字段 official_name] 皮塔萨（Pietarsa）厂 [S1 L217]
+  [字段 location] 还有南部的在那不勒斯的 [S1 L217]
+  [字段 institution_type] 两个主要供货商 [S1 L217]
+  [limit] 本章只给厂名与所在地，未给产量与沿革；「皮塔萨」为音译，照录。
+  --- evd-pietarsa-works-001 [official_name @ L217] 引文: 皮塔萨（Pietarsa）厂
+  --- evd-pietarsa-works-002 [location @ L217] 引文: 还有南部的在那不勒斯的
+  --- evd-pietarsa-works-003 [institution_type @ L217] 引文: 两个主要供货商
+
+########## railway-law-1885 (1885 年铁路法) [event] ##########
+  [字段 date] 1885年内铁路法 [S1 L217]
+  [字段 participants] 一些新的机车厂家 [S1 L217]
+  [字段 result] 市场不确定性因素减少 [S1 L217]
+  [limit] 本章未给法案名称、条文与政府采购比例；「内铁路法」原文如此，照录。
+  --- evd-railway-law-1885-001 [date @ L217] 引文: 1885年内铁路法
+  --- evd-railway-law-1885-002 [participants @ L217] 引文: 一些新的机车厂家
+  --- evd-railway-law-1885-003 [result @ L217] 引文: 市场不确定性因素减少
+
+########## franco-tosi (佛朗哥·托西公司) [institution] ##########
+  [字段 official_name] 佛朗哥·托西公司（Franco Tosi & Co.） [S1 L217]
+  [字段 active_period] 成立于1881年 [S1 L217]
+  [字段 institution_type] 新的机车厂家 [S1 L217]
+  [limit] 本章未给厂址、产品与规模；与布雷达公司并见于同一句。
+  --- evd-franco-tosi-001 [official_name @ L217] 引文: 佛朗哥·托西公司（Franco Tosi & Co.）
+  --- evd-franco-tosi-002 [active_period @ L217] 引文: 成立于1881年
+  --- evd-franco-tosi-003 [institution_type @ L217] 引文: 新的机车厂家
+
+########## ernesto-breda (恩斯托·布雷达公司) [institution] ##########
+  [字段 official_name] 恩斯托·布雷达公司（Ernesto Breda & Co.） [S1 L217]
+  [字段 active_period] 成立于1886年 [S1 L217]
+  [字段 institution_type] 发展出生产蒸汽机车、锅炉和铁路设备的新技术 [S1 L217]
+  [limit] 本章未给厂址与产量；技术一节的主语是复数新厂，本卡按句归入。
+  --- evd-ernesto-breda-001 [official_name @ L217] 引文: 恩斯托·布雷达公司（Ernesto Breda & Co.）
+  --- evd-ernesto-breda-002 [active_period @ L217] 引文: 成立于1886年
+  --- evd-ernesto-breda-003 [institution_type @ L217] 引文: 发展出生产蒸汽机车、锅炉和铁路设备的新技术
+
+########## milan-society-for-arts-and-crafts (米兰艺术与手工艺激励协会) [institution] ##########
+  [字段 official_name] “米兰艺术与手工艺激励协会”（Società d’Incorragiamento per le Arti e Mestieri di Milano） [S1 L225]
+  [字段 active_period] 在1851年成立了 [S1 L225]
+  [字段 institution_type] 对于这种状况的补救 [S1 L225]
+  [字段 collections] 该协会最初目的是提供在化学、工业物理、应用力学以及丝绸机械化生产方面的高级技术培训 [S1 L225]
+  [limit] `collections` 在此记培训内容，非馆藏；高等技术研究院、米兰理工大学只随此句出现，未单独立卡。
+  --- evd-milan-society-for-arts-and-crafts-001 [official_name @ L225] 引文: “米兰艺术与手工艺激励协会”（Società d’Incorragiamento per le Arti e Mestieri di Milano）
+  --- evd-milan-society-for-arts-and-crafts-002 [active_period @ L225] 引文: 在1851年成立了
+  --- evd-milan-society-for-arts-and-crafts-003 [institution_type @ L225] 引文: 对于这种状况的补救
+  --- evd-milan-society-for-arts-and-crafts-004 [collections @ L225] 引文: 该协会最初目的是提供在化学、工业物理、应用力学以及丝绸机械化生产方面的高级技术培训
+
+########## brera-palace-exhibition (布雷拉宫工业展览) [event] ##########
+  [字段 location] 在布雷拉宫（Brera Palace）的工业展览的举行 [S1 L225]
+  [字段 result] 在这里给许多发明获得了奖章 [S1 L225]
+  [字段 date] 1830年 [S1 L225]
+  [字段 participants] 供工匠和那些擅长于机械艺术的人参观 [S1 L225]
+  [limit] 本章未给首届年份、主办方与展品数；「创始活动」的德文对应未给。
+  --- evd-brera-palace-exhibition-001 [location @ L225] 引文: 在布雷拉宫（Brera Palace）的工业展览的举行
+  --- evd-brera-palace-exhibition-002 [result @ L225] 引文: 在这里给许多发明获得了奖章
+  --- evd-brera-palace-exhibition-003 [date @ L225] 引文: 1830年
+  --- evd-brera-palace-exhibition-004 [participants @ L225] 引文: 供工匠和那些擅长于机械艺术的人参观
+
+########## royal-industrial-museum-turin (都灵皇家工业博物馆) [institution] ##########
+  [字段 official_name] 皇家工业博物馆（Royal Industrial Museum） [S1 L227]
+  [字段 active_period] 1862年 [S1 L227]
+  [字段 location] 在都灵建立 [S1 L227]
+  [字段 collections] 不同国家工业界的产品在那里展览出来 [S1 L227]
+  [limit] 本章未给馆藏规模与讲座名单；与南肯辛顿博物馆的关系只在同段首句泛言「强大的影响」。
+  --- evd-royal-industrial-museum-turin-001 [official_name @ L227] 引文: 皇家工业博物馆（Royal Industrial Museum）
+  --- evd-royal-industrial-museum-turin-002 [active_period @ L227] 引文: 1862年
+  --- evd-royal-industrial-museum-turin-003 [location @ L227] 引文: 在都灵建立
+  --- evd-royal-industrial-museum-turin-004 [collections @ L227] 引文: 不同国家工业界的产品在那里展览出来
+
+########## naples-industrial-museum (那不勒斯工业博物馆) [institution] ##########
+  [字段 official_name] 一个重要的工业博物馆 [S1 L227]
+  [字段 active_period] 于1879年在那不勒斯成立 [S1 L227]
+  [字段 institution_type] 一所教授关于构图和造型方面课程的学校被兼并过来 [S1 L227]
+  [limit] 本章未给该馆名称、馆藏与学校名；工作室清单写入 desc，未单列字段。
+  --- evd-naples-industrial-museum-001 [official_name @ L227] 引文: 一个重要的工业博物馆
+  --- evd-naples-industrial-museum-002 [active_period @ L227] 引文: 于1879年在那不勒斯成立
+  --- evd-naples-industrial-museum-003 [institution_type @ L227] 引文: 一所教授关于构图和造型方面课程的学校被兼并过来
+
+########## pirelli (倍特力公司) [institution] ##########
+  [字段 official_name] 倍特力公司（Pirelli Company） [S1 L229]
+  [字段 active_period] 成立于1872年 [S1 L229]
+  [字段 institution_type] 它与美国的固特异公司（Goodyear）相似，生产橡胶产品 [S1 L229]
+  [limit] 固特异公司只作类比出现，未单独立卡；本章未给厂址、雇工与产品线。
+  --- evd-pirelli-001 [official_name @ L229] 引文: 倍特力公司（Pirelli Company）
+  --- evd-pirelli-002 [active_period @ L229] 引文: 成立于1872年
+  --- evd-pirelli-003 [institution_type @ L229] 引文: 它与美国的固特异公司（Goodyear）相似，生产橡胶产品
+
+########## ignazio-porro (伊格纳西奥·保罗) [person] ##########
+  [字段 birth_death] 伊格纳西奥·保罗（Ignacio Porro, 1801—1875年） [S1 L229]
+  [字段 occupation] 一位发明棱镜双筒望远镜的前军官 [S1 L229]
+  [字段 contribution_scope] 以半工业化方式生产光学器具 [S1 L229]
+  [limit] 原文名作 Ignacio（意大利语惯作 Ignazio），照录；公司原名「拉·奥菲那·菲乐特柯尼卡」见同句，未另立卡。
+  --- evd-ignazio-porro-001 [birth_death @ L229] 引文: 伊格纳西奥·保罗（Ignacio Porro, 1801—1875年）
+  --- evd-ignazio-porro-002 [occupation @ L229] 引文: 一位发明棱镜双筒望远镜的前军官
+  --- evd-ignazio-porro-003 [contribution_scope @ L229] 引文: 以半工业化方式生产光学器具
+
+########## angelo-salmoiraghi (安吉拉·萨马拉奇) [person] ##########
+  [字段 birth_death] 安吉拉·萨马拉奇（Angelo Salmoiraghi, 1848—1939年） [S1 L229]
+  [字段 occupation] 他的一个学生 [S1 L229]
+  [字段 contribution_scope] 他将公司的名字改为奥菲那·萨马拉奇（Ofcina Salmoiraghi），并将公司发展为光学与精密仪器行业的主要生产商 [S1 L229]
+  [limit] 公司新名原文作 Ofcina（疑为 Officina 之误），照录；本章未给其教育与其他作品。
+  --- evd-angelo-salmoiraghi-001 [birth_death @ L229] 引文: 安吉拉·萨马拉奇（Angelo Salmoiraghi, 1848—1939年）
+  --- evd-angelo-salmoiraghi-002 [occupation @ L229] 引文: 他的一个学生
+  --- evd-angelo-salmoiraghi-003 [contribution_scope @ L229] 引文: 他将公司的名字改为奥菲那·萨马拉奇（Ofcina Salmoiraghi），并将公司发展为光学与精密仪器行业的主要生产商
+
+########## italian-carriage-and-furniture (意大利的车厢与家具生产) [concept] ##########
+  [字段 thesis] 意大利设计的优势之一是车厢设计，米兰和都灵成为这种生产活动的中心 [S1 L231]
+  [字段 context] 家具生产早在19世纪50年代就开始发展成重要组成部分，主要由小规模企业中的工匠完成 [S1 L231]
+  [字段 evolution] 在将公司转变为意大利主要的家庭和办公室家具生产企业之前，尤金诺·卡西诺（Eugenio Cassina，生卒年不详）建立起了针对有轨车厢家具设计的业务 [S1 L231]
+  [limit] 「他们大多来自于自己家的作坊」见同句，未入字段；本章未给产量与厂商名录。
+  --- evd-italian-carriage-and-furniture-001 [thesis @ L231] 引文: 意大利设计的优势之一是车厢设计，米兰和都灵成为这种生产活动的中心
+  --- evd-italian-carriage-and-furniture-002 [context @ L231] 引文: 家具生产早在19世纪50年代就开始发展成重要组成部分，主要由小规模企业中的工匠完成
+  --- evd-italian-carriage-and-furniture-003 [evolution @ L231] 引文: 在将公司转变为意大利主要的家庭和办公室家具生产企业之前，尤金诺·卡西诺（Eugenio Cassina，生卒年不详）建立起了针对有轨车厢家具设计的业务
+
+########## eugenio-cassina (尤金诺·卡西诺) [person] ##########
+  [字段 birth_death] 尤金诺·卡西诺（Eugenio Cassina，生卒年不详） [S1 L231]
+  [字段 occupation] 建立起了针对有轨车厢家具设计的业务 [S1 L231]
+  [字段 representative_works] 将公司转变为意大利主要的家庭和办公室家具生产企业 [S1 L231]
+  [limit] 本章只给一句话，无公司名与年份；「生卒年不详」照录。
+  --- evd-eugenio-cassina-001 [birth_death @ L231] 引文: 尤金诺·卡西诺（Eugenio Cassina，生卒年不详）
+  --- evd-eugenio-cassina-002 [occupation @ L231] 引文: 建立起了针对有轨车厢家具设计的业务
+  --- evd-eugenio-cassina-003 [representative_works @ L231] 引文: 将公司转变为意大利主要的家庭和办公室家具生产企业
+
+########## italian-applied-arts-gap (意大利应用艺术的理论缺口) [concept] ##########
+  [字段 constitutive_terms] 一个在工业，如采煤、炼钢和纺织中获取了财富，并在公民官僚机构和行业中涌现出来的逐步成长的中产阶级，引导着统一之前以及之后的意大利消费市场的发展 [S1 L233]
+  [字段 thesis] 这个国家所缺乏的是有着足够深度以生产这个阶级所需要的所有舒适而高雅物品的制造业 [S1 L233]
+  [字段 context] 因此，进口继续在经济中起着很重要的作用 [S1 L233]
+  [字段 influence] 各种努力比如技术课程的开设、工业博物馆的成立，以及展览如1881年的米兰国家展的推动，都是提升手工艺水平，并将其吸收到一个改善了的工业产品系统中的尝试的一部分 [S1 L233]
+  [字段 critique] 但意大利依然没有关于应用艺术实践的理论基础 [S1 L233]
+  [字段 evolution] 在1881年米兰国家展的展品中，人们看到的依然是数量占优势的高度装饰和矫揉造作的物品 [S1 L233]
+  [limit] 1881 年米兰国家展只在此句出现，未单独立卡；「矫揉造作」是本章评价，照录。
+  --- evd-italian-applied-arts-gap-001 [constitutive_terms @ L233] 引文: 一个在工业，如采煤、炼钢和纺织中获取了财富，并在公民官僚机构和行业中涌现出来的逐步成长的中产阶级，引导着统一之前以及之后的意大利消费市场的发展
+  --- evd-italian-applied-arts-gap-002 [thesis @ L233] 引文: 这个国家所缺乏的是有着足够深度以生产这个阶级所需要的所有舒适而高雅物品的制造业
+  --- evd-italian-applied-arts-gap-003 [context @ L233] 引文: 因此，进口继续在经济中起着很重要的作用
+  --- evd-italian-applied-arts-gap-004 [influence @ L233] 引文: 各种努力比如技术课程的开设、工业博物馆的成立，以及展览如1881年的米兰国家展的推动，都是提升手工艺水平，并将其吸收到一个改善了的工业产品系统中的尝试的一部分
+  --- evd-italian-applied-arts-gap-005 [critique @ L233] 引文: 但意大利依然没有关于应用艺术实践的理论基础
+  --- evd-italian-applied-arts-gap-006 [evolution @ L233] 引文: 在1881年米兰国家展的展品中，人们看到的依然是数量占优势的高度装饰和矫揉造作的物品
+
+########## italian-illustrated-weeklies (意大利画报周刊的兴起) [concept] ##########
+  [字段 thesis] 与中产阶级在意大利相伴随而一起出现的是几份发展迅速的主要画报周刊 [S1 L237]
+  [字段 context] 它们在“图画新闻”之后很快便在欧洲和美国变得非常流行 [S1 L237]
+  [字段 critique] 尽管几年后摄影在这些出版物中异军突起，意大利杂志仍然获得了巨大的读者群 [S1 L237]
+  [字段 influence] 成为一种作家和艺术家接触广大读者的方式 [S1 L237]
+  [limit] 本章未给各刊发行量、定价与读者构成；「图画新闻」为通称，未具指某刊。
+  --- evd-italian-illustrated-weeklies-001 [thesis @ L237] 引文: 与中产阶级在意大利相伴随而一起出现的是几份发展迅速的主要画报周刊
+  --- evd-italian-illustrated-weeklies-002 [context @ L237] 引文: 它们在“图画新闻”之后很快便在欧洲和美国变得非常流行
+  --- evd-italian-illustrated-weeklies-003 [critique @ L237] 引文: 尽管几年后摄影在这些出版物中异军突起，意大利杂志仍然获得了巨大的读者群
+  --- evd-italian-illustrated-weeklies-004 [influence @ L237] 引文: 成为一种作家和艺术家接触广大读者的方式
+
+########## l-illustrazione-italiana (《意大利图画》) [publication] ##########
+  [字段 title_original] 《意大利图画》（L'Illustrazione Italiana） [S1 L239]
+  [字段 publisher] 由艾米利·特乌斯（Emilio Treves, 1834—1916年） [S1 L239]
+  [字段 publication_year] 1873年在米兰创办 [S1 L239]
+  [字段 contents] 这些杂志中的第一份是 [S1 L239]
+  [字段 bibliographic_boundary] 但特乌斯在发行两年后改了名字 [S1 L241]
+  [limit] 原名在 L239 末与 L241 首断行（「（Nuova」/「Illustrazione Universale）」），按不拼接规则只取 L239 段，卡内不补全；本章未给刊期与发行量。
+  --- evd-l-illustrazione-italiana-001 [title_original @ L239] 引文: 《意大利图画》（L'Illustrazione Italiana）
+  --- evd-l-illustrazione-italiana-002 [publisher @ L239] 引文: 由艾米利·特乌斯（Emilio Treves, 1834—1916年）
+  --- evd-l-illustrazione-italiana-003 [publication_year @ L239] 引文: 1873年在米兰创办
+  --- evd-l-illustrazione-italiana-004 [contents @ L239] 引文: 这些杂志中的第一份是
+  --- evd-l-illustrazione-italiana-005 [bibliographic_boundary @ L241] 引文: 但特乌斯在发行两年后改了名字
+
+########## emilio-treves (艾米利·特乌斯) [person] ##########
+  [字段 birth_death] 艾米利·特乌斯（Emilio Treves, 1834—1916年） [S1 L239]
+  [字段 occupation] 特乌斯是一个出版商、编辑以及记者 [S1 L241]
+  [字段 contribution_scope] 1863年成立了一家出版公司，成为《意大利图画》的首席编辑 [S1 L241]
+  [字段 representative_works] 他将意大利资产阶级（borghesia）或者说中产阶级视为他杂志的读者 [S1 L241]
+  [limit] 出版公司名本章未给；「严肃的出版人」为本章评语，未入字段。
+  --- evd-emilio-treves-001 [birth_death @ L239] 引文: 艾米利·特乌斯（Emilio Treves, 1834—1916年）
+  --- evd-emilio-treves-002 [occupation @ L241] 引文: 特乌斯是一个出版商、编辑以及记者
+  --- evd-emilio-treves-003 [contribution_scope @ L241] 引文: 1863年成立了一家出版公司，成为《意大利图画》的首席编辑
+  --- evd-emilio-treves-004 [representative_works @ L241] 引文: 他将意大利资产阶级（borghesia）或者说中产阶级视为他杂志的读者
+
+########## luigi-bompard (伦基·伯庞德) [person] ##########
+  [字段 birth_death] 伦基·伯庞德（Luigi Bompard, 1879—1953年） [S1 L241]
+  [字段 occupation] 一位绘画和海报艺术家 [S1 L241]
+  [字段 contribution_scope] 他受19世纪晚期杂志如英国的《工作室》杂志和德国的《青年》杂志影响，发展出一种讽刺风格的绘画 [S1 L241]
+  [limit] 《工作室》与《青年》只作影响来源列名，未单独立卡；本章未给其作品清单。
+  --- evd-luigi-bompard-001 [birth_death @ L241] 引文: 伦基·伯庞德（Luigi Bompard, 1879—1953年）
+  --- evd-luigi-bompard-002 [occupation @ L241] 引文: 一位绘画和海报艺术家
+  --- evd-luigi-bompard-003 [contribution_scope @ L241] 引文: 他受19世纪晚期杂志如英国的《工作室》杂志和德国的《青年》杂志影响，发展出一种讽刺风格的绘画
+
+########## italian-magazine-illustrators (意大利画报的插图供给者) [concept] ##########
+  [字段 thesis] 它的许多图画供稿人是在插图方面很有天分的画家 [S1 L243]
+  [字段 context] 印象派画家彼得罗·科佩特（Pietro Scoppetta, 1863—1920年） [S1 L241]
+  [字段 critique] 埃托雷·希梅内斯（Ettore Ximenes, 1855—1926年），作为一位雕塑家而不是插画家更加广为人知 [S1 L241]
+  [limit] 科佩特与希梅内斯各只有姓名与身份一句，不足独立立卡门槛，合为一卡；本章未给二人作品。
+  --- evd-italian-magazine-illustrators-001 [thesis @ L243] 引文: 它的许多图画供稿人是在插图方面很有天分的画家
+  --- evd-italian-magazine-illustrators-002 [context @ L241] 引文: 印象派画家彼得罗·科佩特（Pietro Scoppetta, 1863—1920年）
+  --- evd-italian-magazine-illustrators-003 [critique @ L241] 引文: 埃托雷·希梅内斯（Ettore Ximenes, 1855—1926年），作为一位雕塑家而不是插画家更加广为人知
+
+########## la-tribuna-illustrata (《论坛画报》) [publication] ##########
+  [字段 title_original] 《论坛画报》（La Tribuna Illustrata） [S1 L243]
+  [字段 publication_year] 于1890年作为《论坛》报的副刊在罗马出版的周刊 [S1 L243]
+  [字段 contents] 以其封面上引人注目的彩色平版印刷和杂志里面无数的插图为特色 [S1 L243]
+  [limit] 《论坛》报只作为母报出现，未单独立卡；本章未给刊期与发行量。
+  --- evd-la-tribuna-illustrata-001 [title_original @ L243] 引文: 《论坛画报》（La Tribuna Illustrata）
+  --- evd-la-tribuna-illustrata-002 [publication_year @ L243] 引文: 于1890年作为《论坛》报的副刊在罗马出版的周刊
+  --- evd-la-tribuna-illustrata-003 [contents @ L243] 引文: 以其封面上引人注目的彩色平版印刷和杂志里面无数的插图为特色
+
+########## alerdo-terzi (阿雷多·特兹) [person] ##########
+  [字段 birth_death] 阿雷多·特兹（Alerdo Terzi, 1870—1943年） [S1 L243]
+  [字段 occupation] 他最初是著名的米兰海报公司“办公室图画记录”（Officine Graphiche Ricordi）的海报设计师 [S1 L243]
+  [字段 representative_works] 在插图方面很有天分的画家 [S1 L243]
+  [limit] 「办公室图画记录」只随此句出现，未单独立卡；本章未给其作品名。
+  --- evd-alerdo-terzi-001 [birth_death @ L243] 引文: 阿雷多·特兹（Alerdo Terzi, 1870—1943年）
+  --- evd-alerdo-terzi-002 [occupation @ L243] 引文: 他最初是著名的米兰海报公司“办公室图画记录”（Officine Graphiche Ricordi）的海报设计师
+  --- evd-alerdo-terzi-003 [representative_works @ L243] 引文: 在插图方面很有天分的画家
+
+########## basilio-cascella (毕沙罗·卡斯切拉) [person] ##########
+  [字段 birth_death] 毕沙罗·卡斯切拉（Basilio Cascella, 1860—1950年） [S1 L243]
+  [字段 occupation] 一位19世纪现实主义画家 [S1 L243]
+  [字段 contribution_scope] 也成立了自己的插图出版公司“阿布鲁奇图画”（L'Ilustrazione Arbuzzese）和“南意大利图画”（L'Ilustrazione Meridionale） [S1 L243]
+  [limit] 两家公司名原文均作 L'Ilustrazione（单 l），照录；本章未给公司规模与刊物名。
+  --- evd-basilio-cascella-001 [birth_death @ L243] 引文: 毕沙罗·卡斯切拉（Basilio Cascella, 1860—1950年）
+  --- evd-basilio-cascella-002 [occupation @ L243] 引文: 一位19世纪现实主义画家
+  --- evd-basilio-cascella-003 [contribution_scope @ L243] 引文: 也成立了自己的插图出版公司“阿布鲁奇图画”（L'Ilustrazione Arbuzzese）和“南意大利图画”（L'Ilustrazione Meridionale）
+
+########## la-domenica-del-corriere (《星期天邮报》) [publication] ##########
+  [字段 title_original] 《星期天邮报》（La Domenica del Corriere） [S1 L245]
+  [字段 publication_year] 创刊于1899年，发行了90年 [S1 L245]
+  [字段 contents] 该副刊以其戏剧性的封面插图而尤其为人注意 [S1 L245]
+  [字段 bibliographic_boundary] 米兰的《夜晚邮报》（Corriere della Sera）的周日副刊 [S1 L245]
+  [limit] 《夜晚邮报》只作母报出现，未单独立卡；彩图 37 未取。
+  --- evd-la-domenica-del-corriere-001 [title_original @ L245] 引文: 《星期天邮报》（La Domenica del Corriere）
+  --- evd-la-domenica-del-corriere-002 [publication_year @ L245] 引文: 创刊于1899年，发行了90年
+  --- evd-la-domenica-del-corriere-003 [contents @ L245] 引文: 该副刊以其戏剧性的封面插图而尤其为人注意
+  --- evd-la-domenica-del-corriere-004 [bibliographic_boundary @ L245] 引文: 米兰的《夜晚邮报》（Corriere della Sera）的周日副刊
+
+########## achille-beltrame (阿奇·贝尔特拉姆) [person] ##########
+  [字段 birth_death] 阿奇·贝尔特拉姆（Achille Beltrame, 1871—1945年） [S1 L245]
+  [字段 occupation] 画家 [S1 L245]
+  [字段 contribution_scope] 他同阿雷多·特兹一样，也曾在“办公室图画记录”公司做一名海报艺术家 [S1 L245]
+  [limit] 「40 多年」与「90 年」均为本章约数；本章未给其教育与其他作品。
+  --- evd-achille-beltrame-001 [birth_death @ L245] 引文: 阿奇·贝尔特拉姆（Achille Beltrame, 1871—1945年）
+  --- evd-achille-beltrame-002 [occupation @ L245] 引文: 画家
+  --- evd-achille-beltrame-003 [contribution_scope @ L245] 引文: 他同阿雷多·特兹一样，也曾在“办公室图画记录”公司做一名海报艺术家
+
+########## scandinavian-agrarian-economy (斯堪的纳维亚的农业经济起点) [concept] ##########
+  [字段 context] 在水晶宫博览会举行的时候，斯堪的纳维亚四国——挪威、丹麦、瑞典、芬兰（1917年前为俄罗斯一个大公国）仍然是农业占主导地位 [S1 L249]
+  [字段 thesis] 除瑞典之外，它们的工业部门产出很少，比如煤或钢 [S1 L249]
+  [字段 critique] 制成品生产方面如纺织业也不是很活跃 [S1 L249]
+  [字段 evolution] 直到19世纪70年代，四个国家开始广泛发展海外贸易 [S1 L249]
+  [字段 influence] 尽管其中的很大百分比是原材料如木材而不是制成品 [S1 L249]
+  [limit] 本章未给各国农业人口比例与出口额；芬兰的政治地位据括注。
+  --- evd-scandinavian-agrarian-economy-001 [context @ L249] 引文: 在水晶宫博览会举行的时候，斯堪的纳维亚四国——挪威、丹麦、瑞典、芬兰（1917年前为俄罗斯一个大公国）仍然是农业占主导地位
+  --- evd-scandinavian-agrarian-economy-002 [thesis @ L249] 引文: 除瑞典之外，它们的工业部门产出很少，比如煤或钢
+  --- evd-scandinavian-agrarian-economy-003 [critique @ L249] 引文: 制成品生产方面如纺织业也不是很活跃
+  --- evd-scandinavian-agrarian-economy-004 [evolution @ L249] 引文: 直到19世纪70年代，四个国家开始广泛发展海外贸易
+  --- evd-scandinavian-agrarian-economy-005 [influence @ L249] 引文: 尽管其中的很大百分比是原材料如木材而不是制成品
+
+########## viking-revival-style (维京复兴／龙风格) [term] ##########
+  [字段 term_original] 维京复兴风格、老北欧式或者龙风格（Viking Revival, Old Nordic, or Dragon style） [S1 L251]
+  [字段 definition] 斯堪的纳维亚仍然发展出了本土化的历史主义风格 [S1 L251]
+  [字段 scope_note] 这种风格植根于北欧浪漫主义文学，大约在1850年首次出现在装饰艺术领域 [S1 L251]
+  [字段 related_terms] 对于早期维京时期装饰物的兴趣最早出现在丹麦 [S1 L251]
+  [字段 evidence_basis] 到19世纪70年代，这种风格在瑞典和挪威落地生根 [S1 L251]
+  [limit] 图 11.12 图注系年 1900（肯萨维可松木椅），图注不作取证；本章未给该风格的形制谱系。
+  --- evd-viking-revival-style-001 [term_original @ L251] 引文: 维京复兴风格、老北欧式或者龙风格（Viking Revival, Old Nordic, or Dragon style）
+  --- evd-viking-revival-style-002 [definition @ L251] 引文: 斯堪的纳维亚仍然发展出了本土化的历史主义风格
+  --- evd-viking-revival-style-003 [scope_note @ L251] 引文: 这种风格植根于北欧浪漫主义文学，大约在1850年首次出现在装饰艺术领域
+  --- evd-viking-revival-style-004 [related_terms @ L251] 引文: 对于早期维京时期装饰物的兴趣最早出现在丹麦
+  --- evd-viking-revival-style-005 [evidence_basis @ L251] 引文: 到19世纪70年代，这种风格在瑞典和挪威落地生根
+
+########## karelian-style (卡雷利亚风格) [term] ##########
+  [字段 term_original] 卡雷利亚风格（Karelia） [S1 L251]
+  [字段 definition] 芬兰所发生的变化被称作卡雷利亚风格 [S1 L251]
+  [字段 scope_note] 以芬兰东部卡雷利亚的广阔荒野而得名 [S1 L251]
+  [字段 related_terms] 它的图案以在卡雷利亚文化中发现的古老的风格模式为基础 [S1 L251]
+  [limit] 本章未给该风格的代表作与年代区间；「卡雷利亚」地名与风格名同形，照录。
+  --- evd-karelian-style-001 [term_original @ L251] 引文: 卡雷利亚风格（Karelia）
+  --- evd-karelian-style-002 [definition @ L251] 引文: 芬兰所发生的变化被称作卡雷利亚风格
+  --- evd-karelian-style-003 [scope_note @ L251] 引文: 以芬兰东部卡雷利亚的广阔荒野而得名
+  --- evd-karelian-style-004 [related_terms @ L251] 引文: 它的图案以在卡雷利亚文化中发现的古老的风格模式为基础
+
+########## scandinavian-industrial-exhibitions (斯堪的纳维亚的工业展览) [concept] ##########
+  [字段 thesis] 在19世纪前半段时间里，尽管斯堪的纳维亚国家在国际出口市场上并不是强有力的竞争者，但追随着法国的前例，他们仍然举办了许多工业博览会 [S1 L257]
+  [字段 context] 第一次国家展览从1810年至1816年在哥本哈根举办 [S1 L257]
+  [字段 evolution] 然而面向所有斯堪的纳维亚国家的早期展览直到1866年才在斯德哥尔摩举办 [S1 L257]
+  [limit] 本章未给各届展览的规模与展品目录；1810—1816 年为展期跨度，非单届。
+  --- evd-scandinavian-industrial-exhibitions-001 [thesis @ L257] 引文: 在19世纪前半段时间里，尽管斯堪的纳维亚国家在国际出口市场上并不是强有力的竞争者，但追随着法国的前例，他们仍然举办了许多工业博览会
+  --- evd-scandinavian-industrial-exhibitions-002 [context @ L257] 引文: 第一次国家展览从1810年至1816年在哥本哈根举办
+  --- evd-scandinavian-industrial-exhibitions-003 [evolution @ L257] 引文: 然而面向所有斯堪的纳维亚国家的早期展览直到1866年才在斯德哥尔摩举办
+
+########## nordic-exhibition-1888 (1888 年北欧工业、农业和艺术博览会) [event] ##########
+  [字段 date] 1888年在哥本哈根成功举办的世界性展览 [S1 L257]
+  [字段 participants] 丹麦展出的工业产品包括铁和钢材质的手工工具、蒸汽机、建筑用半成品材料，以及农用，尤其是丹麦的新合作式农场所用的铸铁机器 [S1 L257]
+  [字段 result] 这次博览会的主场馆是由丹麦设计师马丁·厄若普（Martin Nyrop, 1849—1921年）设计 [S1 L257]
+  [字段 associated_works] 与当时其他的国际展览一样，也有独立的专为重工业提供的机器展馆 [S1 L257]
+  [limit] 本章未给参观人次与展馆数；「提出同样的关于造型和装饰如何才能成功融合的议题」为本章评断，未入字段。
+  --- evd-nordic-exhibition-1888-001 [date @ L257] 引文: 1888年在哥本哈根成功举办的世界性展览
+  --- evd-nordic-exhibition-1888-002 [participants @ L257] 引文: 丹麦展出的工业产品包括铁和钢材质的手工工具、蒸汽机、建筑用半成品材料，以及农用，尤其是丹麦的新合作式农场所用的铸铁机器
+  --- evd-nordic-exhibition-1888-003 [result @ L257] 引文: 这次博览会的主场馆是由丹麦设计师马丁·厄若普（Martin Nyrop, 1849—1921年）设计
+  --- evd-nordic-exhibition-1888-004 [associated_works @ L257] 引文: 与当时其他的国际展览一样，也有独立的专为重工业提供的机器展馆
+
+########## martin-nyrop (马丁·厄若普) [person] ##########
+  [字段 birth_death] 马丁·厄若普（Martin Nyrop, 1849—1921年） [S1 L257]
+  [字段 occupation] 丹麦设计师 [S1 L257]
+  [字段 representative_works] 将铁和玻璃这些更为现代的元素与老北欧风格融合在一起 [S1 L257]
+  [limit] 本章未给其教育与其他建筑；主场馆的形制未描述。
+  --- evd-martin-nyrop-001 [birth_death @ L257] 引文: 马丁·厄若普（Martin Nyrop, 1849—1921年）
+  --- evd-martin-nyrop-002 [occupation @ L257] 引文: 丹麦设计师
+  --- evd-martin-nyrop-003 [representative_works @ L257] 引文: 将铁和玻璃这些更为现代的元素与老北欧风格融合在一起
+
+########## skrivekugle (「写作球」) [work] ##########
+  [字段 title_original] “写作球”（Skrivekugle） [S1 L259]
+  [字段 creator] 由一位名为马林·汉森的牧师（H. J. R. Malling-Hansen, 1835—1890年）开发 [S1 L259]
+  [字段 year] 该产品的最早版本始于1870年 [S1 L259]
+  [字段 visual_features] 它与精确测量工具相类似，是用黄铜制造的，包含一堆有着凸起式字体的机械式插入杆 [S1 L259]
+  [字段 what_it_encodes] 通常被认为是最早的打字机 [S1 L259]
+  [limit] 图 11.13 图注系年 1878，与正文「最早版本 1870」不同指，图注不作取证；本章未给产量与售价。
+  --- evd-skrivekugle-001 [title_original @ L259] 引文: “写作球”（Skrivekugle）
+  --- evd-skrivekugle-002 [creator @ L259] 引文: 由一位名为马林·汉森的牧师（H. J. R. Malling-Hansen, 1835—1890年）开发
+  --- evd-skrivekugle-003 [year @ L259] 引文: 该产品的最早版本始于1870年
+  --- evd-skrivekugle-004 [visual_features @ L259] 引文: 它与精确测量工具相类似，是用黄铜制造的，包含一堆有着凸起式字体的机械式插入杆
+  --- evd-skrivekugle-005 [what_it_encodes @ L259] 引文: 通常被认为是最早的打字机
+
+########## malling-hansen (马林-汉森) [person] ##########
+  [字段 birth_death] 名为马林·汉森的牧师（H. J. R. Malling-Hansen, 1835—1890年） [S1 L259]
+  [字段 contribution_scope] 最初它是为了给失聪和失明的人用的，实际上则作为一件适用于所有人的办公室机器而广泛出口 [S1 L259]
+  [字段 representative_works] 写作球直到1910年时仍然在一些欧洲办公室中被使用 [S1 L259]
+  [limit] 原文以「名为马林·汉森的牧师」连写身份与生卒，`occupation` 字段不再单列（与生卒片段重叠），身份写入 desc；本章未给其教区。
+  --- evd-malling-hansen-001 [birth_death @ L259] 引文: 名为马林·汉森的牧师（H. J. R. Malling-Hansen, 1835—1890年）
+  --- evd-malling-hansen-002 [contribution_scope @ L259] 引文: 最初它是为了给失聪和失明的人用的，实际上则作为一件适用于所有人的办公室机器而广泛出口
+  --- evd-malling-hansen-003 [representative_works @ L259] 引文: 写作球直到1910年时仍然在一些欧洲办公室中被使用
+
+########## nassjo-chair-factory (奈舍制椅厂) [institution] ##########
+  [字段 official_name] 奈舍制椅厂（Nässjö Chair Factory） [S1 L269]
+  [字段 institution_type] 后来成为斯堪的纳维亚最大的纺锤背椅生产商 [S1 L269]
+  [字段 collections] 奈舍的产品以爱贝克斯椅（Ibex Chair）为名出口到了英国 [S1 L269]
+  [字段 active_period] 在 20 世纪中叶 [S1 L269]
+  [limit] `collections` 在此记产品与出口名；哈格夫斯制椅厂（Hagafors Chair Factory）仅一句，未单独立卡。
+  --- evd-nassjo-chair-factory-001 [official_name @ L269] 引文: 奈舍制椅厂（Nässjö Chair Factory）
+  --- evd-nassjo-chair-factory-002 [institution_type @ L269] 引文: 后来成为斯堪的纳维亚最大的纺锤背椅生产商
+  --- evd-nassjo-chair-factory-003 [collections @ L269] 引文: 奈舍的产品以爱贝克斯椅（Ibex Chair）为名出口到了英国
+  --- evd-nassjo-chair-factory-004 [active_period @ L269] 引文: 在 20 世纪中叶
+
+########## spindle-back-chair (伯奇伍德纺锤背椅) [work] ##########
+  [字段 title_original] 伯奇伍德纺锤背椅（birchwood spindle-back chair） [S1 L269]
+  [字段 creator] 开始以在英格兰和美国受欢迎的温莎椅为基础生产 [S1 L269]
+  [字段 visual_features] 有着鞍形座位的纺锤背椅因为简洁的形式成为后来斯堪的纳维亚家具的原型 [S1 L271]
+  [字段 what_it_encodes] 尽管吸收了最初的英国范例，然后以一种瑞典面貌重新出口到英格兰 [S1 L271]
+  [limit] 「被一些人认为是瑞典此类工厂中最古老的」一句指哈格夫斯厂，归属存疑，本卡不据此判定生产者；本章未给尺寸与产量。
+  --- evd-spindle-back-chair-001 [title_original @ L269] 引文: 伯奇伍德纺锤背椅（birchwood spindle-back chair）
+  --- evd-spindle-back-chair-002 [creator @ L269] 引文: 开始以在英格兰和美国受欢迎的温莎椅为基础生产
+  --- evd-spindle-back-chair-003 [visual_features @ L271] 引文: 有着鞍形座位的纺锤背椅因为简洁的形式成为后来斯堪的纳维亚家具的原型
+  --- evd-spindle-back-chair-004 [what_it_encodes @ L271] 引文: 尽管吸收了最初的英国范例，然后以一种瑞典面貌重新出口到英格兰
+
+########## fritz-hansen (弗里茨·汉森公司) [institution] ##########
+  [字段 official_name] 弗里茨·汉森的公司（Fritz Hansen & Co.） [S1 L271]
+  [字段 active_period] 该公司成立于1872年 [S1 L271]
+  [字段 institution_type] 在优先采用批量化生产的很少几个丹麦家具工厂中有一家 [S1 L271]
+  [字段 collections] 弗里茨·汉森公司与知名建筑师和设计师建立起了广泛的合作业务 [S1 L271]
+  [limit] `collections` 在此记合作与款式；本章未给合作建筑师名单与产量。
+  --- evd-fritz-hansen-001 [official_name @ L271] 引文: 弗里茨·汉森的公司（Fritz Hansen & Co.）
+  --- evd-fritz-hansen-002 [active_period @ L271] 引文: 该公司成立于1872年
+  --- evd-fritz-hansen-003 [institution_type @ L271] 引文: 在优先采用批量化生产的很少几个丹麦家具工厂中有一家
+  --- evd-fritz-hansen-004 [collections @ L271] 引文: 弗里茨·汉森公司与知名建筑师和设计师建立起了广泛的合作业务
+
+########## scandinavian-glass-industry (斯堪的纳维亚玻璃业扩张) [concept] ##########
+  [字段 thesis] 19世纪的后一半是一个玻璃器具工厂和陶瓷工厂在斯堪的纳维亚扩张的时期 [S1 L273]
+  [字段 context] 在中产阶级家庭中格外受欢迎的是玻璃器皿 [S1 L273]
+  [字段 evolution] 在19世纪下半叶，70家玻璃企业在瑞典成立，超过一半的公司是在该国东南部的斯莫兰省（Smaland） [S1 L273]
+  [字段 influence] 他们以工业流程的方式生产模压玻璃器，这满足了公众的日常需求 [S1 L273]
+  [字段 critique] 通过向铜或铸铁范里吹气的方式进行工业化玻璃成型的技术早在19世纪20年代就已经使用了 [S1 L273]
+  [limit] 瑞米瑞（Reijmyre）、哈德兰（Hadeland）、李塔拉（Iittala）、欧瑞诗（Orrefors）各只一句，除科斯塔外未单独立卡。
+  --- evd-scandinavian-glass-industry-001 [thesis @ L273] 引文: 19世纪的后一半是一个玻璃器具工厂和陶瓷工厂在斯堪的纳维亚扩张的时期
+  --- evd-scandinavian-glass-industry-002 [context @ L273] 引文: 在中产阶级家庭中格外受欢迎的是玻璃器皿
+  --- evd-scandinavian-glass-industry-003 [evolution @ L273] 引文: 在19世纪下半叶，70家玻璃企业在瑞典成立，超过一半的公司是在该国东南部的斯莫兰省（Smaland）
+  --- evd-scandinavian-glass-industry-004 [influence @ L273] 引文: 他们以工业流程的方式生产模压玻璃器，这满足了公众的日常需求
+  --- evd-scandinavian-glass-industry-005 [critique @ L273] 引文: 通过向铜或铸铁范里吹气的方式进行工业化玻璃成型的技术早在19世纪20年代就已经使用了
+
+########## kosta (科斯塔玻璃公司) [institution] ##########
+  [字段 official_name] 瑞典玻璃公司科斯塔（Kosta） [S1 L273]
+  [字段 active_period] 早在1838年 [S1 L273]
+  [字段 collections] 开始生产刻花玻璃，这种器型直到世纪末一直都占据着玻璃产品的主流 [S1 L273]
+  [字段 institution_type] 科斯塔是一家有着几百名雇员的大公司 [S1 L273]
+  [limit] `collections` 在此记产品类型；本章未给厂址与产量。
+  --- evd-kosta-001 [official_name @ L273] 引文: 瑞典玻璃公司科斯塔（Kosta）
+  --- evd-kosta-002 [active_period @ L273] 引文: 早在1838年
+  --- evd-kosta-003 [collections @ L273] 引文: 开始生产刻花玻璃，这种器型直到世纪末一直都占据着玻璃产品的主流
+  --- evd-kosta-004 [institution_type @ L273] 引文: 科斯塔是一家有着几百名雇员的大公司
+
+########## scandinavian-porcelain-industry (斯堪的纳维亚陶瓷业) [concept] ##########
+  [字段 thesis] 斯堪的纳维亚的早期瓷器厂罗斯兰厂（Rörstrand）1726年在斯德哥尔摩附近成立 [S1 L275]
+  [字段 context] 皇家瓷器厂（Den Kongelige Porcelaensfabrik）1775年成立于哥本哈根 [S1 L275]
+  [字段 influence] 它们是更广为人知的制造商法国的塞夫勒（Sèvres）和德国的梅森（Meissen）的竞争对手 [S1 L275]
+  [字段 evolution] 19世纪远远超过其创办时期的著名陶瓷厂有瑞典的古斯塔夫斯贝尔瓷器厂（Gustavsberg Porcelain Factory）和1853年成立于丹麦的宾-格兰达公司（Bing & Grøndahl） [S1 L275]
+  [limit] 罗斯兰与宾-格兰达未单独立卡；塞夫勒、梅森只作比较对象出现。
+  --- evd-scandinavian-porcelain-industry-001 [thesis @ L275] 引文: 斯堪的纳维亚的早期瓷器厂罗斯兰厂（Rörstrand）1726年在斯德哥尔摩附近成立
+  --- evd-scandinavian-porcelain-industry-002 [context @ L275] 引文: 皇家瓷器厂（Den Kongelige Porcelaensfabrik）1775年成立于哥本哈根
+  --- evd-scandinavian-porcelain-industry-003 [influence @ L275] 引文: 它们是更广为人知的制造商法国的塞夫勒（Sèvres）和德国的梅森（Meissen）的竞争对手
+  --- evd-scandinavian-porcelain-industry-004 [evolution @ L275] 引文: 19世纪远远超过其创办时期的著名陶瓷厂有瑞典的古斯塔夫斯贝尔瓷器厂（Gustavsberg Porcelain Factory）和1853年成立于丹麦的宾-格兰达公司（Bing & Grøndahl）
+
+########## gustavsberg (古斯塔夫斯贝尔瓷器厂) [institution] ##########
+  [字段 official_name] 古斯塔夫斯贝尔瓷器厂（Gustavsberg Porcelain Factory） [S1 L275]
+  [字段 active_period] 在1860年至1900年间获得快速发展 [S1 L275]
+  [字段 institution_type] 是瑞典最大的工业企业之一 [S1 L275]
+  [limit] 原文「900\~1,000名雇员」带转义符，照录；本章未给产品线与产量。
+  --- evd-gustavsberg-001 [official_name @ L275] 引文: 古斯塔夫斯贝尔瓷器厂（Gustavsberg Porcelain Factory）
+  --- evd-gustavsberg-002 [active_period @ L275] 引文: 在1860年至1900年间获得快速发展
+  --- evd-gustavsberg-003 [institution_type @ L275] 引文: 是瑞典最大的工业企业之一
+
+########## arabia (阿拉比瓷器厂) [institution] ##########
+  [字段 official_name] 阿拉比瓷器厂（Arabia） [S1 L275]
+  [字段 active_period] 于1874年成立 [S1 L275]
+  [字段 parent_institution] 作为罗斯兰子公司的 [S1 L275]
+  [字段 collections] 最初是作为俄罗斯市场的前哨 [S1 L275]
+  [limit] 图 11.14 图注系年 1902（赫尔辛基），图注不作取证；本章未给产量与设计师。
+  --- evd-arabia-001 [official_name @ L275] 引文: 阿拉比瓷器厂（Arabia）
+  --- evd-arabia-002 [active_period @ L275] 引文: 于1874年成立
+  --- evd-arabia-003 [parent_institution @ L275] 引文: 作为罗斯兰子公司的
+  --- evd-arabia-004 [collections @ L275] 引文: 最初是作为俄罗斯市场的前哨
+
+########## fiskars (菲斯卡厂) [institution] ##########
+  [字段 official_name] 菲斯卡厂（Fiskars） [S1 L277]
+  [字段 institution_type] 一家最初生产钉子、刀具、锄头、铁轮和其他铁制品的公司 [S1 L277]
+  [字段 active_period] 从19世纪30年代开始，菲斯卡开始扩展到其他领域 [S1 L277]
+  [字段 collections] 1832年，菲斯卡建起了芬兰第一家餐具厂，除刀具以外，还有餐叉和剪刀 [S1 L277]
+  [limit] `collections` 在此记产品线；本章未给厂址、雇工与蒸汽机型号。
+  --- evd-fiskars-001 [official_name @ L277] 引文: 菲斯卡厂（Fiskars）
+  --- evd-fiskars-002 [institution_type @ L277] 引文: 一家最初生产钉子、刀具、锄头、铁轮和其他铁制品的公司
+  --- evd-fiskars-003 [active_period @ L277] 引文: 从19世纪30年代开始，菲斯卡开始扩展到其他领域
+  --- evd-fiskars-004 [collections @ L277] 引文: 1832年，菲斯卡建起了芬兰第一家餐具厂，除刀具以外，还有餐叉和剪刀
+
+########## ericsson (爱立信公司) [institution] ##########
+  [字段 official_name] 爱立信公司 [S1 L283]
+  [字段 active_period] 1878年开始生产它自己的通讯设备 [S1 L283]
+  [字段 institution_type] 到19世纪90年代中期，爱立信公司有大约500名雇员 [S1 L285]
+  [字段 collections] 随着公司产品在本土市场的饱和，它在其他国家包括英国和俄罗斯也建立起工厂，还在拉丁美洲、南非和中国建立起早期影响 [S1 L285]
+  [limit] L291—L305 为英文广告传单书影，不作取证；「爱立信公司」在本章兼指企业与创始人，本卡只取企业。
+  --- evd-ericsson-001 [official_name @ L283] 引文: 爱立信公司
+  --- evd-ericsson-002 [active_period @ L283] 引文: 1878年开始生产它自己的通讯设备
+  --- evd-ericsson-003 [institution_type @ L285] 引文: 到19世纪90年代中期，爱立信公司有大约500名雇员
+  --- evd-ericsson-004 [collections @ L285] 引文: 随着公司产品在本土市场的饱和，它在其他国家包括英国和俄罗斯也建立起工厂，还在拉丁美洲、南非和中国建立起早期影响
+
+########## lars-magnus-ericsson (拉斯·马格纳斯·爱立信) [person] ##########
+  [字段 birth_death] 拉斯·马格纳斯·爱立信（Lars Magnus Ericsson, 1846—1926年） [S1 L283]
+  [字段 occupation] 爱立信是一位自力更生的设计师 [S1 L285]
+  [字段 contribution_scope] 他解决了电话机的技术和形式两方面的问题 [S1 L285]
+  [字段 representative_works] 他改进了美国贝尔公司和德国西门子-哈尔斯克公司（Siemens & Halske）的电话机，生产出有着高标准处理方式和华丽装饰设计的样机 [S1 L283]
+  [limit] 图 11.15 为 1893 年广告传单，图注不作取证；「自力更生」为本章措辞，不作学历推断。
+  --- evd-lars-magnus-ericsson-001 [birth_death @ L283] 引文: 拉斯·马格纳斯·爱立信（Lars Magnus Ericsson, 1846—1926年）
+  --- evd-lars-magnus-ericsson-002 [occupation @ L285] 引文: 爱立信是一位自力更生的设计师
+  --- evd-lars-magnus-ericsson-003 [contribution_scope @ L285] 引文: 他解决了电话机的技术和形式两方面的问题
+  --- evd-lars-magnus-ericsson-004 [representative_works @ L283] 引文: 他改进了美国贝尔公司和德国西门子-哈尔斯克公司（Siemens & Halske）的电话机，生产出有着高标准处理方式和华丽装饰设计的样机
+
+########## ericsson-telephone-design (爱立信电话机的形式与标准) [concept] ##########
+  [字段 thesis] 该设计将他的电话与其竞争者区分开来 [S1 L283]
+  [字段 context] 事实上，爱立信的设计被其他公司高度模仿 [S1 L283]
+  [字段 constitutive_terms] 一些样机的外壳就是以民间艺术的形式进行装饰 [S1 L285]
+  [字段 evolution] 然而将接收器与发射机以单体方式结合起来的设想并不是他的发明 [S1 L283]
+  [字段 influence] 他的标准取代了那些被他的外国竞争者所认为的必要标准，他们逐渐被迫改进产品以与他进行竞争 [S1 L285]
+  [limit] 本章未给机型编号与专利；交换机与自动交换机的贡献见 L283 末句，未入字段。
+  --- evd-ericsson-telephone-design-001 [thesis @ L283] 引文: 该设计将他的电话与其竞争者区分开来
+  --- evd-ericsson-telephone-design-002 [context @ L283] 引文: 事实上，爱立信的设计被其他公司高度模仿
+  --- evd-ericsson-telephone-design-003 [constitutive_terms @ L285] 引文: 一些样机的外壳就是以民间艺术的形式进行装饰
+  --- evd-ericsson-telephone-design-004 [evolution @ L283] 引文: 然而将接收器与发射机以单体方式结合起来的设想并不是他的发明
+  --- evd-ericsson-telephone-design-005 [influence @ L285] 引文: 他的标准取代了那些被他的外国竞争者所认为的必要标准，他们逐渐被迫改进产品以与他进行竞争
+
+########## scandinavian-craft-workshops (斯堪的纳维亚的手工艺工厂) [concept] ##########
+  [字段 thesis] 斯堪的纳维亚在19世纪最为人所知的是它的手工艺工厂 [S1 L283]
+  [字段 context] 瑞典人拉斯·马格纳斯·爱立信（Lars Magnus Ericsson, 1846—1926年）还是创造了一种有着更多“技术-逻辑”模式的通讯产品生产方式 [S1 L283]
+  [字段 critique] 爱立信不像其他一些人那样，在一种全身心致力于机器动力制造的发展文化中工作 [S1 L287]
+  [limit] 「技术-逻辑」为本章自造提法，照录；本卡与爱立信两卡的分工是「行业常态／个案」。
+  --- evd-scandinavian-craft-workshops-001 [thesis @ L283] 引文: 斯堪的纳维亚在19世纪最为人所知的是它的手工艺工厂
+  --- evd-scandinavian-craft-workshops-002 [context @ L283] 引文: 瑞典人拉斯·马格纳斯·爱立信（Lars Magnus Ericsson, 1846—1926年）还是创造了一种有着更多“技术-逻辑”模式的通讯产品生产方式
+  --- evd-scandinavian-craft-workshops-003 [critique @ L287] 引文: 爱立信不像其他一些人那样，在一种全身心致力于机器动力制造的发展文化中工作
+
+########## greek-war-of-independence (希腊独立战争) [event] ##########
+  [字段 date] 1821年 [S1 L314]
+  [字段 participants] 它是由“友谊社”（Philiki Etaireía）所策动的 [S1 L314]
+  [字段 result] 一场独立战争开始了 [S1 L314]
+  [limit] 三任宪法与首任总统被刺在本章只作一句带过，总统爱奥尼斯·卡伯吉斯蒂亚斯未单独立卡；本章未给战事经过与列强干预。
+  --- evd-greek-war-of-independence-001 [date @ L314] 引文: 1821年
+  --- evd-greek-war-of-independence-002 [participants @ L314] 引文: 它是由“友谊社”（Philiki Etaireía）所策动的
+  --- evd-greek-war-of-independence-003 [result @ L314] 引文: 一场独立战争开始了
+
+########## philiki-etaireia (友谊社) [institution] ##########
+  [字段 official_name] “友谊社”（Philiki Etaireía） [S1 L314]
+  [字段 institution_type] 该组织由一群希腊人创建 [S1 L314]
+  [字段 active_period] 以协调反抗土耳其的武装起义 [S1 L314]
+  [limit] 本章未给成立年、地点与成员；「友谊社」为通行汉译，原文音写作 Philiki Etaireía。
+  --- evd-philiki-etaireia-001 [official_name @ L314] 引文: “友谊社”（Philiki Etaireía）
+  --- evd-philiki-etaireia-002 [institution_type @ L314] 引文: 该组织由一群希腊人创建
+  --- evd-philiki-etaireia-003 [active_period @ L314] 引文: 以协调反抗土耳其的武装起义
+
+########## greek-constitution-1844 (1844 年政变与宪法) [event] ##########
+  [字段 date] 1844年的一场军事政变 [S1 L316]
+  [字段 result] 迫使奥森制定了一部宪法 [S1 L316]
+  [字段 critique] 尽管女性没有被允许选举 [S1 L316]
+  [limit] 本章未给宪法条文与选举资格细则；「相对自由」为本章判断。
+  --- evd-greek-constitution-1844-001 [date @ L316] 引文: 1844年的一场军事政变
+  --- evd-greek-constitution-1844-002 [result @ L316] 引文: 迫使奥森制定了一部宪法
+  --- evd-greek-constitution-1844-003 [critique @ L316] 引文: 尽管女性没有被允许选举
+
+########## bavarokratia (「巴伐利亚统治」) [concept] ##########
+  [字段 thesis] 这个被称作“巴伐利亚统治”（Bavarokratia）的时期很困难 [S1 L316]
+  [字段 context] 作为代替奥森统治的摄政者们引入了欧洲的统治和教育模式 [S1 L316]
+  [字段 critique] 但他们对希腊本土的状况几乎没怎么注意 [S1 L316]
+  [limit] 本章未给摄政团名单与年限；「很困难」为本章评断。
+  --- evd-bavarokratia-001 [thesis @ L316] 引文: 这个被称作“巴伐利亚统治”（Bavarokratia）的时期很困难
+  --- evd-bavarokratia-002 [context @ L316] 引文: 作为代替奥森统治的摄政者们引入了欧洲的统治和教育模式
+  --- evd-bavarokratia-003 [critique @ L316] 引文: 但他们对希腊本土的状况几乎没怎么注意
+
+########## otto-of-bavaria (奥托（奥森国王）) [person] ##########
+  [字段 occupation] 他在希腊被称作奥森国王（King Othon） [S1 L316]
+  [字段 associated_institutions] 这些列强决定，希腊应该成为一个君主政体国家 [S1 L316]
+  [字段 contribution_scope] 作为代替奥森统治的摄政者们 [S1 L316]
+  [limit] 本章未给其生卒年与退位；父王路德维希只随此句出现。
+  --- evd-otto-of-bavaria-001 [occupation @ L316] 引文: 他在希腊被称作奥森国王（King Othon）
+  --- evd-otto-of-bavaria-002 [associated_institutions @ L316] 引文: 这些列强决定，希腊应该成为一个君主政体国家
+  --- evd-otto-of-bavaria-003 [contribution_scope @ L316] 引文: 作为代替奥森统治的摄政者们
+
+########## megali-idea (「高见」（Megali Idéa）) [term] ##########
+  [字段 term_original] 他的高见（Megali Idéa） [S1 L318]
+  [字段 definition] 将在一个州的范围内合并所有领域 [S1 L318]
+  [字段 scope_note] 这将通过一个包含军事手段和一项范围广泛的文化宣传项目，来实现对那些仍然处在奥斯曼帝国统治下的广大希腊人灌输一种身份认同的目的 [S1 L318]
+  [limit] 本章未用「大希腊主义」等后世术语，本卡照录「高见」；「中东地区」为原文措辞，不作地理修正。
+  --- evd-megali-idea-001 [term_original @ L318] 引文: 他的高见（Megali Idéa）
+  --- evd-megali-idea-002 [definition @ L318] 引文: 将在一个州的范围内合并所有领域
+  --- evd-megali-idea-003 [scope_note @ L318] 引文: 这将通过一个包含军事手段和一项范围广泛的文化宣传项目，来实现对那些仍然处在奥斯曼帝国统治下的广大希腊人灌输一种身份认同的目的
+
+########## ioannis-kolettis (伊奥尼斯·科勒提斯) [person] ##########
+  [字段 occupation] 总理 [S1 L318]
+  [字段 contribution_scope] 公布了他的高见（Megali Idéa） [S1 L318]
+  [字段 associated_institutions] 在1844年宪法之前的辩论期间 [S1 L318]
+  [limit] 本章未给其生卒年与党属；`associated_institutions` 在此记其所处的宪政场合，非机构隶属。
+  --- evd-ioannis-kolettis-001 [occupation @ L318] 引文: 总理
+  --- evd-ioannis-kolettis-002 [contribution_scope @ L318] 引文: 公布了他的高见（Megali Idéa）
+  --- evd-ioannis-kolettis-003 [associated_institutions @ L318] 引文: 在1844年宪法之前的辩论期间
+
+########## greek-party-politics (希腊的两党格局) [concept] ##########
+  [字段 thesis] 这两个政党相当不同 [S1 L320]
+  [字段 context] 一方支持现代化和西方化，另一方试图保持传统的权力结构 [S1 L320]
+  [字段 critique] 但因为许多原因限制，在他1895年从政坛退休前没能获得多少成功 [S1 L320]
+  [limit] 本章未给两党名称、社会基础与选举结果。
+  --- evd-greek-party-politics-001 [thesis @ L320] 引文: 这两个政党相当不同
+  --- evd-greek-party-politics-002 [context @ L320] 引文: 一方支持现代化和西方化，另一方试图保持传统的权力结构
+  --- evd-greek-party-politics-003 [critique @ L320] 引文: 但因为许多原因限制，在他1895年从政坛退休前没能获得多少成功
+
+########## kharilaos-trikoupis (卡里拉斯·特科皮斯) [person] ##########
+  [字段 occupation] 以卡里拉斯·特科皮斯（Kharilaos Trikoúpis）为党首 [S1 L320]
+  [字段 associated_institutions] 现代化政党 [S1 L320]
+  [字段 contribution_scope] 他不管来自反对党的阻力，试图广泛地促进民族经济和工业化发展 [S1 L320]
+  [limit] 本章未给其生卒年与任期；「没能获得多少成功」为本章判断。
+  --- evd-kharilaos-trikoupis-001 [occupation @ L320] 引文: 以卡里拉斯·特科皮斯（Kharilaos Trikoúpis）为党首
+  --- evd-kharilaos-trikoupis-002 [associated_institutions @ L320] 引文: 现代化政党
+  --- evd-kharilaos-trikoupis-003 [contribution_scope @ L320] 引文: 他不管来自反对党的阻力，试图广泛地促进民族经济和工业化发展
+
+########## greek-bankruptcy-1893 (1893 年希腊国家破产) [event] ##########
+  [字段 date] 1893年的国家破产 [S1 L320]
+  [字段 result] 促使许多希腊人移民国外 [S1 L320]
+  [字段 critique] 在这种大批逃离结束之前，大约六分之一的人口，大部分是男性，已经离开这个国家 [S1 L320]
+  [limit] 本章未给债务规模、债权国与移民去向；「六分之一」为本章约数。
+  --- evd-greek-bankruptcy-1893-001 [date @ L320] 引文: 1893年的国家破产
+  --- evd-greek-bankruptcy-1893-002 [result @ L320] 引文: 促使许多希腊人移民国外
+  --- evd-greek-bankruptcy-1893-003 [critique @ L320] 引文: 在这种大批逃离结束之前，大约六分之一的人口，大部分是男性，已经离开这个国家
+
+########## greek-industrial-late-start (希腊工业化的迟到) [concept] ##########
+  [字段 thesis] 希腊工业直到19世纪60年代后期才开始起飞 [S1 L324]
+  [字段 context] 在此之前，并没有工业化或者即使是原始的工业化 [S1 L324]
+  [字段 critique] 在整个19世纪，希腊是一个农业占优势的国家 [S1 L324]
+  [字段 evolution] 富有的商人及地主与没有什么工具从事农业劳动的人之间分化非常极端 [S1 L324]
+  [limit] 阿特密斯·雅格（Artemis Yagou）在本章三处被引，其著作见参考文献，未单独立卡；「起飞」的产值依据本章未给。
+  --- evd-greek-industrial-late-start-001 [thesis @ L324] 引文: 希腊工业直到19世纪60年代后期才开始起飞
+  --- evd-greek-industrial-late-start-002 [context @ L324] 引文: 在此之前，并没有工业化或者即使是原始的工业化
+  --- evd-greek-industrial-late-start-003 [critique @ L324] 引文: 在整个19世纪，希腊是一个农业占优势的国家
+  --- evd-greek-industrial-late-start-004 [evolution @ L324] 引文: 富有的商人及地主与没有什么工具从事农业劳动的人之间分化非常极端
+
+########## greek-shipping-and-shipbuilding (希腊的航运与造船) [concept] ##########
+  [字段 thesis] 一个例外是希腊高超的造船技艺，这是一项追溯到上古时期的技艺 [S1 L326]
+  [字段 context] 从1492年拜占庭帝国的没落到1821年的独立战争，希腊水手活跃在整个欧洲 [S1 L326]
+  [字段 influence] 虽然许多水手是在外国船舶上工作，但希腊的航运公司通过从其他国家船坞购买和自己建造的船舶变得强大起来 [S1 L326]
+  [limit] L326 末句「到19世纪开始时」为跨页断句，不与 L328 拼接；本章未给船队吨位与船型。
+  --- evd-greek-shipping-and-shipbuilding-001 [thesis @ L326] 引文: 一个例外是希腊高超的造船技艺，这是一项追溯到上古时期的技艺
+  --- evd-greek-shipping-and-shipbuilding-002 [context @ L326] 引文: 从1492年拜占庭帝国的没落到1821年的独立战争，希腊水手活跃在整个欧洲
+  --- evd-greek-shipping-and-shipbuilding-003 [influence @ L326] 引文: 虽然许多水手是在外国船舶上工作，但希腊的航运公司通过从其他国家船坞购买和自己建造的船舶变得强大起来
+
+########## athens-school-of-arts (雅典艺术学院) [institution] ##########
+  [字段 official_name] 一个艺术学院在雅典建立起来 [S1 L328]
+  [字段 active_period] 早在 1837 年，在奥森的第一统治时期 [S1 L328]
+  [字段 institution_type] 该学院有三个系：非全日制学生的工艺系、全日制学生的工业技艺系教授冶金、木工、钟表制作和其他方面的课程；一个全日制美术系教授绘画、雕塑和建筑 [S1 L328]
+  [字段 collections] 包括聘请法国曾经跟随画家安格尔学习的艺术家执教油画方面课程 [S1 L328]
+  [limit] `collections` 在此记师资与课程；本章未给校舍、学制与教师姓名（安格尔的学生未具名）。
+  --- evd-athens-school-of-arts-001 [official_name @ L328] 引文: 一个艺术学院在雅典建立起来
+  --- evd-athens-school-of-arts-002 [active_period @ L328] 引文: 早在 1837 年，在奥森的第一统治时期
+  --- evd-athens-school-of-arts-003 [institution_type @ L328] 引文: 该学院有三个系：非全日制学生的工艺系、全日制学生的工业技艺系教授冶金、木工、钟表制作和其他方面的课程；一个全日制美术系教授绘画、雕塑和建筑
+  --- evd-athens-school-of-arts-004 [collections @ L328] 引文: 包括聘请法国曾经跟随画家安格尔学习的艺术家执教油画方面课程
+
+########## greek-pavilion-1851 (1851 年水晶宫希腊馆) [event] ##########
+  [字段 date] 1851年伦敦水晶宫展览中的希腊场馆（Greek Pavilion） [S1 L330]
+  [字段 participants] 在希腊馆里，如阿特密斯·雅格所指出的，突出的是原材料和手工艺产品 [S1 L330]
+  [字段 result] 该教会木雕获得一枚金牌 [S1 L330]
+  [limit] 「第二件」指相对于艺术学院而言，第一件见 L328；本章未给场馆面积与展品数。
+  --- evd-greek-pavilion-1851-001 [date @ L330] 引文: 1851年伦敦水晶宫展览中的希腊场馆（Greek Pavilion）
+  --- evd-greek-pavilion-1851-002 [participants @ L330] 引文: 在希腊馆里，如阿特密斯·雅格所指出的，突出的是原材料和手工艺产品
+  --- evd-greek-pavilion-1851-003 [result @ L330] 引文: 该教会木雕获得一枚金牌
+
+########## agathangelos (阿加森格罗斯) [person] ##########
+  [字段 occupation] 艺术学院教授 [S1 L330]
+  [字段 birth_death] 莱沃伦德·阿加森格罗斯（Reverend Agathangelos，生卒年不详） [S1 L330]
+  [字段 contribution_scope] 所做的教会木雕和另一位宗教人士的十字架雕刻 [S1 L330]
+  [limit] 「生卒年不详」照录；另一位宗教人士未具名。
+  --- evd-agathangelos-001 [occupation @ L330] 引文: 艺术学院教授
+  --- evd-agathangelos-002 [birth_death @ L330] 引文: 莱沃伦德·阿加森格罗斯（Reverend Agathangelos，生卒年不详）
+  --- evd-agathangelos-003 [contribution_scope @ L330] 引文: 所做的教会木雕和另一位宗教人士的十字架雕刻
+
+########## greek-craft-criticism-1851 (对希腊馆的两难评价) [concept] ##########
+  [字段 thesis] 批评家们忍不住对希腊光荣的古典历史与希腊馆中所展出的贫乏农业产品和民间手工艺进行比较 [S1 L332]
+  [字段 context] 无论如何，希腊确实超群的是他们有着丰富刺绣的传统男性服装 [S1 L332]
+  [字段 evolution] 审查委员对服装的工艺产生很深印象，他们把这与生产这些服装的艺术学院的教育质量联系起来 [S1 L332]
+  [字段 critique] 然而，博览会中失望的批评家没能认识到独立战争之后的希腊政治形式是如何的困难，又有多少精力被政治而不是经济事务所消耗 [S1 L332]
+  [字段 influence] 他们看起来也注意不到希腊在海运和造船方面的高超技艺，这些显然是没有在展览中予以展示 [S1 L332]
+  [limit] 本章未具名批评家与审查委员；「光荣的古典历史」为本章转述批评家的措辞。
+  --- evd-greek-craft-criticism-1851-001 [thesis @ L332] 引文: 批评家们忍不住对希腊光荣的古典历史与希腊馆中所展出的贫乏农业产品和民间手工艺进行比较
+  --- evd-greek-craft-criticism-1851-002 [context @ L332] 引文: 无论如何，希腊确实超群的是他们有着丰富刺绣的传统男性服装
+  --- evd-greek-craft-criticism-1851-003 [evolution @ L332] 引文: 审查委员对服装的工艺产生很深印象，他们把这与生产这些服装的艺术学院的教育质量联系起来
+  --- evd-greek-craft-criticism-1851-004 [critique @ L332] 引文: 然而，博览会中失望的批评家没能认识到独立战争之后的希腊政治形式是如何的困难，又有多少精力被政治而不是经济事务所消耗
+  --- evd-greek-craft-criticism-1851-005 [influence @ L332] 引文: 他们看起来也注意不到希腊在海运和造船方面的高超技艺，这些显然是没有在展览中予以展示
+
+########## exhibition-catalogue-as-teaching (展品目录作为教学材料) [concept] ##########
+  [字段 context] 在水晶宫博览会之后 [S1 L334]
+  [字段 thesis] 英国政府送给艺术学院一份多卷本展品目录，这使教师和学生都能熟悉世界上正在生产的各种工业产品 [S1 L334]
+  [字段 influence] 实际上，目录中工业产品的图片经常被当作学校木版画的表现对象 [S1 L334]
+  [limit] 本章未给目录的卷数、编者与赠予年份；「常被当作」为本章措辞。
+  --- evd-exhibition-catalogue-as-teaching-001 [context @ L334] 引文: 在水晶宫博览会之后
+  --- evd-exhibition-catalogue-as-teaching-002 [thesis @ L334] 引文: 英国政府送给艺术学院一份多卷本展品目录，这使教师和学生都能熟悉世界上正在生产的各种工业产品
+  --- evd-exhibition-catalogue-as-teaching-003 [influence @ L334] 引文: 实际上，目录中工业产品的图片经常被当作学校木版画的表现对象
+
+########## olympia-national-exhibition (奥林匹亚国家展览) [event] ##########
+  [字段 date] 第一届是1859年在雅典 [S1 L336]
+  [字段 cause] 该展览是为了推销希腊本国的工业、农业以及畜牧业产品 [S1 L336]
+  [字段 evolution] 随后直到1888年举办了另外四次 [S1 L336]
+  [字段 critique] 尽管这个国家展最初是想办成年度展的 [S1 L336]
+  [字段 result] 确认希腊能够在欧洲国家找到一个自己的位置 [S1 L336]
+  [limit] 「不定时的成果」原句指在伦敦参展的另一结果，本卡按语义归入 result，照录其措辞；本章未给展场与参观数。
+  --- evd-olympia-national-exhibition-001 [date @ L336] 引文: 第一届是1859年在雅典
+  --- evd-olympia-national-exhibition-002 [cause @ L336] 引文: 该展览是为了推销希腊本国的工业、农业以及畜牧业产品
+  --- evd-olympia-national-exhibition-003 [evolution @ L336] 引文: 随后直到1888年举办了另外四次
+  --- evd-olympia-national-exhibition-004 [critique @ L336] 引文: 尽管这个国家展最初是想办成年度展的
+  --- evd-olympia-national-exhibition-005 [result @ L336] 引文: 确认希腊能够在欧洲国家找到一个自己的位置
+
+########## greek-type-design (希腊字体的设计史) [concept] ##########
+  [字段 thesis] 大量希腊字体是在15世纪到20世纪之间所设计的，但希腊自己几乎没有生产出什么字体 [S1 L340]
+  [字段 context] 设计这些字体的最初动力是出版希腊古典文本 [S1 L340]
+  [字段 evolution] 这需要几种奥尔都斯·马努迪尔乌斯（Aldus Manutius）在15世纪和16世纪早期所出版的书籍中所引入的希腊字体 [S1 L340]
+  [字段 critique] 让字体更为成功的主要障碍是复杂的连体字母，这个问题在后来的设计中才设法得以解决 [S1 L340]
+  [limit] 本章未给字体谱系图与各体尺寸；「后来」未指明年份。
+  --- evd-greek-type-design-001 [thesis @ L340] 引文: 大量希腊字体是在15世纪到20世纪之间所设计的，但希腊自己几乎没有生产出什么字体
+  --- evd-greek-type-design-002 [context @ L340] 引文: 设计这些字体的最初动力是出版希腊古典文本
+  --- evd-greek-type-design-003 [evolution @ L340] 引文: 这需要几种奥尔都斯·马努迪尔乌斯（Aldus Manutius）在15世纪和16世纪早期所出版的书籍中所引入的希腊字体
+  --- evd-greek-type-design-004 [critique @ L340] 引文: 让字体更为成功的主要障碍是复杂的连体字母，这个问题在后来的设计中才设法得以解决
+
+########## aldus-manutius (奥尔都斯·马努迪尔乌斯) [person] ##########
+  [字段 contribution_scope] 奥尔都斯是以一位希腊抄书吏伊曼纽尔·罗斯塔特斯（Immanuel Rheostats）的手迹为基础进行设计的 [S1 L340]
+  [字段 critique] 但他复制罗斯塔特斯手迹的尝试没有变成一种成功的字体 [S1 L340]
+  [字段 associated_institutions] 在15世纪和16世纪早期所出版的书籍中所引入的希腊字体 [S1 L340]
+  [limit] 抄书吏名原文作 Immanuel Rheostats（疑为 Rhosaites 的误排），照录；本章未给其生卒年与印所名。
+  --- evd-aldus-manutius-001 [contribution_scope @ L340] 引文: 奥尔都斯是以一位希腊抄书吏伊曼纽尔·罗斯塔特斯（Immanuel Rheostats）的手迹为基础进行设计的
+  --- evd-aldus-manutius-002 [critique @ L340] 引文: 但他复制罗斯塔特斯手迹的尝试没有变成一种成功的字体
+  --- evd-aldus-manutius-003 [associated_institutions @ L340] 引文: 在15世纪和16世纪早期所出版的书籍中所引入的希腊字体
+
+########## claude-garamond (克洛德·加拉蒙) [person] ##########
+  [字段 contribution_scope] 克洛德·加拉蒙（Claude Garamond）以另外一位希腊书吏的手迹为基础进行设计，于16世纪40年代刻出了一种三个尺寸的希腊字体 [S1 L340]
+  [字段 influence] 加拉蒙字体主导着希腊字体设计，一直延续到18世纪 [S1 L340]
+  [字段 context] 追随着这种阿尔丁（Aldine）字体的精神 [S1 L340]
+  [limit] 本章未给其生卒年与活字材质；「另一位希腊书吏」未具名。
+  --- evd-claude-garamond-001 [contribution_scope @ L340] 引文: 克洛德·加拉蒙（Claude Garamond）以另外一位希腊书吏的手迹为基础进行设计，于16世纪40年代刻出了一种三个尺寸的希腊字体
+  --- evd-claude-garamond-002 [influence @ L340] 引文: 加拉蒙字体主导着希腊字体设计，一直延续到18世纪
+  --- evd-claude-garamond-003 [context @ L340] 引文: 追随着这种阿尔丁（Aldine）字体的精神
+
+########## firmin-didot (阿姆布罗伊斯·费曼·迪多特) [person] ##########
+  [字段 contribution_scope] 阿姆布罗伊斯·费曼·迪多特（Ambroise Firmin Didot）参与设计了希腊字体 [S1 L342]
+  [字段 representative_works] 但迪多特完成于1805年的字体在至少一个世纪里成为希腊使用最为广泛的字体 [S1 L342]
+  [字段 occupation] 迪多特对希腊有着很深的热爱，训练了一名希腊印刷工，将他的第一批印刷机之一捐献给了独立战争之后的希腊供其使用 [S1 L342]
+  [limit] 巴斯克维尔与波多尼只随此句列名，未单独立卡；「第一批印刷机之一」的数量未说明。
+  --- evd-firmin-didot-001 [contribution_scope @ L342] 引文: 阿姆布罗伊斯·费曼·迪多特（Ambroise Firmin Didot）参与设计了希腊字体
+  --- evd-firmin-didot-002 [representative_works @ L342] 引文: 但迪多特完成于1805年的字体在至少一个世纪里成为希腊使用最为广泛的字体
+  --- evd-firmin-didot-003 [occupation @ L342] 引文: 迪多特对希腊有着很深的热爱，训练了一名希腊印刷工，将他的第一批印刷机之一捐献给了独立战争之后的希腊供其使用
+
+########## didot-greek-type (迪多特的希腊字体) [work] ##########
+  [字段 title_original] 迪多特的希腊字体 [S1 L342]
+  [字段 visual_features] 传达出一种结实、开阔的感觉 [S1 L342]
+  [字段 what_it_encodes] 它是手写体特征和后来的现代希腊体理性主义特征的中和（图11.16） [S1 L342]
+  [limit] 图 11.16 为字体样张（L348—L356 为希腊文校勘书影），书影不作取证；「结实、开阔」为列奥尼达的评语，本章转述。
+  --- evd-didot-greek-type-001 [title_original @ L342] 引文: 迪多特的希腊字体
+  --- evd-didot-greek-type-002 [visual_features @ L342] 引文: 传达出一种结实、开阔的感觉
+  --- evd-didot-greek-type-003 [what_it_encodes @ L342] 引文: 它是手写体特征和后来的现代希腊体理性主义特征的中和（图11.16）
+
+########## greek-printing-systematisation (希腊的系统化印刷) [concept] ##########
+  [字段 thesis] 系统化印刷直到独立战争时才在希腊开始采用 [S1 L344]
+  [字段 context] 第一份希腊文报纸《新闻》（Ephemeris）出现于1790年 [S1 L344]
+  [字段 critique] 尽管它出版于维也纳而不是多数希腊人生活的奥斯曼帝国 [S1 L344]
+  [limit] 本章未给希腊本土第一台印刷机的年份；「系统化」指成体系的印刷业，非单台机器。
+  --- evd-greek-printing-systematisation-001 [thesis @ L344] 引文: 系统化印刷直到独立战争时才在希腊开始采用
+  --- evd-greek-printing-systematisation-002 [context @ L344] 引文: 第一份希腊文报纸《新闻》（Ephemeris）出现于1790年
+  --- evd-greek-printing-systematisation-003 [critique @ L344] 引文: 尽管它出版于维也纳而不是多数希腊人生活的奥斯曼帝国
+
+########## ephemeris (《新闻》) [publication] ##########
+  [字段 title_original] 《新闻》（Ephemeris） [S1 L344]
+  [字段 publication_year] 出现于1790年 [S1 L344]
+  [字段 bibliographic_boundary] 出版于维也纳 [S1 L344]
+  [limit] 本章未给刊期、编者与发行量；「第一份」指希腊文报纸。
+  --- evd-ephemeris-001 [title_original @ L344] 引文: 《新闻》（Ephemeris）
+  --- evd-ephemeris-002 [publication_year @ L344] 引文: 出现于1790年
+  --- evd-ephemeris-003 [bibliographic_boundary @ L344] 引文: 出版于维也纳
+
+########## hermes-the-scholar (《学者赫尔墨斯》) [publication] ##########
+  [字段 title_original] 《学者赫尔墨斯》（Hermes the Scholar） [S1 L344]
+  [字段 bibliographic_boundary] 同样在国外印刷的是文艺杂志 [S1 L344]
+  [字段 contents] 它表达了希腊启蒙运动（Greek Enlightenment）的思想 [S1 L344]
+  [limit] 本章未给出版地、年份与编者；「在国外」承上句指维也纳。
+  --- evd-hermes-the-scholar-001 [title_original @ L344] 引文: 《学者赫尔墨斯》（Hermes the Scholar）
+  --- evd-hermes-the-scholar-002 [bibliographic_boundary @ L344] 引文: 同样在国外印刷的是文艺杂志
+  --- evd-hermes-the-scholar-003 [contents @ L344] 引文: 它表达了希腊启蒙运动（Greek Enlightenment）的思想
+
+########## greek-enlightenment (希腊启蒙运动) [concept] ##########
+  [字段 thesis] 该运动试图将欧洲启蒙运动的价值观和理想转译到希腊世界中 [S1 L344]
+  [字段 influence] 许多在欧洲国家的大学中学习的希腊年轻人返回国家后，在推动启蒙运动价值观的过程中发挥了积极作用 [S1 L344]
+  [字段 context] 他们的努力促使了大量报纸在独立战争后开始出现在这个新国家中 [S1 L346]
+  [limit] 本章未给该运动的刊物、人物与年代；与「复兴运动」（Risorgimento）不是同一事。
+  --- evd-greek-enlightenment-001 [thesis @ L344] 引文: 该运动试图将欧洲启蒙运动的价值观和理想转译到希腊世界中
+  --- evd-greek-enlightenment-002 [influence @ L344] 引文: 许多在欧洲国家的大学中学习的希腊年轻人返回国家后，在推动启蒙运动价值观的过程中发挥了积极作用
+  --- evd-greek-enlightenment-003 [context @ L346] 引文: 他们的努力促使了大量报纸在独立战争后开始出现在这个新国家中
+
+########## salpinx-hellenike (《希腊号角》) [publication] ##########
+  [字段 title_original] 《希腊号角》 [S1 L346]
+  [字段 publication_year] 首次发行于1821年 [S1 L364]
+  [字段 bibliographic_boundary] （Salpinx Hellenike） [S1 L364]
+  [limit] 报名 L346 只给汉译，L364 给拉丁转写作 Salpinx Hellenike，两处断行（L346 末／L364 首），按不拼接规则分取；本章未给刊期与编者。
+  --- evd-salpinx-hellenike-001 [title_original @ L346] 引文: 《希腊号角》
+  --- evd-salpinx-hellenike-002 [publication_year @ L364] 引文: 首次发行于1821年
+  --- evd-salpinx-hellenike-003 [bibliographic_boundary @ L364] 引文: （Salpinx Hellenike）
+
+########## hellenikos-tachydromos (《希腊邮报》) [publication] ##########
+  [字段 title_original] 《希腊邮报》（Hellenikos Tachydromos） [S1 L364]
+  [字段 publication_year] 起初在1836年是一周两期 [S1 L364]
+  [字段 contents] 包含一些最早的报纸广告 [S1 L364]
+  [limit] 本章未给出版地与存续年；「一些最早的」照录。
+  --- evd-hellenikos-tachydromos-001 [title_original @ L364] 引文: 《希腊邮报》（Hellenikos Tachydromos）
+  --- evd-hellenikos-tachydromos-002 [publication_year @ L364] 引文: 起初在1836年是一周两期
+  --- evd-hellenikos-tachydromos-003 [contents @ L364] 引文: 包含一些最早的报纸广告
+
+########## greek-newspaper-advertising (希腊报纸广告的形态) [concept] ##########
+  [字段 thesis] 如同玛利亚·尼古拉斯（Maria Nicholas）所展示出来的，这些广告的设计受流行的维多利亚风格的影响 [S1 L364]
+  [字段 critique] 尽管他们在尝试装饰时起初是很温和的 [S1 L364]
+  [字段 evolution] 大部分广告只是方块形的文字稿件 [S1 L364]
+  [字段 influence] 虽然从19世纪40年代开始，一些广告出现了边界和不同画家的装饰 [S1 L364]
+  [limit] 玛利亚·尼古拉斯（Maria Nicholas）的硕士论文见参考文献，未单独立卡；本章未给广告尺寸与客户构成。
+  --- evd-greek-newspaper-advertising-001 [thesis @ L364] 引文: 如同玛利亚·尼古拉斯（Maria Nicholas）所展示出来的，这些广告的设计受流行的维多利亚风格的影响
+  --- evd-greek-newspaper-advertising-002 [critique @ L364] 引文: 尽管他们在尝试装饰时起初是很温和的
+  --- evd-greek-newspaper-advertising-003 [evolution @ L364] 引文: 大部分广告只是方块形的文字稿件
+  --- evd-greek-newspaper-advertising-004 [influence @ L364] 引文: 虽然从19世纪40年代开始，一些广告出现了边界和不同画家的装饰
+
+########## fix-beer (菲克斯啤酒) [work] ##########
+  [字段 title_original] 菲克斯啤酒（Fix Beer） [S1 L364]
+  [字段 creator] 一种由一位巴伐利亚人所制造的啤酒，他在奥森国王到来时进入了希腊 [S1 L364]
+  [字段 what_it_encodes] 这种啤酒最开始在王室很受欢迎，后来很快在整个希腊赢得热衷者 [S1 L364]
+  [limit] 本章未给厂址、创立年与产量；「菲克斯」为音译，照录。
+  --- evd-fix-beer-001 [title_original @ L364] 引文: 菲克斯啤酒（Fix Beer）
+  --- evd-fix-beer-002 [creator @ L364] 引文: 一种由一位巴伐利亚人所制造的啤酒，他在奥森国王到来时进入了希腊
+  --- evd-fix-beer-003 [what_it_encodes @ L364] 引文: 这种啤酒最开始在王室很受欢迎，后来很快在整个希腊赢得热衷者
+
+########## auge (《黎明》) [publication] ##########
+  [字段 title_original] 《黎明》（Auge） [S1 L366]
+  [字段 publication_year] 1864年 [S1 L366]
+  [字段 contents] 它推动了支持方块文字稿件的插图运用的迅速增长 [S1 L366]
+  [limit] 本章未给出版地、刊期与插图作者；「第一份」指印刷插图广告。
+  --- evd-auge-001 [title_original @ L366] 引文: 《黎明》（Auge）
+  --- evd-auge-002 [publication_year @ L366] 引文: 1864年
+  --- evd-auge-003 [contents @ L366] 引文: 它推动了支持方块文字稿件的插图运用的迅速增长
+
+########## greek-wood-engraving-ads (希腊广告的木刻装饰体系) [concept] ##########
+  [字段 thesis] 对于木刻技术有着广泛吸收 [S1 L366]
+  [字段 context] 许多印刷商使用了一系列元素——厚尺子、排版装饰、不同尺寸的字体、边界和空白，以使他们的广告与众不同 [S1 L366]
+  [字段 evolution] 在此时期，除迪多特体之外，成套式字体也被投入使用 [S1 L366]
+  [字段 influence] 尤其是出于展示目的的出版物刊头和启事 [S1 L366]
+  [limit] 克里米斯·马斯特里迪斯（Klimis Mastoridis）的论述见参考文献，未单独立卡；「达到顶峰」的年代本章只说「19世纪后期」。
+  --- evd-greek-wood-engraving-ads-001 [thesis @ L366] 引文: 对于木刻技术有着广泛吸收
+  --- evd-greek-wood-engraving-ads-002 [context @ L366] 引文: 许多印刷商使用了一系列元素——厚尺子、排版装饰、不同尺寸的字体、边界和空白，以使他们的广告与众不同
+  --- evd-greek-wood-engraving-ads-003 [evolution @ L366] 引文: 在此时期，除迪多特体之外，成套式字体也被投入使用
+  --- evd-greek-wood-engraving-ads-004 [influence @ L366] 引文: 尤其是出于展示目的的出版物刊头和启事

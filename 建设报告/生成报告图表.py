@@ -126,7 +126,7 @@ d.rectangle([(R - 620, 196), (R - 566, 220)], fill=BLUE)
 d.text((R - 552, 208), "知识元（卡）", font=F(22), fill=INK, anchor="lm")
 d.line([(R - 620, 240), (R - 566, 240)], fill=ORANGE, width=6)
 d.text((R - 552, 240), "证据行", font=F(22), fill=INK, anchor="lm")
-footer(d, W, H, "峰值：ch17（353 卡 / 830 证据行）、ch12（329 / 997）、ch21（296 / 309）、ch23（270 / 602）；证据/卡片比随章节方法成熟度上升。")
+footer(d, W, H, "峰值：ch28（767 卡 / 1887 证据行）、ch31（395 / 1497）、ch32（379 / 1129）、ch37（388 卡）；证据/卡片比随章节方法成熟度上升。")
 save(im, "图2_章节密度.png")
 
 # ================= 图 3：核心关联子图 =================
@@ -230,7 +230,7 @@ save(im, "图3_核心关联子图.png")
 
 # ---------- 输出统计摘要 ----------
 stat = {
-    "cards_files": len(units), "unique_slugs": len(units) - 1,
+    "cards_files": len(units), "unique_slugs": len({p.stem for p in units}),
     "bytype": dict(bytype), "bych": dict(sorted(bych.items())),
     "evidence_rows": sum(evch.values()), "evidence_bych": dict(sorted(evch.items())),
     "no_chapter_cards": nocard, "graph_nodes": len(g["nodes"]),

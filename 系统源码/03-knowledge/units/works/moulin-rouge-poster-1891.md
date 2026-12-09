@@ -37,4 +37,4 @@ confidence: medium
 
 ## 关系
 
-- 创作（created_by）：[亨利·德·图拉索·劳特累克](../persons/toulouse-lautrec.md)。L86「劳特累克的第一张海报是1891年为《红磨坊》所画的」。
+- 创作（created_by）：[亨利·德·图拉索·劳特累克](../persons/toulouse-lautrec-ch11.md)。L86「劳特累克的第一张海报是1891年为《红磨坊》所画的」。

@@ -3,6 +3,2382 @@ meta:
   source: 02-sources/margolin-world-design-history/ch34/original.md
   generated: '2026-12-08'
   rules_version: 1.3.18
-  total: 0
+  total: 108
   note: 逐小节精读，人工裁定建卡，脚本只排版落盘。原始 OCR 照录，图版字样、跨页断句一律排除取证。
-items: []
+items:
+- id: C6667
+  surface: 因甘地
+  type: concept
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 8
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L8 因甘地
+  merged_into: ''
+  card: gandhi
+  admission:
+    assertion: L8 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6668
+  surface: 哈弗尔
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 8
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L8 哈弗尔
+  merged_into: ''
+  card: e-b-havell
+  admission:
+    assertion: L8 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6669
+  surface: 中国内地创造的月份牌
+  type: concept
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 12
+  section: 简介
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L12 中国内地创造的月份牌
+  merged_into: ''
+  card: calendar-posters
+  admission:
+    assertion: L12 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6670
+  surface: 经济学家图桑卡·罗伊
+  type: concept
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 18
+  section: 手工业角色
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L18 经济学家图桑卡·罗伊
+  merged_into: ''
+  card: tirthankar-roy
+  admission:
+    assertion: L18 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6671
+  surface: 印度的经济史
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 41
+  section: 抵制英国货运动
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L41 印度的经济史
+  merged_into: ''
+  card: economic-history-of-india
+  admission:
+    assertion: L41 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6672
+  surface: 什·钱德拉·穆克吉
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 43
+  section: 抵制英国货运动
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L43 什·钱德拉·穆克吉
+  merged_into: ''
+  card: satish-chandra-mukherjee
+  admission:
+    assertion: L43 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6673
+  surface: 管理者约翰·洛克亚德·吉卜林
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 55
+  section: 东方学专家和手工浪漫主义
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L55 管理者约翰·洛克亚德·吉卜林
+  merged_into: ''
+  card: john-lockyard-kipling
+  admission:
+    assertion: L55 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6674
+  surface: 约翰·凯
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 57
+  section: 东方学专家和手工浪漫主义
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L57 约翰·凯
+  merged_into: ''
+  card: john-kay
+  admission:
+    assertion: L57 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6675
+  surface: 印度之艺术基础与工业复兴
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 59
+  section: 东方学专家和手工浪漫主义
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L59 印度之艺术基础与工业复兴
+  merged_into: ''
+  card: the-basis-for-artistic-and-industrial-revivalin-
+  admission:
+    assertion: L59 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6676
+  surface: 肯特·库马拉斯瓦米
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 63
+  section: 东方学专家和手工浪漫主义
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L63 肯特·库马拉斯瓦米
+  merged_into: ''
+  card: ananda-kentish-coomaraswamy
+  admission:
+    assertion: L63 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6677
+  surface: 库马拉斯瓦米前往奇平坎普登
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 63
+  section: 东方学专家和手工浪漫主义
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L63 库马拉斯瓦米前往奇平坎普登
+  merged_into: ''
+  card: chipping-campden
+  admission:
+    assertion: L63 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6678
+  surface: 印度工匠
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 65
+  section: 东方学专家和手工浪漫主义
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L65 印度工匠
+  merged_into: ''
+  card: the-indian-craftsman
+  admission:
+    assertion: L65 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6679
+  surface: 工技艺源自印度之神维斯瓦卡玛
+  type: concept
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 65
+  section: 东方学专家和手工浪漫主义
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L65 工技艺源自印度之神维斯瓦卡玛
+  merged_into: ''
+  card: visvakarma
+  admission:
+    assertion: L65 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6680
+  surface: 艺术与抵制英国货运动
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 67
+  section: 东方学专家和手工浪漫主义
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L67 艺术与抵制英国货运动
+  merged_into: ''
+  card: art-and-swadeshi
+  admission:
+    assertion: L67 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6681
+  surface: 正如威廉·莫里斯
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 67
+  section: 东方学专家和手工浪漫主义
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L67 正如威廉·莫里斯
+  merged_into: ''
+  card: william-morris-ch34-l67
+  admission:
+    assertion: L67 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6682
+  surface: 它们出产于霍兰德
+  type: event
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 75
+  section: 国外设计师和印度消费者
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L75 它们出产于霍兰德
+  merged_into: ''
+  card: holland
+  admission:
+    assertion: L75 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6683
+  surface: 如路易威登
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 75
+  section: 国外设计师和印度消费者
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L75 如路易威登
+  merged_into: ''
+  card: louis-vuitton
+  admission:
+    assertion: L75 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6684
+  surface: 吉洛
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 77
+  section: 国外设计师和印度消费者
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L77 吉洛
+  merged_into: ''
+  card: waring-gillow
+  admission:
+    assertion: L77 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6685
+  surface: 焦特布尔
+  type: concept
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 77
+  section: 国外设计师和印度消费者
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L77 焦特布尔
+  merged_into: ''
+  card: jodhpur
+  admission:
+    assertion: L77 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6686
+  surface: 最具代表性的当属马尼克花园
+  type: concept
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 79
+  section: 国外设计师和印度消费者
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L79 最具代表性的当属马尼克花园
+  merged_into: ''
+  card: manik-bagh
+  admission:
+    assertion: L79 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6687
+  surface: 埃卡特·穆特修斯
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 79
+  section: 国外设计师和印度消费者
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L79 埃卡特·穆特修斯
+  merged_into: ''
+  card: eckart-muthesius
+  admission:
+    assertion: L79 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6688
+  surface: ·希瓦尔·布鲁恩斯
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 85
+  section: 国外设计师和印度消费者
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L85 ·希瓦尔·布鲁恩斯
+  merged_into: ''
+  card: ivan-da-silva-bruhns
+  admission:
+    assertion: L85 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6689
+  surface: 莫罕达斯·甘地
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 93
+  section: 甘地与“印度土布”的政治
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L93 莫罕达斯·甘地
+  merged_into: ''
+  card: mohandas-gandhi
+  admission:
+    assertion: L93 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6690
+  surface: 甘地说服了印度国民大会党
+  type: event
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 101
+  section: 甘地与“印度土布”的政治
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L101 甘地说服了印度国民大会党
+  merged_into: ''
+  card: the-indian-national-congress
+  admission:
+    assertion: L101 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6691
+  surface: 甘地成立了全印度纺织者协会
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 101
+  section: 甘地与“印度土布”的政治
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L101 甘地成立了全印度纺织者协会
+  merged_into: ''
+  card: all-india-spinners-association
+  admission:
+    assertion: L101 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6692
+  surface: 中包括一种可环绕在身上的腰布
+  type: concept
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 103
+  section: 甘地与“印度土布”的政治
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L103 中包括一种可环绕在身上的腰布
+  merged_into: ''
+  card: dhoti
+  admission:
+    assertion: L103 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6693
+  surface: 第一位总理贾瓦拉哈尔·尼赫鲁
+  type: concept
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 105
+  section: 甘地与“印度土布”的政治
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L105 第一位总理贾瓦拉哈尔·尼赫鲁
+  merged_into: ''
+  card: jawaharlal-nehru
+  admission:
+    assertion: L105 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6694
+  surface: 巴拉拉姆
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 107
+  section: 甘地与“印度土布”的政治
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L107 巴拉拉姆
+  merged_into: ''
+  card: s-balaram
+  admission:
+    assertion: L107 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6695
+  surface: 如吉卜林
+  type: concept
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 109
+  section: 甘地与“印度土布”的政治
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L109 如吉卜林
+  merged_into: ''
+  card: kipling
+  admission:
+    assertion: L109 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6696
+  surface: 柯曾爵士
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 113
+  section: 工业化：英国政策
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L113 柯曾爵士
+  merged_into: ''
+  card: lord-curzon
+  admission:
+    assertion: L113 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6697
+  surface: 阿尔弗雷德·查特顿
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 119
+  section: 工业化：英国政策
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L119 阿尔弗雷德·查特顿
+  merged_into: ''
+  card: alfred-chatterton
+  admission:
+    assertion: L119 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6698
+  surface: 爱德利·诺顿
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 121
+  section: 工业化：英国政策
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L121 爱德利·诺顿
+  merged_into: ''
+  card: eardley-norton
+  admission:
+    assertion: L121 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6699
+  surface: 查特顿还帮助建立了塞伦纺织厂
+  type: concept
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 121
+  section: 工业化：英国政策
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L121 查特顿还帮助建立了塞伦纺织厂
+  merged_into: ''
+  card: salem-weaving-factory
+  admission:
+    assertion: L121 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6700
+  surface: 印度的国务大臣莫利爵士
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 123
+  section: 工业化：英国政策
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L123 印度的国务大臣莫利爵士
+  merged_into: ''
+  card: lord-morley
+  admission:
+    assertion: L123 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6701
+  surface: 特顿离开马德拉斯并担任迈索尔
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 123
+  section: 工业化：英国政策
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L123 特顿离开马德拉斯并担任迈索尔
+  merged_into: ''
+  card: mysore
+  admission:
+    assertion: L123 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6702
+  surface: 印度工业进化
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 125
+  section: 工业化：英国政策
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L125 印度工业进化
+  merged_into: ''
+  card: industrial-evolution-in-india
+  admission:
+    assertion: L125 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6703
+  surface: 年成立了印度工业委员会
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 129
+  section: 工业化：英国政策
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L129 年成立了印度工业委员会
+  merged_into: ''
+  card: india-industrial-commission
+  admission:
+    assertion: L129 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6704
+  surface: 以协调帝国工业服务
+  type: concept
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 131
+  section: 工业化：英国政策
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L131 以协调帝国工业服务
+  merged_into: ''
+  card: imperial-industrial-service
+  admission:
+    assertion: L131 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6705
+  surface: 印度经济发展状态
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 133
+  section: 工业化：英国政策
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L133 印度经济发展状态
+  merged_into: ''
+  card: the-economic-development-of-india
+  admission:
+    assertion: L133 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6706
+  surface: 年成立的派萨基金玻璃工坊
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 143
+  section: 工业化：印度的回应
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L143 年成立的派萨基金玻璃工坊
+  merged_into: ''
+  card: the-paisa-fund-glass-works
+  admission:
+    assertion: L143 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6707
+  surface: 家拉拉·斯里·拉姆
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 145
+  section: 工业化：印度的回应
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L145 家拉拉·斯里·拉姆
+  merged_into: ''
+  card: lala-shri-ram
+  admission:
+    assertion: L145 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6708
+  surface: 印度唯一一家多向整合了如西屋
+  type: concept
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 147
+  section: 工业化：印度的回应
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L147 印度唯一一家多向整合了如西屋
+  merged_into: ''
+  card: westinghouse
+  admission:
+    assertion: L147 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6709
+  surface: ·纳斯尔万吉·塔塔
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 149
+  section: 工业化：印度的回应
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L149 ·纳斯尔万吉·塔塔
+  merged_into: ''
+  card: jamshetji-nusserwanji-tata
+  admission:
+    assertion: L149 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6710
+  surface: 及其他设施都被安置于詹谢普尔
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 149
+  section: 工业化：印度的回应
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L149 及其他设施都被安置于詹谢普尔
+  merged_into: ''
+  card: jamshedpur
+  admission:
+    assertion: L149 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6711
+  surface: 半岛机车公司
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 151
+  section: 工业化：印度的回应
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L151 半岛机车公司
+  merged_into: ''
+  card: the-peninsular-locomotive-company
+  admission:
+    assertion: L151 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6712
+  surface: 年的马口铁公司
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 151
+  section: 工业化：印度的回应
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L151 年的马口铁公司
+  merged_into: ''
+  card: tinplate-company
+  admission:
+    assertion: L151 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6713
+  surface: 甘西亚德斯·柏拉
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 153
+  section: 工业化：印度的回应
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L153 甘西亚德斯·柏拉
+  merged_into: ''
+  card: ghanshyamdas-birla
+  admission:
+    assertion: L153 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6714
+  surface: 沃尔昌德还在迈索尔国王
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 155
+  section: 工业化：印度的回应
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L155 沃尔昌德还在迈索尔国王
+  merged_into: ''
+  card: the-king-of-mysore
+  admission:
+    assertion: L155 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6715
+  surface: 拉维·瓦尔马工作室
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 163
+  section: 版式、印刷以及广告
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L163 拉维·瓦尔马工作室
+  merged_into: ''
+  card: ravi-varma-studio
+  admission:
+    assertion: L163 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6716
+  surface: 莱诺铸排机公司
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 165
+  section: 版式、印刷以及广告
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L165 莱诺铸排机公司
+  merged_into: ''
+  card: the-linotype-company
+  admission:
+    assertion: L165 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6717
+  surface: 人拉玛南达·查特吉
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 167
+  section: 版式、印刷以及广告
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L167 人拉玛南达·查特吉
+  merged_into: ''
+  card: ramananda-chatterjee
+  admission:
+    assertion: L167 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6718
+  surface: 正如卡贾力·杰恩
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 167
+  section: 版式、印刷以及广告
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L167 正如卡贾力·杰恩
+  merged_into: ''
+  card: kajri-jain
+  admission:
+    assertion: L167 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6719
+  surface: 印度周报
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 167
+  section: 版式、印刷以及广告
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L167 印度周报
+  merged_into: ''
+  card: illustrated-weekly-of-india
+  admission:
+    assertion: L167 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6720
+  surface: 联合利华饼干厂
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 177
+  section: 广告
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L177 联合利华饼干厂
+  merged_into: ''
+  card: lever-and-associated-biscuit-manufacturers
+  admission:
+    assertion: L177 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6721
+  surface: 维什瓦纳特·杜兰代
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 194
+  section: 广告
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L194 维什瓦纳特·杜兰代
+  merged_into: ''
+  card: mahadev-vishwanath-dhurandhar
+  admission:
+    assertion: L194 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6722
+  surface: 类似的策略也被日光牌香皂
+  type: concept
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 201
+  section: 广告
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L201 类似的策略也被日光牌香皂
+  merged_into: ''
+  card: sunlight-soap
+  admission:
+    assertion: L201 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6723
+  surface: 他为包括南印度铁路
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 203
+  section: 广告
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L203 他为包括南印度铁路
+  merged_into: ''
+  card: south-indian-railway
+  admission:
+    assertion: L203 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6724
+  surface: 他在为班加罗尔市烟草公司
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 205
+  section: 广告
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L205 他在为班加罗尔市烟草公司
+  merged_into: ''
+  card: the-city-tobacco-company-of-bangalore
+  admission:
+    assertion: L205 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6725
+  surface: 宾塞·巴德托普勒斯
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 220
+  section: 广告
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L220 宾塞·巴德托普勒斯
+  merged_into: ''
+  card: william-spencer-bagdatopolos
+  admission:
+    assertion: L220 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6726
+  surface: 印度时代周刊
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 227
+  section: 印度的电影海报
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L227 印度时代周刊
+  merged_into: ''
+  card: ch34-l227n0
+  admission:
+    assertion: L227 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6727
+  surface: 哈里什昌德拉国王
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 227
+  section: 印度的电影海报
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L227 哈里什昌德拉国王
+  merged_into: ''
+  card: raja-harishchandra
+  admission:
+    assertion: L227 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6728
+  surface: 如德林·甘吉林
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 227
+  section: 印度的电影海报
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L227 如德林·甘吉林
+  merged_into: ''
+  card: dhiren-ganguley
+  admission:
+    assertion: L227 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6729
+  surface: 卡利安的珍宝
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 231
+  section: 印度的电影海报
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L231 卡利安的珍宝
+  merged_into: ''
+  card: kalyan-khajina
+  admission:
+    assertion: L231 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6730
+  surface: 阿奇卡尔
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 238
+  section: 印度的电影海报
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L238 阿奇卡尔
+  merged_into: ''
+  card: m-r-acharekar
+  admission:
+    assertion: L238 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6731
+  surface: 麦德尔卡博士或妻子
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 240
+  section: 印度的电影海报
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L240 麦德尔卡博士或妻子
+  merged_into: ''
+  card: dr-madhurhika-or-modern-wife
+  admission:
+    assertion: L240 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6732
+  surface: 例如缅甸的胡文虎
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 244
+  section: 缅甸
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L244 例如缅甸的胡文虎
+  merged_into: ''
+  card: aw-boon-haw
+  admission:
+    assertion: L244 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6733
+  surface: 巧也渐渐超越了如英美烟草公司
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 246
+  section: 缅甸
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L246 巧也渐渐超越了如英美烟草公司
+  merged_into: ''
+  card: british-american-tobacco-company
+  admission:
+    assertion: L246 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6734
+  surface: 个展览由时任香港总督弥敦爵士
+  type: event
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 253
+  section: 其他地区
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L253 个展览由时任香港总督弥敦爵士
+  merged_into: ''
+  card: sir-matthew-nathan
+  admission:
+    assertion: L253 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6735
+  surface: 例如生产实木家具的友恩公司
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 255
+  section: 其他地区
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L255 例如生产实木家具的友恩公司
+  merged_into: ''
+  card: you-on-company
+  admission:
+    assertion: L255 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6736
+  surface: 中国制造商协会
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 255
+  section: 其他地区
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L255 中国制造商协会
+  merged_into: ''
+  card: chinese-manufacturers-association
+  admission:
+    assertion: L255 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6737
+  surface: 还有华南钢铁厂
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 257
+  section: 其他地区
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L257 还有华南钢铁厂
+  merged_into: ''
+  card: south-china-iron-works
+  admission:
+    assertion: L257 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6738
+  surface: 关蕙农
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 259
+  section: 其他地区
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L259 关蕙农
+  merged_into: ''
+  card: kwan-wai-nung
+  admission:
+    assertion: L259 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6739
+  surface: 南华早报
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 259
+  section: 其他地区
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L259 南华早报
+  merged_into: ''
+  card: south-china-morning-post
+  admission:
+    assertion: L259 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6740
+  surface: 最早的客户是广生行化妆品公司
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 261
+  section: 其他地区
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L261 最早的客户是广生行化妆品公司
+  merged_into: ''
+  card: kwong-sang-hong-cosmetics-company
+  admission:
+    assertion: L261 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6741
+  surface: 近代印度工业变革，1860—1939
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 271
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L271 近代印度工业变革，1860—1939
+  merged_into: ''
+  card: the-industrial-evolution-of-india-in-recent-time
+  admission:
+    assertion: L271 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6742
+  surface: 印度的经济发展
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 271
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L271 印度的经济发展
+  merged_into: ''
+  card: the-economic-development-of-india
+  admission:
+    assertion: L271 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6743
+  surface: 朱迪斯·布朗
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 271
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L271 朱迪斯·布朗
+  merged_into: ''
+  card: judith-brown
+  admission:
+    assertion: L271 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6744
+  surface: 印度艺术与工业复兴的基础
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 271
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L271 印度艺术与工业复兴的基础
+  merged_into: ''
+  card: the-basis-for-artistic-and-industrial-revival-in
+  admission:
+    assertion: L271 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6745
+  surface: 印度的工业变革
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 271
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L271 印度的工业变革
+  merged_into: ''
+  card: industrial-evolution-in-india
+  admission:
+    assertion: L271 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6746
+  surface: 阿明·贾弗
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 271
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L271 阿明·贾弗
+  merged_into: ''
+  card: amin-jafer
+  admission:
+    assertion: L271 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6747
+  surface: 印度工业进化
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 125
+  section: 工业化：英国政策
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L125 印度工业进化
+  merged_into: ''
+  card: industrial-evolution-in-india
+  admission:
+    assertion: L125 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6748
+  surface: 印度经济发展状态
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 133
+  section: 工业化：英国政策
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L133 印度经济发展状态
+  merged_into: ''
+  card: the-economic-development-of-india
+  admission:
+    assertion: L133 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6749
+  surface: 贾弗还在夏洛特·本顿
+  type: concept
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 271
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L271 贾弗还在夏洛特·本顿
+  merged_into: ''
+  card: charlotte-benton
+  admission:
+    assertion: L271 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6750
+  surface: Art Deco
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 273
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L273 Art Deco
+  merged_into: ''
+  card: art-deco
+  admission:
+    assertion: L273 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6751
+  surface: 克里斯托弗·平尼
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 275
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L275 克里斯托弗·平尼
+  merged_into: ''
+  card: christopher-pinney
+  admission:
+    assertion: L275 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6752
+  surface: 印刷的权利：流行出版物和殖民社会中的政治语言及文化，1778—1905
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 275
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L275 印刷的权利：流行出版物和殖民社会中的政治语言及文化，1778—1905
+  merged_into: ''
+  card: 1778-1905
+  admission:
+    assertion: L275 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6753
+  surface: 市场上的天神，印度日历艺术的经济
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 275
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L275 市场上的天神，印度日历艺术的经济
+  merged_into: ''
+  card: gods-in-the-bazaar-the-economies-of-indian-calen
+  admission:
+    assertion: L275 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6754
+  surface: 雷切尔·德怀尔
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 275
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L275 雷切尔·德怀尔
+  merged_into: ''
+  card: rachel-dwyer
+  admission:
+    assertion: L275 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6755
+  surface: 吴文正
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 277
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L277 吴文正
+  merged_into: ''
+  card: simon-go
+  admission:
+    assertion: L277 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6756
+  surface: 舍曼·科克伦
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 279
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L279 舍曼·科克伦
+  merged_into: ''
+  card: sherman-cochran
+  admission:
+    assertion: L279 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6757
+  surface: 印度的经济发展
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 271
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L271 印度的经济发展
+  merged_into: ''
+  card: the-economic-development-of-india
+  admission:
+    assertion: L271 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6758
+  surface: 印度的工业变革
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 271
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L271 印度的工业变革
+  merged_into: ''
+  card: industrial-evolution-in-india
+  admission:
+    assertion: L271 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6759
+  surface: 印度工业进化
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 125
+  section: 工业化：英国政策
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L125 印度工业进化
+  merged_into: ''
+  card: industrial-evolution-in-india
+  admission:
+    assertion: L125 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6760
+  surface: 印度经济发展状态
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 133
+  section: 工业化：英国政策
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L133 印度经济发展状态
+  merged_into: ''
+  card: the-economic-development-of-india
+  admission:
+    assertion: L133 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6761
+  surface: 印度的经济发展
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 271
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L271 印度的经济发展
+  merged_into: ''
+  card: the-economic-development-of-india
+  admission:
+    assertion: L271 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6762
+  surface: 印度的工业变革
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 271
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L271 印度的工业变革
+  merged_into: ''
+  card: industrial-evolution-in-india
+  admission:
+    assertion: L271 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6763
+  surface: 印度工业进化
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 125
+  section: 工业化：英国政策
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L125 印度工业进化
+  merged_into: ''
+  card: industrial-evolution-in-india
+  admission:
+    assertion: L125 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6764
+  surface: 印度经济发展状态
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 133
+  section: 工业化：英国政策
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L133 印度经济发展状态
+  merged_into: ''
+  card: the-economic-development-of-india
+  admission:
+    assertion: L133 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6765
+  surface: 印度的经济发展
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 271
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L271 印度的经济发展
+  merged_into: ''
+  card: the-economic-development-of-india
+  admission:
+    assertion: L271 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6766
+  surface: 印度的工业变革
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 271
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L271 印度的工业变革
+  merged_into: ''
+  card: industrial-evolution-in-india
+  admission:
+    assertion: L271 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6767
+  surface: 印度工业进化
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 125
+  section: 工业化：英国政策
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L125 印度工业进化
+  merged_into: ''
+  card: industrial-evolution-in-india
+  admission:
+    assertion: L125 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6768
+  surface: 印度经济发展状态
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 133
+  section: 工业化：英国政策
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L133 印度经济发展状态
+  merged_into: ''
+  card: the-economic-development-of-india
+  admission:
+    assertion: L133 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6769
+  surface: 印度的经济发展
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 271
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L271 印度的经济发展
+  merged_into: ''
+  card: the-economic-development-of-india
+  admission:
+    assertion: L271 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6770
+  surface: 印度的工业变革
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 271
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L271 印度的工业变革
+  merged_into: ''
+  card: industrial-evolution-in-india
+  admission:
+    assertion: L271 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6771
+  surface: 印度工业进化
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 125
+  section: 工业化：英国政策
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L125 印度工业进化
+  merged_into: ''
+  card: industrial-evolution-in-india
+  admission:
+    assertion: L125 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6772
+  surface: 印度经济发展状态
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 133
+  section: 工业化：英国政策
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L133 印度经济发展状态
+  merged_into: ''
+  card: the-economic-development-of-india
+  admission:
+    assertion: L133 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6773
+  surface: 印度的经济发展
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 271
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L271 印度的经济发展
+  merged_into: ''
+  card: the-economic-development-of-india
+  admission:
+    assertion: L271 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C6774
+  surface: 印度的工业变革
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 271
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 34 章，L271 印度的工业变革
+  merged_into: ''
+  card: industrial-evolution-in-india
+  admission:
+    assertion: L271 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡

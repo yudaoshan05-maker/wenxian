@@ -1,4 +1,4 @@
-# 证据表 · 阿拉比瓷器厂
+# 证据表 · 阿拉伯公司
 
 - `ku_id`: `units/institutions/arabia`
 - `source_id`: `margolin-world-design-history`
@@ -6,7 +6,5 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-arabia-001 | units/institutions/arabia | official_name | margolin-world-design-history | ch11 L275 | 阿拉比瓷器厂（Arabia） | source_claim | book_margolin-world-design-history | — |
-| evd-arabia-002 | units/institutions/arabia | active_period | margolin-world-design-history | ch11 L275 | 于1874年成立 | source_claim | book_margolin-world-design-history | — |
-| evd-arabia-003 | units/institutions/arabia | parent_institution | margolin-world-design-history | ch11 L275 | 作为罗斯兰子公司的 | source_claim | book_margolin-world-design-history | — |
-| evd-arabia-004 | units/institutions/arabia | collections | margolin-world-design-history | ch11 L275 | 最初是作为俄罗斯市场的前哨 | source_claim | book_margolin-world-design-history | — |
+| evd-arabia-001 | units/institutions/arabia | description | margolin-world-design-history | ch26 L195 | 阿拉伯公司（Arabia）是芬兰最大的陶瓷工厂，建立于1873年。 | source_claim | book_margolin-world-design-history | — |
+| evd-arabia-002 | units/institutions/arabia | context | margolin-world-design-history | ch26 L195 | 在子承父位的卡尔·古斯塔夫·赫利茨（Carl Gustav Herlitz, 1882—1961）的领导下，阿拉伯公司开始了一项雄心勃勃的扩张计划，其中包括向工厂输送电力，增加一个实验室，并在1929年安装世界上最长的隧道。 | source_claim | book_margolin-world-design-history | — |

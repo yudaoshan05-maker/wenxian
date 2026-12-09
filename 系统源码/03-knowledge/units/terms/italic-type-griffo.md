@@ -43,4 +43,4 @@ confidence: medium
 
 ## 关系
 
-- 由…引入（introduced_by）：[弗兰西斯科·格里夫](../persons/francesco-griffo.md)。L369「格里夫是斜体字字体设计与制作的第一人」；正向镜像见格里夫卡。
+- 由…引入（introduced_by）：[弗兰西斯科·格里夫](../persons/francesco-griffo-ch06.md)。L369「格里夫是斜体字字体设计与制作的第一人」；正向镜像见格里夫卡。

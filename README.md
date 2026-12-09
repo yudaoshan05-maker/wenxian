@@ -5,7 +5,7 @@
 **交互知识图谱**：https://yudaoshan05-maker.github.io/world-design-history/knowledge-graph.html
 **数据快照 Commit**：`90d3375`　|　**数据日期**：2026-12-08　|　**课程**：研究生《设计史论》· 任务一（40 分）
 
-> 范围：马格林《世界设计史》中译本 ch01—ch23 共 23 章的知识元化，全部以逐字证据行落盘。
+> 范围：马格林《世界设计史》中译本 ch01—ch37 共 37 章的知识元化，全部以逐字证据行落盘。
 
 ---
 
@@ -17,11 +17,11 @@
 |---|---|
 | **[仓库结构说明.md](仓库结构说明.md)** | **目录导览**：一眼看懂的目录树、每层职责、数据怎么流动、门面与源的关系、240 个脚本怎么找 |
 | **[知识图谱.html](知识图谱.html)** | **不规则星图式交互图谱**：384 个有关系节点呈无边界云状散布、按类型着色的彩线；悬停预览、点击看邻居、拖节点松手回弹、拖画布、缩放 |
-| [01-章节报告/](01-章节报告/) | ch01—ch23，每章一个文件夹（按原书章名），含精读、复核、字段适配材料与 `README.md` 索引 |
+| [01-章节报告/](01-章节报告/) | ch01—ch37，每章一个文件夹（按原书章名），含精读、复核、字段适配材料与 `README.md` 索引 |
 | [02-质量审计/](02-质量审计/) | 5 类台账：逐字校验与查重 / 类型边界审查 / 证据缺口 / 人工复核表 / 跳过登记 |
-| [知识元/](知识元/) | **4018 条知识元**，按 23 章分组，每章一份 `知识元清单.md`（标题 / 类型 / 证据行 / 关联数 / 在线单元页链接） |
+| [知识元/](知识元/) | **7452 条知识元**，按 37 章分组，每章一份 `知识元清单.md`（标题 / 类型 / 证据行 / 关联数 / 在线单元页链接） |
 | [建设报告/](建设报告/) | 任务一报告 Word 正式稿 + md 备份 + 3 张 300 dpi 插图 + 绘图脚本 |
-| [docs/](docs/) | GitHub Pages 在线站点源文件（交互图谱、统计图表、索引、4018 个单元页、报告在线版） |
+| [docs/](docs/) | GitHub Pages 在线站点源文件（交互图谱、统计图表、索引、7452 个单元页、报告在线版） |
 | [系统源码/](系统源码/) | 知识蒸馏系统原始工程：`01-rules` 规则、`02-sources` 来源、`03-knowledge` 卡片与证据、`04-processing` 台账、`05-scripts` 脚本、`06-ui-preview` |
 | [README.md](README.md) | 本文件 |
 
@@ -33,14 +33,14 @@
 
 | 指标 | 数值 | 复核位置 |
 |---|---:|---|
-| 知识元 | **4018** 个卡片文件 / 4017 唯一 slug | `系统源码/03-knowledge/units/` |
-| 逐字证据行 | **10269** 条（9 列，含 `chNN L行号`） | `系统源码/03-knowledge/evidence/` |
+| 知识元 | **7452** 个卡片文件 / 7372 唯一 slug | `系统源码/03-knowledge/units/` |
+| 逐字证据行 | **14511** 条（9 列，含 `chNN L行号`） | `系统源码/03-knowledge/evidence/` |
 | 知识关系 | **262** 条边（supported 3 / pending 259） | `系统源码/03-knowledge/relations.json`、`graph.json` |
-| 图谱结构 | 4018 节点 · 384 个有边节点 · 130 个连通分量 · 最大分量 28 节点 29 边 | `docs/data/graph-data.js` |
+| 图谱结构 | 7452 节点 · 384 个有边节点 · 130 个连通分量 · 最大分量 28 节点 29 边 | `docs/data/graph-data.js` |
 | 分类体系 | **15** 类实体 + 受控子类型 + 受控字段组 | `系统源码/01-rules/type-rules.yml` |
 | 关系谓词 | **44** 个正向谓词（+ 反向），分 11 组 | `系统源码/01-rules/predicates.yml` |
-| 已精读章节 | **23** 章（ch01—ch23） | `01-章节报告/` |
-| 在线页面 | 4026 个 HTML（8 个入口页 + 4018 个单元页） | `docs/` |
+| 已精读章节 | **23** 章（ch01—ch37） | `01-章节报告/` |
+| 在线页面 | 7460 个 HTML（8 个入口页 + 7452 个单元页） | `docs/` |
 | 机器校验基线 | 错误 3 · 警告 5（均为已登记的预期项） | `cd 系统源码 && python 05-scripts/validate.py` |
 
 ---
@@ -52,9 +52,9 @@
 | 入口 | 地址 | 内容 |
 |---|---|---|
 | 知识库首页 | https://yudaoshan05-maker.github.io/world-design-history/ | 规模看板、在线入口、3 张统计图 |
-| **知识图谱** | https://yudaoshan05-maker.github.io/world-design-history/knowledge-graph.html | **可交互**：4018 节点 / 262 边银白星云图谱，星球按类型分彩、拖动回弹、自转、双指缩放、章节导航、名称搜索、点击星球看详情与关系、解说朗读 |
+| **知识图谱** | https://yudaoshan05-maker.github.io/world-design-history/knowledge-graph.html | **可交互**：7452 节点 / 262 边银白星云图谱，星球按类型分彩、拖动回弹、自转、双指缩放、章节导航、名称搜索、点击星球看详情与关系、解说朗读 |
 | 统计图表 | https://yudaoshan05-maker.github.io/world-design-history/charts.html | 3 张 300 dpi 图 + 类型分布 / 章节密度 |
-| 知识元索引 | https://yudaoshan05-maker.github.io/world-design-history/knowledge/ | 4018 条，按类型 / 章节 / 子类型筛选 |
+| 知识元索引 | https://yudaoshan05-maker.github.io/world-design-history/knowledge/ | 7452 条，按类型 / 章节 / 子类型筛选 |
 | 概念表 | https://yudaoshan05-maker.github.io/world-design-history/concept-table.html | concept 类 773 条 |
 | 层级总览 | https://yudaoshan05-maker.github.io/world-design-history/knowledge/hierarchy/ | 15 类 → 受控子类型 → 数量 |
 | 人物索引 | https://yudaoshan05-maker.github.io/world-design-history/person-index.html | person 类 1157 条 |
@@ -67,12 +67,12 @@ https://yudaoshan05-maker.github.io/world-design-history/units/concepts/art-deco
 
 ## 四、知识图谱怎么用
 
-`知识图谱.html` 是**银白清晰的「星云」交互图谱**：深色底、银白色调，4018 个知识元化为环绕自转的「知识星球」，按 15 类着色、大小按关联度，中文名称显示在星球旁；262 条关系按类型着成彩色连线。默认进入「关系星云」（384 个有边节点），可切「全部知识元」（含孤立点）。数据、样式、脚本与整张星云全部内联在一个文件里，零外部依赖，双击即可打开。
+`知识图谱.html` 是**银白清晰的「星云」交互图谱**：深色底、银白色调，7452 个知识元化为环绕自转的「知识星球」，按 15 类着色、大小按关联度，中文名称显示在星球旁；262 条关系按类型着成彩色连线。默认进入「关系星云」（384 个有边节点），可切「全部知识元」（含孤立点）。数据、样式、脚本与整张星云全部内联在一个文件里，零外部依赖，双击即可打开。
 
 - **环绕观察** → 星云默认缓慢自转；拖动空白处环绕观察，滚轮／双指缩放远近
 - **拖动星球** → 移动该星球，松手后弹簧回弹归位
 - **点击星球** → 右侧详情显示名称、类型、所属章节、证据行数与全部关系邻居（含谓词）；可「展开关系图」「靠近观察」「朗读解说」
-- **章节导航** → 按 ch01—ch23 跳转定位；**知识搜索** → 输入名称搜索全部知识元
+- **章节导航** → 按 ch01—ch37 跳转定位；**知识搜索** → 输入名称搜索全部知识元
 - **图谱解说** → 播放／朗读整张图谱的解说；**返回完整星云** → 从局部详情退回全景
 
 > 在 GitHub 网页上直接点 `.html` 文件会显示**源代码**（GitHub 不渲染 HTML 页面），这不是图谱坏了。请下载后双击打开，或点上面的在线交互版链接。
@@ -87,8 +87,8 @@ https://yudaoshan05-maker.github.io/world-design-history/units/concepts/art-deco
 
 ```bash
 cd 系统源码
-find 03-knowledge/units -name "*.md" | wc -l                 # 4018
-grep -rh "^| evd-" 03-knowledge/evidence/ | wc -l            # 10269
+find 03-knowledge/units -name "*.md" | wc -l                 # 7452
+grep -rh "^| evd-" 03-knowledge/evidence/ | wc -l            # 14511
 PYTHONPATH=05-scripts python 05-scripts/graph.py             # 重建 relations.json / graph.json
 PYTHONPATH=05-scripts python 05-scripts/validate.py          # 错误 3 · 警告 5
 python 05-scripts/build_site.py                              # 重建 ../docs/ 与 ../知识图谱.html

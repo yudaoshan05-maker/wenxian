@@ -1,0 +1,9 @@
+# 证据表 · 正如弗里德里克·斯帕特
+
+- `ku_id`: `units/concepts/frederic-spotts`
+- `source_id`: `margolin-world-design-history`
+- `independence_group`: `book_margolin-world-design-history`
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-frederic-spotts-001 | units/concepts/frederic-spotts | description | margolin-world-design-history | ch27 L491 | 正如弗里德里克·斯帕特（Frederic Spotts）所指出的，希特勒喜欢简单的款式，而不倾向于在他留存下来的草图中绘制的壁炉、餐柜、壁炉架、沙发和巨大的实木餐桌所表现出来的华丽的装饰。 | source_claim | book_margolin-world-design-history | — |

@@ -94,10 +94,10 @@ for tick in range(0, maxv + 1, 200):
 footer(d, W, H, "说明：知识种类优先于对象种类（01-rules/01-boundary.md 判定树）；「人物」占比最高，源于设计史对设计者、赞助人与批评者的强依赖。")
 save(im, "图1_知识元类型分布.png")
 
-# ================= 图 2：ch01—ch23 密度 =================
+# ================= 图 2：ch01—ch37 密度 =================
 W, H = 2600, 1420
 im, d = new(W, H)
-header(d, W, "图 2  章节知识元与逐字证据行密度（ch01—ch23）",
+header(d, W, "图 2  章节知识元与逐字证据行密度（ch01—ch37）",
        "蓝柱＝该章知识元卡片数；橙线＝该章逐字引文证据行数。ch24—ch37 原文已入库、尚未精读，不计入。",
        "证据行口径：03-knowledge/evidence/ 下以 | evd- 开头、含 chNN L 行号的 9 列表行。")
 L, R, T, B = 150, W - 90, 290, H - 210
@@ -225,7 +225,7 @@ for i, n in enumerate(cnodes):
     d.text((cx + 26, cy + 12), "%02d  %s" % (i + 1, title), font=F(21), fill=INK, anchor="lm")
 d.text((LX, H - 178), "该子图可读出：拉斯金→莫里斯的师承／影响链、", font=F(22), fill=NAVY)
 d.text((LX, H - 142), "红屋与世纪行会的组织关系、凯尔姆斯哥特印刷厂的著录链。", font=F(22), fill=NAVY)
-footer(d, W, H, "局部截图用途：报告正文仅插入本图；全量交互图谱见仓库 03-knowledge/graph.html（4018 节点 / 262 边）。")
+footer(d, W, H, "局部截图用途：报告正文仅插入本图；全量交互图谱见仓库 03-knowledge/graph.html（7452 节点 / 262 边）。")
 save(im, "图3_核心关联子图.png")
 
 # ---------- 输出统计摘要 ----------

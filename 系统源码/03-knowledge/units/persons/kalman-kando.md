@@ -1,40 +1,38 @@
 ---
-title: 卡曼·坎多
-name_en: Kálmán Kándó
+title: "卡曼·康多"
+name_en: "Kálman Kandó"
 type: person
 sub_type: engineer
 sources:
-- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 I 卷）第 11 章〈博览会时代：英国之外的欧洲〉.
-  location: L193
+- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 25 章〈中欧和东欧〉.
+  location: L572
   doc_id: margolin-world-design-history
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 11 章；字段全用受控组）（台账 C1417）
+  note: 精读小节提取知识元（1.3.18 第 25 章；字段全用受控组）（台账 C4420）
 status: active
-evidence_status: source_backed
-confidence: medium
+evidence_status: unverified
+confidence: low
 ---
 
 ## 描述
 
-本章记岗茨公司在其指导下，以供电力机车头与为维尔提那拉运输公司安装整套电力系统的方式，1902 年在意大利建成第一条电力铁路。
+1869—1931，1917 年重返 Ganz，目标是建造第二代电气铁路，设计快速与慢速电力机车。
 
-**English:** Under his direction Ganz built Italy's first electric railway in 1902, supplying electric locomotives and installing the whole electrical system for the Valtinella line.
+**English:** Kálman Kandó (1869–1931), pioneer of electric railway locomotion at Ganz.
 
 ## 知识主体
 
-**birth_death**: 卡曼·坎多（Kálmán Kándo, 1869—1931年） [S1 L193]
+**birth_death**: 卡曼·康多（Kálman Kandó, 1869—1931）在意大利工作几年后于1917年重新加入Ganz工厂成为工作人员 [S1 L572]
 
-**occupation**: 工程师 [S1 L193]
-
-**contribution_scope**: 岗茨公司通过提供电力机车头和为维尔提那拉运输公司（Valtinella line）安装整个电力系统，1902年在意大利设计了第一条电力铁路 [S1 L193]
+**contribution_scope**: 他的目标是建造第二代电气铁路 [S1 L572]
 
 ## 来源语境
 
-**已核范围**：L193 引文逐字比对 ch11/original.md，同一行内片段互不重叠。
+**已核范围**：L572 引文逐字比对 ch25/original.md，同一行内片段互不重叠。
 
-**范围限制**：原文写作 Kándo（o 无重音），照录；本章未给其教育与其他工程。
+**范围限制**：本章未给更多信息；不据此外推、不补缺字、不跨断行拼接。
 
 ## 关系
 

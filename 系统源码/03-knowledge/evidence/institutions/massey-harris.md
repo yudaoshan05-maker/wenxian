@@ -1,4 +1,4 @@
-# 证据表 · 梅西-哈里斯公司
+# 证据表 · 哈里斯
 
 - `ku_id`: `units/institutions/massey-harris`
 - `source_id`: `margolin-world-design-history`
@@ -6,6 +6,5 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-massey-harris-001 | units/institutions/massey-harris | official_name | margolin-world-design-history | ch14 L43 | 1891年，梅西公司与其主要竞争对手哈里斯公司合并，建立起梅西-哈里斯公司（Massey-Harris） | source_claim | book_margolin-world-design-history | — |
-| evd-massey-harris-002 | units/institutions/massey-harris | contribution_scope | margolin-world-design-history | ch14 L45 | 这种快速的连续收购使梅西-哈里斯公司的农用机具经营范围大过加拿大的任何一家公司 | source_claim | book_margolin-world-design-history | — |
-| evd-massey-harris-003 | units/institutions/massey-harris | context | margolin-world-design-history | ch14 L47 | 到了1888年，公司在全世界都设有代理，包括南美洲、欧洲、俄罗斯、小亚细亚、南非和澳大利亚 | source_claim | book_margolin-world-design-history | — |
+| evd-massey-harris-001 | units/institutions/massey-harris | description | margolin-world-design-history | ch31 L109 | 在二战之前，主导农具市场的是三家公司：马西-哈里斯（Massey-Harris）、国际收割机（International Harvester）和特克舒特犁公司（Cockshutt Plow Company）。 | source_claim | book_margolin-world-design-history | — |
+| evd-massey-harris-002 | units/institutions/massey-harris | context | margolin-world-design-history | ch31 L109 | 1903年，随着美国领先农具公司国际收割机的加拿大子公司的成立，它成为马西-哈里斯最强劲的竞争对手。 | source_claim | book_margolin-world-design-history | — |

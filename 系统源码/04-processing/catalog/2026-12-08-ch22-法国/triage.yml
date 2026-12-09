@@ -9,7 +9,7 @@ items:
 - id: C3636
   surface: 《凡尔赛条约》
   type: event
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -31,7 +31,7 @@ items:
 - id: C3637
   surface: 法国政府的奢侈品至上政策
   type: concept
-  sub_type: ideology
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -53,7 +53,7 @@ items:
 - id: C3638
   surface: 艺术家-装饰家协会（SAD）
   type: institution
-  sub_type: guild
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -75,7 +75,7 @@ items:
 - id: C3639
   surface: 国际装饰艺术展的延期与重拾
   type: event
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -97,7 +97,7 @@ items:
 - id: C3640
   surface: “回归秩序”运动
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -119,7 +119,7 @@ items:
 - id: C3641
   surface: 路易斯·苏
   type: person
-  sub_type: architect
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -141,7 +141,7 @@ items:
 - id: C3642
   surface: 安德烈·米尔（第 22 章）
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -163,7 +163,7 @@ items:
 - id: C3643
   surface: 法国艺术品公司
   type: institution
-  sub_type: firm
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -185,7 +185,7 @@ items:
 - id: C3644
   surface: 博雷尔与萨瓦里公司
   type: institution
-  sub_type: firm
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -207,7 +207,7 @@ items:
 - id: C3645
   surface: 古斯塔夫-路易斯·乔米斯
   type: person
-  sub_type: architect
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -229,7 +229,7 @@ items:
 - id: C3646
   surface: 毛里斯·马力诺
   type: person
-  sub_type: craftsman
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -251,7 +251,7 @@ items:
 - id: C3647
   surface: D.I.M. 现代室内装饰工作室
   type: institution
-  sub_type: workshop
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -273,7 +273,7 @@ items:
 - id: C3648
   surface: 多米尼克工作室
   type: institution
-  sub_type: workshop
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -295,7 +295,7 @@ items:
 - id: C3649
   surface: “普里马韦拉”工作室
   type: institution
-  sub_type: workshop
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -317,7 +317,7 @@ items:
 - id: C3650
   surface: “拉·迈特瑞斯”工作室
   type: institution
-  sub_type: workshop
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -339,7 +339,7 @@ items:
 - id: C3651
   surface: “波莫纳”工作室
   type: institution
-  sub_type: workshop
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -361,7 +361,7 @@ items:
 - id: C3652
   surface: 保罗·福洛
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -383,7 +383,7 @@ items:
 - id: C3653
   surface: “斯塔迪”工作室
   type: institution
-  sub_type: workshop
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -405,7 +405,7 @@ items:
 - id: C3654
   surface: 装饰艺术风格
   type: concept
-  sub_type: style_concept
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -427,7 +427,7 @@ items:
 - id: C3655
   surface: 装饰艺术风格的形式来源
   type: concept
-  sub_type: style_concept
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -449,7 +449,7 @@ items:
 - id: C3656
   surface: 1925 年国家艺术装饰与现代工业博览会
   type: event
-  sub_type: founding
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -471,7 +471,7 @@ items:
 - id: C3657
   surface: 苏联首次参加国际展览
   type: event
-  sub_type: founding
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -493,7 +493,7 @@ items:
 - id: C3658
   surface: “法国大使馆”展厅
   type: building
-  sub_type: palace
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -515,7 +515,7 @@ items:
 - id: C3659
   surface: 瓦德玛·乔治
   type: person
-  sub_type: scholar
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -537,7 +537,7 @@ items:
 - id: C3660
   surface: 安德烈·格鲁特
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -559,7 +559,7 @@ items:
 - id: C3661
   surface: 格鲁特的鲨鱼皮五斗橱
   type: work
-  sub_type: furniture
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -581,7 +581,7 @@ items:
 - id: C3662
   surface: 弗朗西斯·茹尔丹（第 22 章）
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -603,7 +603,7 @@ items:
 - id: C3663
   surface: 让·杜南
   type: person
-  sub_type: craftsman
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -625,7 +625,7 @@ items:
 - id: C3664
   surface: 杜南的黑色漆艺吸烟室
   type: work
-  sub_type: furniture
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -647,7 +647,7 @@ items:
 - id: C3665
   surface: 皮埃尔·帕图
   type: person
-  sub_type: architect
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -669,7 +669,7 @@ items:
 - id: C3666
   surface: “收藏家之家”
   type: building
-  sub_type: house
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -691,7 +691,7 @@ items:
 - id: C3667
   surface: 雅克-埃米尔·鲁尔曼
   type: person
-  sub_type: craftsman
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -713,7 +713,7 @@ items:
 - id: C3668
   surface: 鲁尔曼的战车橱柜
   type: work
-  sub_type: furniture
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -735,7 +735,7 @@ items:
 - id: C3669
   surface: 雅克·杜塞（第 22 章）
   type: person
-  sub_type: merchant
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -757,7 +757,7 @@ items:
 - id: C3670
   surface: 艾琳·格雷
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -779,7 +779,7 @@ items:
 - id: C3671
   surface: 皮埃尔·勒格林
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -801,7 +801,7 @@ items:
 - id: C3672
   surface: 塔尔博特公寓
   type: building
-  sub_type: house
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -823,7 +823,7 @@ items:
 - id: C3673
   surface: “床船”独木舟沙发
   type: work
-  sub_type: furniture
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -845,7 +845,7 @@ items:
 - id: C3674
   surface: 马德琳·维奥
   type: person
-  sub_type: merchant
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -867,7 +867,7 @@ items:
 - id: C3675
   surface: 阿曼德-阿尔伯特·拉托
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -889,7 +889,7 @@ items:
 - id: C3676
   surface: 时尚界对装饰艺术家的委托
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -911,7 +911,7 @@ items:
 - id: C3677
   surface: 提奥·凡·杜斯伯格在巴黎
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -933,7 +933,7 @@ items:
 - id: C3678
   surface: “艺术家之家”模型
   type: work
-  sub_type: model
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -955,7 +955,7 @@ items:
 - id: C3679
   surface: 风格派的建筑客观法则
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -977,7 +977,7 @@ items:
 - id: C3680
   surface: 风格派在法国的冷淡接受
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -990,7 +990,7 @@ items:
   status: build
   reason: 人工精读补录：1.3.18 第 22 章，L59 风格派在法国的冷淡接受
   merged_into: ''
-  card: de-stijl-french-reception
+  card: de-stijl-ch32-french-reception
   admission:
     assertion: L59 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
     endpoint: concept 类可指称端点，与本章其他对象不同指
@@ -999,7 +999,7 @@ items:
 - id: C3681
   surface: 《曲折》（Wendingen）
   type: publication
-  sub_type: periodical
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1021,7 +1021,7 @@ items:
 - id: C3682
   surface: 斯特拉斯堡黎明宫
   type: building
-  sub_type: house
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1043,7 +1043,7 @@ items:
 - id: C3683
   surface: 凡·杜斯伯格的黎明宫壁画
   type: work
-  sub_type: model
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1065,7 +1065,7 @@ items:
 - id: C3684
   surface: 黎明宫设计的消失
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1087,7 +1087,7 @@ items:
 - id: C3685
   surface: 纪尧姆·阿波利奈尔（第 22 章）
   type: person
-  sub_type: scholar
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1109,7 +1109,7 @@ items:
 - id: C3686
   surface: 《新精神》杂志
   type: publication
-  sub_type: periodical
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1131,7 +1131,7 @@ items:
 - id: C3687
   surface: 纯粹主义
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1153,7 +1153,7 @@ items:
 - id: C3688
   surface: 雪铁龙住宅
   type: building
-  sub_type: house
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1175,7 +1175,7 @@ items:
 - id: C3689
   surface: “当代城市”
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1197,7 +1197,7 @@ items:
 - id: C3690
   surface: 机器美学
   type: concept
-  sub_type: style_concept
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1219,7 +1219,7 @@ items:
 - id: C3691
   surface: 《走向新建筑》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1241,7 +1241,7 @@ items:
 - id: C3692
   surface: “新精神馆”
   type: building
-  sub_type: house
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1263,7 +1263,7 @@ items:
 - id: C3693
   surface: 夏布里埃·伏瓦辛
   type: person
-  sub_type: engineer
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1285,7 +1285,7 @@ items:
 - id: C3694
   surface: “目标-型”家具
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1307,7 +1307,7 @@ items:
 - id: C3695
   surface: 佩萨克工人住宅
   type: building
-  sub_type: house
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1329,7 +1329,7 @@ items:
 - id: C3696
   surface: 巴黎达达主义
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1351,7 +1351,7 @@ items:
 - id: C3697
   surface: 弗朗西斯·毕卡比亚（第 22 章）
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1373,7 +1373,7 @@ items:
 - id: C3698
   surface: 《391》
   type: publication
-  sub_type: periodical
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1395,7 +1395,7 @@ items:
 - id: C3699
   surface: 特里斯坦·查拉（第 22 章）
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1417,7 +1417,7 @@ items:
 - id: C3700
   surface: 《带刺的心灵》
   type: publication
-  sub_type: periodical
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1439,7 +1439,7 @@ items:
 - id: C3701
   surface: 伊利亚·扎达尼维奇
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1461,7 +1461,7 @@ items:
 - id: C3702
   surface: 达达的终结与超现实主义开端
   type: concept
-  sub_type: periodization
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1483,7 +1483,7 @@ items:
 - id: C3703
   surface: 对 1925 博览会的批评
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1505,7 +1505,7 @@ items:
 - id: C3704
   surface: 罗伯特·马莱特-史提文斯
   type: person
-  sub_type: architect
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1527,7 +1527,7 @@ items:
 - id: C3705
   surface: 乔治·波切-布尔乔亚
   type: person
-  sub_type: architect
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1549,7 +1549,7 @@ items:
 - id: C3706
   surface: 海伦·亨利
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1571,7 +1571,7 @@ items:
 - id: C3707
   surface: 索妮娅·德劳内
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1593,7 +1593,7 @@ items:
 - id: C3708
   surface: 让·皮福尔卡
   type: person
-  sub_type: craftsman
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1615,7 +1615,7 @@ items:
 - id: C3709
   surface: 《今日装饰艺术》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1637,7 +1637,7 @@ items:
 - id: C3710
   surface: 阿道夫·卢斯（第 22 章）
   type: person
-  sub_type: architect
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1659,7 +1659,7 @@ items:
 - id: C3711
   surface: 格雷转向钢管家具
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1681,7 +1681,7 @@ items:
 - id: C3712
   surface: “米其林宝宝”座椅
   type: work
-  sub_type: furniture
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1703,7 +1703,7 @@ items:
 - id: C3713
   surface: 1928 年沙龙上的钢管家具
   type: event
-  sub_type: founding
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1725,7 +1725,7 @@ items:
 - id: C3714
   surface: 夏洛特·贝里安
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1747,7 +1747,7 @@ items:
 - id: C3715
   surface: 贝里安躺椅（1928）
   type: work
-  sub_type: furniture
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1769,7 +1769,7 @@ items:
 - id: C3716
   surface: 雷内·赫比斯特
   type: person
-  sub_type: architect
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1791,7 +1791,7 @@ items:
 - id: C3717
   surface: 现代艺术家联盟（UAM）
   type: institution
-  sub_type: guild
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1813,7 +1813,7 @@ items:
 - id: C3718
   surface: UAM 的局限
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1835,7 +1835,7 @@ items:
 - id: C3719
   surface: 1930 年德意志制造联盟巴黎沙龙展
   type: event
-  sub_type: founding
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1857,7 +1857,7 @@ items:
 - id: C3720
   surface: 格罗皮乌斯的 1930 年展厅
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1879,7 +1879,7 @@ items:
 - id: C3721
   surface: 家居艺术沙龙
   type: institution
-  sub_type: guild
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1901,7 +1901,7 @@ items:
 - id: C3722
   surface: 朱勒斯-路易斯·布莱顿
   type: person
-  sub_type: reformer
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1923,7 +1923,7 @@ items:
 - id: C3723
   surface: 沙龙以家庭主妇为首要对象
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1945,7 +1945,7 @@ items:
 - id: C3724
   surface: 沙龙竞赛与论坛
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1967,7 +1967,7 @@ items:
 - id: C3725
   surface: 法国厨房的科学管理化
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1989,7 +1989,7 @@ items:
 - id: C3726
   surface: “机械玛丽”标志
   type: work
-  sub_type: model
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2011,7 +2011,7 @@ items:
 - id: C3727
   surface: 1934 年 UAM 沙龙特展
   type: event
-  sub_type: founding
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2033,7 +2033,7 @@ items:
 - id: C3728
   surface: 拉乌尔·多特里
   type: person
-  sub_type: engineer
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2055,7 +2055,7 @@ items:
 - id: C3729
   surface: 亨利·帕孔
   type: person
-  sub_type: architect
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2077,7 +2077,7 @@ items:
 - id: C3730
   surface: 241-101 Etat 火车
   type: work
-  sub_type: machine
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2099,7 +2099,7 @@ items:
 - id: C3731
   surface: 法国铁路海报宣传
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2121,7 +2121,7 @@ items:
 - id: C3732
   surface: 标致公司
   type: institution
-  sub_type: firm
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2143,7 +2143,7 @@ items:
 - id: C3733
   surface: 阿尔芒·标致（第 22 章）
   type: person
-  sub_type: merchant
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2165,7 +2165,7 @@ items:
 - id: C3734
   surface: 埃托雷·布加蒂（第 22 章）
   type: person
-  sub_type: engineer
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2187,7 +2187,7 @@ items:
 - id: C3735
   surface: 标致“宝贝”
   type: work
-  sub_type: machine
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2209,7 +2209,7 @@ items:
 - id: C3736
   surface: 标致“日食 401”
   type: work
-  sub_type: machine
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2231,7 +2231,7 @@ items:
 - id: C3737
   surface: 乔治·波林
   type: person
-  sub_type: inventor
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2253,7 +2253,7 @@ items:
 - id: C3738
   surface: 约瑟夫·菲戈尼
   type: person
-  sub_type: craftsman
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2275,7 +2275,7 @@ items:
 - id: C3739
   surface: 标致 402
   type: work
-  sub_type: machine
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2297,7 +2297,7 @@ items:
 - id: C3740
   surface: 让·安捷尔
   type: person
-  sub_type: engineer
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2319,7 +2319,7 @@ items:
 - id: C3741
   surface: 标致“索肖火箭”系列
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2341,7 +2341,7 @@ items:
 - id: C3742
   surface: 标致“达尔马特”
   type: work
-  sub_type: machine
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2363,7 +2363,7 @@ items:
 - id: C3743
   surface: 路易斯·雷诺
   type: person
-  sub_type: engineer
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2385,7 +2385,7 @@ items:
 - id: C3744
   surface: 雷诺 NN
   type: work
-  sub_type: machine
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2407,7 +2407,7 @@ items:
 - id: C3745
   surface: 雷诺 Monasix
   type: work
-  sub_type: machine
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2429,7 +2429,7 @@ items:
 - id: C3746
   surface: 雷诺 30 年代的保守造型
   type: concept
-  sub_type: style_concept
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2451,7 +2451,7 @@ items:
 - id: C3747
   surface: 雷诺 4CV
   type: work
-  sub_type: machine
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2473,7 +2473,7 @@ items:
 - id: C3748
   surface: 安德烈·雪铁龙
   type: person
-  sub_type: engineer
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2495,7 +2495,7 @@ items:
 - id: C3749
   surface: 雪铁龙 C 型车
   type: work
-  sub_type: machine
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2517,7 +2517,7 @@ items:
 - id: C3750
   surface: “小柠檬”与“母鸡的后背”
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2539,7 +2539,7 @@ items:
 - id: C3751
   surface: 雪铁龙 C2 与 C3
   type: work
-  sub_type: machine
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2561,7 +2561,7 @@ items:
 - id: C3752
   surface: 雪铁龙推出全钢车身
   type: event
-  sub_type: founding
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2583,7 +2583,7 @@ items:
 - id: C3753
   surface: 雪铁龙 7 型车
   type: work
-  sub_type: machine
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2605,7 +2605,7 @@ items:
 - id: C3754
   surface: 米其林收购雪铁龙
   type: event
-  sub_type: founding
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2627,7 +2627,7 @@ items:
 - id: C3755
   surface: 雪铁龙 2CV
   type: work
-  sub_type: machine
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2649,7 +2649,7 @@ items:
 - id: C3756
   surface: 法国航空
   type: institution
-  sub_type: firm
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2671,7 +2671,7 @@ items:
 - id: C3757
   surface: 马塞尔·布洛克
   type: person
-  sub_type: engineer
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2693,7 +2693,7 @@ items:
 - id: C3758
   surface: 亨利·波泰
   type: person
-  sub_type: engineer
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2715,7 +2715,7 @@ items:
 - id: C3759
   surface: “波泰 661”
   type: work
-  sub_type: machine
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2737,7 +2737,7 @@ items:
 - id: C3760
   surface: 路易斯-查尔斯·宝玑（第 22 章）
   type: person
-  sub_type: engineer
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2759,7 +2759,7 @@ items:
 - id: C3761
   surface: 宝玑的旋翼机
   type: work
-  sub_type: machine
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2781,7 +2781,7 @@ items:
 - id: C3762
   surface: 1931 年国际殖民地展
   type: event
-  sub_type: founding
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2803,7 +2803,7 @@ items:
 - id: C3763
   surface: 殖民地展的展厅与展品
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2825,7 +2825,7 @@ items:
 - id: C3764
   surface: 西非展厅
   type: building
-  sub_type: workshop_building
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2847,7 +2847,7 @@ items:
 - id: C3765
   surface: 国际殖民地展海报
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2869,7 +2869,7 @@ items:
 - id: C3766
   surface: 吴哥窑复制品展厅
   type: building
-  sub_type: temple
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2891,7 +2891,7 @@ items:
 - id: C3767
   surface: 殖民地展的教化宣传
   type: concept
-  sub_type: ideology
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2913,7 +2913,7 @@ items:
 - id: C3768
   surface: 保罗·艾里布（第 22 章）
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2935,7 +2935,7 @@ items:
 - id: C3769
   surface: 《利润与损失》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2957,7 +2957,7 @@ items:
 - id: C3770
   surface: 跨大西洋总公司
   type: institution
-  sub_type: firm
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2979,7 +2979,7 @@ items:
 - id: C3771
   surface: “法兰西”号
   type: work
-  sub_type: vessel
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3001,7 +3001,7 @@ items:
 - id: C3772
   surface: “诺曼底”号
   type: work
-  sub_type: vessel
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3023,7 +3023,7 @@ items:
 - id: C3773
   surface: 弗拉迪米尔·亚克维奇
   type: person
-  sub_type: engineer
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3045,7 +3045,7 @@ items:
 - id: C3774
   surface: “诺曼底”号的装饰设计纲领
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3067,7 +3067,7 @@ items:
 - id: C3775
   surface: 罗杰-亨利·艾斯珀特
   type: person
-  sub_type: architect
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3089,7 +3089,7 @@ items:
 - id: C3776
   surface: “诺曼底”号晚宴厅
   type: work
-  sub_type: model
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3111,7 +3111,7 @@ items:
 - id: C3777
   surface: “诺曼底”号的结局
   type: event
-  sub_type: disaster
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3133,7 +3133,7 @@ items:
 - id: C3778
   surface: 1937 年巴黎国际博览会
   type: event
-  sub_type: founding
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3155,7 +3155,7 @@ items:
 - id: C3779
   surface: 1937 年展缺少工业设计展厅
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3177,7 +3177,7 @@ items:
 - id: C3780
   surface: 鲍里斯·艾芬
   type: person
-  sub_type: architect
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3199,7 +3199,7 @@ items:
 - id: C3781
   surface: 阿尔伯特·斯佩尔
   type: person
-  sub_type: architect
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3221,7 +3221,7 @@ items:
 - id: C3782
   surface: 1937 年展的苏德对峙
   type: concept
-  sub_type: ideology
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3243,7 +3243,7 @@ items:
 - id: C3783
   surface: 《风雅公报》（Gazette du Bon Ton）
   type: publication
-  sub_type: periodical
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3265,7 +3265,7 @@ items:
 - id: C3784
   surface: 查尔斯·马丁
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3287,7 +3287,7 @@ items:
 - id: C3785
   surface: 《运动和娱乐》插图
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3309,7 +3309,7 @@ items:
 - id: C3786
   surface: 康泰纳仕
   type: institution
-  sub_type: publisher
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3331,7 +3331,7 @@ items:
 - id: C3787
   surface: 乔治·勒帕普（第 22 章）
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3353,7 +3353,7 @@ items:
 - id: C3788
   surface: 摄影取代时装画
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3375,7 +3375,7 @@ items:
 - id: C3789
   surface: 曼·雷（第 22 章）
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3397,7 +3397,7 @@ items:
 - id: C3790
   surface: 《Vu》杂志
   type: publication
-  sub_type: periodical
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3419,7 +3419,7 @@ items:
 - id: C3791
   surface: 皮埃尔·布歇
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3441,7 +3441,7 @@ items:
 - id: C3792
   surface: 布歇的实验摄影技术
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3463,7 +3463,7 @@ items:
 - id: C3793
   surface: 弗朗索瓦·科勒
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3485,7 +3485,7 @@ items:
 - id: C3794
   surface: 法国广告摄影的混合风格
   type: concept
-  sub_type: style_concept
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3507,7 +3507,7 @@ items:
 - id: C3795
   surface: 莱奥内托·卡皮耶罗
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3529,7 +3529,7 @@ items:
 - id: C3796
   surface: 卡皮耶罗之后的海报分流
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3551,7 +3551,7 @@ items:
 - id: C3797
   surface: A. M. 卡桑德拉
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3573,7 +3573,7 @@ items:
 - id: C3798
   surface: 《不妥协者》海报
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3595,7 +3595,7 @@ items:
 - id: C3799
   surface: 卡桑德拉的海报语言
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3617,7 +3617,7 @@ items:
 - id: C3800
   surface: 《北线快车》海报
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3639,7 +3639,7 @@ items:
 - id: C3801
   surface: 卡桑德拉的喷笔与照片拼贴
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3661,7 +3661,7 @@ items:
 - id: C3802
   surface: 让·卡吕
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3683,7 +3683,7 @@ items:
 - id: C3803
   surface: 奥迪恩唱片公司海报
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3705,7 +3705,7 @@ items:
 - id: C3804
   surface: 《为了国家裁军》海报
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3727,7 +3727,7 @@ items:
 - id: C3805
   surface: 查尔斯·卢波
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3749,7 +3749,7 @@ items:
 - id: C3806
   surface: 法国人偏好的商标风格
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3771,7 +3771,7 @@ items:
 - id: C3807
   surface: 保罗·柯林
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3793,7 +3793,7 @@ items:
 - id: C3808
   surface: 柯林的约瑟芬·贝克海报
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3815,7 +3815,7 @@ items:
 - id: C3809
   surface: 查尔斯·盖斯曼
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3837,7 +3837,7 @@ items:
 - id: C3810
   surface: 法国海报设计学校
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3859,7 +3859,7 @@ items:
 - id: C3811
   surface: “米其林人”
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3881,7 +3881,7 @@ items:
 - id: C3812
   surface: 法国商标的本地文化传统
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3903,7 +3903,7 @@ items:
 - id: C3813
   surface: 本杰明·拉比耶
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3925,7 +3925,7 @@ items:
 - id: C3814
   surface: 法国商标的人物与动物形象
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3947,7 +3947,7 @@ items:
 - id: C3815
   surface: 德贝尔尼和佩尼奥公司
   type: institution
-  sub_type: firm
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3969,7 +3969,7 @@ items:
 - id: C3816
   surface: 乔治·佩尼奥（第 22 章）
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3991,7 +3991,7 @@ items:
 - id: C3817
   surface: 查尔斯·佩尼奥
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4013,7 +4013,7 @@ items:
 - id: C3818
   surface: “斯芬克斯”（Sphinx）字体
   type: term
-  sub_type: style_term
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4035,7 +4035,7 @@ items:
 - id: C3819
   surface: “毕弗”体（Bifur）
   type: term
-  sub_type: style_term
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4057,7 +4057,7 @@ items:
 - id: C3820
   surface: “钢铁”体（Acier）
   type: term
-  sub_type: style_term
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4079,7 +4079,7 @@ items:
 - id: C3821
   surface: “佩尼奥”体（Peignot）
   type: term
-  sub_type: style_term
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4101,7 +4101,7 @@ items:
 - id: C3822
   surface: “班卓琴”体（Banjo）
   type: term
-  sub_type: style_term
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4123,7 +4123,7 @@ items:
 - id: C3823
   surface: “电影”体（Film）
   type: term
-  sub_type: style_term
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4145,7 +4145,7 @@ items:
 - id: C3824
   surface: “未来体”的法国版权
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4167,7 +4167,7 @@ items:
 - id: C3825
   surface: 《工艺美术图形》
   type: publication
-  sub_type: periodical
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4189,7 +4189,7 @@ items:
 - id: C3826
   surface: 马西米兰·沃克斯
   type: person
-  sub_type: scholar
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4211,7 +4211,7 @@ items:
 - id: C3827
   surface: 亚历山大·托尔梅
   type: person
-  sub_type: scholar
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4233,7 +4233,7 @@ items:
 - id: C3828
   surface: 托尔梅与奇肖尔德的分歧
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4255,7 +4255,7 @@ items:
 - id: C3829
   surface: 穆罕默德·费迈·阿迦博士
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4277,7 +4277,7 @@ items:
 - id: C3830
   surface: 阿列克谢·布罗多维奇
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4299,7 +4299,7 @@ items:
 - id: C3831
   surface: “阿瑟利亚”设计工作室
   type: institution
-  sub_type: workshop
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4321,7 +4321,7 @@ items:
 - id: C3832
   surface: “马迪里奥斯”目录封面
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4343,7 +4343,7 @@ items:
 - id: C3833
   surface: 几何造型与情绪模糊感的合并
   type: concept
-  sub_type: style_concept
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4365,7 +4365,7 @@ items:
 - id: C3834
   surface: 两次大战之间法国平面设计的特征
   type: concept
-  sub_type: style_concept
+  sub_type:
   proposal: hold
   suggested: build
   score: 0

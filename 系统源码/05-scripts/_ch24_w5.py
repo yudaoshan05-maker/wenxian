@@ -1,0 +1,150 @@
+# -*- coding: utf-8 -*-
+"""第 24 章 · 第 5 批：荷兰邮局（PTT）与其他荷兰现代主义者（L286—L316）。"""
+import _chapter_util as U
+U.CHAPTER = "ch24"; U.CHAPTER_ZH = "西欧与南欧（1900—1939）"; U.VERSION = "1.3.19"
+from _chapter_util import card
+
+PTT = "荷兰邮局"; MOD = "其他荷兰现代主义者"
+
+ITEMS = [
+    card("C4207", "jean-francois-van-royen", "person", "让·弗郎索瓦·凡·罗延", "Jean François van Royen", "L288",
+         "荷兰邮局 PTT 董事会秘书长（1878—1942），1904 年入职、1920 年晋升；在 PTT 的作用可与伦敦运输局的弗兰克·皮克相比，负责公司全部设计并推动形象现代化。",
+         "Jean François van Royen (1878–1942), secretary-general of the Dutch PTT who played a role comparable to Frank Pick at London Transport.",
+         [("contribution_scope", "L288", "让·弗郎索瓦·凡·罗延（Jean François van Royen, 1878—1942）在荷兰邮局（PTT）中也发挥了可与之相提并论的作用"),
+          ("career", "L288", "凡·罗延于1904年作为一名员工加入PTT，到1920年时，他通过自己的努力晋升为PTT董事会秘书长")],
+         section=PTT, sub="administrator"),
+
+    card("C4208", "ptt", "institution", "荷兰邮局", "PTT", "L288",
+         "荷兰国家邮政电信机构；20 世纪 20 年代在凡·罗延领导下统一设计形象，涉及邮票、海报、电话亭、建筑与办公家具。",
+         "PTT, the Dutch postal and telecommunications service whose unified design identity was built under Van Royen in the 1920s.",
+         [("official_name", "L288", "荷兰邮局（PTT）"),
+          ("contribution_scope", "L290", "起初，凡·罗延主要负责 PTT 的设计项目，包括通讯簿、宣传材料、邮票和电话机、公用电话亭、建筑设施以及办公家具等")],
+         section=PTT, sub="organization"),
+
+    card("C4209", "frank-pick", "person", "弗兰克·皮克", "Frank Pick", "L288",
+         "英国人，为伦敦运输局创造包括海报、建筑设施与轨道车辆在内的统一设计形象；作为凡·罗延的类比对象。",
+         "Frank Pick, the Englishman who created a unified design identity for London Transport, cited as Van Royen's counterpart.",
+         [("contribution_scope", "L288", "英国人弗兰克·皮克（Frank Pick）为伦敦运输局（London Transport）创造了一种统一的设计形象，包括海报、建筑设施和轨道车辆")],
+         section=PTT, sub="administrator"),
+
+    card("C4210", "london-transport", "institution", "伦敦运输局", "London Transport", "L288",
+         "伦敦公共交通机构，在弗兰克·皮克任内形成海报、建筑与车辆统一的设计形象，是 PTT 形象建设参照。",
+         "London Transport, whose unified design identity under Frank Pick served as a model for the Dutch PTT.",
+         [("official_name", "L288", "伦敦运输局（London Transport）")],
+         section=PTT, sub="organization"),
+
+    card("C4211", "ppd", "institution", "PPD 媒体和宣传服务部", "PPD", "L292",
+         "PTT 于 1927 年建立的新分部——媒体和宣传服务部，从事信息材料生产制作，由 P.G.德·佩特负责。",
+         "PPD, the media and publicity service division established by the PTT in 1927 for producing information materials.",
+         [("official_name", "L292", "公司建立了一个新的分部PPD——媒体和宣传服务部，从事信息材料生产制作"),
+          ("contribution_scope", "L292", "该部门由P.G.德·佩特（P.G.de Pater，生卒不详）负责")],
+         section=PTT, sub="division"),
+
+    card("C4212", "wilhelmina-stamp", "work", "威廉敏娜女王摄影邮票", "Queen Wilhelmina stamp", "L296",
+         "兹瓦特 1931 年为 PTT 设计的三种邮票，将威廉敏娜女王摄影肖像置于船只、飞机和工业的蒙太奇背景上，或以对角线文字呼应航线。",
+         "Zwart's 1931 PTT stamps placing a photographic portrait of Queen Wilhelmina over photomontages of ships, aircraft and industry.",
+         [("description", "L296", "兹瓦特将威廉敏娜女王（Queen Wilhelmina）的一张摄影肖像放置于船只、飞机和工业的蒙太奇背景之上"),
+          ("context", "L296", "简单的字体显示出一种彻底不同于传统邮票设计的风格，对角线上的单词“荷兰”（Nederland）与两架飞机的航线平行")],
+         section=PTT, sub="stamp"),
+
+    card("C4213", "het-boek-van-ptt", "publication", "《PTT之书》", "Het boek van PTT", "L298",
+         "兹瓦特为 PTT 设计的主要项目，1930 年勾勒框架、1938 年出版，主要供学龄儿童阅读，汇集其此前及他人的所有设计方法。",
+         "Het boek van PTT, Zwart's main PTT project designed for schoolchildren, sketched in 1930 and published in 1938.",
+         [("title_original", "L298", "兹瓦特为这家公司所做的主要项目是《PTT之书》（Het boek van PTT）"),
+          ("year", "L298", "早在1930年，他就已经勾勒出来该书框架，但直到1938年才出版")],
+         section=PTT, sub="book"),
+
+    card("C4214", "nicolaas-de-koo", "person", "尼古拉斯·P.德·古", "Nicolaas P. de Koo", "L298",
+         "PTT 设计师（1881—1960），起初为室内设计师，20 世纪 30 年代转做平面设计并负责 PTT 整体形象；亦为鹿特丹学院协会和鹿特丹市做印刷品。",
+         "Nicolaas P. de Koo (1881–1960), who moved from interior to graphic design and took charge of the PTT's overall image in the 1930s.",
+         [("birth_death", "L298", "尼古拉斯·P.德·古（Nicolaas P. de Koo, 1881—1960）"),
+          ("contribution_scope", "L298", "开始是作为一名室内设计师为PTT工作，但到20世纪30年代时，他开始作为一名平面设计师为公司效力，并肩负重任，在那几年负责PTT的整体形象")],
+         section=PTT, sub="designer"),
+
+    card("C4215", "hendrik-werkman", "person", "昂德里克·尼古拉斯·沃克曼", "Hendrik Nicolaas Werkman", "L302",
+         "荷兰艺术家与印刷工人（1882—1945），在格罗宁根经营小印刷公司；办小杂志《下一个电话》，以铅字与印刷纹理实验影响众多设计师。",
+         "Hendrik Nicolaas Werkman (1882–1945), Dutch artist-printer in Groningen whose experimental typography influenced many designers.",
+         [("birth_death", "L302", "昂德里克·尼古拉斯·沃克曼（Hendrik Nicolaas Werkman, 1882—1945）"),
+          ("contribution_scope", "L302", "与其说他是一个设计师，不如说他是一个艺术家与印刷工人——就是一个出色的例子"),
+          ("context", "L302", "他生命中的大部分时间都在格罗宁根市（Groningen）度过，他在那里经营着一个小印刷公司")],
+         section=MOD, sub="printer"),
+
+    card("C4216", "the-next-call", "publication", "《下一个电话》", "The Next Call", "L304",
+         "沃克曼 1923 年开始出版的小杂志；他将线性文本与铅字盘元素构成结合，以字母大小、粗细、位置变换创造崭新设计，并刻意突出手工印制的不完美。",
+         "The Next Call, a small magazine published by Werkman from 1923, showcasing expressive, hand-printed typographic experiments.",
+         [("title_original", "L304", "因此1923年他开始出版一种小杂志，英文名为《下一个电话》（The Next Call）"),
+          ("description", "L304", "他将线性文本与铅字盘里字体和元素富有表现力的构成形态结合，以字母大小、粗细和位置的变换创造出一种崭新的设计")],
+         section=MOD, sub="magazine"),
+
+    card("C4217", "druksels", "term", "印刷品（druksels）", "druksels", "L304",
+         "沃克曼对其 600 多张单型印刷品的称呼；他在其中用不同印制工艺形成多种纹理进行实验。",
+         "druksels, Werkman's term for his 600-plus unique prints experimenting with texture and printing processes.",
+         [("thesis", "L304", "在600多张单型印刷品——沃克曼称之为“印刷品”（druksels）"),
+          ("context", "L304", "他以不同印制工艺形成多种纹理进行了很多实验")],
+         section=MOD, sub="term"),
+
+    card("C4218", "willem-sandberg", "person", "威廉·桑德伯格", "Willem Sandberg", "L308",
+         "荷兰平面设计师（1897—1984），视沃克曼为良师益友；1936 年起任阿姆斯特丹市立博物馆策展人，二战后因该馆目录与海报获国际认可。",
+         "Willem Sandberg (1897–1984), Dutch graphic designer and curator of the Stedelijk Museum, influenced by Werkman.",
+         [("birth_death", "L308", "威廉·桑德伯格（Willem Sandberg, 1897—1984）"),
+          ("context", "L308", "桑德伯格认为沃克曼是其良师益友"),
+          ("career", "L312", "1936年，博物馆聘请他担任策展人")],
+         section=MOD, sub="designer"),
+
+    card("C4219", "isotype", "concept", "ISOTYPE 图形统计系统", "ISOTYPE", "L308",
+         "社会学家奥托·纽拉特发明的图形统计系统；桑德伯格 1926 年在维也纳学习哲学时接触，回荷兰后用其做了一些项目。",
+         "ISOTYPE, the pictorial statistics system invented by Otto Neurath, which Sandberg encountered in Vienna in 1926.",
+         [("context", "L310", "20世纪20年代末回到荷兰后，他采用纽拉特的系统做了一些项目")],
+         section=MOD, sub="system"),
+
+    card("C4220", "otto-neurath", "person", "奥托·纽拉特", "Otto Neurath", "L308",
+         "社会学家，发明图形统计系统 ISOTYPE；其系统经桑德伯格引入荷兰设计实践。",
+         "Otto Neurath, the sociologist who invented the ISOTYPE system of pictorial statistics.",
+         [("contribution_scope", "L308", "社会学家奥托·纽拉特"),
+          ("note", "L310", "发明的图形统计系统“ISOTYPE”")],
+         section=MOD, sub="sociologist"),
+
+    card("C4221", "stedelijk-museum", "institution", "阿姆斯特丹市立博物馆", "Stedelijk Museum", "L312",
+         "致力于展示现代艺术的阿姆斯特丹博物馆；1928 年委托桑德伯格为残疾人就业展览设计图表，1936 年聘其为策展人。",
+         "Stedelijk Museum, the Amsterdam museum of modern art where Sandberg became curator in 1936.",
+         [("official_name", "L312", "阿姆斯特丹市立博物馆（Stedelijk Museum）"),
+          ("contribution_scope", "L312", "这家博物馆致力于展示现代艺术")],
+         section=MOD, sub="museum"),
+
+    card("C4222", "dick-elffers", "person", "迪克·埃尔夫", "Dick Elffers", "L316",
+         "荷兰设计师（1910—1990），以开放态度著称；师从琼戈特，后为舒特马和兹瓦特做助理，1937 年突破摄影限制与对绘画的敌意。",
+         "Dick Elffers (1910–1990), Dutch designer known for his openness, who studied under Jongert and assisted Schuitema and Zwart.",
+         [("birth_death", "L316", "迪克·埃尔夫（Dick Elffers, 1910—1990）"),
+          ("context", "L316", "他与教条式功能主义者舒特马和兹瓦特关系密切，但最终超越了他们的限制"),
+          ("career", "L316", "他曾在鹿特丹学院学习，最有影响力的老师是雅各·琼戈特")],
+         section=MOD, sub="designer"),
+
+    card("C4223", "henri-van-de-velde", "person", "亨利·凡·德·威尔德", "Henry van de Velde", "L322",
+         "19 世纪末比利时最主要的新艺术派设计师，1901—1917 年旅德，创办魏玛工艺美术学校（后为包豪斯）并在德意志工业同盟捍卫艺术家地位；1926 年回国。",
+         "Henry van de Velde, leading Belgian Art Nouveau designer, founder of the Weimar arts school and a key figure in the Deutscher Werkbund.",
+         [("context", "L322", "1926年，亨利·凡·德·威尔德在国外多年后回到了比利时"),
+          ("contribution_scope", "L322", "在德国，凡·德·威尔德是魏玛工艺美术学校的创始人兼院长，第一次世界大战后这个学校变成了包豪斯")],
+         section="比利时", sub="designer"),
+
+    card("C4224", "victor-horta", "person", "维克多·霍塔", "Victor Horta", "L324",
+         "比利时新艺术运动重要建筑师，一战后任布鲁塞尔皇家美术学院院长，回归保守新古典主义，设计 1925 年巴黎装饰艺术展比利时馆。",
+         "Victor Horta, Belgian Art Nouveau architect who later returned to保守 neoclassicism and designed the Belgian pavilion at the 1925 Paris exhibition.",
+         [("contribution_scope", "L324", "维克多·霍塔（Victor Horta）"),
+          ("context", "L324", "霍塔也曾回归过保守的新古典主义")],
+         section="比利时", sub="architect"),
+
+    card("C4225", "de-coene", "institution", "德科恩兄弟公司", "De Coene Frères", "L324",
+         "比利时首屈一指的家具制造商，曾生产受工艺美术运动和新艺术运动影响的家具（含凡·德·威尔德设计），巴黎展上则以传统历史风格为特色。",
+         "De Coene Frères, Belgium's leading furniture maker, which produced Arts and Crafts and Art Nouveau furniture before returning to historic styles.",
+         [("official_name", "L324", "比利时当时首屈一指的家具制造商——德科恩兄弟（De Coene Frères）公司"),
+          ("context", "L324", "但在巴黎展览会上，德科恩兄弟公司的家具主要以传统的历史风格为特色")],
+         section="比利时", sub="firm"),
+
+    card("C4226", "isad", "institution", "高等装饰艺术学院", "ISAD", "L330",
+         "1927 年在香格里拉坎布尔修道院开办的比利时艺术学校，凡·德·威尔德组建师资；旨在复兴功能与社会目标的价值，已名列其创办的魏玛学校与包豪斯之后。",
+         "ISAD, the Belgian higher institute of decorative arts opened in 1927 at La Cambre, with a faculty assembled by Van de Velde.",
+         [("official_name", "L330", "高等装饰艺术学院（Institut Supérieur des Arts Décoratifs，简称ISAD）于1927年"),
+          ("context", "L332", "他认为ISAD在众多优秀的艺术学院里可排到第三，那些优秀学院仿照的先例就是他自己的魏玛工艺美术学校和包豪斯"),
+          ("mission", "L332", "学院的宗旨在于复兴功能与社会目标的价值")],
+         section="比利时", sub="school"),
+]

@@ -9,7 +9,7 @@ items:
 - id: C3109
   surface: 第一次世界大战爆发
   type: event
-  sub_type: war
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -31,7 +31,7 @@ items:
 - id: C3110
   surface: 一战的伤亡与四大帝国崩溃
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -53,7 +53,7 @@ items:
 - id: C3111
   surface: 第一次机械化战争
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -75,7 +75,7 @@ items:
 - id: C3112
   surface: 堑壕战
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -97,7 +97,7 @@ items:
 - id: C3113
   surface: 《西线无战事》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -119,7 +119,7 @@ items:
 - id: C3114
   surface: 维克斯父子公司
   type: institution
-  sub_type: firm
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -141,7 +141,7 @@ items:
 - id: C3115
   surface: 马克沁机枪
   type: work
-  sub_type: weapon
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -163,7 +163,7 @@ items:
 - id: C3116
   surface: 维氏机枪装上飞机
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -176,7 +176,7 @@ items:
   status: build
   reason: 人工精读补录：1.3.18 第 19 章，L15 维氏机枪装上飞机
   merged_into: ''
-  card: vickers-gun-aircraft
+  card: vickers-ch37-gun-aircraft
   admission:
     assertion: L15 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
     endpoint: concept 类可指称端点，与本章其他对象不同指
@@ -185,7 +185,7 @@ items:
 - id: C3117
   surface: 克虏伯公司
   type: institution
-  sub_type: firm
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -207,7 +207,7 @@ items:
 - id: C3118
   surface: 贝尔莎大炮
   type: work
-  sub_type: weapon
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -229,7 +229,7 @@ items:
 - id: C3119
   surface: 长马克斯大炮
   type: work
-  sub_type: weapon
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -251,7 +251,7 @@ items:
 - id: C3120
   surface: 小威利坦克
   type: work
-  sub_type: machine
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -273,7 +273,7 @@ items:
 - id: C3121
   surface: 马克I型坦克
   type: work
-  sub_type: machine
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -295,7 +295,7 @@ items:
 - id: C3122
   surface: 马克V型坦克的圆形支撑框架
   type: work
-  sub_type: machine
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -317,7 +317,7 @@ items:
 - id: C3123
   surface: 焦施耐德型坦克
   type: work
-  sub_type: machine
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -339,7 +339,7 @@ items:
 - id: C3124
   surface: 德国潜艇战
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -361,7 +361,7 @@ items:
 - id: C3125
   surface: 1915年卢西塔尼亚号被击沉
   type: event
-  sub_type: war
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -383,7 +383,7 @@ items:
 - id: C3126
   surface: UA潜艇
   type: work
-  sub_type: machine
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -405,7 +405,7 @@ items:
 - id: C3127
   surface: 一战期间飞机设计的质变
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -427,7 +427,7 @@ items:
 - id: C3128
   surface: 杰弗里·德·哈维兰
   type: person
-  sub_type: engineer
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -449,7 +449,7 @@ items:
 - id: C3129
   surface: DH4双翼飞机
   type: work
-  sub_type: machine
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -471,7 +471,7 @@ items:
 - id: C3130
   surface: 索普维斯骆驼型飞机
   type: work
-  sub_type: machine
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -493,7 +493,7 @@ items:
 - id: C3131
   surface: 路易斯－夏尔乐·布雷盖
   type: person
-  sub_type: engineer
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -515,7 +515,7 @@ items:
 - id: C3132
   surface: 宝玑14型飞机
   type: work
-  sub_type: machine
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -537,7 +537,7 @@ items:
 - id: C3133
   surface: 航空运输公司
   type: institution
-  sub_type: firm
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -559,7 +559,7 @@ items:
 - id: C3134
   surface: 纽波特11型飞机
   type: work
-  sub_type: machine
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -581,7 +581,7 @@ items:
 - id: C3135
   surface: 安东尼·福克
   type: person
-  sub_type: engineer
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -603,7 +603,7 @@ items:
 - id: C3136
   surface: 射击电动协调装置
   type: term
-  sub_type: technique_term
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -625,7 +625,7 @@ items:
 - id: C3137
   surface: 福克E1型飞机
   type: work
-  sub_type: machine
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -647,7 +647,7 @@ items:
 - id: C3138
   surface: 雨果·容克斯
   type: person
-  sub_type: engineer
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -669,7 +669,7 @@ items:
 - id: C3139
   surface: 容克斯J1型单翼飞机
   type: work
-  sub_type: machine
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -691,7 +691,7 @@ items:
 - id: C3140
   surface: 斐迪南·冯·齐柏林
   type: person
-  sub_type: inventor
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -713,7 +713,7 @@ items:
 - id: C3141
   surface: 齐柏林飞艇
   type: work
-  sub_type: machine
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -735,7 +735,7 @@ items:
 - id: C3142
   surface: 巴恩斯·沃利斯
   type: person
-  sub_type: engineer
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -757,7 +757,7 @@ items:
 - id: C3143
   surface: R80飞艇
   type: work
-  sub_type: machine
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -779,7 +779,7 @@ items:
 - id: C3144
   surface: 宣传
   type: term
-  sub_type: style_term
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -801,7 +801,7 @@ items:
 - id: C3145
   surface: 战时宣传的新技术
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -823,7 +823,7 @@ items:
 - id: C3146
   surface: 国内外宣传的不同目的
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -845,7 +845,7 @@ items:
 - id: C3147
   surface: 德国战时新闻办公室
   type: institution
-  sub_type: firm
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -867,7 +867,7 @@ items:
 - id: C3148
   surface: 查尔斯F.G.马斯特曼
   type: person
-  sub_type: reformer
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -889,7 +889,7 @@ items:
 - id: C3149
   surface: 英国战时宣传部
   type: institution
-  sub_type: firm
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -911,7 +911,7 @@ items:
 - id: C3150
   surface: 赫伯特·乔治·威尔斯
   type: person
-  sub_type: scholar
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -933,7 +933,7 @@ items:
 - id: C3151
   surface: 阿瑟·柯南道尔
   type: person
-  sub_type: scholar
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -955,7 +955,7 @@ items:
 - id: C3152
   surface: 路易斯·雷马克斯
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -977,7 +977,7 @@ items:
 - id: C3153
   surface: 英国信息科与政府信息部
   type: institution
-  sub_type: firm
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -999,7 +999,7 @@ items:
 - id: C3154
   surface: 比弗布鲁克勋爵
   type: person
-  sub_type: merchant
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1021,7 +1021,7 @@ items:
 - id: C3155
   surface: 洛德·诺斯克利夫
   type: person
-  sub_type: merchant
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1043,7 +1043,7 @@ items:
 - id: C3156
   surface: 英国招募委员会
   type: institution
-  sub_type: firm
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1065,7 +1065,7 @@ items:
 - id: C3157
   surface: 艾尔弗雷德·利特
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1087,7 +1087,7 @@ items:
 - id: C3158
   surface: 基奇纳勋爵招募海报
   type: work
-  sub_type: model
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1109,7 +1109,7 @@ items:
 - id: C3159
   surface: E.V.凯利
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1131,7 +1131,7 @@ items:
 - id: C3160
   surface: 《爸爸，你在战争中做了什么？》
   type: work
-  sub_type: model
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1153,7 +1153,7 @@ items:
 - id: C3161
   surface: 萨维尔·卢姆利
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1175,7 +1175,7 @@ items:
 - id: C3162
   surface: 弗兰克·布兰格温
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1197,7 +1197,7 @@ items:
 - id: C3163
   surface: 美国公共信息委员会
   type: institution
-  sub_type: firm
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1219,7 +1219,7 @@ items:
 - id: C3164
   surface: 乔治·克瑞尔
   type: person
-  sub_type: reformer
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1241,7 +1241,7 @@ items:
 - id: C3165
   surface: 绘画宣传部
   type: institution
-  sub_type: firm
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1263,7 +1263,7 @@ items:
 - id: C3166
   surface: 查尔斯·丹吉布森（战时海报组织者）
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1285,7 +1285,7 @@ items:
 - id: C3167
   surface: 插画家协会
   type: institution
-  sub_type: academy
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1307,7 +1307,7 @@ items:
 - id: C3168
   surface: 美国战时海报的产量与风格
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1329,7 +1329,7 @@ items:
 - id: C3169
   surface: 《我需要你加入美军》
   type: work
-  sub_type: model
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1351,7 +1351,7 @@ items:
 - id: C3170
   surface: 詹姆斯·蒙哥马利·弗拉格（战时海报）
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1373,7 +1373,7 @@ items:
 - id: C3171
   surface: 霍华德·钱德勒·克里斯蒂（战时海报）
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1395,7 +1395,7 @@ items:
 - id: C3172
   surface: 约瑟夫·里因德克
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1417,7 +1417,7 @@ items:
 - id: C3173
   surface: 路易·费彻
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1439,7 +1439,7 @@ items:
 - id: C3174
   surface: 罗伯特·怀尔德克
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1461,7 +1461,7 @@ items:
 - id: C3175
   surface: 弗雷德·库珀
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1483,7 +1483,7 @@ items:
 - id: C3176
   surface: 美国海报中的种族刻板印象
   type: concept
-  sub_type: ideology
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1505,7 +1505,7 @@ items:
 - id: C3177
   surface: 亨利·罗利
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1527,7 +1527,7 @@ items:
 - id: C3178
   surface: 约翰·沃伦·诺顿
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1549,7 +1549,7 @@ items:
 - id: C3179
   surface: 哈利·R.霍普斯
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1571,7 +1571,7 @@ items:
 - id: C3180
   surface: 海报之友协会
   type: institution
-  sub_type: academy
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1593,7 +1593,7 @@ items:
 - id: C3181
   surface: 德国战时海报的主要设计师
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1615,7 +1615,7 @@ items:
 - id: C3182
   surface: 战时德国海报的黑字母
   type: concept
-  sub_type: style_concept
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1637,7 +1637,7 @@ items:
 - id: C3183
   surface: 德国战争贷款与基金海报
   type: work
-  sub_type: model
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1659,7 +1659,7 @@ items:
 - id: C3184
   surface: 卢顿多夫基金海报
   type: work
-  sub_type: model
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1681,7 +1681,7 @@ items:
 - id: C3185
   surface: 朱尔斯·让·路易·福兰
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1703,7 +1703,7 @@ items:
 - id: C3186
   surface: 亚伯·费夫雷
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1725,7 +1725,7 @@ items:
 - id: C3187
   surface: 米哈利·比罗
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1747,7 +1747,7 @@ items:
 - id: C3188
   surface: 战时海报与先锋运动的脱节
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1769,7 +1769,7 @@ items:
 - id: C3189
   surface: 约瑟夫·彭内尔
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0

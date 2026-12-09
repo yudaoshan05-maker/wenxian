@@ -1,16 +1,16 @@
 ---
-title: "马塞尔·简科"
+title: "马塞尔·詹科"
 name_en: "Marcel Janco"
 type: person
 sub_type: artist
 sources:
-- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 I 卷）第 18 章〈先锋派的艺术与文学〉.
-  location: L486
+- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 25 章〈中欧和东欧〉.
+  location: L672
   doc_id: margolin-world-design-history
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 18 章；字段全用受控组）（台账 C3086）
+  note: 精读小节提取知识元（1.3.18 第 25 章；字段全用受控组）（台账 C4471）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,19 +18,19 @@ confidence: low
 
 ## 描述
 
-罗马尼亚艺术家（1895—1985），达达主要发起人，与爱坡为达达出版物和苏黎世事件制作大部分图片，设计《安替比林先生的第一次天体冒险》封面与首次达达展览海报。
+罗马尼亚前卫中心人物，1916 年首批加入苏黎世达达，1921 年回国。
 
-**English:** Romanian Dadaist (1895–1985) who made most Dada images, including the Antipyrine cover and the first Dada exhibition poster.
+**English:** Marcel Janco, Romanian avant-garde artist and early Zurich Dada member.
 
 ## 知识主体
 
-**birth_death**: 来自罗马尼亚的马塞尔·简科（MarcelJanco, 1895—1985年） [S1 L486]
+**description**: 马塞尔·詹科（Marcel Janco） [S1 L672]
 
-**representative_works**: 简科为1917年在克里美术馆（Galerie Corray）举办的首次达达展览的海报，制作了类似的木刻设计。 [S1 L505]
+**contribution_scope**: 他在1916年开始时就是第一个加入苏黎世新达达运动的人物 [S1 L672]
 
 ## 来源语境
 
-**已核范围**：L486 引文逐字比对 ch18/original.md，同一行内片段互不重叠。
+**已核范围**：L672 引文逐字比对 ch25/original.md，同一行内片段互不重叠。
 
 **范围限制**：本章未给更多信息；不据此外推、不补缺字、不跨断行拼接。
 

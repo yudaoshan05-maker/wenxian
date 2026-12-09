@@ -1,0 +1,37 @@
+---
+title: "家西德尼·贝勒·沃"
+name_en: "Sidney Behler Waugh"
+type: person
+sub_type:
+sources:
+- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
+  location: L225
+  doc_id: margolin-world-design-history
+created: '2026-12-07'
+updated:
+- date: '2026-12-07'
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C4993）
+status: active
+evidence_status: unverified
+confidence: low
+---
+
+## 描述
+
+1936年，康宁公司雇佣了雕塑家西德尼·贝勒·沃（Sidney Behler Waugh, 1904—1963）重组史都本分公司，沃一直担任史都本的主设计师，直到1963年去世。
+
+**English:** Sidney Behler Waugh
+
+## 知识主体
+
+**description**: 1936年，康宁公司雇佣了雕塑家西德尼·贝勒·沃（Sidney Behler Waugh, 1904—1963）重组史都本分公司，沃一直担任史都本的主设计师，直到1963年去世。 [S1 L225]
+
+## 来源语境
+
+**已核范围**：L225 引文逐字比对 ch28/original.md，同一行内片段互不重叠。
+
+**范围限制**：本章未给更多信息；不据此外推、不补缺字、不跨断行拼接。
+
+## 关系
+
+- （本章无可立边的关系：证据不足者见下，未进边表。）

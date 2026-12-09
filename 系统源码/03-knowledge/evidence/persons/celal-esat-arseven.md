@@ -1,0 +1,9 @@
+# 证据表 · 尔·埃萨特·阿赛万
+
+- `ku_id`: `units/persons/celal-esat-arseven`
+- `source_id`: `margolin-world-design-history`
+- `independence_group`: `book_margolin-world-design-history`
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-celal-esat-arseven-001 | units/persons/celal-esat-arseven | description | margolin-world-design-history | ch32 L71 | 尽管个别商家可能会从国外购买一些现代家具，但国内缺乏拥有现代艺术感的室内设计师和家具设计师，这引起了当时的艺术家、评论家杰拉尔·埃萨特·阿赛万（Celal Esat Arseven, 1876—1972）的注意，他呼吁建筑师同时应该兼顾家具设计，以满足当时居住在现代建筑中的人们的需求。 | source_claim | book_margolin-world-design-history | — |

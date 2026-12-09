@@ -1,0 +1,9 @@
+# 证据表 · 至在弗兰克·阿比尼
+
+- `ku_id`: `units/persons/franco-albini`
+- `source_id`: `margolin-world-design-history`
+- `independence_group`: `book_margolin-world-design-history`
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-franco-albini-001 | units/persons/franco-albini | description | margolin-world-design-history | ch27 L183 | 甚至在弗兰克·阿比尼（Franco Albini, 1905—1977）和乔凡尼·罗马诺（Giovanni Romano，生卒不详）设计的一场小型展览上，古董金器被陈列在垂直立柱支撑的水平玻璃展柜里，让人联想到佩西科和尼佐里过去在派克笔商店内的设计。 | source_claim | book_margolin-world-design-history | — |

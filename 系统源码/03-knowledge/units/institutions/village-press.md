@@ -1,16 +1,16 @@
 ---
-title: "魏乐志印刷所"
+title: "年创立的乡村出版社"
 name_en: "Village Press"
 type: institution
-sub_type: workshop
+sub_type:
 sources:
-- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 I 卷）第 13 章〈美国〉.
-  location: L840
+- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
+  location: L935
   doc_id: margolin-world-design-history
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 13 章；字段全用受控组）（台账 C2023）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C5249）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,23 +18,19 @@ confidence: low
 
 ## 描述
 
-高迪夫妇共掌的印刷所；1904 年因读《手工艺》上「魏乐志手工艺」一文而迁至马萨诸塞州欣厄姆，因难以维生又迁纽约；1908 年一场火灾毁掉印刷，后得复兴，高迪主要仍以字体设计谋生。
+他还管理着他和妻子伯莎1903年创立的乡村出版社（Village Press）（见第13章）。
 
-**English:** The Goudys' press, moved in 1904 to Hingham, Massachusetts, out of Arts and Crafts conviction, then to New York for work; a 1908 fire destroyed the shop, which was later revived while Goudy lived chiefly by type design.
+**English:** Village Press
 
 ## 知识主体
 
-**official_name**: 他们对工艺美术理想的信仰引领他们将魏乐志印刷所迁至马萨诸塞州的欣厄姆 [S1 L840]
-
-**context**: 在1908年，一次火灾毁掉了魏乐志印刷，但高迪夫妇还继续着他们的事业 [S1 L847]
-
-**contribution_scope**: 但高迪主要是作为字体设计师来赚钱谋生的 [S1 L847]
+**description**: 他还管理着他和妻子伯莎1903年创立的乡村出版社（Village Press）（见第13章）。 [S1 L935]
 
 ## 来源语境
 
-**已核范围**：L840 引文逐字比对 ch13/original.md，同一行内片段互不重叠。
+**已核范围**：L935 引文逐字比对 ch28/original.md，同一行内片段互不重叠。
 
-**范围限制**：未给迁址年份细节与出版书目。
+**范围限制**：本章未给更多信息；不据此外推、不补缺字、不跨断行拼接。
 
 ## 关系
 

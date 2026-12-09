@@ -38,4 +38,4 @@ confidence: medium
 
 ## 关系
 
-- 由…创作（created_by）：[威廉·莫里斯](../persons/william-morris.md)。L76「他的第一件壁纸图案」；正向镜像见莫里斯卡。
+- 由…创作（created_by）：[威廉·莫里斯](../persons/william-morris-ch10.md)。L76「他的第一件壁纸图案」；正向镜像见莫里斯卡。

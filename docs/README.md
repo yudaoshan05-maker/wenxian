@@ -21,7 +21,7 @@ python 05-scripts/build_site.py
 | `index.html` | 首页：规模看板、在线入口表、3 张统计图 |
 | `knowledge-graph.html` | 在线交互图谱（单文件，数据与脚本全内联） |
 | `charts.html` | 统计图表页 |
-| `units/` | 4018 个知识元单元页，`units/<类型目录>/<slug>.html` |
+| `units/` | 7452 个知识元单元页，`units/<类型目录>/<slug>.html` |
 | `knowledge/` | 知识元索引与层级总览 |
 | `concept-table.html` `person-index.html` | 概念表 / 人物索引 |
 | `report/` | 报告在线版 `index.html` + Word 下载副本 |
@@ -34,4 +34,4 @@ python 05-scripts/build_site.py
 ## 注意
 
 - GitHub 网页上直接点 `.html` 会显示**源代码**（GitHub 不渲染 HTML）；要用浏览器打开需访问上面的 Pages 地址，或下载后双击。
-- 当前统计口径以仓库根 README 为准：4018 知识元 / 10269 证据行 / 262 关系边。
+- 当前统计口径以仓库根 README 为准：7452 知识元 / 14511 证据行 / 262 关系边。

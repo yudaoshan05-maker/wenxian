@@ -40,5 +40,5 @@ confidence: medium
 
 ## 关系
 
-- 由…设计（designed_by）：[爱德华·威廉·戈德温](../persons/e-w-godwin.md)。L142「戈德温1867年的自助餐桌」；正向镜像见戈德温卡。
+- 由…设计（designed_by）：[爱德华·威廉·戈德温](../persons/e-w-godwin-ch10.md)。L142「戈德温1867年的自助餐桌」；正向镜像见戈德温卡。
 - 由…制造（manufactured_by）：[威廉·瓦特（家具制造商）](../persons/william-watt.md)。L142「由……威廉·瓦特……投入批量化生产」；正向镜像见瓦特卡。

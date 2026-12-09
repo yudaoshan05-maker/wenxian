@@ -1,16 +1,16 @@
 ---
-title: "汤森·加利克公司"
-name_en: "Tonson Garlick Company"
+title: "虽然像汤森·加利克"
+name_en: "Tonson Garlick"
 type: institution
-sub_type: firm
+sub_type:
 sources:
-- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 I 卷）第 14 章〈加拿大、澳大利亚和新西兰〉.
-  location: L301
+- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 31 章〈英联邦国家：加拿大、澳大利亚和新西兰〉.
+  location: L564
   doc_id: margolin-world-design-history
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 14 章；字段全用受控组）（台账 C2197）
+  note: 精读小节提取知识元（1.3.18 第 31 章；字段全用受控组）（台账 C7671）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,21 +18,19 @@ confidence: low
 
 ## 描述
 
-奥克兰家具公司，建于 1876 年，以机械手段批量生产家具；出版细致的产品目录，涵盖住宅每个房间以及办公室、教堂与公共建筑的家具。
+大型家具公司运用历史风格元素，往往会产生一些难以名状的设计，虽然像汤森·加利克（Tonson Garlick）这样的公司并不会反对加入一些更加现代化的装饰艺术趋势，诸如工艺美术风格、新艺术或古斯塔夫·斯蒂克利的使命风格（Gustav Stickley's Mission style）。
 
-**English:** Auckland furniture firm founded in 1876, machine-producing in quantity and issuing a detailed catalogue covering every room of a house plus offices, churches and public buildings.
+**English:** Tonson Garlick
 
 ## 知识主体
 
-**official_name**: 其中有奥克兰的汤森·加利克公司（Tonson Garlick Company），建于1876年 [S1 L301]
-
-**contribution_scope**: 公司出版了细致的产品目录，不仅描绘了为住宅的每一个房间所设计的家具，而且还有为办公室、教堂以及公共建筑所设计的家具 [S1 L301]
+**description**: 大型家具公司运用历史风格元素，往往会产生一些难以名状的设计，虽然像汤森·加利克（Tonson Garlick）这样的公司并不会反对加入一些更加现代化的装饰艺术趋势，诸如工艺美术风格、新艺术或古斯塔夫·斯蒂克利的使命风格（Gustav Stickley's Mission style）。 [S1 L564]
 
 ## 来源语境
 
-**已核范围**：L301 引文逐字比对 ch14/original.md，同一行内片段互不重叠。
+**已核范围**：L564 引文逐字比对 ch31/original.md，同一行内片段互不重叠。
 
-**范围限制**：未给雇工与产量。
+**范围限制**：本章未给更多信息；不据此外推、不补缺字、不跨断行拼接。
 
 ## 关系
 

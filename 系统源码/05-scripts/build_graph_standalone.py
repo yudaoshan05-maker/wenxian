@@ -100,7 +100,7 @@ th,td{border:1px solid #e2e9f0;padding:6px 8px;text-align:left}th{background:#f2
 <body>
 <header>
   <h1>知识图谱与关联可视化 · 设计史论知识库</h1>
-  <p>4018 条知识元 · 262 条知识关系 · 15 类实体 · 130 个连通分量 · 单文件离线可交互版（默认显示关系最密集的核心网络）</p>
+  <p>7452 条知识元 · 262 条知识关系 · 15 类实体 · 130 个连通分量 · 单文件离线可交互版（默认显示关系最密集的核心网络）</p>
 </header>
 <div class="howto">
   <b>这是可交互页面：</b>鼠标滚轮 = 缩放　·　按住画面拖动 = 平移　·　<b>点击任意节点</b> = 右侧显示该知识元的关联关系　·　点击类型图例 = 显示/隐藏该类　·　搜索框 = 定位知识元。若在预览面板里点不动，请用浏览器直接打开本文件（双击 <code>知识图谱.html</code>），或打开<a href="__SITE__knowledge-graph.html" target="_blank">在线交互版</a>。
@@ -111,7 +111,7 @@ th,td{border:1px solid #e2e9f0;padding:6px 8px;text-align:left}th{background:#f2
       <div class="tools">
         <button data-mode="connected">关系网络（384）</button>
         <button data-mode="largest" class="on">核心关系网络（__LARGEST__）</button>
-        <button data-mode="all">全部节点（4018）</button>
+        <button data-mode="all">全部节点（7452）</button>
         <button id="reset">重置视图</button>
         <button id="labels" class="on">节点标签</button>
         <button data-tab="table">关系表（262 条）</button>

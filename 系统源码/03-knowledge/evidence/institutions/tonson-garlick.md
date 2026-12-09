@@ -1,4 +1,4 @@
-# 证据表 · 汤森·加利克公司
+# 证据表 · 虽然像汤森·加利克
 
 - `ku_id`: `units/institutions/tonson-garlick`
 - `source_id`: `margolin-world-design-history`
@@ -6,5 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-tonson-garlick-001 | units/institutions/tonson-garlick | official_name | margolin-world-design-history | ch14 L301 | 其中有奥克兰的汤森·加利克公司（Tonson Garlick Company），建于1876年 | source_claim | book_margolin-world-design-history | — |
-| evd-tonson-garlick-002 | units/institutions/tonson-garlick | contribution_scope | margolin-world-design-history | ch14 L301 | 公司出版了细致的产品目录，不仅描绘了为住宅的每一个房间所设计的家具，而且还有为办公室、教堂以及公共建筑所设计的家具 | source_claim | book_margolin-world-design-history | — |
+| evd-tonson-garlick-001 | units/institutions/tonson-garlick | description | margolin-world-design-history | ch31 L564 | 大型家具公司运用历史风格元素，往往会产生一些难以名状的设计，虽然像汤森·加利克（Tonson Garlick）这样的公司并不会反对加入一些更加现代化的装饰艺术趋势，诸如工艺美术风格、新艺术或古斯塔夫·斯蒂克利的使命风格（Gustav Stickley's Mission style）。 | source_claim | book_margolin-world-design-history | — |

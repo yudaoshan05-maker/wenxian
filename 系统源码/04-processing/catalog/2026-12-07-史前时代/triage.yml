@@ -13,7 +13,7 @@ items:
 - id: C011
   surface: 《人类进化过程》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: accept
   suggested: defer
   score: 10
@@ -35,7 +35,7 @@ items:
 - id: C015
   surface: 东南亚文化
   type: culture
-  sub_type: archaeological
+  sub_type:
   proposal: hold
   suggested: insufficient
   score: 10
@@ -52,7 +52,7 @@ items:
 - id: C017
   surface: 丹麦国家博物馆
   type: institution
-  sub_type: museum
+  sub_type:
   proposal: hold
   suggested: insufficient
   score: 10
@@ -69,7 +69,7 @@ items:
 - id: C012
   surface: 任何文化
   type: culture
-  sub_type: archaeological
+  sub_type:
   proposal: hold
   suggested: insufficient
   score: 8
@@ -86,7 +86,7 @@ items:
 - id: C004
   surface: 克里斯蒂安斯泰恩森·托姆森
   type: person
-  sub_type: scholar
+  sub_type:
   proposal: reject
   suggested: reject
   score: 2
@@ -103,7 +103,7 @@ items:
 - id: C013
   surface: 各个文化
   type: culture
-  sub_type: archaeological
+  sub_type:
   proposal: hold
   suggested: insufficient
   score: 10
@@ -120,7 +120,7 @@ items:
 - id: C001
   surface: 奥杜韦文化
   type: culture
-  sub_type: archaeological
+  sub_type:
   proposal: accept
   suggested: build
   score: 11
@@ -140,7 +140,7 @@ items:
 - id: C014
   surface: 岩石文化
   type: culture
-  sub_type: archaeological
+  sub_type:
   proposal: hold
   suggested: insufficient
   score: 8
@@ -157,7 +157,7 @@ items:
 - id: C016
   surface: 绳文文化
   type: culture
-  sub_type: archaeological
+  sub_type:
   proposal: hold
   suggested: insufficient
   score: 8
@@ -175,7 +175,7 @@ items:
 - id: C002
   surface: 阿舍利文化
   type: culture
-  sub_type: archaeological
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -193,7 +193,7 @@ items:
 - id: C003
   surface: 三时代体系
   type: term
-  sub_type: classification
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -212,7 +212,7 @@ items:
 - id: C005
   surface: 奥杜韦峡谷
   type: place
-  sub_type: site
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -229,7 +229,7 @@ items:
 - id: C006
   surface: 勒瓦卢瓦技术
   type: procedure
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -246,7 +246,7 @@ items:
 - id: C007
   surface: 复合工具
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -265,7 +265,7 @@ items:
 - id: C008
   surface: 阿舍利手斧
   type: work
-  sub_type: tool
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -284,7 +284,7 @@ items:
 - id: C009
   surface: 候姆皋弓
   type: work
-  sub_type: weapon
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -301,7 +301,7 @@ items:
 - id: C010
   surface: 绳文陶制炊具
   type: work
-  sub_type: vessel
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -320,7 +320,7 @@ items:
 - id: C018
   surface: 洞穴和岩石绘画
   type: procedure
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: defer
   score: 0
@@ -338,7 +338,7 @@ items:
 - id: C019
   surface: 莫斯特文化
   type: culture
-  sub_type: archaeological
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -360,7 +360,7 @@ items:
 - id: C020
   surface: 奥瑞纳文化
   type: culture
-  sub_type: archaeological
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -382,7 +382,7 @@ items:
 - id: C021
   surface: 穴居人
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -404,7 +404,7 @@ items:
 - id: C022
   surface: 细石器
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -426,7 +426,7 @@ items:
 - id: C023
   surface: 丹尼尔·威尔逊
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -448,7 +448,7 @@ items:
 - id: C024
   surface: 石器时代内部分期
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -470,7 +470,7 @@ items:
 - id: C025
   surface: 绿岩斧
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -493,7 +493,7 @@ items:
 - id: C026
   surface: 扁斧
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -515,7 +515,7 @@ items:
 - id: C027
   surface: 镰刀
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -537,7 +537,7 @@ items:
 - id: C028
   surface: 能人
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -560,7 +560,7 @@ items:
 - id: C029
   surface: 设计即工具制造
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -584,7 +584,7 @@ items:
 - id: C030
   surface: 工具的定义
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -606,7 +606,7 @@ items:
 - id: C031
   surface: 史前的界定
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -628,7 +628,7 @@ items:
 - id: C032
   surface: 文明的界定
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -650,7 +650,7 @@ items:
 - id: C033
   surface: 视觉再现
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -673,7 +673,7 @@ items:
 - id: C034
   surface: 语言起源之争
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -695,7 +695,7 @@ items:
 - id: C035
   surface: 书写系统的独立起源
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -718,7 +718,7 @@ items:
 - id: C036
   surface: 走出非洲理论
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -740,7 +740,7 @@ items:
 - id: C037
   surface: 多地区独立进化理论
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -762,7 +762,7 @@ items:
 - id: C038
   surface: 非线性演变的方法论告诫
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -784,7 +784,7 @@ items:
 - id: C039
   surface: 新石器定居转型
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -806,7 +806,7 @@ items:
 - id: C040
   surface: 身体装饰与自我意识
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -828,7 +828,7 @@ items:
 - id: C041
   surface: 洞穴和岩石绘画
   type: procedure
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -853,7 +853,7 @@ items:
 - id: C042
   surface: 图像意义之争
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -875,7 +875,7 @@ items:
 - id: C043
   surface: 岩画与文字系统的联系
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -898,7 +898,7 @@ items:
 - id: C044
   surface: 撒哈拉岩画
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -920,7 +920,7 @@ items:
 - id: C045
   surface: 《世界历史：新观点》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -943,7 +943,7 @@ items:
 - id: C046
   surface: 《世界历史》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -966,7 +966,7 @@ items:
 - id: C047
   surface: 《视觉艺术：历史》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -990,7 +990,7 @@ items:
 - id: C048
   surface: 《艺术史》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0

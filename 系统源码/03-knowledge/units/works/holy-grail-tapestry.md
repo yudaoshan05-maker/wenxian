@@ -40,4 +40,4 @@ confidence: medium
 
 ## 关系
 
-- 由…设计（designed_by）：[威廉·莫里斯](../persons/william-morris.md)。L84「他设计过一套六件的挂毯」；正向镜像见莫里斯卡。
+- 由…设计（designed_by）：[威廉·莫里斯](../persons/william-morris-ch10.md)。L84「他设计过一套六件的挂毯」；正向镜像见莫里斯卡。

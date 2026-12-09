@@ -9,7 +9,7 @@ items:
 - id: C197
   surface: 中世纪全球格局
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -31,7 +31,7 @@ items:
 - id: C198
   surface: 维京长船
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -53,7 +53,7 @@ items:
 - id: C199
   surface: 修道院工坊（缮写室）
   type: institution
-  sub_type: monastery
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -77,7 +77,7 @@ items:
 - id: C200
   surface: 机械计时与劳动商品化
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -99,7 +99,7 @@ items:
 - id: C201
   surface: 城市复兴与商人阶级
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -122,7 +122,7 @@ items:
 - id: C202
   surface: 中世纪重轮犁与马具革新
   type: procedure
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -146,7 +146,7 @@ items:
 - id: C203
   surface: 锁子甲与板甲
   type: work
-  sub_type: armor
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -168,7 +168,7 @@ items:
 - id: C204
   surface: 《战争防御工事》与枪支标准化
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -190,7 +190,7 @@ items:
 - id: C205
   surface: 中世纪手工业行会
   type: institution
-  sub_type: guild
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -217,7 +217,7 @@ items:
 - id: C206
   surface: 墨洛温折叠椅
   type: work
-  sub_type: furniture
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -239,7 +239,7 @@ items:
 - id: C207
   surface: 橡木床头柜
   type: work
-  sub_type: furniture
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -262,7 +262,7 @@ items:
 - id: C208
   surface: 抛石机
   type: work
-  sub_type: machine
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -285,7 +285,7 @@ items:
 - id: C209
   surface: 中世纪水磨与工业革命之争
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -308,7 +308,7 @@ items:
 - id: C210
   surface: 哥特式大教堂
   type: building
-  sub_type: church
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -330,7 +330,7 @@ items:
 - id: C211
   surface: 大教堂设计团队
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -354,7 +354,7 @@ items:
 - id: C212
   surface: 卡洛林小草书体
   type: term
-  sub_type: script
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -376,7 +376,7 @@ items:
 - id: C213
   surface: 纹章与公共标志
   type: concept
-  sub_type: ideology
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -399,7 +399,7 @@ items:
 - id: C214
   surface: 伊斯兰非具象装饰
   type: concept
-  sub_type: doctrine
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -424,7 +424,7 @@ items:
 - id: C215
   surface: 阿拉伯书法标准化
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -448,7 +448,7 @@ items:
 - id: C216
   surface: 造纸术西传
   type: procedure
-  sub_type: writing_material
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -470,7 +470,7 @@ items:
 - id: C217
   surface: 伊斯兰金属镶嵌工艺
   type: procedure
-  sub_type: metalworking
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -493,7 +493,7 @@ items:
 - id: C218
   surface: 伊斯兰釉陶
   type: procedure
-  sub_type: ceramic
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -518,7 +518,7 @@ items:
 - id: C219
   surface: 《精巧装置之书》
   type: publication
-  sub_type: manuscript
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -541,7 +541,7 @@ items:
 - id: C220
   surface: 伊斯兰自动控制装置
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -567,7 +567,7 @@ items:
 - id: C221
   surface: 艾尔·加扎利
   type: person
-  sub_type: engineer
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -591,7 +591,7 @@ items:
 - id: C222
   surface: 《精巧机械装置知识》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -615,7 +615,7 @@ items:
 - id: C223
   surface: 《中世纪科技和社会变革》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -638,7 +638,7 @@ items:
 - id: C224
   surface: 《中世纪机器：中世纪工业革命》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -662,7 +662,7 @@ items:
 - id: C225
   surface: 《工业轧机：中世纪欧洲工业革命调查》
   type: publication
-  sub_type: periodical
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -686,7 +686,7 @@ items:
 - id: C226
   surface: 《中世纪城市》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -709,7 +709,7 @@ items:
 - id: C227
   surface: 《伊斯兰金工》
   type: publication
-  sub_type: periodical
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -732,7 +732,7 @@ items:
 - id: C228
   surface: 《穆斯林世界的书法艺术》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -754,7 +754,7 @@ items:
 - id: C626
   surface: 修道会对体力劳动与技术的态度
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -777,7 +777,7 @@ items:
 - id: C627
   surface: 刘易斯·芒福德
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -799,7 +799,7 @@ items:
 - id: C628
   surface: 《技术与文明》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -821,7 +821,7 @@ items:
 - id: C629
   surface: 亨利·皮雷纳
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -844,7 +844,7 @@ items:
 - id: C630
   surface: 马匹颈圈
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -866,7 +866,7 @@ items:
 - id: C631
   surface: 马蹄铁
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -888,7 +888,7 @@ items:
 - id: C632
   surface: 马镫
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -910,7 +910,7 @@ items:
 - id: C633
   surface: 小林恩·怀特
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -933,7 +933,7 @@ items:
 - id: C634
   surface: 亚当·卢卡斯
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -958,7 +958,7 @@ items:
 - id: C635
   surface: 吉姆·佩尔
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -983,7 +983,7 @@ items:
 - id: C636
   surface: 维拉尔·德·奥内库尔
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1007,7 +1007,7 @@ items:
 - id: C637
   surface: 维拉尔绘画集
   type: publication
-  sub_type: manuscript
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1031,7 +1031,7 @@ items:
 - id: C638
   surface: 罗吉尔·培根
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1054,7 +1054,7 @@ items:
 - id: C639
   surface: 《论艺术和自然界的秘密以及论魔法荒诞的信》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1076,7 +1076,7 @@ items:
 - id: C640
   surface: 罗伯特·格罗斯泰斯特
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1098,7 +1098,7 @@ items:
 - id: C641
   surface: 中世纪眼镜
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1120,7 +1120,7 @@ items:
 - id: C642
   surface: 踏板梭织机
   type: work
-  sub_type: machine
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1142,7 +1142,7 @@ items:
 - id: C643
   surface: 纺轮
   type: work
-  sub_type: machine
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1164,7 +1164,7 @@ items:
 - id: C644
   surface: 伦敦早期人为大气污染
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1187,7 +1187,7 @@ items:
 - id: C645
   surface: 1388 年英国反污染法案
   type: event
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1209,7 +1209,7 @@ items:
 - id: C646
   surface: 行会学徒晋升阶梯
   type: procedure
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1233,7 +1233,7 @@ items:
 - id: C647
   surface: 铁制农具
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1255,7 +1255,7 @@ items:
 - id: C648
   surface: 可移动橱柜与衣橱
   type: work
-  sub_type: furniture
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1278,7 +1278,7 @@ items:
 - id: C649
   surface: 重型投石机
   type: work
-  sub_type: machine
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1301,7 +1301,7 @@ items:
 - id: C650
   surface: 弩炮
   type: work
-  sub_type: machine
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1324,7 +1324,7 @@ items:
 - id: C651
   surface: 水磨的工业碾磨用途
   type: procedure
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1346,7 +1346,7 @@ items:
 - id: C652
   surface: 「教堂的十字军东征」
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1368,7 +1368,7 @@ items:
 - id: C653
   surface: 大教堂绘图室放样流程
   type: procedure
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1391,7 +1391,7 @@ items:
 - id: C654
   surface: 《凯尔经》
   type: publication
-  sub_type: manuscript
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1413,7 +1413,7 @@ items:
 - id: C655
   surface: 凯尔特福音书饰稿传统
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1435,7 +1435,7 @@ items:
 - id: C656
   surface: 《祈祷书》
   type: publication
-  sub_type: manuscript
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1457,7 +1457,7 @@ items:
 - id: C657
   surface: 《贝里公爵的豪华时祷书》
   type: publication
-  sub_type: manuscript
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1479,7 +1479,7 @@ items:
 - id: C658
   surface: 林堡兄弟
   type: family
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1501,7 +1501,7 @@ items:
 - id: C659
   surface: 贝里公爵书写室
   type: institution
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1524,7 +1524,7 @@ items:
 - id: C660
   surface: 半安色尔字体
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1546,7 +1546,7 @@ items:
 - id: C661
   surface: 查理曼大帝
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1568,7 +1568,7 @@ items:
 - id: C662
   surface: 凯姆斯科特出版社
   type: institution
-  sub_type: publisher
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1590,7 +1590,7 @@ items:
 - id: C663
   surface: 威廉·莫里斯
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1612,7 +1612,7 @@ items:
 - id: C664
   surface: 泥金写本对后世书籍设计的启示
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1634,7 +1634,7 @@ items:
 - id: C665
   surface: 缮写室工种分工
   type: procedure
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1656,7 +1656,7 @@ items:
 - id: C666
   surface: 大教堂营造对现代设计的影响
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1678,7 +1678,7 @@ items:
 - id: C667
   surface: 客栈招牌
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1700,7 +1700,7 @@ items:
 - id: C668
   surface: 穆罕默德
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1722,7 +1722,7 @@ items:
 - id: C669
   surface: 《古兰经》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1745,7 +1745,7 @@ items:
 - id: C670
   surface: 库法体
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1767,7 +1767,7 @@ items:
 - id: C671
   surface: 伊本·穆格莱
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1789,7 +1789,7 @@ items:
 - id: C672
   surface: 六种笔法
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1811,7 +1811,7 @@ items:
 - id: C673
   surface: 伊本·巴瓦卜
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1833,7 +1833,7 @@ items:
 - id: C674
   surface: 雅古特·穆斯泰阿绥米
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1855,7 +1855,7 @@ items:
 - id: C675
   surface: 本特·艾巴瑞
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1877,7 +1877,7 @@ items:
 - id: C676
   surface: 学者体与雷哈尼体
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1899,7 +1899,7 @@ items:
 - id: C677
   surface: 艾布·伯克尔（萨迪克）
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1921,7 +1921,7 @@ items:
 - id: C678
   surface: 卡马尔·博扎德
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1944,7 +1944,7 @@ items:
 - id: C679
   surface: 赫拉特书法与袖珍画学院
   type: institution
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1966,7 +1966,7 @@ items:
 - id: C680
   surface: 阿拉伯语书写体系
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1988,7 +1988,7 @@ items:
 - id: C681
   surface: 书法家的宗教地位
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2010,7 +2010,7 @@ items:
 - id: C682
   surface: 书法学徒训练
   type: procedure
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2032,7 +2032,7 @@ items:
 - id: C683
   surface: 建筑与器物上的书法铭文
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2054,7 +2054,7 @@ items:
 - id: C684
   surface: 沙兹
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2076,7 +2076,7 @@ items:
 - id: C685
   surface: 伊斯兰金属笔盒
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2099,7 +2099,7 @@ items:
 - id: C686
   surface: 阿尔巴雷洛罐
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2121,7 +2121,7 @@ items:
 - id: C687
   surface: 光瓷
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2143,7 +2143,7 @@ items:
 - id: C688
   surface: 铭文器
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2165,7 +2165,7 @@ items:
 - id: C689
   surface: 彩釉
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2187,7 +2187,7 @@ items:
 - id: C690
   surface: 塞尔柱王朝
   type: polity
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2211,7 +2211,7 @@ items:
 - id: C691
   surface: 阿拔斯王朝
   type: polity
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2234,7 +2234,7 @@ items:
 - id: C692
   surface: 巴努·穆萨兄弟
   type: family
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2257,7 +2257,7 @@ items:
 - id: C693
   surface: 锥形阀
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2279,7 +2279,7 @@ items:
 - id: C694
   surface: 自动喷水器
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2301,7 +2301,7 @@ items:
 - id: C695
   surface: 水力风琴
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2323,7 +2323,7 @@ items:
 - id: C696
   surface: 自动长笛
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2345,7 +2345,7 @@ items:
 - id: C697
   surface: 城堡水钟
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2368,7 +2368,7 @@ items:
 - id: C698
   surface: 诺曼·鲁宾
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2391,7 +2391,7 @@ items:
 - id: C699
   surface: 《精巧机械装置知识》的六大类装置
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2413,7 +2413,7 @@ items:
 - id: C700
   surface: 加扎利的匠人身份与其装置观
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0

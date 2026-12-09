@@ -40,7 +40,7 @@ confidence: medium
 
 ## 关系
 
-- 由…创立（founded_by）：[威廉·莫里斯](../persons/william-morris.md)。L45「促使两年后……公司的成立」；正向镜像见莫里斯卡。
+- 由…创立（founded_by）：[威廉·莫里斯](../persons/william-morris-ch10.md)。L45「促使两年后……公司的成立」；正向镜像见莫里斯卡。
 - 有成员（has_member）：[菲利普·韦伯](../persons/philip-webb.md)。L47「“莫里斯－马歇尔－福克纳公司”的其他成员……还包括爱德华·伯恩－琼斯和菲利普·韦伯」。
 - 有成员（has_member）：[爱德华·伯恩·琼斯](../persons/edward-burne-jones.md)。L47「还包括爱德华·伯恩－琼斯」。
 - 雇有（employer_of）：[威廉·德·摩根](../persons/william-de-morgan.md)。L53「最初为商行从事彩绘玻璃工作的人」；正向镜像见德·摩根卡。

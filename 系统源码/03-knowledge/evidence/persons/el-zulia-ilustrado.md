@@ -1,0 +1,9 @@
+# 证据表 · El Zulia Ilustrado
+
+- `ku_id`: `units/persons/el-zulia-ilustrado`
+- `source_id`: `margolin-world-design-history`
+- `independence_group`: `book_margolin-world-design-history`
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-el-zulia-ilustrado-001 | units/persons/el-zulia-ilustrado | description | margolin-world-design-history | ch30 L377 | 除了加拉加斯，祖利亚州州府马拉开波市也有着悠久的出版历史，该市曾发行过杂志《祖利亚插图》（El Zulia Ilustrado, 1888—1891）以及在1879年至1917年之间行销的日报《留声机》（El Fonógrafo）等。 | source_claim | book_margolin-world-design-history | — |

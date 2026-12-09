@@ -1,16 +1,16 @@
 ---
-title: "新版式"
-name_en: "The New Typography"
+title: "新版面运动"
+name_en: "New Typography"
 type: concept
-sub_type: theory
+sub_type:
 sources:
-- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 21 章〈魏玛德国〉.
-  location: L419
+- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 24 章〈西欧与南欧〉.
+  location: L243
   doc_id: margolin-world-design-history
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 21 章；字段全用受控组）（台账 C3598）
+  note: 精读小节提取知识元（1.3.18 第 24 章；字段全用受控组）（台账 C4189）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,17 +18,19 @@ confidence: low
 
 ## 描述
 
-现代图像设计的准则；莫霍利·纳吉说明版式设计的主要目的、指定摄影为插图最精确的表现手段并放宽排线限定；奇肖尔德为其主要倡导者。
+由奇肖尔德发起的国际性字体与图形布局运动，倡导客观方法；荷兰代表为兹瓦特、舒特马、基尔扬。
 
-**English:** The canon of modern graphic design: Moholy stated typography's purpose, named photography the most precise means of illustration and relaxed setting rules; Tschichold was its chief advocate.
+**English:** New Typography, an international movement launched by Tschichold advocating objective typography and graphic layout.
 
 ## 知识主体
 
-**thesis**: 扬·奇肖尔德是“新版式”的主要倡导者，这是现代图像设计的准则所在。 [S1 L419]
+**thesis**: 从一开始，“新版面”运动的追随者们就和前辈一样非常国际化 [S1 L243]
+
+**context**: 在荷兰，皮特·兹瓦特、保罗·舒特马和杰勒德·基尔扬都是其代表人物 [S1 L243]
 
 ## 来源语境
 
-**已核范围**：L419 引文逐字比对 ch21/original.md，同一行内片段互不重叠。
+**已核范围**：L243 引文逐字比对 ch24/original.md，同一行内片段互不重叠。
 
 **范围限制**：本章未给更多信息；不据此外推、不补缺字、不跨断行拼接。
 

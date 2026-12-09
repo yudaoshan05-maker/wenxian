@@ -1,0 +1,9 @@
+# 证据表 · 现代摄影先锋郎静山
+
+- `ku_id`: `units/persons/lang-jingshan`
+- `source_id`: `margolin-world-design-history`
+- `independence_group`: `book_margolin-world-design-history`
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-lang-jingshan-001 | units/persons/lang-jingshan | description | margolin-world-design-history | ch35 L205 | 杂志上所用的裸体照片都由中国的现代摄影先锋郎静山（Lang Jingshan, 1892—1995）拍摄，这些照片似乎与女性社会地位的保守观点相互矛盾，但编辑认为它们应当被视作陶冶情操的艺术而非淫秽的图像。 | source_claim | book_margolin-world-design-history | — |

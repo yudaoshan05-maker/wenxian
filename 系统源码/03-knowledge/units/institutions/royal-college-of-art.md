@@ -40,5 +40,5 @@ confidence: medium
 
 ## 关系
 
-- 由…领导（led_by）：[瓦尔特·克兰](../persons/walter-crane.md)。L321「他受邀担任……院长」；正向镜像见克兰卡。
+- 由…领导（led_by）：[瓦尔特·克兰](../persons/walter-crane-ch10.md)。L321「他受邀担任……院长」；正向镜像见克兰卡。
 - 由…领导（led_by）：[威廉·理查德·莱斯比](../persons/william-richard-lethaby.md)。L323「莱斯比领导着该学院」；正向镜像见莱斯比卡。

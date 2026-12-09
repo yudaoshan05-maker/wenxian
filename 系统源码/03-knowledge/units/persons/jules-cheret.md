@@ -48,5 +48,5 @@ confidence: medium
 
 ## 关系
 
-- 影响（influenced）：[亨利·德·图拉索·劳特累克](../persons/toulouse-lautrec.md)。L86「谢雷特在其职业生涯中大约画出了接近1,000幅海报」；正向镜像见劳特累克卡。
+- 影响（influenced）：[亨利·德·图拉索·劳特累克](../persons/toulouse-lautrec-ch11.md)。L86「谢雷特在其职业生涯中大约画出了接近1,000幅海报」；正向镜像见劳特累克卡。
 - 影响（influenced）：[海报作为艺术形式的确立](../concepts/poster-as-art-form.md)。L78「他发现这些海报要比他在沙龙上看到的学院派绘画好」；正向镜像见概念卡。

@@ -9,7 +9,7 @@ items:
 - id: C229
   surface: 兵马俑模块化生产
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -32,7 +32,7 @@ items:
 - id: C230
   surface: 汉代漆器工厂分工
   type: procedure
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -54,7 +54,7 @@ items:
 - id: C231
   surface: 中国瓷器技术序列
   type: concept
-  sub_type: periodization
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -79,7 +79,7 @@ items:
 - id: C232
   surface: 中式帆船（舢板）
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -101,7 +101,7 @@ items:
 - id: C233
   surface: 宋代商业与市场体系
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -125,7 +125,7 @@ items:
 - id: C234
   surface: 宋代农业与钢铁：未转化的工业革命
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -148,7 +148,7 @@ items:
 - id: C235
   surface: 《武经总要》
   type: publication
-  sub_type: manuscript
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -170,7 +170,7 @@ items:
 - id: C236
   surface: 宋代火药兵器
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -193,7 +193,7 @@ items:
 - id: C237
   surface: 宋代明轮战船
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -215,7 +215,7 @@ items:
 - id: C238
   surface: 蔡伦
   type: person
-  sub_type: scholar
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -237,7 +237,7 @@ items:
 - id: C239
   surface: 中国雕版印刷
   type: procedure
-  sub_type: printing
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -260,7 +260,7 @@ items:
 - id: C240
   surface: 唐代草书
   type: concept
-  sub_type: style_concept
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -282,7 +282,7 @@ items:
 - id: C241
   surface: 毕昇
   type: person
-  sub_type: inventor
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -305,7 +305,7 @@ items:
 - id: C242
   surface: 王祯与转轮排字盘
   type: person
-  sub_type: inventor
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -328,7 +328,7 @@ items:
 - id: C243
   surface: 黄庭坚
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -350,7 +350,7 @@ items:
 - id: C244
   surface: 日本吸收中国技术
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -374,7 +374,7 @@ items:
 - id: C245
   surface: 日本刀
   type: work
-  sub_type: weapon
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -396,7 +396,7 @@ items:
 - id: C246
   surface: 镰仓幕府
   type: polity
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -418,7 +418,7 @@ items:
 - id: C247
   surface: 假名文字
   type: term
-  sub_type: writing_system
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -441,7 +441,7 @@ items:
 - id: C248
   surface: 《源氏物语》
   type: publication
-  sub_type: manuscript
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -463,7 +463,7 @@ items:
 - id: C249
   surface: 日本书法三迹
   type: concept
-  sub_type: style_concept
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -485,7 +485,7 @@ items:
 - id: C250
   surface: 种姓制度与印度工艺
   type: concept
-  sub_type: ideology
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -508,7 +508,7 @@ items:
 - id: C251
   surface: 克久拉霍寺庙群
   type: building
-  sub_type: temple
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -530,7 +530,7 @@ items:
 - id: C252
   surface: 德里苏丹国
   type: polity
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -552,7 +552,7 @@ items:
 - id: C253
   surface: 印度纺车
   type: work
-  sub_type: tool
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -574,7 +574,7 @@ items:
 - id: C254
   surface: 维什瓦卡玛工匠共同体
   type: concept
-  sub_type: ideology
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -597,7 +597,7 @@ items:
 - id: C255
   surface: 婆罗米文
   type: term
-  sub_type: writing_system
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -619,7 +619,7 @@ items:
 - id: C256
   surface: 诺克文化
   type: culture
-  sub_type: archaeological
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -641,7 +641,7 @@ items:
 - id: C257
   surface: 伊博乌科渥青铜
   type: culture
-  sub_type: archaeological
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -663,7 +663,7 @@ items:
 - id: C258
   surface: 提非纳文
   type: term
-  sub_type: writing_system
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -685,7 +685,7 @@ items:
 - id: C259
   surface: 倭马亚王朝与北非伊斯兰化
   type: polity
-  sub_type: empire
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -708,7 +708,7 @@ items:
 - id: C260
   surface: 加纳帝国（贸易立国）
   type: polity
-  sub_type: kingdom
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -731,7 +731,7 @@ items:
 - id: C261
   surface: 萨巴特克文化
   type: culture
-  sub_type: archaeological
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -753,7 +753,7 @@ items:
 - id: C262
   surface: 特奥蒂瓦坎
   type: civilization
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -776,7 +776,7 @@ items:
 - id: C263
   surface: 莫希文化
   type: culture
-  sub_type: archaeological
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -798,7 +798,7 @@ items:
 - id: C264
   surface: 玛雅文明
   type: civilization
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -820,7 +820,7 @@ items:
 - id: C265
   surface: 北美林地文化
   type: culture
-  sub_type: archaeological
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -842,7 +842,7 @@ items:
 - id: C266
   surface: 图勒文化
   type: culture
-  sub_type: archaeological
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -865,7 +865,7 @@ items:
 - id: C267
   surface: 《一万件中国艺术品：模具与大批量生产》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -888,7 +888,7 @@ items:
 - id: C701
   surface: 罗马陨落后的非欧世界自主发展
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -910,7 +910,7 @@ items:
 - id: C702
   surface: 组装线生产技术（早期尝试）
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -933,7 +933,7 @@ items:
 - id: C703
   surface: 中国在印刷机械化与文字记载上的领先
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -956,7 +956,7 @@ items:
 - id: C704
   surface: 种姓制度对印度生产力的抑制
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -978,7 +978,7 @@ items:
 - id: C705
   surface: 班图（Bantu）
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1001,7 +1001,7 @@ items:
 - id: C706
   surface: 宋朝
   type: polity
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1024,7 +1024,7 @@ items:
 - id: C707
   surface: 五代十国
   type: polity
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1047,7 +1047,7 @@ items:
 - id: C708
   surface: 忽必烈
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1069,7 +1069,7 @@ items:
 - id: C709
   surface: 宋代城市扩张与工匠组织
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1092,7 +1092,7 @@ items:
 - id: C710
   surface: 宋代窑口的彩绘分工与用度分层
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1115,7 +1115,7 @@ items:
 - id: C711
   surface: 定窑牙白釉莲花纹瓷盘
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1138,7 +1138,7 @@ items:
 - id: C712
   surface: 磁州窑瓷枕
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1160,7 +1160,7 @@ items:
 - id: C713
   surface: 青花瓷
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1182,7 +1182,7 @@ items:
 - id: C714
   surface: 平安京
   type: place
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1204,7 +1204,7 @@ items:
 - id: C715
   surface: 平安宫廷的高雅审美文化
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1226,7 +1226,7 @@ items:
 - id: C716
   surface: 孝谦天皇
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1248,7 +1248,7 @@ items:
 - id: C717
   surface: 佛教经文微型卷轴
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1270,7 +1270,7 @@ items:
 - id: C718
   surface: 朝廷对工艺的垄断与农村技术的停滞
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1292,7 +1292,7 @@ items:
 - id: C719
   surface: 源赖朝
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1314,7 +1314,7 @@ items:
 - id: C720
   surface: 日本本土文化的萌发
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1336,7 +1336,7 @@ items:
 - id: C721
   surface: 女手（onnade）
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1358,7 +1358,7 @@ items:
 - id: C722
   surface: 清少纳言
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1380,7 +1380,7 @@ items:
 - id: C723
   surface: 《枕草子》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1402,7 +1402,7 @@ items:
 - id: C724
   surface: 罗湿陀罗拘陀王朝
   type: polity
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1424,7 +1424,7 @@ items:
 - id: C725
   surface: 印度白色棉布
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1446,7 +1446,7 @@ items:
 - id: C726
   surface: 印度行会的特权与放贷职能
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1468,7 +1468,7 @@ items:
 - id: C727
   surface: 印度大马士革钢剑
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1490,7 +1490,7 @@ items:
 - id: C728
   surface: 印度金属工匠的军工生产
   type: procedure
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1512,7 +1512,7 @@ items:
 - id: C729
   surface: 寺庙战车
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1534,7 +1534,7 @@ items:
 - id: C730
   surface: 笈多文
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1556,7 +1556,7 @@ items:
 - id: C731
   surface: 梵文字母（Devanagari）
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1578,7 +1578,7 @@ items:
 - id: C732
   surface: 朱罗王朝
   type: polity
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1600,7 +1600,7 @@ items:
 - id: C733
   surface: 阿拉伯人的日历
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1622,7 +1622,7 @@ items:
 - id: C734
   surface: 奥卡巴清真寺
   type: building
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1644,7 +1644,7 @@ items:
 - id: C735
   surface: 柏柏尔人
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1666,7 +1666,7 @@ items:
 - id: C736
   surface: 骆驼运输传统
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1688,7 +1688,7 @@ items:
 - id: C737
   surface: 法蒂玛王朝
   type: polity
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1710,7 +1710,7 @@ items:
 - id: C738
   surface: 法蒂玛金币
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1732,7 +1732,7 @@ items:
 - id: C739
   surface: 穆拉比特王朝
   type: polity
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1754,7 +1754,7 @@ items:
 - id: C740
   surface: 昆比撒勒城
   type: place
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1776,7 +1776,7 @@ items:
 - id: C741
   surface: 台克鲁尔
   type: polity
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1798,7 +1798,7 @@ items:
 - id: C742
   surface: 加涅姆王国
   type: polity
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1820,7 +1820,7 @@ items:
 - id: C743
   surface: 非洲诸王国以贸易而非制造为本
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1842,7 +1842,7 @@ items:
 - id: C744
   surface: 伊斯兰教传播与非洲识字率
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1864,7 +1864,7 @@ items:
 - id: C745
   surface: 玛雅细线描绘容器
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1886,7 +1886,7 @@ items:
 - id: C746
   surface: 玛雅多色花瓶
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1908,7 +1908,7 @@ items:
 - id: C747
   surface: 特奥蒂瓦坎陶土模具
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1930,7 +1930,7 @@ items:
 - id: C748
   surface: 木质狗拉雪橇
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1952,7 +1952,7 @@ items:
 - id: C749
   surface: 《中国工艺：历史、技艺与形式》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1974,7 +1974,7 @@ items:
 - id: C750
   surface: 《中世纪印度科技 650—1750》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1996,7 +1996,7 @@ items:
 - id: C751
   surface: 《中世纪印度的城市手工业和工匠》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2018,7 +2018,7 @@ items:
 - id: C752
   surface: 《非洲皇家艺术：形式的威严》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2040,7 +2040,7 @@ items:
 - id: C753
   surface: 《非洲视觉艺术：性别、权力和生命轮回仪式》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2062,7 +2062,7 @@ items:
 - id: C754
   surface: 《中美洲艺术——从奥尔梅克文明到阿兹特克文明》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2084,7 +2084,7 @@ items:
 - id: C755
   surface: 《安第斯艺术——从查文文化到印加文化》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2106,7 +2106,7 @@ items:
 - id: C756
   surface: 《前哥伦布时期的墨西哥科技与设计》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0

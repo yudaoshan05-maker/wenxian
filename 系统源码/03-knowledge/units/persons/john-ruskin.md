@@ -46,5 +46,5 @@ confidence: medium
 - 刊行（publisher_of）：[拉斯金月刊《福斯·克拉维基亚》](../publications/fors-clavigera.md)。L114「他热切地追随着拉斯金的月刊《福斯·克拉维基亚》」。
 - 创立（founder_of）：[圣乔治公会](../institutions/guild-of-st-george.md)。L116「拉斯金宣布了圣乔治公会（Guild of St. George）的成立」。
 - 影响（influenced）：[阿瑟·赫吉特·马克穆多](../persons/arthur-heygate-mackmurdo.md)。L114「拉斯金比莫里斯对马克穆多有着更大的影响」。
-- 影响（influenced）：[威廉·莫里斯](../persons/william-morris.md)。L41「两人都受拉斐尔前派画家以及卡莱尔（Carlyle）和拉斯金二人著作的影响」。
+- 影响（influenced）：[威廉·莫里斯](../persons/william-morris-ch10.md)。L41「两人都受拉斐尔前派画家以及卡莱尔（Carlyle）和拉斯金二人著作的影响」。
 - 影响（influenced）：[爱德华·伯恩·琼斯](../persons/edward-burne-jones.md)。L41「两人都受拉斐尔前派画家以及卡莱尔（Carlyle）和拉斯金二人著作的影响」。

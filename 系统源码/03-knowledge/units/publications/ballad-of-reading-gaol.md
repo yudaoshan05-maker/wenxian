@@ -1,41 +1,37 @@
 ---
-title: 《雷丁监狱之歌》
-name_en: The Ballad of Reading Gaol
+title: "雷丁监狱之歌"
+name_en: "Ballad of Reading Gaol"
 type: publication
-sub_type: monograph
+sub_type:
 sources:
-- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 I 卷）第 10 章〈手工艺理想与艺术运动：英国及其他地区〉.
-  location: L166
+- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 29 章〈拉丁美洲：古巴、墨西哥和巴西〉.
+  location: L506
   doc_id: margolin-world-design-history
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 10 章；字段全用受控组）（台账 C1220）
+  note: 精读小节提取知识元（1.3.18 第 29 章；字段全用受控组）（台账 C5549）
 status: active
-evidence_status: source_backed
-confidence: medium
+evidence_status: unverified
+confidence: low
 ---
 
 ## 描述
 
-本章记王尔德因与道格拉斯勋爵的关系入狱，出狱后作为抗议写成此诗，颇有影响。
+比亚兹莱的影响更加直接体现在埃米利亚诺·德·卡瓦尔坎蒂（Emiliano de Cavalcanti）的早期作品中，特别是在他1919年为奥斯卡·王尔德（Oscar Wilde）的《雷丁监狱之歌》（Ballad of Reading Gaol）设计的扉页和1924年同样是为王尔德部分完成的戏剧《佛罗伦萨悲剧》（A Florentine Tragedy）所绘制的插画之中，这种影响体现得尤其明显。
 
-**English:** Imprisoned over his relationship with Lord Alfred Douglas, Wilde wrote this influential poem as a protest after release.
+**English:** Ballad of Reading Gaol
 
 ## 知识主体
 
-**title_original**: 他写了一首很有影响力的诗《雷丁监狱之歌》（The Ballad of Reading Gaol） [S1 L166]
-
-**author**: 他因为与阿尔弗莱德·道格拉斯勋爵（Lord Alfred Douglas）的同性恋关系而入狱 [S1 L166]
-
-**contents**: 出狱后，作为抗议 [S1 L166]
+**description**: 比亚兹莱的影响更加直接体现在埃米利亚诺·德·卡瓦尔坎蒂（Emiliano de Cavalcanti）的早期作品中，特别是在他1919年为奥斯卡·王尔德（Oscar Wilde）的《雷丁监狱之歌》（Ballad of Reading Gaol）设计的扉页和1924年同样是为王尔德部分完成的戏剧《佛罗伦萨悲剧》（A Florentine Tragedy）所绘制的插画之中，这种影响体现得尤其明显。 [S1 L506]
 
 ## 来源语境
 
-**已核范围**：L166 引文逐字比对 ch10/original.md，同一行内片段互不重叠。
+**已核范围**：L506 引文逐字比对 ch29/original.md，同一行内片段互不重叠。
 
-**范围限制**：本章未给出版年与署名方式（原以囚号署名）；不补。
+**范围限制**：本章未给更多信息；不据此外推、不补缺字、不跨断行拼接。
 
 ## 关系
 
-- 由…著述（authored_by）：[奥斯卡·王尔德](../persons/oscar-wilde.md)。L166「他写了一首……诗」；正向镜像见王尔德卡。
+- （本章无可立边的关系：证据不足者见下，未进边表。）

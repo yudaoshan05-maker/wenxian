@@ -9,7 +9,7 @@ items:
 - id: C2933
   surface: 先锋
   type: term
-  sub_type: style_term
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -31,7 +31,7 @@ items:
 - id: C2934
   surface: 加布里埃尔·德西雷·拉夫丹
   type: person
-  sub_type: scholar
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -53,7 +53,7 @@ items:
 - id: C2935
   surface: 先锋派的自我定位
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -75,7 +75,7 @@ items:
 - id: C2936
   surface: 法国作为先锋派试验田
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -97,7 +97,7 @@ items:
 - id: C2937
   surface: 居斯塔夫·库尔贝
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -119,7 +119,7 @@ items:
 - id: C2938
   surface: 爱德华·马奈
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -141,7 +141,7 @@ items:
 - id: C2939
   surface: 查尔斯·波德莱尔
   type: person
-  sub_type: scholar
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -163,7 +163,7 @@ items:
 - id: C2940
   surface: 奥古斯特·雷诺阿
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -185,7 +185,7 @@ items:
 - id: C2941
   surface: 克劳德·莫奈
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -207,7 +207,7 @@ items:
 - id: C2942
   surface: 乔治·修拉
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -229,7 +229,7 @@ items:
 - id: C2943
   surface: 保罗·塞尚
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -251,7 +251,7 @@ items:
 - id: C2944
   surface: 主体素材与技巧关系的颠覆
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -273,7 +273,7 @@ items:
 - id: C2945
   surface: 象征主义诗的感官唤起
   type: concept
-  sub_type: style_concept
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -295,7 +295,7 @@ items:
 - id: C2946
   surface: 亚瑟·兰波
   type: person
-  sub_type: scholar
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -317,7 +317,7 @@ items:
 - id: C2947
   surface: 保罗·魏尔伦
   type: person
-  sub_type: scholar
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -339,7 +339,7 @@ items:
 - id: C2948
   surface: 史蒂芬·马拉美
   type: person
-  sub_type: scholar
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -361,7 +361,7 @@ items:
 - id: C2949
   surface: 《骰子一掷，不会改变偶然》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -383,7 +383,7 @@ items:
 - id: C2950
   surface: 《国际都市》
   type: publication
-  sub_type: periodical
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -405,7 +405,7 @@ items:
 - id: C2951
   surface: 保罗·高更
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -427,7 +427,7 @@ items:
 - id: C2952
   surface: 先锋派的赞助与遗产条件
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -449,7 +449,7 @@ items:
 - id: C2953
   surface: 先锋派对设计门类的影响
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -471,7 +471,7 @@ items:
 - id: C2954
   surface: 《香味》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -493,7 +493,7 @@ items:
 - id: C2955
   surface: 托马斯·比维克
   type: person
-  sub_type: inventor
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -515,7 +515,7 @@ items:
 - id: C2956
   surface: 桥社
   type: institution
-  sub_type: workshop
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -537,7 +537,7 @@ items:
 - id: C2957
   surface: 厄恩斯特·路德维希·柯克纳
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -559,7 +559,7 @@ items:
 - id: C2958
   surface: 埃里希·黑克尔
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -581,7 +581,7 @@ items:
 - id: C2959
   surface: 卡尔·施密特-劳特劳夫
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -603,7 +603,7 @@ items:
 - id: C2960
   surface: 阿尔布雷特·丢勒
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -625,7 +625,7 @@ items:
 - id: C2961
   surface: 德累斯顿民族志博物馆
   type: institution
-  sub_type: museum
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -647,7 +647,7 @@ items:
 - id: C2962
   surface: 桥社木版画的应用领域
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -669,7 +669,7 @@ items:
 - id: C2963
   surface: 《雷丁监狱之歌》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -691,7 +691,7 @@ items:
 - id: C2964
   surface: 阿尔弗德·多布林
   type: person
-  sub_type: scholar
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -713,7 +713,7 @@ items:
 - id: C2965
   surface: 柏林表现主义文化期刊
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -735,7 +735,7 @@ items:
 - id: C2966
   surface: 奥斯卡·柯克西卡
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -757,7 +757,7 @@ items:
 - id: C2967
   surface: 埃贡·席勒
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -779,7 +779,7 @@ items:
 - id: C2968
   surface: 鲁道夫·冯·拉里奇
   type: person
-  sub_type: scholar
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -801,7 +801,7 @@ items:
 - id: C2969
   surface: 《睡梦中的男孩》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -823,7 +823,7 @@ items:
 - id: C2970
   surface: 青骑士社
   type: institution
-  sub_type: workshop
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -845,7 +845,7 @@ items:
 - id: C2971
   surface: 瓦西里·康定斯基
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -867,7 +867,7 @@ items:
 - id: C2972
   surface: 适当海报派
   type: concept
-  sub_type: style_concept
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -889,7 +889,7 @@ items:
 - id: C2973
   surface: 表现主义对机械复制的抵抗
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -911,7 +911,7 @@ items:
 - id: C2974
   surface: 立体主义
   type: concept
-  sub_type: style_concept
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -933,7 +933,7 @@ items:
 - id: C2975
   surface: 纪尧姆·阿波利奈尔
   type: person
-  sub_type: scholar
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -955,7 +955,7 @@ items:
 - id: C2976
   surface: 《立体主义画家》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -977,7 +977,7 @@ items:
 - id: C2977
   surface: 巴勃罗·毕加索
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -999,7 +999,7 @@ items:
 - id: C2978
   surface: 乔治·布拉克
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1021,7 +1021,7 @@ items:
 - id: C2979
   surface: 《亚维农的少女》
   type: work
-  sub_type: model
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1043,7 +1043,7 @@ items:
 - id: C2980
   surface: 路易斯·瓦克塞尔
   type: person
-  sub_type: scholar
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1065,7 +1065,7 @@ items:
 - id: C2981
   surface: 《有藤椅的静物》
   type: work
-  sub_type: model
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1087,7 +1087,7 @@ items:
 - id: C2982
   surface: 拼贴画
   type: term
-  sub_type: technique_term
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1109,7 +1109,7 @@ items:
 - id: C2983
   surface: 粘贴画
   type: term
-  sub_type: technique_term
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1131,7 +1131,7 @@ items:
 - id: C2984
   surface: 分析性立体主义转向综合立体主义
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1153,7 +1153,7 @@ items:
 - id: C2985
   surface: 胡安·格里斯
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1175,7 +1175,7 @@ items:
 - id: C2986
   surface: 费尔南德·莱热
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1197,7 +1197,7 @@ items:
 - id: C2987
   surface: 《城市》
   type: work
-  sub_type: model
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1219,7 +1219,7 @@ items:
 - id: C2988
   surface: 布莱斯·桑德拉尔
   type: person
-  sub_type: scholar
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1241,7 +1241,7 @@ items:
 - id: C2989
   surface: 《苏士酒的酒瓶》
   type: work
-  sub_type: model
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1263,7 +1263,7 @@ items:
 - id: C2990
   surface: 俄耳甫斯主义
   type: concept
-  sub_type: style_concept
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1285,7 +1285,7 @@ items:
 - id: C2991
   surface: 罗伯特·德劳内
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1307,7 +1307,7 @@ items:
 - id: C2992
   surface: 索尼娅·德拉奈-特克
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1329,7 +1329,7 @@ items:
 - id: C2993
   surface: 《跨西伯利亚和法国小珍妮的散文》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1351,7 +1351,7 @@ items:
 - id: C2994
   surface: 视觉诗
   type: term
-  sub_type: style_term
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1373,7 +1373,7 @@ items:
 - id: C2995
   surface: 《文字海洋》
   type: work
-  sub_type: model
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1395,7 +1395,7 @@ items:
 - id: C2996
   surface: 《视觉诗》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1417,7 +1417,7 @@ items:
 - id: C2997
   surface: 皮埃尔·阿尔伯特－比罗特
   type: person
-  sub_type: scholar
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1439,7 +1439,7 @@ items:
 - id: C2998
   surface: 捷克建筑设计师的立体主义
   type: concept
-  sub_type: style_concept
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1461,7 +1461,7 @@ items:
 - id: C2999
   surface: 约瑟夫·古卡尔
   type: person
-  sub_type: architect
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1483,7 +1483,7 @@ items:
 - id: C3000
   surface: 约瑟夫·乔乔升
   type: person
-  sub_type: architect
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1505,7 +1505,7 @@ items:
 - id: C3001
   surface: 瓦拉是提拉夫·霍夫曼
   type: person
-  sub_type: architect
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1527,7 +1527,7 @@ items:
 - id: C3002
   surface: 帕维尔·贾尼亚克
   type: person
-  sub_type: architect
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1549,7 +1549,7 @@ items:
 - id: C3003
   surface: 《家具和其他物品》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1571,7 +1571,7 @@ items:
 - id: C3004
   surface: 布拉格艺术协会（PUD）
   type: institution
-  sub_type: workshop
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1593,7 +1593,7 @@ items:
 - id: C3005
   surface: 弗雷夫雨果·布鲁内尔
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1615,7 +1615,7 @@ items:
 - id: C3006
   surface: 未来主义宣言（1909）
   type: publication
-  sub_type: manuscript
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1637,7 +1637,7 @@ items:
 - id: C3007
   surface: 《费加罗报》
   type: publication
-  sub_type: periodical
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1659,7 +1659,7 @@ items:
 - id: C3008
   surface: 菲利波·托马索·马里内蒂
   type: person
-  sub_type: scholar
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1681,7 +1681,7 @@ items:
 - id: C3009
   surface: 《诗歌号》
   type: publication
-  sub_type: periodical
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1703,7 +1703,7 @@ items:
 - id: C3010
   surface: 阿尔贝托·马提尼
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1725,7 +1725,7 @@ items:
 - id: C3011
   surface: 未来主义宣言的速度、战争与暴力
   type: concept
-  sub_type: ideology
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1747,7 +1747,7 @@ items:
 - id: C3012
   surface: 马里内蒂招募的意大利艺术家群体
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1769,7 +1769,7 @@ items:
 - id: C3013
   surface: 翁贝托·薄邱尼
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1791,7 +1791,7 @@ items:
 - id: C3014
   surface: 卡洛·卡拉
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1813,7 +1813,7 @@ items:
 - id: C3015
   surface: 路易吉·卢梭罗
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1835,7 +1835,7 @@ items:
 - id: C3016
   surface: 贾科莫·巴拉
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1857,7 +1857,7 @@ items:
 - id: C3017
   surface: 基诺·塞维里尼
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1879,7 +1879,7 @@ items:
 - id: C3018
   surface: 《运动的皮带》
   type: work
-  sub_type: model
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1901,7 +1901,7 @@ items:
 - id: C3019
   surface: 未来主义服装宣言
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1923,7 +1923,7 @@ items:
 - id: C3020
   surface: 巴拉的未来主义家具
   type: work
-  sub_type: furniture
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1945,7 +1945,7 @@ items:
 - id: C3021
   surface: 风格常变以刺激工业生产
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1967,7 +1967,7 @@ items:
 - id: C3022
   surface: 安东尼奥·圣埃利亚
   type: person
-  sub_type: architect
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1989,7 +1989,7 @@ items:
 - id: C3023
   surface: 《未来派建筑的宣言》
   type: publication
-  sub_type: manuscript
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2011,7 +2011,7 @@ items:
 - id: C3024
   surface: 马里奥·奇通
   type: person
-  sub_type: architect
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2033,7 +2033,7 @@ items:
 - id: C3025
   surface: 弗吉尔奥·马奇
   type: person
-  sub_type: architect
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2055,7 +2055,7 @@ items:
 - id: C3026
   surface: 《未来主义文学的技术宣言》
   type: publication
-  sub_type: manuscript
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2077,7 +2077,7 @@ items:
 - id: C3027
   surface: 自由词
   type: term
-  sub_type: style_term
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2099,7 +2099,7 @@ items:
 - id: C3028
   surface: 《语法的破坏——没有字符串的想象——自由之词》
   type: publication
-  sub_type: manuscript
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2121,7 +2121,7 @@ items:
 - id: C3029
   surface: 未来主义的「同时性」
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2143,7 +2143,7 @@ items:
 - id: C3030
   surface: Zang Tumb Tumb
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2165,7 +2165,7 @@ items:
 - id: C3031
   surface: 《在晚上，躺在床上，她阅读着来自前方她的炮兵的信》
   type: work
-  sub_type: model
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2187,7 +2187,7 @@ items:
 - id: C3032
   surface: 《未来主义自由之言》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2209,7 +2209,7 @@ items:
 - id: C3033
   surface: 乔凡尼·帕皮尼
   type: person
-  sub_type: scholar
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2231,7 +2231,7 @@ items:
 - id: C3034
   surface: 阿尔登格·索菲奇
   type: person
-  sub_type: scholar
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2253,7 +2253,7 @@ items:
 - id: C3035
   surface: 《拉谢巴》
   type: publication
-  sub_type: periodical
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2275,7 +2275,7 @@ items:
 - id: C3036
   surface: 弗朗切斯科·坎吉洛
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2297,7 +2297,7 @@ items:
 - id: C3037
   surface: 保罗·布吉
   type: person
-  sub_type: scholar
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2319,7 +2319,7 @@ items:
 - id: C3038
   surface: 《咖啡协奏曲：惊喜字母表》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2341,7 +2341,7 @@ items:
 - id: C3039
   surface: 《在车站的自助餐》
   type: work
-  sub_type: model
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2363,7 +2363,7 @@ items:
 - id: C3040
   surface: '《BIF & ZF + 18: 同时性和抒情化学》'
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2385,7 +2385,7 @@ items:
 - id: C3041
   surface: 马里内蒂的未来主义文具与明信片
   type: work
-  sub_type: model
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2407,7 +2407,7 @@ items:
 - id: C3042
   surface: 未来主义的第二阶段
   type: concept
-  sub_type: ideology
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2429,7 +2429,7 @@ items:
 - id: C3043
   surface: 俄国象征主义
   type: concept
-  sub_type: style_concept
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2451,7 +2451,7 @@ items:
 - id: C3044
   surface: 艺术世界集团
   type: institution
-  sub_type: workshop
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2473,7 +2473,7 @@ items:
 - id: C3045
   surface: 亚历山大·伯尼斯
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2495,7 +2495,7 @@ items:
 - id: C3046
   surface: 谢尔盖·列夫
   type: person
-  sub_type: merchant
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2517,7 +2517,7 @@ items:
 - id: C3047
   surface: 谢尔盖·希丘金
   type: person
-  sub_type: merchant
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2539,7 +2539,7 @@ items:
 - id: C3048
   surface: 伊万·莫罗索夫
   type: person
-  sub_type: merchant
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2561,7 +2561,7 @@ items:
 - id: C3049
   surface: 纳塔莉亚·贡查诺娃
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2583,7 +2583,7 @@ items:
 - id: C3050
   surface: 米哈伊尔·拉里奥诺夫
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2605,7 +2605,7 @@ items:
 - id: C3051
   surface: 卡齐米尔·马勒维奇
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2627,7 +2627,7 @@ items:
 - id: C3052
   surface: 辐射主义
   type: concept
-  sub_type: style_concept
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2649,7 +2649,7 @@ items:
 - id: C3053
   surface: 海琳斯
   type: institution
-  sub_type: workshop
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2671,7 +2671,7 @@ items:
 - id: C3054
   surface: 大卫·波里克
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2693,7 +2693,7 @@ items:
 - id: C3055
   surface: 弗拉基米尔·马雅可夫斯基
   type: person
-  sub_type: scholar
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2715,7 +2715,7 @@ items:
 - id: C3056
   surface: 韦利米尔·赫列勃尼科夫
   type: person
-  sub_type: scholar
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2737,7 +2737,7 @@ items:
 - id: C3057
   surface: 阿列克谢·克鲁乔内赫
   type: person
-  sub_type: scholar
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2759,7 +2759,7 @@ items:
 - id: C3058
   surface: zaum
   type: term
-  sub_type: style_term
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2781,7 +2781,7 @@ items:
 - id: C3059
   surface: 《单词的新方法》
   type: publication
-  sub_type: manuscript
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2803,7 +2803,7 @@ items:
 - id: C3060
   surface: 《一个公众品位的耳光》
   type: publication
-  sub_type: manuscript
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2825,7 +2825,7 @@ items:
 - id: C3061
   surface: 《老式的爱》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2847,7 +2847,7 @@ items:
 - id: C3062
   surface: 俄国未来主义书籍的制作方式
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2869,7 +2869,7 @@ items:
 - id: C3063
   surface: 《世界各地》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2891,7 +2891,7 @@ items:
 - id: C3064
   surface: 《仔猪》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2913,7 +2913,7 @@ items:
 - id: C3065
   surface: 《这样的话》
   type: publication
-  sub_type: manuscript
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2935,7 +2935,7 @@ items:
 - id: C3066
   surface: 奥尔加·罗赞诺伐
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2957,7 +2957,7 @@ items:
 - id: C3067
   surface: 《宇宙战争》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2979,7 +2979,7 @@ items:
 - id: C3068
   surface: 瓦西里·卡门斯基
   type: person
-  sub_type: scholar
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3001,7 +3001,7 @@ items:
 - id: C3069
   surface: 《1914与牛跳探戈》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3023,7 +3023,7 @@ items:
 - id: C3070
   surface: 一战与革命后俄国未来主义的减弱
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3045,7 +3045,7 @@ items:
 - id: C3071
   surface: 马里内蒂在英国的影响
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3067,7 +3067,7 @@ items:
 - id: C3072
   surface: 《诗歌和戏剧》
   type: publication
-  sub_type: periodical
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3089,7 +3089,7 @@ items:
 - id: C3073
   surface: C.R.W.内文森
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3111,7 +3111,7 @@ items:
 - id: C3074
   surface: 埃兹拉·庞德
   type: person
-  sub_type: scholar
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3133,7 +3133,7 @@ items:
 - id: C3075
   surface: 旋涡主义画派
   type: concept
-  sub_type: style_concept
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3155,7 +3155,7 @@ items:
 - id: C3076
   surface: 珀西·温德姆·刘易斯
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3177,7 +3177,7 @@ items:
 - id: C3077
   surface: 《爆炸》
   type: publication
-  sub_type: periodical
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3199,7 +3199,7 @@ items:
 - id: C3078
   surface: 《爆炸》宣言的排版
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3221,7 +3221,7 @@ items:
 - id: C3079
   surface: 《爆炸》第二期封面
   type: work
-  sub_type: model
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3243,7 +3243,7 @@ items:
 - id: C3080
   surface: 伏尔泰酒馆
   type: institution
-  sub_type: workshop
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3265,7 +3265,7 @@ items:
 - id: C3081
   surface: 雨果·鲍尔
   type: person
-  sub_type: scholar
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3287,7 +3287,7 @@ items:
 - id: C3082
   surface: 艾美·亨宁
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3309,7 +3309,7 @@ items:
 - id: C3083
   surface: 达达
   type: term
-  sub_type: style_term
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3331,7 +3331,7 @@ items:
 - id: C3084
   surface: 苏黎世达达的发起人与走向
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3353,7 +3353,7 @@ items:
 - id: C3085
   surface: 特里斯坦·扎拉
   type: person
-  sub_type: scholar
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3375,7 +3375,7 @@ items:
 - id: C3086
   surface: 马塞尔·简科
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3397,7 +3397,7 @@ items:
 - id: C3087
   surface: 汉斯·（简）·爱坡
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3419,7 +3419,7 @@ items:
 - id: C3088
   surface: 《伏尔泰酒馆》
   type: publication
-  sub_type: periodical
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3441,7 +3441,7 @@ items:
 - id: C3089
   surface: 《海军上将寻找出租的房子》
   type: work
-  sub_type: model
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3463,7 +3463,7 @@ items:
 - id: C3090
   surface: 《达达》
   type: publication
-  sub_type: periodical
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3485,7 +3485,7 @@ items:
 - id: C3091
   surface: 《达达宣言》（1918）
   type: publication
-  sub_type: manuscript
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3507,7 +3507,7 @@ items:
 - id: C3092
   surface: 《达达》第三期的重新设计
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3529,7 +3529,7 @@ items:
 - id: C3093
   surface: 《安替比林先生的第一次天体冒险》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3551,7 +3551,7 @@ items:
 - id: C3094
   surface: 军械库展览
   type: event
-  sub_type: founding
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3573,7 +3573,7 @@ items:
 - id: C3095
   surface: 马塞尔·杜尚
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3595,7 +3595,7 @@ items:
 - id: C3096
   surface: 《下楼梯的裸女》
   type: work
-  sub_type: model
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3617,7 +3617,7 @@ items:
 - id: C3097
   surface: 现成品
   type: term
-  sub_type: style_term
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3639,7 +3639,7 @@ items:
 - id: C3098
   surface: 《盲人》
   type: publication
-  sub_type: periodical
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3661,7 +3661,7 @@ items:
 - id: C3099
   surface: Apolinère Enameled
   type: work
-  sub_type: model
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3683,7 +3683,7 @@ items:
 - id: C3100
   surface: L.H.O.O.Q.
   type: work
-  sub_type: model
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3705,7 +3705,7 @@ items:
 - id: C3101
   surface: 阿尔弗雷德·斯蒂格利茨
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3727,7 +3727,7 @@ items:
 - id: C3102
   surface: 《291》
   type: publication
-  sub_type: periodical
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3749,7 +3749,7 @@ items:
 - id: C3103
   surface: 马里乌斯·代·萨亚斯
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3771,7 +3771,7 @@ items:
 - id: C3104
   surface: 弗朗西斯·皮比亚
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3793,7 +3793,7 @@ items:
 - id: C3105
   surface: 阿格奈什·埃恩斯特·迈尔
   type: person
-  sub_type: scholar
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3815,7 +3815,7 @@ items:
 - id: C3106
   surface: 《391》
   type: publication
-  sub_type: periodical
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3837,7 +3837,7 @@ items:
 - id: C3107
   surface: 曼·雷
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3859,7 +3859,7 @@ items:
 - id: C3108
   surface: 苏黎世达达的消散
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0

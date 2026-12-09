@@ -4,13 +4,13 @@ name_en: "Mart Stam"
 type: person
 sub_type: architect
 sources:
-- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 21 章〈魏玛德国〉.
-  location: L346
+- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 24 章〈西欧与南欧〉.
+  location: L113
   doc_id: margolin-world-design-history
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 21 章；字段全用受控组）（台账 C3543）
+  note: 精读小节提取知识元（1.3.18 第 24 章；字段全用受控组）（台账 C4144）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,17 +18,23 @@ confidence: low
 
 ## 描述
 
-荷兰建筑师（1899—1986），第一把悬臂椅的设计者，以带弯头的煤气管构成整体钢管框架；初始迭代尴尬，后对设计模板改良。
+（1899—1986）荷兰功能主义主要人物，先后在德国瑞士苏联工作；1926 年与范德罗合作时创造第一把金属悬臂椅原型，ABC 杂志联合创始人、包豪斯讲师。
 
-**English:** Dutch architect (1899–1986), designer of the first cantilever chair from gas pipe with elbows; his first iterations were awkward before he refined the template.
+**English:** Mart Stam (1899–1986), Dutch functionalist and pioneer of the cantilever steel chair.
 
 ## 知识主体
 
-**contribution_scope**: 虽然马塞尔·布劳耶可以创造出第一把钢管椅，但荷兰建筑师马特·斯坦却是第一把悬臂椅的设计者，以钢管制成的整体框架是其实现的基础。 [S1 L346]
+**birth_death**: 马特·斯坦（Mart Stam, 1899—1986） [S1 L102]
+
+**contribution_scope**: 他大力推动了功能主义派的观点，强调实用性和可行性而非美感 [S1 L113]
+
+**contribution_scope**: 斯坦也是创造金属悬臂椅的第一人 [S1 L115]
+
+**associated_institutions**: 斯坦也是瑞士功能主义派建筑杂志ABC的联合创始人之一 [S1 L113]
 
 ## 来源语境
 
-**已核范围**：L346 引文逐字比对 ch21/original.md，同一行内片段互不重叠。
+**已核范围**：L113 引文逐字比对 ch24/original.md，同一行内片段互不重叠。
 
 **范围限制**：本章未给更多信息；不据此外推、不补缺字、不跨断行拼接。
 

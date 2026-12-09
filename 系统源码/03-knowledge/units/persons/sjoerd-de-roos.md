@@ -1,16 +1,16 @@
 ---
-title: "德·罗斯"
-name_en: "Sjoerd H. De Roos"
+title: "舒尔德·亨德里克·德·鲁斯"
+name_en: "Sjoerd Hendrik de Roos"
 type: person
-sub_type: artist
+sub_type:
 sources:
-- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 I 卷）第 12 章〈新艺术和装饰的冲动〉.
-  location: L242
+- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 24 章〈西欧与南欧〉.
+  location: L159
   doc_id: margolin-world-design-history
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 12 章；字段全用受控组）（台账 C1665）
+  note: 精读小节提取知识元（1.3.18 第 24 章；字段全用受控组）（台账 C4170）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,25 +18,25 @@ confidence: low
 
 ## 描述
 
-本章记其（1877—1962）代表了较少装饰书籍的方法：对他而言字体排印与书页设计比封面重要；其第一本重要书籍是 1903 年莫里斯《艺术与社会》的荷兰语转译版，当时荷兰印刷厂没有多少现代字体，出版方选了佩格诺公司的法国格罗塞体，这种字体后来被他放弃。尽管深受莫里斯高标准影响，他舍弃中世纪主义，取而代之以更现代的书籍设计方式，该方式由美国的罗杰斯与乌普代克、英格兰的沃克提出；一些学者因此把他看作是为荷兰现代风格建立基础的书籍设计师。
+（1877—1962）被认为是荷兰 20 世纪最重要的书籍和印刷设计师，反对韦德维尔德装饰性的《曲折》风格和兹瓦特的「建筑式」布局；1907 年加入 TFA 并工作到 1942 年。
 
-**English:** De Roos (1877–1962) represents a less ornamental approach, prizing typography and page design over the cover; his first important book was the 1903 Dutch translation of Morris's Art and Society, set in Peignot's Gros Romain because Dutch printers had few modern types — a face he later abandoned. Strongly marked by Morris's standards, he dropped medievalism for a more modern approach put forward by Rogers and Updike in America and Walker in England; some scholars see him as founding the Dutch modern style.
+**English:** Sjoerd Hendrik de Roos (1877–1962), regarded as the twentieth century's foremost Dutch book and printing designer.
 
 ## 知识主体
 
-**birth_death**: 德·罗斯（Sjoerd H. De Roos, 1877—1962年） [S1 L242]
+**birth_death**: 舒尔德·亨德里克·德·鲁斯（Sjoerd Hendrik de Roos, 1877—1962） [S1 L159]
 
-**contribution_scope**: 对他而言，字体排印和书页设计要比封面重要 [S1 L242]
+**contribution_scope**: 他被认为是荷兰20世纪最重要的书籍和印刷设计师 [S1 L159]
 
-**representative_works**: 他的第一本重要书籍是1903年威廉·莫里斯的《艺术与社会》（Kunst en Maatschappij）的荷兰语转译版 [S1 L242]
+**context**: 他反对T.H.韦德维尔德装饰性的Wendingen风格，他也反对来源于德国“新印刷派”（New Typography）的皮特·兹瓦特“建筑式”布局 [S1 L159]
 
-**influence**: 一些学者把德·罗斯看作是为荷兰现代风格建立基础的书籍设计师 [S1 L242]
+**active_period**: 1907年，德·鲁斯作为第一批设计师加入了阿姆斯特丹字体铸造公司（Type Foundry Amsterdam，简称TFA），并一直工作到1942年 [S1 L178]
 
 ## 来源语境
 
-**已核范围**：L242 引文逐字比对 ch12/original.md，同一行内片段互不重叠。
+**已核范围**：L159 引文逐字比对 ch24/original.md，同一行内片段互不重叠。
 
-**范围限制**：「法国格罗塞体」为本章译名（Gros Romain），照录；「一些学者」未具名。
+**范围限制**：本章未给更多信息；不据此外推、不补缺字、不跨断行拼接。
 
 ## 关系
 

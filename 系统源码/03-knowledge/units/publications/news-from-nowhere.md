@@ -36,4 +36,4 @@ confidence: low
 
 ## 关系
 
-- 由…著述（authored_by）：[威廉·莫里斯](../persons/william-morris.md)。L108「他出版于1893年的乌托邦小说」；正向镜像见莫里斯卡。
+- 由…著述（authored_by）：[威廉·莫里斯](../persons/william-morris-ch10.md)。L108「他出版于1893年的乌托邦小说」；正向镜像见莫里斯卡。

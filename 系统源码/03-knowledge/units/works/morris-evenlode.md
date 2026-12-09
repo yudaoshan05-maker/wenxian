@@ -36,4 +36,4 @@ confidence: low
 
 ## 关系
 
-- 由…创作（created_by）：[威廉·莫里斯](../persons/william-morris.md)。L82「他所设计出来的」；正向镜像见莫里斯卡。
+- 由…创作（created_by）：[威廉·莫里斯](../persons/william-morris-ch10.md)。L82「他所设计出来的」；正向镜像见莫里斯卡。

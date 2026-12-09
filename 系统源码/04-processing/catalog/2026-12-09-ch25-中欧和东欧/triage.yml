@@ -1,0 +1,4672 @@
+meta:
+  workdir: 2026-12-09-ch25-中欧和东欧
+  source: 02-sources/margolin-world-design-history/ch25/original.md
+  generated: '2026-12-09'
+  rules_version: 1.3.19
+  total: 212
+  note: 逐小节精读，人工裁定建卡，脚本只排版落盘。原始 OCR 照录，图版字样、跨页断句一律排除取证。
+items:
+- id: C4294
+  surface: 扬·科特拉
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 21
+  section: 捷克斯洛伐克
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L21 扬·科特拉
+  merged_into: ''
+  card: jan-kotera
+  admission:
+    assertion: L21 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4295
+  surface: 艾泰尔艺术家团体
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 25
+  section: 捷克斯洛伐克
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L25 艾泰尔艺术家团体
+  merged_into: ''
+  card: artel
+  admission:
+    assertion: L25 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4296
+  surface: 帕维·亚那科
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 29
+  section: 捷克斯洛伐克
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L29 帕维·亚那科
+  merged_into: ''
+  card: pavel-janak
+  admission:
+    assertion: L29 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4297
+  surface: 捷克立体主义
+  type: concept
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 29
+  section: 捷克斯洛伐克
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L29 捷克立体主义
+  merged_into: ''
+  card: czech-cubism
+  admission:
+    assertion: L29 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4298
+  surface: 布拉格艺术工作坊
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 31
+  section: 捷克斯洛伐克
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L31 布拉格艺术工作坊
+  merged_into: ''
+  card: prague-art-workshops
+  admission:
+    assertion: L31 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4299
+  surface: 捷克斯洛伐克工艺美术协会
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 35
+  section: 捷克斯洛伐克
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L35 捷克斯洛伐克工艺美术协会
+  merged_into: ''
+  card: svaz-ceskeho-dila
+  admission:
+    assertion: L35 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4300
+  surface: 回旋立体主义
+  type: concept
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 44
+  section: 捷克斯洛伐克
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L44 回旋立体主义
+  merged_into: ''
+  card: rondo-cubism
+  admission:
+    assertion: L44 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4301
+  surface: 乔泽·普尔克尼克
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 48
+  section: 捷克斯洛伐克
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L48 乔泽·普尔克尼克
+  merged_into: ''
+  card: joze-plecnik
+  admission:
+    assertion: L48 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4302
+  surface: 卡雷尔·泰格
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 56
+  section: 捷克斯洛伐克
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L56 卡雷尔·泰格
+  merged_into: ''
+  card: karel-teige
+  admission:
+    assertion: L56 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4303
+  surface: 德夫采勒协会
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 56
+  section: 捷克斯洛伐克
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L56 德夫采勒协会
+  merged_into: ''
+  card: devetsil
+  admission:
+    assertion: L56 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4304
+  surface: 《生活》杂志
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 58
+  section: 捷克斯洛伐克
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L58 《生活》杂志
+  merged_into: ''
+  card: zivot-magazine
+  admission:
+    assertion: L58 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4305
+  surface: 诗学主义
+  type: concept
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 177
+  section: 捷克斯洛伐克
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L177 诗学主义
+  merged_into: ''
+  card: poetism
+  admission:
+    assertion: L177 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4306
+  surface: 最小住宅
+  type: concept
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 64
+  section: 捷克斯洛伐克
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L64 最小住宅
+  merged_into: ''
+  card: minimal-dwelling
+  admission:
+    assertion: L64 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4307
+  surface: 杨·瓦涅克
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 77
+  section: 捷克功能主义
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L77 杨·瓦涅克
+  merged_into: ''
+  card: jan-vanek
+  admission:
+    assertion: L77 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4308
+  surface: 亨利·哈拉巴拉
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 79
+  section: 捷克功能主义
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L79 亨利·哈拉巴拉
+  merged_into: ''
+  card: jindrich-halabala
+  admission:
+    assertion: L79 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4309
+  surface: 安东尼·奈忍
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 79
+  section: 捷克功能主义
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L79 安东尼·奈忍
+  merged_into: ''
+  card: antonin-heythum
+  admission:
+    assertion: L79 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4310
+  surface: 拉迪斯拉夫·扎克
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 84
+  section: 捷克功能主义
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L84 拉迪斯拉夫·扎克
+  merged_into: ''
+  card: ladislav-zak
+  admission:
+    assertion: L84 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4311
+  surface: 图跟哈特别墅钢制椅
+  type: work
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 89
+  section: 捷克功能主义
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L89 图跟哈特别墅钢制椅
+  merged_into: ''
+  card: tugendhat-chair
+  admission:
+    assertion: L89 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4312
+  surface: 美丽家装商店
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 91
+  section: 捷克功能主义
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L91 美丽家装商店
+  merged_into: ''
+  card: krasna-jizba
+  admission:
+    assertion: L91 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4313
+  surface: 拉迪斯拉夫·苏特纳尔
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 91
+  section: 捷克功能主义
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L91 拉迪斯拉夫·苏特纳尔
+  merged_into: ''
+  card: ladislav-sutnar
+  admission:
+    assertion: L91 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4314
+  surface: 苏特纳尔综合设计方法
+  type: concept
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 101
+  section: 捷克功能主义
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L101 苏特纳尔综合设计方法
+  merged_into: ''
+  card: stedo-tcheque-design
+  admission:
+    assertion: L101 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4315
+  surface: 巴塔鞋业
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 101
+  section: 捷克功能主义
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L101 巴塔鞋业
+  merged_into: ''
+  card: bata-shoe-works
+  admission:
+    assertion: L101 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4316
+  surface: 兹林小镇规划
+  type: work
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 105
+  section: 捷克功能主义
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L105 兹林小镇规划
+  merged_into: ''
+  card: zlin-town
+  admission:
+    assertion: L105 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4317
+  surface: 布拉迪斯拉发应用艺术学院
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 114
+  section: 捷克功能主义
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L114 布拉迪斯拉发应用艺术学院
+  merged_into: ''
+  card: bratislava-school
+  admission:
+    assertion: L114 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4318
+  surface: 斯柯达公司
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 124
+  section: 捷克汽车
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L124 斯柯达公司
+  merged_into: ''
+  card: skoda-works
+  admission:
+    assertion: L124 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4319
+  surface: 塔特拉汽车公司
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 126
+  section: 捷克汽车
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L126 塔特拉汽车公司
+  merged_into: ''
+  card: tatra-cars
+  admission:
+    assertion: L126 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4320
+  surface: 汉斯·莱德温卡
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 126
+  section: 捷克汽车
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L126 汉斯·莱德温卡
+  merged_into: ''
+  card: hans-ledwinka
+  admission:
+    assertion: L126 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4321
+  surface: 沃杰克·派西
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 137
+  section: 捷克平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L137 沃杰克·派西
+  merged_into: ''
+  card: vojtec-preissig
+  admission:
+    assertion: L137 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4322
+  surface: 艾尔冯斯·慕夏
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 159
+  section: 捷克平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L159 艾尔冯斯·慕夏
+  merged_into: ''
+  card: alfonse-mucha
+  admission:
+    assertion: L159 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4323
+  surface: 约瑟夫·恰佩克
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 163
+  section: 捷克平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L163 约瑟夫·恰佩克
+  merged_into: ''
+  card: josef-capek
+  admission:
+    assertion: L163 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4324
+  surface: Robot 一词
+  type: term
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 163
+  section: 捷克平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L163 Robot 一词
+  merged_into: ''
+  card: robot-term
+  admission:
+    assertion: L163 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4325
+  surface: 奥尔德里奇·门哈特
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 171
+  section: 捷克平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L171 奥尔德里奇·门哈特
+  merged_into: ''
+  card: oldrich-menhart
+  admission:
+    assertion: L171 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4326
+  surface: 图片诗
+  type: concept
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 177
+  section: 捷克平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L177 图片诗
+  merged_into: ''
+  card: poetism-poster
+  admission:
+    assertion: L177 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4327
+  surface: 《字母表》
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 190
+  section: 捷克平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L190 《字母表》
+  merged_into: ''
+  card: abeceda
+  admission:
+    assertion: L190 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4328
+  surface: 欧德恩出版社
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 194
+  section: 捷克平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L194 欧德恩出版社
+  merged_into: ''
+  card: odeon-publisher
+  admission:
+    assertion: L194 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4329
+  surface: 人工主义
+  type: concept
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 196
+  section: 捷克平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L196 人工主义
+  merged_into: ''
+  card: artificialism
+  admission:
+    assertion: L196 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4330
+  surface: 布拉格超现实主义团体
+  type: concept
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 203
+  section: 捷克平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L203 布拉格超现实主义团体
+  merged_into: ''
+  card: prague-surrealism
+  admission:
+    assertion: L203 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4331
+  surface: 捷克功能主义平面设计
+  type: concept
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 207
+  section: 捷克平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L207 捷克功能主义平面设计
+  merged_into: ''
+  card: new-typography-czech
+  admission:
+    assertion: L207 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4332
+  surface: 国家平面设计艺术学院
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 211
+  section: 捷克平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L211 国家平面设计艺术学院
+  merged_into: ''
+  card: state-school-graphic-art
+  admission:
+    assertion: L211 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4333
+  surface: 登涅克·罗斯曼
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 238
+  section: 捷克平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L238 登涅克·罗斯曼
+  merged_into: ''
+  card: zdenka-rossman
+  admission:
+    assertion: L238 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4334
+  surface: 雅罗斯拉夫·罗斯勒
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 246
+  section: 捷克平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L246 雅罗斯拉夫·罗斯勒
+  merged_into: ''
+  card: jaroslav-rossler
+  admission:
+    assertion: L246 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4335
+  surface: 赫特菲尔德旅居布拉格
+  type: event
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 248
+  section: 捷克平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L248 赫特菲尔德旅居布拉格
+  merged_into: ''
+  card: john-heartfield-prague
+  admission:
+    assertion: L248 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4336
+  surface: 阿德里安·巴拉涅茨基
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 258
+  section: 波兰
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L258 阿德里安·巴拉涅茨基
+  merged_into: ''
+  card: adrjan-baraniecki
+  admission:
+    assertion: L258 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4337
+  surface: 斯坦尼斯拉夫·维特凯维奇
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 262
+  section: 波兰
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L262 斯坦尼斯拉夫·维特凯维奇
+  merged_into: ''
+  card: stanislaw-witkiewicz
+  admission:
+    assertion: L262 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4338
+  surface: 乍科帕内风格
+  type: concept
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 264
+  section: 波兰
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L264 乍科帕内风格
+  merged_into: ''
+  card: zakopane-style
+  admission:
+    assertion: L264 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4339
+  surface: 波兰应用艺术学会
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 268
+  section: 波兰
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L268 波兰应用艺术学会
+  merged_into: ''
+  card: polish-applied-art-society
+  admission:
+    assertion: L268 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4340
+  surface: 克拉科夫工作坊
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 274
+  section: 波兰
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L274 克拉科夫工作坊
+  merged_into: ''
+  card: krakow-workshops
+  admission:
+    assertion: L274 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4341
+  surface: 「和谐」工作坊
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 288
+  section: 波兰
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L288 「和谐」工作坊
+  merged_into: ''
+  card: lad-workshop
+  admission:
+    assertion: L288 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4342
+  surface: 《方块》杂志
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 304
+  section: 波兰前卫
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L304 《方块》杂志
+  merged_into: ''
+  card: blok-magazine
+  admission:
+    assertion: L304 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4343
+  surface: 瓦德斯拉夫·歇米斯基
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 304
+  section: 波兰前卫
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L304 瓦德斯拉夫·歇米斯基
+  merged_into: ''
+  card: wladyslaw-strzeminski
+  admission:
+    assertion: L304 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4344
+  surface: 卡达热娜·卡波洛
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 304
+  section: 波兰前卫
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L304 卡达热娜·卡波洛
+  merged_into: ''
+  card: katarzyna-kobro
+  admission:
+    assertion: L304 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4345
+  surface: 米谢斯拉夫·斯杜卡
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 304
+  section: 波兰前卫
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L304 米谢斯拉夫·斯杜卡
+  merged_into: ''
+  card: mieczyslaw-szczuka
+  admission:
+    assertion: L304 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4346
+  surface: 联合理论
+  type: concept
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 311
+  section: 波兰前卫
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L311 联合理论
+  merged_into: ''
+  card: unizm
+  admission:
+    assertion: L311 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4347
+  surface: 《现在》杂志
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 317
+  section: 波兰前卫
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L317 《现在》杂志
+  merged_into: ''
+  card: przesens-magazine
+  admission:
+    assertion: L317 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4348
+  surface: 华沙最小单元展
+  type: event
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 321
+  section: 波兰前卫
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L321 华沙最小单元展
+  merged_into: ''
+  card: minimum-unit-exhibition
+  admission:
+    assertion: L321 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4349
+  surface: 斯奇蒙·西库斯
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 317
+  section: 波兰前卫
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L317 斯奇蒙·西库斯
+  merged_into: ''
+  card: szymon-syrkus
+  admission:
+    assertion: L317 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4350
+  surface: 埃德蒙德·巴特洛米切克
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 345
+  section: 波兰平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L345 埃德蒙德·巴特洛米切克
+  merged_into: ''
+  card: edmund-bartlomiejczyk
+  admission:
+    assertion: L345 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4351
+  surface: 塔迪乌斯·格诺夫斯基
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 347
+  section: 波兰平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L347 塔迪乌斯·格诺夫斯基
+  merged_into: ''
+  card: tadeusz-gronowski
+  admission:
+    assertion: L347 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4352
+  surface: 「海报」广告工作室
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 347
+  section: 波兰平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L347 「海报」广告工作室
+  merged_into: ''
+  card: plakat-studio
+  admission:
+    assertion: L347 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4353
+  surface: 波兰 LOT 航空标志
+  type: work
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 351
+  section: 波兰平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L351 波兰 LOT 航空标志
+  merged_into: ''
+  card: lot-logo
+  admission:
+    assertion: L351 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4354
+  surface: 「海鸥」工作室
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 357
+  section: 波兰平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L357 「海鸥」工作室
+  merged_into: ''
+  card: mewa-studio
+  admission:
+    assertion: L357 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4355
+  surface: 莱维特-赫姆工作室
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 359
+  section: 波兰平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L359 莱维特-赫姆工作室
+  merged_into: ''
+  card: lewitt-him
+  admission:
+    assertion: L359 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4356
+  surface: 博达夫斯基古字体
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 369
+  section: 波兰平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L369 博达夫斯基古字体
+  merged_into: ''
+  card: poltawski-antiqua
+  admission:
+    assertion: L369 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4357
+  surface: 广告机械师代理公司
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 381
+  section: 波兰前卫
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L381 广告机械师代理公司
+  merged_into: ''
+  card: reklama-mechano
+  admission:
+    assertion: L381 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4358
+  surface: 亨利克·贝勒维
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 381
+  section: 波兰前卫
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L381 亨利克·贝勒维
+  merged_into: ''
+  card: henryk-berlewi
+  admission:
+    assertion: L381 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4359
+  surface: 特蕾莎·阿诺尔
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 304
+  section: 波兰前卫
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L304 特蕾莎·阿诺尔
+  merged_into: ''
+  card: teresa-zarnower
+  admission:
+    assertion: L304 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4360
+  surface: 革命艺术家协会 a.r.
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 415
+  section: 波兰前卫
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L415 革命艺术家协会 a.r.
+  merged_into: ''
+  card: a-r-group
+  admission:
+    assertion: L415 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4361
+  surface: 《排版设计》波兰版
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 419
+  section: 波兰前卫
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L419 《排版设计》波兰版
+  merged_into: ''
+  card: stylistyka-druku
+  admission:
+    assertion: L419 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4362
+  surface: 《空间与形式》杂志
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 558
+  section: 匈牙利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L558 《空间与形式》杂志
+  merged_into: ''
+  card: spacja-forma
+  admission:
+    assertion: L558 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4363
+  surface: 匈牙利制造联盟
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 562
+  section: 匈牙利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L562 匈牙利制造联盟
+  merged_into: ''
+  card: magyar-werkbund
+  admission:
+    assertion: L562 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4364
+  surface: 红色维也纳
+  type: concept
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 436
+  section: 奥地利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L436 红色维也纳
+  merged_into: ''
+  card: red-vienna
+  admission:
+    assertion: L436 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4365
+  surface: 卡尔·马克思大院
+  type: work
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 436
+  section: 奥地利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L436 卡尔·马克思大院
+  merged_into: ''
+  card: karl-marx-hof
+  admission:
+    assertion: L436 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4366
+  surface: ISOTYPE 图案统计系统
+  type: concept
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 444
+  section: 奥地利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L444 ISOTYPE 图案统计系统
+  merged_into: ''
+  card: otto-neurath-isotype
+  admission:
+    assertion: L444 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4367
+  surface: 《社会与经济地图集》
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 454
+  section: 奥地利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L454 《社会与经济地图集》
+  merged_into: ''
+  card: society-economy-atlas
+  admission:
+    assertion: L454 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4368
+  surface: 吉尔德·安茨
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 448
+  section: 奥地利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L448 吉尔德·安茨
+  merged_into: ''
+  card: gerd-arntz
+  admission:
+    assertion: L448 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4369
+  surface: 马里·瑞德麦斯特
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 448
+  section: 奥地利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L448 马里·瑞德麦斯特
+  merged_into: ''
+  card: marie-reidemeister
+  admission:
+    assertion: L448 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4370
+  surface: 同形像教育国际体系
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 456
+  section: 奥地利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L456 同形像教育国际体系
+  merged_into: ''
+  card: isotype-institute
+  admission:
+    assertion: L456 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4371
+  surface: 维也纳工坊后期
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 460
+  section: 奥地利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L460 维也纳工坊后期
+  merged_into: ''
+  card: vienna-workshop-late
+  admission:
+    assertion: L460 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4372
+  surface: 达戈贝特·贝奇
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 462
+  section: 奥地利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L462 达戈贝特·贝奇
+  merged_into: ''
+  card: dagobert-peche
+  admission:
+    assertion: L462 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4373
+  surface: 《燃烧的树丛》
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 464
+  section: 奥地利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L464 《燃烧的树丛》
+  merged_into: ''
+  card: burning-bush
+  admission:
+    assertion: L464 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4374
+  surface: 约瑟夫·弗兰克
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 468
+  section: 奥地利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L468 约瑟夫·弗兰克
+  merged_into: ''
+  card: josef-frank
+  admission:
+    assertion: L468 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4375
+  surface: 房子和花园工作室
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 468
+  section: 奥地利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L468 房子和花园工作室
+  merged_into: ''
+  card: haus-und-garten
+  admission:
+    assertion: L468 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4376
+  surface: 索耐特公司
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 474
+  section: 奥地利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L474 索耐特公司
+  merged_into: ''
+  card: thonet
+  admission:
+    assertion: L474 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4377
+  surface: 奥地利制造联盟
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 484
+  section: 奥地利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L484 奥地利制造联盟
+  merged_into: ''
+  card: austrian-werkbund
+  admission:
+    assertion: L484 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4378
+  surface: 朱利叶斯·克林格尔
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 498
+  section: 奥地利商业艺术
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L498 朱利叶斯·克林格尔
+  merged_into: ''
+  card: julius-klinger
+  admission:
+    assertion: L498 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4379
+  surface: 海报风格
+  type: concept
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 498
+  section: 奥地利商业艺术
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L498 海报风格
+  merged_into: ''
+  card: sachplakat
+  admission:
+    assertion: L498 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4380
+  surface: 维也纳集团
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 506
+  section: 奥地利商业艺术
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L506 维也纳集团
+  merged_into: ''
+  card: wiener-gruppe
+  admission:
+    assertion: L506 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4381
+  surface: 约瑟夫·宾德尔
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 520
+  section: 奥地利商业艺术
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L520 约瑟夫·宾德尔
+  merged_into: ''
+  card: josef-binder
+  admission:
+    assertion: L520 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4382
+  surface: 麦尔咖啡海报
+  type: work
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 522
+  section: 奥地利商业艺术
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L522 麦尔咖啡海报
+  merged_into: ''
+  card: meinl-coffee-poster
+  admission:
+    assertion: L522 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4383
+  surface: 奥地利平面设计师联盟
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 526
+  section: 奥地利商业艺术
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L526 奥地利平面设计师联盟
+  merged_into: ''
+  card: austrian-graphic-union
+  admission:
+    assertion: L526 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4384
+  surface: 罗伊斯·咖戈
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 524
+  section: 奥地利商业艺术
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L524 罗伊斯·咖戈
+  merged_into: ''
+  card: rozsa-varga
+  admission:
+    assertion: L524 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4385
+  surface: 米哈尔·比罗
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 432
+  section: 奥地利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L432 米哈尔·比罗
+  merged_into: ''
+  card: mihaly-biro
+  admission:
+    assertion: L432 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4386
+  surface: 两次世界大战之间的匈牙利
+  type: polity
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 530
+  section: 匈牙利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L530 两次世界大战之间的匈牙利
+  merged_into: ''
+  card: hungary-interwar
+  admission:
+    assertion: L530 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: polity 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4387
+  surface: 匈牙利质量工作协会
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 536
+  section: 匈牙利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L536 匈牙利质量工作协会
+  merged_into: ''
+  card: hungarian-quality-work-association
+  admission:
+    assertion: L536 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4388
+  surface: 奥多·莱克纳
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 536
+  section: 匈牙利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L536 奥多·莱克纳
+  merged_into: ''
+  card: odon-lechner
+  admission:
+    assertion: L536 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4389
+  surface: 乔赛夫·瓦戈
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 536
+  section: 匈牙利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L536 乔赛夫·瓦戈
+  merged_into: ''
+  card: jozsef-vago
+  admission:
+    assertion: L536 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4390
+  surface: 拉齐斯·克兹玛（早期）
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 536
+  section: 匈牙利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L536 拉齐斯·克兹玛（早期）
+  merged_into: ''
+  card: lajos-kozma-early
+  admission:
+    assertion: L536 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4391
+  surface: 约翰·克森卡
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 538
+  section: 匈牙利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L538 约翰·克森卡
+  merged_into: ''
+  card: janos-csonka
+  admission:
+    assertion: L538 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4392
+  surface: 匈牙利邮政小型货车
+  type: work
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 538
+  section: 匈牙利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L538 匈牙利邮政小型货车
+  merged_into: ''
+  card: hungarian-postal-van
+  admission:
+    assertion: L538 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4393
+  surface: MARTA 匈牙利汽车有限公司
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 538
+  section: 匈牙利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L538 MARTA 匈牙利汽车有限公司
+  merged_into: ''
+  card: marta
+  admission:
+    assertion: L538 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4394
+  surface: 桑德·布赫瓦尔德
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 540
+  section: 匈牙利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L540 桑德·布赫瓦尔德
+  merged_into: ''
+  card: sandor-buchwald
+  admission:
+    assertion: L540 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4395
+  surface: 《西方》
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 544
+  section: 匈牙利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L544 《西方》
+  merged_into: ''
+  card: nyugat
+  admission:
+    assertion: L544 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4396
+  surface: 埃勒克·法拉斯
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 544
+  section: 匈牙利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L544 埃勒克·法拉斯
+  merged_into: ''
+  card: elek-falus
+  admission:
+    assertion: L544 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4397
+  surface: 阿帕德·巴西
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 546
+  section: 匈牙利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L546 阿帕德·巴西
+  merged_into: ''
+  card: arpad-basch
+  admission:
+    assertion: L546 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4398
+  surface: 格萨·法拉格
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 546
+  section: 匈牙利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L546 格萨·法拉格
+  merged_into: ''
+  card: geza-farago
+  admission:
+    assertion: L546 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4399
+  surface: Törley 香槟海报
+  type: work
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 546
+  section: 匈牙利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L546 Törley 香槟海报
+  merged_into: ''
+  card: torley-champagne-poster
+  admission:
+    assertion: L546 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4400
+  surface: 拉兹洛·莫霍利-纳吉
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 550
+  section: 匈牙利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L550 拉兹洛·莫霍利-纳吉
+  merged_into: ''
+  card: moholy-nagy-bauhaus
+  admission:
+    assertion: L550 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4401
+  surface: 库里集团
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 550
+  section: 匈牙利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L550 库里集团
+  merged_into: ''
+  card: kuri-group
+  admission:
+    assertion: L550 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4402
+  surface: 马歇·布鲁尔
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 550
+  section: 匈牙利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L550 马歇·布鲁尔
+  merged_into: ''
+  card: marcel-breuer
+  admission:
+    assertion: L550 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4403
+  surface: 桑德·波特尼克
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 552
+  section: 匈牙利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L552 桑德·波特尼克
+  merged_into: ''
+  card: sandor-bortnyik
+  admission:
+    assertion: L552 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4404
+  surface: 慕黑学校
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 552
+  section: 匈牙利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L552 慕黑学校
+  merged_into: ''
+  card: muhely-school
+  admission:
+    assertion: L552 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4405
+  surface: 乔治·卡佩斯
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 552
+  section: 匈牙利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L552 乔治·卡佩斯
+  merged_into: ''
+  card: gyorgy-kepes
+  admission:
+    assertion: L552 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4406
+  surface: 维克托·瓦萨雷里
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 552
+  section: 匈牙利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L552 维克托·瓦萨雷里
+  merged_into: ''
+  card: victor-vasarely
+  admission:
+    assertion: L552 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4407
+  surface: 克兹玛巴洛克
+  type: concept
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 554
+  section: 匈牙利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L554 克兹玛巴洛克
+  merged_into: ''
+  card: kozma-baroque
+  admission:
+    assertion: L554 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4408
+  surface: 凯托·鲁凯茨
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 554
+  section: 匈牙利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L554 凯托·鲁凯茨
+  merged_into: ''
+  card: kato-lukats
+  admission:
+    assertion: L554 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4409
+  surface: Varia 模块化家具
+  type: work
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 556
+  section: 匈牙利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L556 Varia 模块化家具
+  merged_into: ''
+  card: lingel-varia
+  admission:
+    assertion: L556 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4410
+  surface: 匈牙利国际建筑师协会两次展览
+  type: event
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 558
+  section: 匈牙利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L558 匈牙利国际建筑师协会两次展览
+  merged_into: ''
+  card: hungarian-ciam-exhibitions
+  admission:
+    assertion: L558 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4411
+  surface: 克兹玛弹簧椅
+  type: work
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 560
+  section: 匈牙利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L560 克兹玛弹簧椅
+  merged_into: ''
+  card: kozma-spring-chair
+  admission:
+    assertion: L560 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4412
+  surface: 法卡斯·莫奈尔
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 562
+  section: 匈牙利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L562 法卡斯·莫奈尔
+  merged_into: ''
+  card: farkas-molnar
+  admission:
+    assertion: L562 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4413
+  surface: 古拉·埃尔尼伊
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 564
+  section: 匈牙利
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L564 古拉·埃尔尼伊
+  merged_into: ''
+  card: gyula-ernyey
+  admission:
+    assertion: L564 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4414
+  surface: Orion 电气公司
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 568
+  section: 匈牙利工业设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L568 Orion 电气公司
+  merged_into: ''
+  card: orion
+  admission:
+    assertion: L568 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4415
+  surface: 约瑟夫·波特尼克
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 568
+  section: 匈牙利工业设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L568 约瑟夫·波特尼克
+  merged_into: ''
+  card: jozsef-bottlik
+  admission:
+    assertion: L568 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4416
+  surface: 笛兹索·博扎
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 568
+  section: 匈牙利工业设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L568 笛兹索·博扎
+  merged_into: ''
+  card: dezso-bozzay
+  admission:
+    assertion: L568 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4417
+  surface: 欧罗巴之星收音机
+  type: work
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 568
+  section: 匈牙利工业设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L568 欧罗巴之星收音机
+  merged_into: ''
+  card: europa-star-radio
+  admission:
+    assertion: L568 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4418
+  surface: MAG 汽车公司
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 570
+  section: 匈牙利工业设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L570 MAG 汽车公司
+  merged_into: ''
+  card: mag-cars
+  admission:
+    assertion: L570 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4419
+  surface: 耶鲁·费什
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 570
+  section: 匈牙利工业设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L570 耶鲁·费什
+  merged_into: ''
+  card: jeno-fejes
+  admission:
+    assertion: L570 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4420
+  surface: 卡曼·康多
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 572
+  section: 匈牙利工业设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L572 卡曼·康多
+  merged_into: ''
+  card: kalman-kando
+  admission:
+    assertion: L572 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4421
+  surface: MÁV 第 242 号蒸汽机车
+  type: work
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 574
+  section: 匈牙利工业设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L574 MÁV 第 242 号蒸汽机车
+  merged_into: ''
+  card: mav-242
+  admission:
+    assertion: L574 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4422
+  surface: Árpád 轻型轨道车
+  type: work
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 576
+  section: 匈牙利工业设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L576 Árpád 轻型轨道车
+  merged_into: ''
+  card: arpad-railcar
+  admission:
+    assertion: L576 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4423
+  surface: 费伦斯·萨默尔
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 576
+  section: 匈牙利工业设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L576 费伦斯·萨默尔
+  merged_into: ''
+  card: ferenc-zamor
+  admission:
+    assertion: L576 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4424
+  surface: 拉霍斯·卡萨克
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 580
+  section: 匈牙利平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L580 拉霍斯·卡萨克
+  merged_into: ''
+  card: lajos-kassak
+  admission:
+    assertion: L580 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4425
+  surface: 《死亡》
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 580
+  section: 匈牙利平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L580 《死亡》
+  merged_into: ''
+  card: a-tett
+  admission:
+    assertion: L580 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4426
+  surface: 《今天》
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 580
+  section: 匈牙利平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L580 《今天》
+  merged_into: ''
+  card: ma-journal
+  admission:
+    assertion: L580 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4427
+  surface: 《海报与新绘画》
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 582
+  section: 匈牙利平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L582 《海报与新绘画》
+  merged_into: ''
+  card: poster-and-new-painting
+  admission:
+    assertion: L582 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4428
+  surface: 《人民之声》红色海报
+  type: work
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 582
+  section: 匈牙利平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L582 《人民之声》红色海报
+  merged_into: ''
+  card: peoples-voice-red-poster
+  admission:
+    assertion: L582 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4429
+  surface: 贝拉·乌兹
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 584
+  section: 匈牙利平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L584 贝拉·乌兹
+  merged_into: ''
+  card: bela-uitz
+  admission:
+    assertion: L584 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4430
+  surface: 博塔尔兰·波
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 584
+  section: 匈牙利平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L584 博塔尔兰·波
+  merged_into: ''
+  card: bertalan-por
+  admission:
+    assertion: L584 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4431
+  surface: 罗伯特·贝尔尼
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 584
+  section: 匈牙利平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L584 罗伯特·贝尔尼
+  merged_into: ''
+  card: robert-bereny
+  admission:
+    assertion: L584 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4432
+  surface: 《完整的舞台》
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 589
+  section: 匈牙利平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L589 《完整的舞台》
+  merged_into: ''
+  card: total-stage
+  admission:
+    assertion: L589 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4433
+  surface: 《文件》与《工作》
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 591
+  section: 匈牙利平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L591 《文件》与《工作》
+  merged_into: ''
+  card: dokumentum-munka
+  admission:
+    assertion: L591 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4434
+  surface: 《匈牙利图形》
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 593
+  section: 匈牙利平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L593 《匈牙利图形》
+  merged_into: ''
+  card: magyar-grafika
+  admission:
+    assertion: L593 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4435
+  surface: Modiano 匈牙利分公司
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 598
+  section: 匈牙利平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L598 Modiano 匈牙利分公司
+  merged_into: ''
+  card: modiano
+  admission:
+    assertion: L598 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4436
+  surface: 斯特万·伊沙
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 598
+  section: 匈牙利平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L598 斯特万·伊沙
+  merged_into: ''
+  card: istvan-irsai
+  admission:
+    assertion: L598 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4437
+  surface: 吉乔治·柯内斯尼
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 598
+  section: 匈牙利平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L598 吉乔治·柯内斯尼
+  merged_into: ''
+  card: gyorgy-konecsni
+  admission:
+    assertion: L598 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4438
+  surface: 卡内尔印刷厂
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 600
+  section: 匈牙利平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L600 卡内尔印刷厂
+  merged_into: ''
+  card: kner-press
+  admission:
+    assertion: L600 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4439
+  surface: 三小精灵书
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 600
+  section: 匈牙利平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L600 三小精灵书
+  merged_into: ''
+  card: three-goblins-books
+  admission:
+    assertion: L600 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4440
+  surface: 塞尔维亚人—克罗地亚人—斯洛文尼亚人王国
+  type: polity
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 604
+  section: 南斯拉夫
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L604 塞尔维亚人—克罗地亚人—斯洛文尼亚人王国
+  merged_into: ''
+  card: yugoslavia-kingdom
+  admission:
+    assertion: L604 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: polity 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4441
+  surface: 亚历山大一世
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 604
+  section: 南斯拉夫
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L604 亚历山大一世
+  merged_into: ''
+  card: alexander-i
+  admission:
+    assertion: L604 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4442
+  surface: 米兰·斯托嘉迪诺维奇
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 604
+  section: 南斯拉夫
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L604 米兰·斯托嘉迪诺维奇
+  merged_into: ''
+  card: milan-stojadinovic
+  admission:
+    assertion: L604 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4443
+  surface: 萨格勒布艺术博物馆与工艺学校
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 612
+  section: 南斯拉夫
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L612 萨格勒布艺术博物馆与工艺学校
+  merged_into: ''
+  card: zagreb-craft-museum-school
+  admission:
+    assertion: L612 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4444
+  surface: 爱德华·潘卡拉
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 614
+  section: 南斯拉夫
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L614 爱德华·潘卡拉
+  merged_into: ''
+  card: eduard-penkala
+  admission:
+    assertion: L614 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4445
+  surface: Penkala-Moster 商标
+  type: work
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 621
+  section: 南斯拉夫
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L621 Penkala-Moster 商标
+  merged_into: ''
+  card: penkala-trademark
+  admission:
+    assertion: L621 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4446
+  surface: 南斯拉夫新艺术海报
+  type: concept
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 623
+  section: 南斯拉夫
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L623 南斯拉夫新艺术海报
+  merged_into: ''
+  card: yugoslav-art-nouveau-poster
+  admission:
+    assertion: L623 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4447
+  surface: 托米斯拉夫·克里兹曼
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 623
+  section: 南斯拉夫
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L623 托米斯拉夫·克里兹曼
+  merged_into: ''
+  card: tomislav-krizman
+  admission:
+    assertion: L623 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4448
+  surface: 1925 年巴黎博览会南斯拉夫展
+  type: event
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 627
+  section: 南斯拉夫
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L627 1925 年巴黎博览会南斯拉夫展
+  merged_into: ''
+  card: yugoslavia-1925-pavilion
+  admission:
+    assertion: L627 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4449
+  surface: 卢布尔雅那大学图书馆
+  type: building
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 629
+  section: 南斯拉夫
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L629 卢布尔雅那大学图书馆
+  merged_into: ''
+  card: plecnik-university-library
+  admission:
+    assertion: L629 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: building 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4450
+  surface: 普尔克尼克城市构件
+  type: work
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 631
+  section: 南斯拉夫
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L631 普尔克尼克城市构件
+  merged_into: ''
+  card: plecnik-street-furniture
+  admission:
+    assertion: L631 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4451
+  surface: 普尔克尼克的折中立场
+  type: concept
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 631
+  section: 南斯拉夫
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L631 普尔克尼克的折中立场
+  merged_into: ''
+  card: plecnik-position
+  admission:
+    assertion: L631 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4452
+  surface: 德雷吉萨·布拉索文
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 633
+  section: 南斯拉夫
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L633 德雷吉萨·布拉索文
+  merged_into: ''
+  card: dragisa-brasovan
+  admission:
+    assertion: L633 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4453
+  surface: 伊沃·斯宾切奇
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 633
+  section: 南斯拉夫
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L633 伊沃·斯宾切奇
+  merged_into: ''
+  card: ivo-spincic
+  admission:
+    assertion: L633 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4454
+  surface: 《世界》
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 639
+  section: 南斯拉夫平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L639 《世界》
+  merged_into: ''
+  card: svijet
+  admission:
+    assertion: L639 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4455
+  surface: 奥托·安东尼尼
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 639
+  section: 南斯拉夫平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L639 奥托·安东尼尼
+  merged_into: ''
+  card: otto-antonini
+  admission:
+    assertion: L639 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4456
+  surface: 帕瓦·嘉弗雷尼克
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 641
+  section: 南斯拉夫平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L641 帕瓦·嘉弗雷尼克
+  merged_into: ''
+  card: pavao-gavranic
+  admission:
+    assertion: L641 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4457
+  surface: 三画室
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 643
+  section: 南斯拉夫平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L643 三画室
+  merged_into: ''
+  card: atelier-three
+  admission:
+    assertion: L643 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4458
+  surface: Imago 广告科学分析研究所
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 645
+  section: 南斯拉夫平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L645 Imago 广告科学分析研究所
+  merged_into: ''
+  card: imago-institute
+  admission:
+    assertion: L645 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4459
+  surface: 杜珊·扬科维奇
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 645
+  section: 南斯拉夫平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L645 杜珊·扬科维奇
+  merged_into: ''
+  card: dusan-jankovic
+  admission:
+    assertion: L645 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4460
+  surface: 顶点团体
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 649
+  section: 南斯拉夫平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L649 顶点团体
+  merged_into: ''
+  card: zenith-group
+  admission:
+    assertion: L649 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4461
+  surface: 胡波米·密西奇
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 649
+  section: 南斯拉夫平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L649 胡波米·密西奇
+  merged_into: ''
+  card: ljubomir-micic
+  admission:
+    assertion: L649 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4462
+  surface: 《顶点》俄罗斯前卫特刊封面
+  type: work
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 653
+  section: 南斯拉夫平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L653 《顶点》俄罗斯前卫特刊封面
+  merged_into: ''
+  card: lissitzky-zenith-cover
+  admission:
+    assertion: L653 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4463
+  surface: 《达达坦克》
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 657
+  section: 南斯拉夫平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L657 《达达坦克》
+  merged_into: ''
+  card: dada-tank
+  admission:
+    assertion: L657 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4464
+  surface: 《达达爵士》
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 657
+  section: 南斯拉夫平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L657 《达达爵士》
+  merged_into: ''
+  card: dada-jazz
+  admission:
+    assertion: L657 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4465
+  surface: 《坦克》
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 659
+  section: 南斯拉夫平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L659 《坦克》
+  merged_into: ''
+  card: tank-journal
+  admission:
+    assertion: L659 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4466
+  surface: 《新文学》
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 661
+  section: 南斯拉夫平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L661 《新文学》
+  merged_into: ''
+  card: nova-literatura
+  admission:
+    assertion: L661 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4467
+  surface: 诺力特出版社
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 661
+  section: 南斯拉夫平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L661 诺力特出版社
+  merged_into: ''
+  card: nolit-publishing
+  admission:
+    assertion: L661 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4468
+  surface: 帕维勒·比哈耶照片封面
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 666
+  section: 南斯拉夫平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L666 帕维勒·比哈耶照片封面
+  merged_into: ''
+  card: bihalji-photomontage
+  admission:
+    assertion: L666 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4469
+  surface: 密涅瓦出版社照片封面
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 666
+  section: 南斯拉夫平面设计
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L666 密涅瓦出版社照片封面
+  merged_into: ''
+  card: minerva-photo-covers
+  admission:
+    assertion: L666 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4470
+  surface: 南斯拉夫原料贸易经济
+  type: concept
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 606
+  section: 南斯拉夫
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L606 南斯拉夫原料贸易经济
+  merged_into: ''
+  card: yugoslavia-trade
+  admission:
+    assertion: L606 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4471
+  surface: 马塞尔·詹科
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 672
+  section: 罗马尼亚
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L672 马塞尔·詹科
+  merged_into: ''
+  card: marcel-janco
+  admission:
+    assertion: L672 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4472
+  surface: 《现代》
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 672
+  section: 罗马尼亚
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L672 《现代》
+  merged_into: ''
+  card: contimporanul
+  admission:
+    assertion: L672 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4473
+  surface: 《75 HP》
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 679
+  section: 罗马尼亚
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L679 《75 HP》
+  merged_into: ''
+  card: 75-hp
+  admission:
+    assertion: L679 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4474
+  surface: 《75 HP》布劳纳封面
+  type: work
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 679
+  section: 罗马尼亚
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L679 《75 HP》布劳纳封面
+  merged_into: ''
+  card: victor-brauner-cover
+  admission:
+    assertion: L679 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4475
+  surface: Aviogram
+  type: concept
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 679
+  section: 罗马尼亚
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L679 Aviogram
+  merged_into: ''
+  card: aviogram
+  admission:
+    assertion: L679 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4476
+  surface: 《庞克特》
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 681
+  section: 罗马尼亚
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L681 《庞克特》
+  merged_into: ''
+  card: punkt
+  admission:
+    assertion: L681 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4477
+  surface: 《积分》
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 681
+  section: 罗马尼亚
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L681 《积分》
+  merged_into: ''
+  card: integral
+  admission:
+    assertion: L681 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4478
+  surface: 《积分》浮雕封面
+  type: work
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 681
+  section: 罗马尼亚
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L681 《积分》浮雕封面
+  merged_into: ''
+  card: maxy-covers
+  admission:
+    assertion: L681 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4479
+  surface: 布加勒斯特装饰艺术学院
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 681
+  section: 罗马尼亚
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L681 布加勒斯特装饰艺术学院
+  merged_into: ''
+  card: bucharest-decorative-arts-school
+  admission:
+    assertion: L681 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4480
+  surface: 罗马尼亚前卫的社会影响有限
+  type: concept
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 683
+  section: 罗马尼亚
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L683 罗马尼亚前卫的社会影响有限
+  merged_into: ''
+  card: romanian-avantgarde-impact
+  admission:
+    assertion: L683 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4481
+  surface: Baltars 瓷器车间
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 691
+  section: 爱沙尼亚与拉脱维亚
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L691 Baltars 瓷器车间
+  merged_into: ''
+  card: baltars
+  admission:
+    assertion: L691 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4482
+  surface: Baltars 设计语言
+  type: concept
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 691
+  section: 爱沙尼亚与拉脱维亚
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L691 Baltars 设计语言
+  merged_into: ''
+  card: baltars-design
+  admission:
+    assertion: L691 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4483
+  surface: AM 路德机械木工公司
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 693
+  section: 爱沙尼亚与拉脱维亚
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L693 AM 路德机械木工公司
+  merged_into: ''
+  card: luther
+  admission:
+    assertion: L693 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4484
+  surface: 鲁特马
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 697
+  section: 爱沙尼亚与拉脱维亚
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L697 鲁特马
+  merged_into: ''
+  card: luterma
+  admission:
+    assertion: L697 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4485
+  surface: 维涅斯塔胶合板公司
+  type: institution
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 697
+  section: 爱沙尼亚与拉脱维亚
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L697 维涅斯塔胶合板公司
+  merged_into: ''
+  card: venesta
+  admission:
+    assertion: L697 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4486
+  surface: 塔林议会椅
+  type: work
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 697
+  section: 爱沙尼亚与拉脱维亚
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L697 塔林议会椅
+  merged_into: ''
+  card: luterma-parliament-chairs
+  admission:
+    assertion: L697 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4487
+  surface: 路德公司标准化家具
+  type: concept
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 697
+  section: 爱沙尼亚与拉脱维亚
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L697 路德公司标准化家具
+  merged_into: ''
+  card: luterma-standardization
+  admission:
+    assertion: L697 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4488
+  surface: 皮特·阿伦
+  type: person
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 699
+  section: 爱沙尼亚与拉脱维亚
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L699 皮特·阿伦
+  merged_into: ''
+  card: peet-aren
+  admission:
+    assertion: L699 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4489
+  surface: 中东欧设计史整体著作缺席
+  type: concept
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 724
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L724 中东欧设计史整体著作缺席
+  merged_into: ''
+  card: regional-history-gap
+  admission:
+    assertion: L724 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4490
+  surface: 《中欧前卫：交换与转型 1910—1930》
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 724
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L724 《中欧前卫：交换与转型 1910—1930》
+  merged_into: ''
+  card: central-european-avantgardes-book
+  admission:
+    assertion: L724 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4491
+  surface: 《不可能的历史》
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 724
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L724 《不可能的历史》
+  merged_into: ''
+  card: impossible-histories
+  admission:
+    assertion: L724 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4492
+  surface: 《东欧现代艺术》
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 724
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L724 《东欧现代艺术》
+  merged_into: ''
+  card: modern-art-eastern-europe
+  admission:
+    assertion: L724 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4493
+  surface: 《中欧装饰艺术》
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 724
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L724 《中欧装饰艺术》
+  merged_into: ''
+  card: art-deco-central-europe-article
+  admission:
+    assertion: L724 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4494
+  surface: 《捷克立体主义：建筑，家具和装饰艺术》
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 726
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L726 《捷克立体主义：建筑，家具和装饰艺术》
+  merged_into: ''
+  card: czech-cubism-book
+  admission:
+    assertion: L726 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4495
+  surface: 《奥托·纽拉特：全球化希腊的语言》
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 730
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L730 《奥托·纽拉特：全球化希腊的语言》
+  merged_into: ''
+  card: neurath-biography
+  admission:
+    assertion: L730 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4496
+  surface: 《红色维也纳：1919—1934 年的工作阶层文化实验》
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 730
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L730 《红色维也纳：1919—1934 年的工作阶层文化实验》
+  merged_into: ''
+  card: red-vienna-book
+  admission:
+    assertion: L730 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4497
+  surface: 《约瑟夫·弗兰克：生活与工作》
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 730
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L730 《约瑟夫·弗兰克：生活与工作》
+  merged_into: ''
+  card: josef-frank-book
+  admission:
+    assertion: L730 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4498
+  surface: 《匈牙利制造》
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 732
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L732 《匈牙利制造》
+  merged_into: ''
+  card: made-in-hungary
+  admission:
+    assertion: L732 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4499
+  surface: 《现代与传统匈牙利家具，1900—1938》
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 732
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L732 《现代与传统匈牙利家具，1900—1938》
+  merged_into: ''
+  card: hungarian-furniture-kinchin
+  admission:
+    assertion: L732 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4500
+  surface: 《暴风雨中：匈牙利前卫的画家 1908—1930》
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 732
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L732 《暴风雨中：匈牙利前卫的画家 1908—1930》
+  merged_into: ''
+  card: standing-in-the-tempest
+  admission:
+    assertion: L732 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4501
+  surface: 《米尔·卡内尔和匈牙利印刷的复兴》
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 732
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L732 《米尔·卡内尔和匈牙利印刷的复兴》
+  merged_into: ''
+  card: imre-kner-article
+  admission:
+    assertion: L732 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4502
+  surface: 《乔泽·普尔克尼克：1872—1957》
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 734
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L734 《乔泽·普尔克尼克：1872—1957》
+  merged_into: ''
+  card: plecnik-biography
+  admission:
+    assertion: L734 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4503
+  surface: 《东方的达达》
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 734
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L734 《东方的达达》
+  merged_into: ''
+  card: dada-east
+  admission:
+    assertion: L734 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4504
+  surface: 《平面现代主义，从波罗的海到巴尔干地区》
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 734
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L734 《平面现代主义，从波罗的海到巴尔干地区》
+  merged_into: ''
+  card: graphic-modernism-baltic-balkans
+  admission:
+    assertion: L734 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C4505
+  surface: 《路德工厂：胶合板和家具，1877—1940》
+  type: publication
+  sub_type:
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 734
+  section: 文献综述
+  status: build
+  reason: 人工精读补录：1.3.19 第 25 章，L734 《路德工厂：胶合板和家具，1877—1940》
+  merged_into: ''
+  card: luther-factory-book
+  admission:
+    assertion: L734 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡

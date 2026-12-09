@@ -6,6 +6,6 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-philips-001 | units/institutions/philips | official_name | margolin-world-design-history | ch17 L459 | 他的这个简单取名为“飞利浦”的公司 | source_claim | book_margolin-world-design-history | — |
-| evd-philips-002 | units/institutions/philips | collections | margolin-world-design-history | ch17 L459 | 比如成功地为教堂设计了蜡烛形状的灯泡，并在1907年生产了钨丝灯泡 | source_claim | book_margolin-world-design-history | — |
-| evd-philips-003 | units/institutions/philips | active_period | margolin-world-design-history | ch17 L459 | 虽然飞利浦只是在一战初期进入了商业照明和其他电器市场，但它却是一家有野心并高效率的公司 | source_claim | book_margolin-world-design-history | — |
+| evd-philips-001 | units/institutions/philips | official_name | margolin-world-design-history | ch24 L141 | 飞利浦公司（Philips）是个例外 | source_claim | book_margolin-world-design-history | — |
+| evd-philips-002 | units/institutions/philips | institution_type | margolin-world-design-history | ch24 L141 | 飞利浦公司在1914年就已经成为一个大型公司，几乎完全专注于生产电灯泡 | source_claim | book_margolin-world-design-history | — |
+| evd-philips-003 | units/institutions/philips | active_period | margolin-world-design-history | ch24 L141 | 由于在第一次世界大战中荷兰保持中立，在飞利浦公司的英国和德国竞争对手卷入战争的时候，它扩大了国际市场 | source_claim | book_margolin-world-design-history | — |

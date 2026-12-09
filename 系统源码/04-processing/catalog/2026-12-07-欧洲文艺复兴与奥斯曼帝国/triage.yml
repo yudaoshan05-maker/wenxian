@@ -9,7 +9,7 @@ items:
 - id: C268
   surface: 文艺复兴与中世纪非断裂说
   type: concept
-  sub_type: periodization
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -33,7 +33,7 @@ items:
 - id: C269
   surface: 培根的机械艺术观
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -56,7 +56,7 @@ items:
 - id: C270
   surface: 伽利略的机械比例理论
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -79,7 +79,7 @@ items:
 - id: C271
   surface: 劳动分工早于工厂系统
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -102,7 +102,7 @@ items:
 - id: C272
   surface: 素描（disegno）作为心智力
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -127,7 +127,7 @@ items:
 - id: C273
   surface: 韦罗基奥铜质灯台
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -150,7 +150,7 @@ items:
 - id: C274
   surface: 达·芬奇的工坊与工程师角色
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -176,7 +176,7 @@ items:
 - id: C275
   surface: 威尼斯军械厂水道生产线
   type: procedure
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -199,7 +199,7 @@ items:
 - id: C276
   surface: 卡索奈长箱
   type: work
-  sub_type: furniture
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -221,7 +221,7 @@ items:
 - id: C277
   surface: 慕拉诺玻璃产业
   type: institution
-  sub_type: workshop
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -244,7 +244,7 @@ items:
 - id: C278
   surface: 卡拉维尔轻帆船
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -266,7 +266,7 @@ items:
 - id: C279
   surface: 克拉克大帆船
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -288,7 +288,7 @@ items:
 - id: C280
   surface: 西班牙雕花立橱
   type: work
-  sub_type: furniture
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -310,7 +310,7 @@ items:
 - id: C281
   surface: 荷兰东印度公司
   type: institution
-  sub_type: firm
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -332,7 +332,7 @@ items:
 - id: C282
   surface: 荷兰快速平底船
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -354,7 +354,7 @@ items:
 - id: C283
   surface: 塞里尼盐罐
   type: work
-  sub_type: vessel
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -377,7 +377,7 @@ items:
 - id: C284
   surface: 科博特的国家制造体系
   type: concept
-  sub_type: ideology
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -400,7 +400,7 @@ items:
 - id: C285
   surface: 哥白林皇家家具工厂
   type: institution
-  sub_type: workshop
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -423,7 +423,7 @@ items:
 - id: C286
   surface: 布勒风格
   type: term
-  sub_type: style_term
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -445,7 +445,7 @@ items:
 - id: C287
   surface: 英国羊毛出口与家庭手工业转型
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -468,7 +468,7 @@ items:
 - id: C288
   surface: 英国东印度公司
   type: institution
-  sub_type: firm
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -490,7 +490,7 @@ items:
 - id: C289
   surface: 英国无双柜
   type: work
-  sub_type: furniture
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -512,7 +512,7 @@ items:
 - id: C290
   surface: 英国抽屉柜与高脚橱柜
   type: work
-  sub_type: furniture
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -534,7 +534,7 @@ items:
 - id: C291
   surface: 古腾堡活字印刷体系
   type: procedure
-  sub_type: printing
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -558,7 +558,7 @@ items:
 - id: C292
   surface: 古腾堡《圣经》（四十二行本）
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -581,7 +581,7 @@ items:
 - id: C293
   surface: 凹雕术（铜版印刷）
   type: procedure
-  sub_type: printing
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -604,7 +604,7 @@ items:
 - id: C294
   surface: 《纽伦堡纪事》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -626,7 +626,7 @@ items:
 - id: C295
   surface: 安东·克伯格印刷公司
   type: institution
-  sub_type: publisher
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -648,7 +648,7 @@ items:
 - id: C296
   surface: 九十五条论纲与印刷传播
   type: event
-  sub_type: reform
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -670,7 +670,7 @@ items:
 - id: C297
   surface: 斯温海姆—帕纳茨罗马字体
   type: term
-  sub_type: script
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -693,7 +693,7 @@ items:
 - id: C298
   surface: 简森罗马字模
   type: term
-  sub_type: script
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -715,7 +715,7 @@ items:
 - id: C299
   surface: 阿尔丁出版社
   type: institution
-  sub_type: publisher
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -737,7 +737,7 @@ items:
 - id: C300
   surface: 格里夫斜体字
   type: term
-  sub_type: script
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -759,7 +759,7 @@ items:
 - id: C301
   surface: 《寻爱绮梦》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -782,7 +782,7 @@ items:
 - id: C302
   surface: 《鲜花遍野》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -805,7 +805,7 @@ items:
 - id: C303
   surface: 皇家罗马字体
   type: term
-  sub_type: script
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -827,7 +827,7 @@ items:
 - id: C304
   surface: 印刷商作为第一批制造业企业家
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -850,7 +850,7 @@ items:
 - id: C305
   surface: 《伦敦宪报》
   type: publication
-  sub_type: periodical
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -872,7 +872,7 @@ items:
 - id: C306
   surface: 奥斯曼帝国
   type: polity
-  sub_type: empire
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -896,7 +896,7 @@ items:
 - id: C307
   surface: 托普卡皮宫殿
   type: building
-  sub_type: palace
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -918,7 +918,7 @@ items:
 - id: C308
   surface: 才艺人协会（Ehl-i-Hiref）
   type: institution
-  sub_type: workshop
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -941,7 +941,7 @@ items:
 - id: C309
   surface: saz 装饰风格
   type: term
-  sub_type: style_term
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -963,7 +963,7 @@ items:
 - id: C310
   surface: 伊兹尼克瓷砖生产
   type: procedure
-  sub_type: ceramic
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -985,7 +985,7 @@ items:
 - id: C311
   surface: 图格拉（Tughra）
   type: term
-  sub_type: script
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1008,7 +1008,7 @@ items:
 - id: C312
   surface: 穆特菲卡出版社
   type: institution
-  sub_type: publisher
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1031,7 +1031,7 @@ items:
 - id: C313
   surface: 《印刷的效用》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1053,7 +1053,7 @@ items:
 - id: C314
   surface: 《平面设计史》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1076,7 +1076,7 @@ items:
 - id: C315
   surface: 《印刷业五百年》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1099,7 +1099,7 @@ items:
 - id: C316
   surface: 《印刷字体历史、样式和运用的研究》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1122,7 +1122,7 @@ items:
 - id: C317
   surface: 《世界文明中的科技》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1145,7 +1145,7 @@ items:
 - id: C318
   surface: 《家具简史》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1168,7 +1168,7 @@ items:
 - id: C319
   surface: 《希伯来手稿》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1192,7 +1192,7 @@ items:
 - id: C757
   surface: 奥斯曼帝国与欧洲的并行比较
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1214,7 +1214,7 @@ items:
 - id: C758
   surface: 火药武器作为文艺复兴的科技进步
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1236,7 +1236,7 @@ items:
 - id: C759
   surface: 帝国企业对外的武力授权
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1258,7 +1258,7 @@ items:
 - id: C760
   surface: 「文艺复兴」范围超出意大利
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1280,7 +1280,7 @@ items:
 - id: C761
   surface: 意大利工匠与艺术家的外流
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1302,7 +1302,7 @@ items:
 - id: C762
   surface: 神学影响减弱与科学思想解放
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1324,7 +1324,7 @@ items:
 - id: C763
   surface: 弗朗西斯·培根
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1346,7 +1346,7 @@ items:
 - id: C764
   surface: 《伟大的复兴》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1368,7 +1368,7 @@ items:
 - id: C765
   surface: 伽利略·伽利莱
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1390,7 +1390,7 @@ items:
 - id: C766
   surface: 文艺复兴机械图册（拉梅利与荣卡）
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1412,7 +1412,7 @@ items:
 - id: C767
   surface: 欧洲政体由城邦到国家的转变
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1434,7 +1434,7 @@ items:
 - id: C768
   surface: 银行、簿记与信用体系的扩展
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1456,7 +1456,7 @@ items:
 - id: C769
   surface: 梅蒂奇家族
   type: institution
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1479,7 +1479,7 @@ items:
 - id: C770
   surface: 消费阶级的形成
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1501,7 +1501,7 @@ items:
 - id: C771
   surface: 农民自制的器物与工具
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1523,7 +1523,7 @@ items:
 - id: C772
   surface: 工坊作为意大利艺术生产的基础
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1545,7 +1545,7 @@ items:
 - id: C773
   surface: 乔尔乔·瓦萨里
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1567,7 +1567,7 @@ items:
 - id: C774
   surface: 里昂·巴蒂斯塔·阿尔贝蒂
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1589,7 +1589,7 @@ items:
 - id: C775
   surface: 《论建筑艺术》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1611,7 +1611,7 @@ items:
 - id: C776
   surface: 弗朗西斯科·德·汉兰达
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1633,7 +1633,7 @@ items:
 - id: C777
   surface: 委托制下的艺术家与工坊分工
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1655,7 +1655,7 @@ items:
 - id: C778
   surface: 绘图设计与制造的关系
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1677,7 +1677,7 @@ items:
 - id: C779
   surface: 佛罗伦萨富裕家庭的日用品设计
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1699,7 +1699,7 @@ items:
 - id: C780
   surface: 安德烈亚·韦罗基奥
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1722,7 +1722,7 @@ items:
 - id: C781
   surface: 失蜡法铸铜工序（灯台为例）
   type: procedure
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1744,7 +1744,7 @@ items:
 - id: C782
   surface: 巴托罗梅奥·克里昂骑马像
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1766,7 +1766,7 @@ items:
 - id: C783
   surface: 佛特格里红衣主教纪念浮雕
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1789,7 +1789,7 @@ items:
 - id: C784
   surface: 卢多维克·斯福尔扎
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1812,7 +1812,7 @@ items:
 - id: C785
   surface: 「公爵阁下的画师与工程师」
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1835,7 +1835,7 @@ items:
 - id: C786
   surface: 达·芬奇的米兰工坊与工程业务
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1858,7 +1858,7 @@ items:
 - id: C787
   surface: 达·芬奇的纺织与剪毛机械设计
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1880,7 +1880,7 @@ items:
 - id: C788
   surface: 达·芬奇的机械与飞行器图纸
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1903,7 +1903,7 @@ items:
 - id: C789
   surface: 赞助体制对技术实现的约束
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1925,7 +1925,7 @@ items:
 - id: C790
   surface: 印刷对装饰纹样传播的作用
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1947,7 +1947,7 @@ items:
 - id: C791
   surface: 威尼斯军械厂
   type: institution
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1969,7 +1969,7 @@ items:
 - id: C792
   surface: 军械厂作为前工业时代最大工业综合体
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1991,7 +1991,7 @@ items:
 - id: C793
   surface: 慕拉诺玻璃的成型与装饰风格
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2013,7 +2013,7 @@ items:
 - id: C794
   surface: 葡萄牙的海上扩张与奴隶贸易
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2035,7 +2035,7 @@ items:
 - id: C795
   surface: 果阿
   type: place
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2057,7 +2057,7 @@ items:
 - id: C796
   surface: 克里斯托弗·哥伦布
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2079,7 +2079,7 @@ items:
 - id: C797
   surface: 费迪南德与伊莎贝拉（天主教双王）
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2102,7 +2102,7 @@ items:
 - id: C798
   surface: 修士椅（sillón frailero）
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2125,7 +2125,7 @@ items:
 - id: C799
   surface: 西葡作为新世界开拓的先行者
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2148,7 +2148,7 @@ items:
 - id: C800
   surface: 殖民地榨取型经济
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2170,7 +2170,7 @@ items:
 - id: C801
   surface: 荷兰造船厂的系统化效率
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2192,7 +2192,7 @@ items:
 - id: C802
   surface: 荷兰室内设计的素朴取向
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2214,7 +2214,7 @@ items:
 - id: C803
   surface: 海上强国的资源上限与更替
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2236,7 +2236,7 @@ items:
 - id: C804
   surface: 从贸易到生产的渐进转型
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2258,7 +2258,7 @@ items:
 - id: C805
   surface: 弗朗西斯一世
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2280,7 +2280,7 @@ items:
 - id: C806
   surface: 法国皇家赞助工厂制
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2302,7 +2302,7 @@ items:
 - id: C807
   surface: 本韦努托·塞里尼
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2325,7 +2325,7 @@ items:
 - id: C808
   surface: 《本韦努托·塞里尼自传》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2348,7 +2348,7 @@ items:
 - id: C809
   surface: 路易十四
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2371,7 +2371,7 @@ items:
 - id: C810
   surface: 简·巴普蒂斯特·科博特
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2393,7 +2393,7 @@ items:
 - id: C811
   surface: 法国东印度公司
   type: institution
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2415,7 +2415,7 @@ items:
 - id: C812
   surface: 法国造船理论学校
   type: institution
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2437,7 +2437,7 @@ items:
 - id: C813
   surface: 查尔斯·勒·布朗
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2459,7 +2459,7 @@ items:
 - id: C814
   surface: 尼古拉斯·福格
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2481,7 +2481,7 @@ items:
 - id: C815
   surface: 圣安东尼制镜工厂
   type: institution
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2503,7 +2503,7 @@ items:
 - id: C816
   surface: 凡尔赛宫
   type: building
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2526,7 +2526,7 @@ items:
 - id: C817
   surface: 雅克·瓦伦丁·方丹
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2548,7 +2548,7 @@ items:
 - id: C818
   surface: 安德烈·查尔斯·布勒
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2570,7 +2570,7 @@ items:
 - id: C819
   surface: 《家具和物品的铜质与镶嵌细工新设计》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2592,7 +2592,7 @@ items:
 - id: C820
   surface: 英国城市化的后发与加速
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2614,7 +2614,7 @@ items:
 - id: C821
   surface: 英国工业活动的多样化
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2636,7 +2636,7 @@ items:
 - id: C822
   surface: 议会权力与企业家自由
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2658,7 +2658,7 @@ items:
 - id: C823
   surface: 伊丽莎白一世
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2680,7 +2680,7 @@ items:
 - id: C825
   surface: 百褶裙式椅
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2702,7 +2702,7 @@ items:
 - id: C826
   surface: 伸缩桌
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2724,7 +2724,7 @@ items:
 - id: C827
   surface: 卧椅与软垫沙发
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2746,7 +2746,7 @@ items:
 - id: C828
   surface: 封闭式办公桌（拉盖书桌雏形）
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2768,7 +2768,7 @@ items:
 - id: C829
   surface: 加瑞特·简森
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2790,7 +2790,7 @@ items:
 - id: C830
   surface: 约翰·古腾堡
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2813,7 +2813,7 @@ items:
 - id: C831
   surface: 约翰·福斯特
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2836,7 +2836,7 @@ items:
 - id: C832
   surface: 皮特·舍弗
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2860,7 +2860,7 @@ items:
 - id: C833
   surface: Textura（哥特体）
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2882,7 +2882,7 @@ items:
 - id: C834
   surface: 螺旋压印机
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2904,7 +2904,7 @@ items:
 - id: C835
   surface: 1452 年赎罪券印刷
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2926,7 +2926,7 @@ items:
 - id: C836
   surface: 木刻书籍（雕版印刷书）
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2948,7 +2948,7 @@ items:
 - id: C837
   surface: 木刻图书生产的行会分工
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2970,7 +2970,7 @@ items:
 - id: C838
   surface: 印刷业兴起的三重需求
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2992,7 +2992,7 @@ items:
 - id: C839
   surface: 乌银镶嵌（niello）
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3014,7 +3014,7 @@ items:
 - id: C840
   surface: 「E. S. 大师」与「纸牌大师」
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3036,7 +3036,7 @@ items:
 - id: C841
   surface: 阿伯特·皮菲斯特
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3058,7 +3058,7 @@ items:
 - id: C842
   surface: 老卢卡斯·克拉纳赫
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3080,7 +3080,7 @@ items:
 - id: C843
   surface: 克拉纳赫维滕堡工坊
   type: institution
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3102,7 +3102,7 @@ items:
 - id: C844
   surface: 阿尔布雷特·丢勒
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3125,7 +3125,7 @@ items:
 - id: C845
   surface: 《度量的艺术，圆规和尺子》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3147,7 +3147,7 @@ items:
 - id: C846
   surface: 纽伦堡市盾形纹章
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3170,7 +3170,7 @@ items:
 - id: C847
   surface: 汉斯·霍尔拜因（小霍尔拜因）
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3193,7 +3193,7 @@ items:
 - id: C848
   surface: 约翰·弗罗本
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3215,7 +3215,7 @@ items:
 - id: C849
   surface: 伊拉兹马斯
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3237,7 +3237,7 @@ items:
 - id: C850
   surface: 约翰·欧普瑞纳斯
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3259,7 +3259,7 @@ items:
 - id: C851
   surface: 《死亡之舞》
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3281,7 +3281,7 @@ items:
 - id: C852
   surface: 马丁·路德
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3304,7 +3304,7 @@ items:
 - id: C853
   surface: 路德肖像版画
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3327,7 +3327,7 @@ items:
 - id: C854
   surface: 托尔克马达红衣主教
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3349,7 +3349,7 @@ items:
 - id: C855
   surface: 苏比亚克印坊（斯温海姆与帕纳茨）
   type: institution
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3371,7 +3371,7 @@ items:
 - id: C856
   surface: 苏比亚克本尼迪克特修道院
   type: building
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3393,7 +3393,7 @@ items:
 - id: C857
   surface: 苏比亚克印本两种（《论雄辩家》《上帝之城》）
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3415,7 +3415,7 @@ items:
 - id: C858
   surface: 西塞罗
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3437,7 +3437,7 @@ items:
 - id: C859
   surface: 尼古拉斯·简森
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3459,7 +3459,7 @@ items:
 - id: C860
   surface: 阿尔都斯·马努蒂乌斯
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3482,7 +3482,7 @@ items:
 - id: C861
   surface: 阿尔丁「海豚与锚」社徽
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3504,7 +3504,7 @@ items:
 - id: C862
   surface: 弗兰西斯科·格里夫
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3527,7 +3527,7 @@ items:
 - id: C863
   surface: 艾哈德·拉特多特
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3550,7 +3550,7 @@ items:
 - id: C864
   surface: 最早的标题页（《天文法》1476）
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3572,7 +3572,7 @@ items:
 - id: C865
   surface: 最早的字体样表（1486）
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3594,7 +3594,7 @@ items:
 - id: C866
   surface: 欧几里得《几何原理》（1482 印本）
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3616,7 +3616,7 @@ items:
 - id: C867
   surface: 佛罗伦萨书法学校与手稿优先主义
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3638,7 +3638,7 @@ items:
 - id: C868
   surface: 安东尼奥·辛尼巴蒂
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3660,7 +3660,7 @@ items:
 - id: C869
   surface: 吉拉多·迪·吉尔瓦尼·弗拉
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3682,7 +3682,7 @@ items:
 - id: C870
   surface: 亨利·艾斯提艾尼
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3704,7 +3704,7 @@ items:
 - id: C871
   surface: 杰弗里·托里
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3726,7 +3726,7 @@ items:
 - id: C872
   surface: 以重音与标点精确化法语拼写
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3749,7 +3749,7 @@ items:
 - id: C873
   surface: 以 10×10 网格构造罗马字母
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3771,7 +3771,7 @@ items:
 - id: C874
   surface: 克劳德·加拉蒙蒂
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3794,7 +3794,7 @@ items:
 - id: C875
   surface: 希腊皇家字体（Grec du Roi）
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3816,7 +3816,7 @@ items:
 - id: C876
   surface: 字体设计与书法的分离
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3838,7 +3838,7 @@ items:
 - id: C877
   surface: 法国皇家印刷局
   type: institution
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3860,7 +3860,7 @@ items:
 - id: C878
   surface: 威廉·卡克斯顿
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3883,7 +3883,7 @@ items:
 - id: C879
   surface: 《特洛伊历史回溯》英译本
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3905,7 +3905,7 @@ items:
 - id: C880
   surface: 克拉德·曼森
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3927,7 +3927,7 @@ items:
 - id: C881
   surface: 《国际象棋游戏》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3949,7 +3949,7 @@ items:
 - id: C882
   surface: 乔叟
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3971,7 +3971,7 @@ items:
 - id: C883
   surface: 《亚瑟之死》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3993,7 +3993,7 @@ items:
 - id: C884
   surface: 英国黑体沿用与字体创新受阻
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4015,7 +4015,7 @@ items:
 - id: C885
   surface: 印刷匠兼出版人的企业模式
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4037,7 +4037,7 @@ items:
 - id: C886
   surface: 克里斯托弗·普拉丁
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4060,7 +4060,7 @@ items:
 - id: C887
   surface: 普拉丁印坊（安特卫普）
   type: institution
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4083,7 +4083,7 @@ items:
 - id: C888
   surface: 普拉丁多语种《圣经》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4105,7 +4105,7 @@ items:
 - id: C889
   surface: 罗伯特·格兰荣
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4127,7 +4127,7 @@ items:
 - id: C890
   surface: 简·莫雷特斯
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4149,7 +4149,7 @@ items:
 - id: C891
   surface: 艾尔塞维尔家族印坊
   type: institution
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4171,7 +4171,7 @@ items:
 - id: C892
   surface: 克里斯托弗·万·迪克
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4193,7 +4193,7 @@ items:
 - id: C893
   surface: 尼古拉斯·凯斯
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4215,7 +4215,7 @@ items:
 - id: C894
   surface: 雅各布·克罗姆博格
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4237,7 +4237,7 @@ items:
 - id: C895
   surface: 康望·克罗姆博格
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4259,7 +4259,7 @@ items:
 - id: C896
   surface: 乔万尼保利
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4281,7 +4281,7 @@ items:
 - id: C897
   surface: 塞维利亚印业与美洲市场
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4303,7 +4303,7 @@ items:
 - id: C898
   surface: 亚伯拉罕·嘉顿
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4325,7 +4325,7 @@ items:
 - id: C899
   surface: 拉什《摩西五经》评注
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4347,7 +4347,7 @@ items:
 - id: C900
   surface: 松奇诺印坊
   type: institution
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4369,7 +4369,7 @@ items:
 - id: C901
   surface: 丹尼尔·鲍姆博格
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4391,7 +4391,7 @@ items:
 - id: C902
   surface: 鲍姆博格《犹太法典》印本
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4413,7 +4413,7 @@ items:
 - id: C903
   surface: Vaybertayts（妇女读物体）
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4435,7 +4435,7 @@ items:
 - id: C904
   surface: 意第绪语
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4457,7 +4457,7 @@ items:
 - id: C905
   surface: 报纸作为新的信息媒介
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4479,7 +4479,7 @@ items:
 - id: C906
   surface: 公共辩论与公众事务参与
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4501,7 +4501,7 @@ items:
 - id: C907
   surface: 约翰·菲尔
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4523,7 +4523,7 @@ items:
 - id: C908
   surface: 菲尔字体（Fell types）
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4545,7 +4545,7 @@ items:
 - id: C909
   surface: 牛津大学出版社
   type: institution
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4567,7 +4567,7 @@ items:
 - id: C910
   surface: 穆罕默德二世
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4590,7 +4590,7 @@ items:
 - id: C911
   surface: 1453 年攻陷君士坦丁堡
   type: event
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4612,7 +4612,7 @@ items:
 - id: C912
   surface: 巴耶济德二世
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4635,7 +4635,7 @@ items:
 - id: C913
   surface: 塞利姆一世
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4657,7 +4657,7 @@ items:
 - id: C914
   surface: 苏莱曼大帝
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4680,7 +4680,7 @@ items:
 - id: C915
   surface: 「奥斯曼式」宫廷礼仪
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4702,7 +4702,7 @@ items:
 - id: C916
   surface: 沙阿·库鲁
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4724,7 +4724,7 @@ items:
 - id: C917
   surface: 卡拉·梅米
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4746,7 +4746,7 @@ items:
 - id: C918
   surface: 伊兹尼克
   type: place
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4759,7 +4759,7 @@ items:
   status: build
   reason: 人工精读补录：1.3.16 第 6 章，L629 伊兹尼克
   merged_into: ''
-  card: iznik
+  card: iznik-ch06
   admission:
     assertion: L629 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
     endpoint: place 类可指称端点，与本章其他对象不同指
@@ -4768,7 +4768,7 @@ items:
 - id: C919
   surface: 苏丹艾哈迈德清真寺
   type: building
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4790,7 +4790,7 @@ items:
 - id: C920
   surface: 土耳其洛可可式
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4812,7 +4812,7 @@ items:
 - id: C921
   surface: Murassa（宝石镶嵌装饰）
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4834,7 +4834,7 @@ items:
 - id: C922
   surface: 苏雷曼尼亚火盆
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4856,7 +4856,7 @@ items:
 - id: C923
   surface: 苏雷曼尼亚清真寺
   type: building
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4878,7 +4878,7 @@ items:
 - id: C924
   surface: 奥斯曼金工风格的形成
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4900,7 +4900,7 @@ items:
 - id: C925
   surface: 奥斯曼环扣铠甲
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4922,7 +4922,7 @@ items:
 - id: C926
   surface: 亚塔安弯刀
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4944,7 +4944,7 @@ items:
 - id: C927
   surface: 奥斯曼火器的演进
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4967,7 +4967,7 @@ items:
 - id: C928
   surface: 大土耳其射石炮
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4989,7 +4989,7 @@ items:
 - id: C929
   surface: 奥班（匈牙利炮匠）
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -5011,7 +5011,7 @@ items:
 - id: C930
   surface: 托普哈内铸造厂
   type: institution
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -5033,7 +5033,7 @@ items:
 - id: C931
   surface: 地中海轻帆船（kadırga）
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -5055,7 +5055,7 @@ items:
 - id: C932
   surface: 奥斯曼海军军械厂
   type: institution
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -5077,7 +5077,7 @@ items:
 - id: C933
   surface: 奥斯曼与威尼斯的造舰竞赛
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -5099,7 +5099,7 @@ items:
 - id: C934
   surface: 皇家海军工程学校
   type: institution
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -5121,7 +5121,7 @@ items:
 - id: C935
   surface: 迪瓦尼体（Diwani）
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -5143,7 +5143,7 @@ items:
 - id: C936
   surface: 胡萨姆·卢米
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -5165,7 +5165,7 @@ items:
 - id: C937
   surface: Riq'a Diwani 与 Jeli Diwani
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -5187,7 +5187,7 @@ items:
 - id: C938
   surface: 巴格达书法传统在奥斯曼的延续
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -5209,7 +5209,7 @@ items:
 - id: C939
   surface: 图格拉形制的演化
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -5231,7 +5231,7 @@ items:
 - id: C940
   surface: 奥斯曼皇家画坊（nakkaşhane）
   type: institution
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -5253,7 +5253,7 @@ items:
 - id: C941
   surface: Rumi 纹样
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -5275,7 +5275,7 @@ items:
 - id: C942
   surface: 那卡斯·奥斯曼
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -5297,7 +5297,7 @@ items:
 - id: C943
   surface: 《苏莱曼大帝》（五卷王朝史末卷）
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -5319,7 +5319,7 @@ items:
 - id: C944
   surface: 易卜拉欣·穆特菲卡
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -5341,7 +5341,7 @@ items:
 - id: C945
   surface: 《国家的秩序》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -5363,7 +5363,7 @@ items:
 - id: C946
   surface: 《世界之镜》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -5385,7 +5385,7 @@ items:
 - id: C947
   surface: 《美洲大陆发现史》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -5408,7 +5408,7 @@ items:
 - id: C948
   surface: 《Kitab salat al-sawa'i》（1514 阿拉伯语祈祷书）
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -5430,7 +5430,7 @@ items:
 - id: C949
   surface: 梅蒂奇东方语出版社（罗马）
   type: institution
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -5453,7 +5453,7 @@ items:
 - id: C950
   surface: 阿维森纳《用药标准》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -5475,7 +5475,7 @@ items:
 - id: C951
   surface: 《阿拉伯语字母表》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -5497,7 +5497,7 @@ items:
 - id: C952
   surface: 黎巴嫩山印坊（1704）
   type: institution
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -5519,7 +5519,7 @@ items:
 - id: C953
   surface: 阿布德·阿拉·扎克希尔
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -5541,7 +5541,7 @@ items:
 - id: C954
   surface: 阿拉伯字模的独立雕铸
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -5563,7 +5563,7 @@ items:
 - id: C955
   surface: 纳什基体（nashki）
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -5585,7 +5585,7 @@ items:
 - id: C956
   surface: 科尔《1250—1550 年的意大利艺术》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -5608,7 +5608,7 @@ items:
 - id: C957
   surface: 威廉姆斯《十六世纪意大利的艺术、理论和文化》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -5631,7 +5631,7 @@ items:
 - id: C958
   surface: 《李奥纳多·达·芬奇：工程师和建筑师》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -5654,7 +5654,7 @@ items:
 - id: C959
   surface: 黑德里克《世界科技史》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -5677,7 +5677,7 @@ items:
 - id: C960
   surface: 查普尔《文字印刷简史》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -5700,7 +5700,7 @@ items:
 - id: C961
   surface: 韦尔奇《穆斯林世界的书法艺术》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -5723,7 +5723,7 @@ items:
 - id: C962
   surface: 霍尔〈早期现代科技，至 1600 年〉
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0

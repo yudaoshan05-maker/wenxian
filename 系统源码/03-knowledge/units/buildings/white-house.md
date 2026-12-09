@@ -36,4 +36,4 @@ confidence: low
 
 ## 关系
 
-- 由…设计（designed_by）：[爱德华·威廉·戈德温](../persons/e-w-godwin.md)。L148「戈德温1878年给他设计了一处……住所」；正向镜像见戈德温卡。
+- 由…设计（designed_by）：[爱德华·威廉·戈德温](../persons/e-w-godwin-ch10.md)。L148「戈德温1878年给他设计了一处……住所」；正向镜像见戈德温卡。

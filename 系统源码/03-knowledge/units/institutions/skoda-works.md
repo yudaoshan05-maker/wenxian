@@ -1,41 +1,39 @@
 ---
-title: 斯柯达厂
-name_en: Škoda Works
+title: "斯柯达公司"
+name_en: "Škoda Works"
 type: institution
 sub_type: firm
 sources:
-- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 I 卷）第 11 章〈博览会时代：英国之外的欧洲〉.
-  location: L197
+- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 25 章〈中欧和东欧〉.
+  location: L124
   doc_id: margolin-world-design-history
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 11 章；字段全用受控组）（台账 C1420）
+  note: 精读小节提取知识元（1.3.18 第 25 章；字段全用受控组）（台账 C4318）
 status: active
-evidence_status: source_backed
-confidence: medium
+evidence_status: unverified
+confidence: low
 ---
 
 ## 描述
 
-本章记该厂由斯柯达 1899 年将一系列机器厂、锻造厂与模具店合并而成，两次大战期间是几个主要武器生产商之一。
+捷克斯洛伐克汽车制造商，原造武器，1924 年收购劳林与克里门特公司后转向汽车；1934 年推出斯柯达大众与迅捷取得突破。
 
-**English:** Formed in 1899 by merging Škoda's machine works, forges and tool shops; between the two world wars it was among the leading arms producers.
+**English:** Škoda Works, the Czech company that entered car production after acquiring Laurin & Klement in 1924.
 
 ## 知识主体
 
-**official_name**: 斯柯达厂（Škoda Works） [S1 L197]
+**contribution_scope**: 斯柯达公司（Škoda Works）最初制造武器，但在1924年，它收购了成立于1985年，制造自行车的劳林与克里门特公司 [S1 L124]
 
-**active_period**: 到1899年 [S1 L197]
-
-**institution_type**: 在“一战”和“二战”期间，该公司是几个主要武器生产商之一 [S1 L197]
+**context**: 通过于1934年推出的两款汽车斯柯达大众（Škoda Popular）和斯柯达迅捷（Škoda Rapid），斯柯达在20世纪30年代取得了突破 [S1 L124]
 
 ## 来源语境
 
-**已核范围**：L197 引文逐字比对 ch11/original.md，同一行内片段互不重叠。
+**已核范围**：L124 引文逐字比对 ch25/original.md，同一行内片段互不重叠。
 
-**范围限制**：本章未给合并后的规模、雇工与产品线；比尔森（Pilsen）作为重机厂所在地见 L141。
+**范围限制**：本章未给更多信息；不据此外推、不补缺字、不跨断行拼接。
 
 ## 关系
 
-- 创立（founded_by）：[艾米·凡·斯柯达](../persons/emil-skoda.md)。L197「到1899年，他已经积累起一系列机器厂、锻造厂和模具店，并将它们合并为斯柯达厂（Škoda Works）」。
+- （本章无可立边的关系：证据不足者见下，未进边表。）

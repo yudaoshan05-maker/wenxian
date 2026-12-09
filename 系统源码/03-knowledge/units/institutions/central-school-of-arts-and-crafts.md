@@ -41,4 +41,4 @@ confidence: medium
 ## 关系
 
 - 由…领导（led_by）：[威廉·理查德·莱斯比](../persons/william-richard-lethaby.md)。L317「被……选定为……联合校长」；正向镜像见莱斯比卡。
-- 雇有（employer_of）：[爱德华·约翰斯顿](../persons/edward-johnston.md)。L319「他后来负责……字母班」；正向镜像见约翰斯顿卡。
+- 雇有（employer_of）：[爱德华·约翰斯顿](../persons/edward-johnston-ch17.md)。L319「他后来负责……字母班」；正向镜像见约翰斯顿卡。

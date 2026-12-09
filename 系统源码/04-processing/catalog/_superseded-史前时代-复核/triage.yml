@@ -25,7 +25,7 @@ items:
 - id: C001
   surface: 《人类进化过程》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: accept
   suggested: defer
   score: 10
@@ -41,7 +41,7 @@ items:
 - id: C002
   surface: 东南亚文化
   type: culture
-  sub_type: archaeological_culture
+  sub_type:
   proposal: hold
   suggested: insufficient
   score: 10
@@ -57,7 +57,7 @@ items:
 - id: C003
   surface: 丹麦国家博物馆
   type: institution
-  sub_type: museum
+  sub_type:
   proposal: hold
   suggested: insufficient
   score: 10
@@ -73,7 +73,7 @@ items:
 - id: C004
   surface: 任何文化
   type: culture
-  sub_type: archaeological_culture
+  sub_type:
   proposal: hold
   suggested: insufficient
   score: 8
@@ -89,7 +89,7 @@ items:
 - id: C005
   surface: 克里斯蒂安斯泰恩森·托姆森
   type: ''
-  sub_type: lithic_industry
+  sub_type:
   proposal: reject
   suggested: reject
   score: 2
@@ -105,7 +105,7 @@ items:
 - id: C006
   surface: 各个文化
   type: culture
-  sub_type: archaeological_culture
+  sub_type:
   proposal: hold
   suggested: insufficient
   score: 10
@@ -121,7 +121,7 @@ items:
 - id: C007
   surface: 奥杜韦文化
   type: culture
-  sub_type: archaeological_culture
+  sub_type:
   proposal: accept
   suggested: build
   score: 11
@@ -140,7 +140,7 @@ items:
 - id: C008
   surface: 岩石文化
   type: culture
-  sub_type: archaeological_culture
+  sub_type:
   proposal: hold
   suggested: insufficient
   score: 8
@@ -156,7 +156,7 @@ items:
 - id: C009
   surface: 绳文文化
   type: culture
-  sub_type: archaeological_culture
+  sub_type:
   proposal: hold
   suggested: insufficient
   score: 8

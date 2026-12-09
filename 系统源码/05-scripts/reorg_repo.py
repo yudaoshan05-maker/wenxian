@@ -73,7 +73,7 @@ for n in range(1, 24):
     ku_rows.append((label, len(items)))
 
 misc = by_ch.get('未标章节', [])
-ku_index = ['# 知识元 · 4018 条', '',
+ku_index = ['# 知识元 · 7452 条', '',
             '按 **章 → 知识元** 组织，与 `01-章节报告/` 一一对应。'
             '原始卡片、证据表、关系数据保留在 `系统源码/03-knowledge/`，此处为可浏览的索引层。', '',
             '## 按章节', '', '| 章节 | 知识元数 | 清单 |', '|---|---:|---|']
@@ -130,7 +130,7 @@ for n in range(1, 24):
     (d / 'README.md').write_text('\n'.join(body) + '\n', encoding='utf-8')
     cr_rows.append((label, cnt, len(files)))
 
-cr_index = ['# 01 · 章节报告（ch01—ch23）', '',
+cr_index = ['# 01 · 章节报告（ch01—ch37）', '',
             '按章组织的精读、复核与字段适配材料。每章一个文件夹，索引见各章 `README.md`。', '',
             '| 章节 | 知识元 | 报告份数 |', '|---|---:|---:|']
 for label, cnt, nf in cr_rows:
@@ -186,7 +186,7 @@ sysd.mkdir(exist_ok=True)
 |---|---|---|
 | `01-rules/` | 15 类实体判定树、受控子类型/字段表、44 个谓词、边界与流程 | `README.md` |
 | `02-sources/` | 来源登记 `registry.yml`；37 章语料目录占位与行数清单（正文不公开） | `README.md` |
-| `03-knowledge/` | 4018 张卡片 `units/`、4019 份证据表（4013 含 10269 条证据行）、`relations.json`、`graph.json`、262 行关系表 `graph.html` | `README.md` |
+| `03-knowledge/` | 7452 张卡片 `units/`、7453 份证据表（7447 含 14511 条证据行）、`relations.json`、`graph.json`、262 行关系表 `graph.html` | `README.md` |
 | `04-processing/` | 分类账 `catalog/`、池 `pools/`、精读与核验报告 `reports/` + 历史留痕目录 | `README.md` |
 | `05-scripts/` | 240 个脚本：38 核心工具 + 194 章级批次/返工脚本（后者仅历史留痕） | `README.md` |
 | `06-ui-preview/` | 静态原型 | `README.md` |
@@ -196,8 +196,8 @@ sysd.mkdir(exist_ok=True)
 
 ```bash
 cd 系统源码
-find 03-knowledge/units -name "*.md" | wc -l                 # 4018
-grep -rh "^| evd-" 03-knowledge/evidence/ | wc -l            # 10269
+find 03-knowledge/units -name "*.md" | wc -l                 # 7452
+grep -rh "^| evd-" 03-knowledge/evidence/ | wc -l            # 14511
 PYTHONPATH=05-scripts python 05-scripts/graph.py             # 重建关系与图数据
 PYTHONPATH=05-scripts python 05-scripts/validate.py          # 全库校验
 python 05-scripts/build_site.py                              # 重建 ../docs/ 在线站点

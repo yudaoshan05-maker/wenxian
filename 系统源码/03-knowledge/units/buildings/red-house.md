@@ -41,4 +41,4 @@ confidence: medium
 ## 关系
 
 - 由…设计（designed_by）：[菲利普·韦伯](../persons/philip-webb.md)。L43「为莫里斯设计了第一处私人住所」；正向镜像见韦伯卡。
-- 由…委托（commissioned_by）：[威廉·莫里斯](../persons/william-morris.md)。L45「红屋是为莫里斯和他的新婚妻子珍妮而准备的」；正向镜像见莫里斯卡。
+- 由…委托（commissioned_by）：[威廉·莫里斯](../persons/william-morris-ch10.md)。L45「红屋是为莫里斯和他的新婚妻子珍妮而准备的」；正向镜像见莫里斯卡。

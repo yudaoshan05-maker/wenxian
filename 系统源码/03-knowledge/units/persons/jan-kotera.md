@@ -1,16 +1,16 @@
 ---
 title: "扬·科特拉"
-name_en: "Jan Kotěra"
+name_en: "Jan Kotēra"
 type: person
 sub_type: architect
 sources:
-- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 I 卷）第 12 章〈新艺术和装饰的冲动〉.
-  location: L475
+- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 25 章〈中欧和东欧〉.
+  location: L21
   doc_id: margolin-world-design-history
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 12 章；字段全用受控组）（台账 C1795）
+  note: 精读小节提取知识元（1.3.18 第 25 章；字段全用受控组）（台账 C4294）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,25 +18,23 @@ confidence: low
 
 ## 描述
 
-马内斯协会主要成员，曾随瓦格纳学建筑；返布拉格后在应用艺术学院执教，遵循瓦格纳对合理结构的强调，设计建筑之外还做餐具、玻璃、家具、室内、地毯、油毡、壁纸，甚至电车与客车车厢。
+捷克建筑师（1871—1923），奥托·瓦格纳弟子，拒绝历史主义；归国任应用艺术学院教授，为捷克室内设计开辟突破历史主义的新方向。
 
-**English:** A leading Manes member who studied under Wagner; teaching in Prague, he followed Wagner's structural emphasis and designed tableware, glass, furniture, interiors, carpets, linoleum, wallpaper and even tram and carriage interiors.
+**English:** Jan Kotēra (1871–1923), Czech architect and pupil of Otto Wagner who rejected Historicism.
 
 ## 知识主体
 
-**birth_death**: 建筑师扬·科特拉（Jan Kotěra, 1871—1923年） [S1 L475]
+**birth_death**: 建筑师扬·科特拉（Jan Kotēra, 1871—1923） [S1 L21]
 
-**occupation**: 他曾在维也纳跟随奥托·瓦格纳学习建筑 [S1 L475]
+**contribution_scope**: 他作为奥托·瓦格纳（Otto Wagner）的弟子，学会了拒绝用体现在维也纳环形大道上的历史主义（Historicism）风格进行创作 [S1 L21]
 
-**contribution_scope**: 在推动捷克建筑和装饰艺术向一种现代风格发展的时候，他遵循着瓦格纳对合理结构的强调 [S1 L475]
-
-**representative_works**: 除重要建筑如布拉格的皮特卡公寓（Peterka Apartment Building）、贝西涅的摩卡公馆（Mácha villa in Bechyne）和洛乌尼（Louny）的铁路职员住宅群之外 [S1 L475]
+**context**: 到1908年，科特拉作品中的功能性已优先于装饰性 [S1 L23]
 
 ## 来源语境
 
-**已核范围**：L475 引文逐字比对 ch12/original.md，同一行内片段互不重叠。
+**已核范围**：L21 引文逐字比对 ch25/original.md，同一行内片段互不重叠。
 
-**范围限制**：未给其执教年份。
+**范围限制**：本章未给更多信息；不据此外推、不补缺字、不跨断行拼接。
 
 ## 关系
 

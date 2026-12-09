@@ -34,6 +34,6 @@ confidence: low
 
 ## 关系
 
-- 由…创立（founded_by）：[威廉·莫里斯](../persons/william-morris.md)。L74「莫里斯成为商会的唯一所有人」；正向镜像见莫里斯卡。
+- 由…创立（founded_by）：[威廉·莫里斯](../persons/william-morris-ch10.md)。L74「莫里斯成为商会的唯一所有人」；正向镜像见莫里斯卡。
 - 雇有（employer_of）：[梅·莫里斯](../persons/may-morris.md)。L86「这项工作由……梅负责」；正向镜像见梅·莫里斯卡。
 - 雇有（employer_of）：[约翰·亨利·戴勒](../persons/john-henry-dearle.md)。L84 同段所述挂毯项目的分工；正向镜像见戴勒卡。

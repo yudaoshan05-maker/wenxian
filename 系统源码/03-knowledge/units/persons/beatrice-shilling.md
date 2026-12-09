@@ -1,0 +1,37 @@
+---
+title: "师比阿特丽斯·希林"
+name_en: "Beatrice Shilling"
+type: person
+sub_type:
+sources:
+- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 37 章〈二战时期〉.
+  location: L173
+  doc_id: margolin-world-design-history
+created: '2026-12-07'
+updated:
+- date: '2026-12-07'
+  note: 精读小节提取知识元（1.3.18 第 37 章；字段全用受控组）（台账 C7092）
+status: active
+evidence_status: unverified
+confidence: low
+---
+
+## 描述
+
+在战争结束后，飞机的设计与研发终止了，英国皇家空军研发中心成为单纯的研发机构，二战期间机构中的航空工程师比阿特丽斯·希林（Beatrice Shilling, 1909—1990）发现了解决发动机化油器问题的方法。
+
+**English:** Beatrice Shilling
+
+## 知识主体
+
+**description**: 在战争结束后，飞机的设计与研发终止了，英国皇家空军研发中心成为单纯的研发机构，二战期间机构中的航空工程师比阿特丽斯·希林（Beatrice Shilling, 1909—1990）发现了解决发动机化油器问题的方法。 [S1 L173]
+
+## 来源语境
+
+**已核范围**：L173 引文逐字比对 ch37/original.md，同一行内片段互不重叠。
+
+**范围限制**：本章未给更多信息；不据此外推、不补缺字、不跨断行拼接。
+
+## 关系
+
+- （本章无可立边的关系：证据不足者见下，未进边表。）

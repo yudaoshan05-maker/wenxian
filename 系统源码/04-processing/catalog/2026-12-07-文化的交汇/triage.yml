@@ -9,7 +9,7 @@ items:
 - id: C320
   surface: 贝宁王国
   type: polity
-  sub_type: kingdom
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -32,7 +32,7 @@ items:
 - id: C321
   surface: 贝宁工匠行会
   type: institution
-  sub_type: guild
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -54,7 +54,7 @@ items:
 - id: C322
   surface: 阿桑特黄铜砝码
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -76,7 +76,7 @@ items:
 - id: C323
   surface: 非洲头枕
   type: work
-  sub_type: furniture
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -99,7 +99,7 @@ items:
 - id: C324
   surface: 埃斯皮孟座椅
   type: work
-  sub_type: furniture
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -121,7 +121,7 @@ items:
 - id: C325
   surface: 非洲工艺传统与性别分工
   type: culture
-  sub_type: technological
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -144,7 +144,7 @@ items:
 - id: C326
   surface: 阿兹特克太阳石
   type: work
-  sub_type: sculpture
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -166,7 +166,7 @@ items:
 - id: C327
   surface: 阿兹特克陶器
   type: work
-  sub_type: vessel
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -188,7 +188,7 @@ items:
 - id: C328
   surface: 印加 Urpu 与 Paccha
   type: work
-  sub_type: vessel
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -210,7 +210,7 @@ items:
 - id: C329
   surface: Quipu 结绳记事
   type: work
-  sub_type: tool
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -232,7 +232,7 @@ items:
 - id: C330
   surface: 玛雅古抄本
   type: publication
-  sub_type: manuscript
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -254,7 +254,7 @@ items:
 - id: C331
   surface: 《新西班牙风物通志》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -276,7 +276,7 @@ items:
 - id: C332
   surface: 《新历史与好政府》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -298,7 +298,7 @@ items:
 - id: C333
   surface: 西属美洲手工艺行会
   type: institution
-  sub_type: guild
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -320,7 +320,7 @@ items:
 - id: C334
   surface: 卡萨·德·胡安·克伦伯格
   type: institution
-  sub_type: publisher
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -342,7 +342,7 @@ items:
 - id: C335
   surface: 安东尼奥·德·埃斯皮诺萨
   type: person
-  sub_type: craftsman
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -364,7 +364,7 @@ items:
 - id: C336
   surface: 《西墨双语词典》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -386,7 +386,7 @@ items:
 - id: C337
   surface: 佩德罗·欧恰特
   type: person
-  sub_type: craftsman
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -409,7 +409,7 @@ items:
 - id: C338
   surface: 耶稣会木刻活字印刷
   type: procedure
-  sub_type: printing
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -431,7 +431,7 @@ items:
 - id: C339
   surface: 桦树皮独木舟
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -454,7 +454,7 @@ items:
 - id: C340
   surface: 圆锥形帐篷
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -477,7 +477,7 @@ items:
 - id: C341
   surface: 黑奴工匠四种关系
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -500,7 +500,7 @@ items:
 - id: C342
   surface: 新英格兰自给自足观
   type: concept
-  sub_type: ideology
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -523,7 +523,7 @@ items:
 - id: C343
   surface: 改良斧与长柄大镰刀
   type: work
-  sub_type: tool
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -547,7 +547,7 @@ items:
 - id: C344
   surface: 功能优先观
   type: concept
-  sub_type: style_concept
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -570,7 +570,7 @@ items:
 - id: C345
   surface: 威廉-玛丽风格
   type: term
-  sub_type: style_term
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -592,7 +592,7 @@ items:
 - id: C346
   surface: 安妮女王风格
   type: term
-  sub_type: style_term
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -614,7 +614,7 @@ items:
 - id: C347
   surface: 殖民地温莎椅
   type: work
-  sub_type: furniture
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -636,7 +636,7 @@ items:
 - id: C348
   surface: 《海湾圣诗》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -659,7 +659,7 @@ items:
 - id: C349
   surface: 卡斯隆体
   type: term
-  sub_type: script
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -683,7 +683,7 @@ items:
 - id: C350
   surface: 殖民地印刷管制
   type: concept
-  sub_type: ideology
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -706,7 +706,7 @@ items:
 - id: C351
   surface: 《国内外公共事件报》
   type: publication
-  sub_type: periodical
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -728,7 +728,7 @@ items:
 - id: C352
   surface: 《波士顿新闻通报》
   type: publication
-  sub_type: periodical
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -751,7 +751,7 @@ items:
 - id: C353
   surface: 本杰明·富兰克林
   type: person
-  sub_type: inventor
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -773,7 +773,7 @@ items:
 - id: C354
   surface: 《宾夕法尼亚公报》
   type: publication
-  sub_type: periodical
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -797,7 +797,7 @@ items:
 - id: C355
   surface: 《加入或灭亡》
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -819,7 +819,7 @@ items:
 - id: C356
   surface: 坚达尼
   type: work
-  sub_type: textile
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -842,7 +842,7 @@ items:
 - id: C357
   surface: 莫卧儿宫廷工坊
   type: institution
-  sub_type: workshop
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -865,7 +865,7 @@ items:
 - id: C358
   surface: 《艾穆孜纳玛》
   type: publication
-  sub_type: manuscript
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -887,7 +887,7 @@ items:
 - id: C359
   surface: 泰姬陵
   type: building
-  sub_type: tomb
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -910,7 +910,7 @@ items:
 - id: C360
   surface: 印欧风格家具
   type: term
-  sub_type: style_term
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -933,7 +933,7 @@ items:
 - id: C361
   surface: 苏拉特造船
   type: concept
-  sub_type: theory
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -955,7 +955,7 @@ items:
 - id: C362
   surface: calico 白棉布
   type: work
-  sub_type: textile
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -978,7 +978,7 @@ items:
 - id: C363
   surface: 果阿印刷厂
   type: institution
-  sub_type: publisher
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1000,7 +1000,7 @@ items:
 - id: C364
   surface: 青花风格
   type: term
-  sub_type: style_term
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1023,7 +1023,7 @@ items:
 - id: C365
   surface: 景德镇模块化制瓷
   type: procedure
-  sub_type: ceramic
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1046,7 +1046,7 @@ items:
 - id: C366
   surface: 明清家具工坊
   type: institution
-  sub_type: workshop
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1070,7 +1070,7 @@ items:
 - id: C367
   surface: 官帽椅
   type: work
-  sub_type: furniture
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1092,7 +1092,7 @@ items:
 - id: C368
   surface: 《闲情偶寄》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1114,7 +1114,7 @@ items:
 - id: C369
   surface: 李渔的暖椅
   type: work
-  sub_type: furniture
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1136,7 +1136,7 @@ items:
 - id: C370
   surface: 日本座行会
   type: institution
-  sub_type: guild
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1158,7 +1158,7 @@ items:
 - id: C371
   surface: 织田信长
   type: person
-  sub_type: ruler
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1180,7 +1180,7 @@ items:
 - id: C372
   surface: 安宅船
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1202,7 +1202,7 @@ items:
 - id: C373
   surface: 打刀与大小对刀
   type: work
-  sub_type: weapon
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1224,7 +1224,7 @@ items:
 - id: C374
   surface: 濑户窑业
   type: institution
-  sub_type: workshop
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1246,7 +1246,7 @@ items:
 - id: C375
   surface: 千利休
   type: person
-  sub_type: artist
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1269,7 +1269,7 @@ items:
 - id: C376
   surface: 乐烧
   type: procedure
-  sub_type: ceramic
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1291,7 +1291,7 @@ items:
 - id: C377
   surface: 家纹
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1313,7 +1313,7 @@ items:
 - id: C378
   surface: 长崎耶稣会印刷厂
   type: institution
-  sub_type: publisher
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1335,7 +1335,7 @@ items:
 - id: C379
   surface: 左贺区印本
   type: publication
-  sub_type: manuscript
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1358,7 +1358,7 @@ items:
 - id: C380
   surface: 浮世绘
   type: term
-  sub_type: style_term
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1380,7 +1380,7 @@ items:
 - id: C381
   surface: 朝鲜金属活字
   type: procedure
-  sub_type: printing
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1403,7 +1403,7 @@ items:
 - id: C382
   surface: Hangul
   type: term
-  sub_type: writing_system
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1425,7 +1425,7 @@ items:
 - id: C383
   surface: 《非洲家具与室内饰物》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1448,7 +1448,7 @@ items:
 - id: C384
   surface: 《美国设计伦理》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1471,7 +1471,7 @@ items:
 - id: C385
   surface: 《中世纪印度的科技》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1494,7 +1494,7 @@ items:
 - id: C386
   surface: 《日本图书》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1518,7 +1518,7 @@ items:
 - id: C387
   surface: 《美洲出版印刷》
   type: publication
-  sub_type: monograph
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1541,7 +1541,7 @@ items:
 - id: C963
   surface: 殖民主义与贸易扩张同步发展
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1563,7 +1563,7 @@ items:
 - id: C964
   surface: 大西洋奴隶贸易的形成与流向
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1586,7 +1586,7 @@ items:
 - id: C965
   surface: 奴隶贸易对非洲工业的双向损害
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1608,7 +1608,7 @@ items:
 - id: C966
   surface: 葡萄牙人抵刚果与开贸的时间差
   type: event
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1630,7 +1630,7 @@ items:
 - id: C967
   surface: 莫卧儿王朝
   type: polity
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1653,7 +1653,7 @@ items:
 - id: C968
   surface: 英国东印度公司在印度
   type: institution
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1676,7 +1676,7 @@ items:
 - id: C969
   surface: 英国北美殖民地
   type: polity
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1698,7 +1698,7 @@ items:
 - id: C970
   surface: 17 世纪后期英国成为世界霸主
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1720,7 +1720,7 @@ items:
 - id: C971
   surface: 中国重贸易而不取领土
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1742,7 +1742,7 @@ items:
 - id: C972
   surface: 日本幕府战乱对工艺与外贸的损耗
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1764,7 +1764,7 @@ items:
 - id: C973
   surface: 贝宁奥巴的神化王权与宫殿
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1786,7 +1786,7 @@ items:
 - id: C974
   surface: 非洲铸铜与铁艺的工艺分工
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1808,7 +1808,7 @@ items:
 - id: C975
   surface: 葡萄牙人到访前刚果已有赤陶
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1830,7 +1830,7 @@ items:
 - id: C976
   surface: 非洲铁匠的农具与武器品类
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1852,7 +1852,7 @@ items:
 - id: C977
   surface: 非洲木工与铁匠的协作造物
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1874,7 +1874,7 @@ items:
 - id: C978
   surface: 非洲宗教用器须经授权制造
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1896,7 +1896,7 @@ items:
 - id: C979
   surface: 非洲工匠对形制创新的保守
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1918,7 +1918,7 @@ items:
 - id: C980
   surface: 阿桑特王国
   type: polity
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1940,7 +1940,7 @@ items:
 - id: C981
   surface: 库马西
   type: place
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1962,7 +1962,7 @@ items:
 - id: C982
   surface: 非洲编织垫
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -1984,7 +1984,7 @@ items:
 - id: C983
   surface: 非洲凳椅的仪式专用
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2006,7 +2006,7 @@ items:
 - id: C984
   surface: 非洲仿制椅向葡西意的扩散
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2028,7 +2028,7 @@ items:
 - id: C985
   surface: 发现转为征服
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2050,7 +2050,7 @@ items:
 - id: C986
   surface: 玛雅为墨西哥诸族中最古、公元 900 年顷最盛
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2073,7 +2073,7 @@ items:
 - id: C987
   surface: 阿兹特克
   type: polity
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2095,7 +2095,7 @@ items:
 - id: C988
   surface: 纳瓦特尔语
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2118,7 +2118,7 @@ items:
 - id: C989
   surface: 荷南·科尔蒂斯
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2140,7 +2140,7 @@ items:
 - id: C990
   surface: 特诺奇提特兰陷落
   type: event
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2162,7 +2162,7 @@ items:
 - id: C991
   surface: 以特诺奇提特兰为世界中心的观念
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2184,7 +2184,7 @@ items:
 - id: C992
   surface: 印加帝国
   type: polity
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2206,7 +2206,7 @@ items:
 - id: C993
   surface: 弗朗西斯科·皮萨罗
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2228,7 +2228,7 @@ items:
 - id: C994
   surface: 库斯科
   type: place
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2250,7 +2250,7 @@ items:
 - id: C995
   surface: 葡属巴西
   type: polity
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2272,7 +2272,7 @@ items:
 - id: C996
   surface: 征服带来的战乱、疾病与人口损失
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2294,7 +2294,7 @@ items:
 - id: C997
   surface: 殖民地手工艺先供西属上层
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2316,7 +2316,7 @@ items:
 - id: C998
   surface: 土著模具制小型泥塑的既有工艺
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2338,7 +2338,7 @@ items:
 - id: C999
   surface: 阿兹特克神庙用黏土器
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2360,7 +2360,7 @@ items:
 - id: C1000
   surface: 印加织物与陶器共用几何纹样
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2382,7 +2382,7 @@ items:
 - id: C1001
   surface: 印加 Paccha 灌洒器
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2404,7 +2404,7 @@ items:
 - id: C1002
   surface: Paccha 形制所含种植—丰收—酿酒循环
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2426,7 +2426,7 @@ items:
 - id: C1003
   surface: Icipalli 高背宝座
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2448,7 +2448,7 @@ items:
 - id: C1004
   surface: 蒙特苏马二世
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2470,7 +2470,7 @@ items:
 - id: C1005
   surface: 结绳官
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2492,7 +2492,7 @@ items:
 - id: C1006
   surface: 基普因宗教关联而被毁
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2514,7 +2514,7 @@ items:
 - id: C1007
   surface: 殖民地混血工匠群体的形成
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2536,7 +2536,7 @@ items:
 - id: C1008
   surface: 玛雅首创带插图折叠书
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2558,7 +2558,7 @@ items:
 - id: C1009
   surface: Huan 纸
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2580,7 +2580,7 @@ items:
 - id: C1010
   surface: 教士以异教之名销毁古抄本
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2602,7 +2602,7 @@ items:
 - id: C1011
   surface: 萨哈贡四十五年的人种学整理
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2624,7 +2624,7 @@ items:
 - id: C1012
   surface: 古阿曼·波马对征服者暴行的批判
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2646,7 +2646,7 @@ items:
 - id: C1013
   surface: 古阿曼·波马以字号制造戏剧效果
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2668,7 +2668,7 @@ items:
 - id: C1014
   surface: 以印刷品传教为新大陆出版之由
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2690,7 +2690,7 @@ items:
 - id: C1015
   surface: 利马出版社（1584）
   type: institution
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2712,7 +2712,7 @@ items:
 - id: C1016
   surface: 安东尼奥·里卡多
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2734,7 +2734,7 @@ items:
 - id: C1017
   surface: 耶稣会哥伦比亚与科尔多瓦印刷厂
   type: institution
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2756,7 +2756,7 @@ items:
 - id: C1018
   surface: 累西腓印刷厂
   type: institution
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2778,7 +2778,7 @@ items:
 - id: C1019
   surface: 安东尼奥·伊西多尔·达·丰塞卡
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2800,7 +2800,7 @@ items:
 - id: C1020
   surface: 里约热内卢印刷社
   type: institution
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2822,7 +2822,7 @@ items:
 - id: C1021
   surface: 卡洛斯·哈布雷
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2844,7 +2844,7 @@ items:
 - id: C1022
   surface: 《药物的海关费率》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2866,7 +2866,7 @@ items:
 - id: C1023
   surface: 哈布雷印厂用法国而非西班牙字体
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2888,7 +2888,7 @@ items:
 - id: C1024
   surface: 危地马拉印刷厂（1660）
   type: institution
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2910,7 +2910,7 @@ items:
 - id: C1025
   surface: 《哈瓦那公报》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2932,7 +2932,7 @@ items:
 - id: C1026
   surface: 《哈瓦那期刊报》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2954,7 +2954,7 @@ items:
 - id: C1027
   surface: 《每月公报》（危地马拉）
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2976,7 +2976,7 @@ items:
 - id: C1028
   surface: 《利马公报》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -2998,7 +2998,7 @@ items:
 - id: C1029
   surface: 《圣达菲公报》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3020,7 +3020,7 @@ items:
 - id: C1030
   surface: 1607 年前北美土著的精巧工艺与自给
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3042,7 +3042,7 @@ items:
 - id: C1031
   surface: 土著造物思想进入美国制造
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3064,7 +3064,7 @@ items:
 - id: C1032
   surface: 土著以视觉装饰表达自然与社会理解
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3086,7 +3086,7 @@ items:
 - id: C1033
   surface: 西南部陶工织工以妇女为主
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3108,7 +3108,7 @@ items:
 - id: C1034
   surface: 特林吉特木雕与其象征图形
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3130,7 +3130,7 @@ items:
 - id: C1035
   surface: 南方种植园经济与工匠文化
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3152,7 +3152,7 @@ items:
 - id: C1036
   surface: 杰尼根四种奴隶工匠关系（三、四型）
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3174,7 +3174,7 @@ items:
 - id: C1037
   surface: 清教徒不满国教而出走新英格兰
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3196,7 +3196,7 @@ items:
 - id: C1038
   surface: 英王不干预移民生产
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3218,7 +3218,7 @@ items:
 - id: C1039
   surface: 新英格兰移民依既有工具应变
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3240,7 +3240,7 @@ items:
 - id: C1040
   surface: 镰刀加长加弯以省力
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3262,7 +3262,7 @@ items:
 - id: C1041
   surface: 殖民地工具改良的务实取向
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3284,7 +3284,7 @@ items:
 - id: C1042
   surface: 殖民地社会角色分化与精致品需求
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3306,7 +3306,7 @@ items:
 - id: C1043
   surface: 约翰·当列普
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3328,7 +3328,7 @@ items:
 - id: C1044
   surface: 穆罕默德·胡赛因·阿克什米尔
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3350,7 +3350,7 @@ items:
 - id: C1045
   surface: 米尔·阿里
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3372,7 +3372,7 @@ items:
 - id: C1046
   surface: 纳斯塔利体
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3394,7 +3394,7 @@ items:
 - id: C1047
   surface: 沙贾汗朝的浮华转向
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3416,7 +3416,7 @@ items:
 - id: C1048
   surface: 伊斯兰禁拟人像与泰姬陵装饰取向
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3438,7 +3438,7 @@ items:
 - id: C1049
   surface: 皇家工坊模式抑制新设计与流水线
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3460,7 +3460,7 @@ items:
 - id: C1050
   surface: 印度家具早于欧洲知名而本土未普及
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3482,7 +3482,7 @@ items:
 - id: C1051
   surface: 齐本德尔与谢拉顿式样在印度的复制
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3504,7 +3504,7 @@ items:
 - id: C1052
   surface: 印度工匠的长处在装饰与雕刻
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3526,7 +3526,7 @@ items:
 - id: C1053
   surface: 「混血」家具重手工而欠形式优雅
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3548,7 +3548,7 @@ items:
 - id: C1054
   surface: 家具生产在印度经济中居边缘
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3570,7 +3570,7 @@ items:
 - id: C1055
   surface: 1720—1721 年英国禁入白棉布法案
   type: event
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3592,7 +3592,7 @@ items:
 - id: C1056
   surface: 印度纺织品外销与莫卧儿宫廷收入
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3614,7 +3614,7 @@ items:
 - id: C1057
   surface: 果阿初以葡文罗马活字印书
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3636,7 +3636,7 @@ items:
 - id: C1058
   surface: 泰米尔铅字即刻用于宗教读物
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3658,7 +3658,7 @@ items:
 - id: C1059
   surface: 泰米尔语《新约全书》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3680,7 +3680,7 @@ items:
 - id: C1060
   surface: 明代官窑以服务宫廷为主
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3702,7 +3702,7 @@ items:
 - id: C1061
   surface: 景德镇
   type: place
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3724,7 +3724,7 @@ items:
 - id: C1062
   surface: 西商提供图样、欧人代绘素瓷
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3746,7 +3746,7 @@ items:
 - id: C1063
   surface: 青花另有亚洲与近东市场
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3768,7 +3768,7 @@ items:
 - id: C1064
   surface: 圆背官帽椅变体
   type: work
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3790,7 +3790,7 @@ items:
 - id: C1065
   surface: 李渔以自然为美源、受佛说影响
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3812,7 +3812,7 @@ items:
 - id: C1066
   surface: 日本「座」由商人与手艺人结成
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3834,7 +3834,7 @@ items:
 - id: C1067
   surface: 镰仓时代皇室失实权而封建制扩张
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3857,7 +3857,7 @@ items:
 - id: C1068
   surface: 足利尊氏
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3879,7 +3879,7 @@ items:
 - id: C1069
   surface: 室町幕府
   type: polity
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3901,7 +3901,7 @@ items:
 - id: C1070
   surface: 权力转移带动技艺外流京都
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3923,7 +3923,7 @@ items:
 - id: C1071
   surface: 丰臣秀吉完成日本统一
   type: event
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3945,7 +3945,7 @@ items:
 - id: C1072
   surface: 德川家康
   type: person
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3967,7 +3967,7 @@ items:
 - id: C1073
   surface: 明治天皇 1868 年重掌大权
   type: event
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -3989,7 +3989,7 @@ items:
 - id: C1074
   surface: 朱印船
   type: term
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4011,7 +4011,7 @@ items:
 - id: C1075
   surface: 日本商族向大城府订造新船
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4033,7 +4033,7 @@ items:
 - id: C1076
   surface: 日本铸剑承平安炼钢而改弯刀
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4055,7 +4055,7 @@ items:
 - id: C1077
   surface: 抗蒙之战促成刀刃改良
   type: event
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4077,7 +4077,7 @@ items:
 - id: C1078
   surface: 1543 年火绳枪传入日本
   type: event
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4099,7 +4099,7 @@ items:
 - id: C1079
   surface: 1550 年起日本量产火枪
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4121,7 +4121,7 @@ items:
 - id: C1080
   surface: 1592 年日本侵朝
   type: event
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4143,7 +4143,7 @@ items:
 - id: C1081
   surface: 茶自中国传入日本
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4165,7 +4165,7 @@ items:
 - id: C1082
   surface: 茶道成为精神仪式
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4187,7 +4187,7 @@ items:
 - id: C1083
   surface: 茶室双入口与低门楣之礼
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4209,7 +4209,7 @@ items:
 - id: C1084
   surface: 千利休以小石灯饰庭、新器献茶
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4231,7 +4231,7 @@ items:
 - id: C1085
   surface: 家纹为商会行会等组织采用
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4253,7 +4253,7 @@ items:
 - id: C1086
   surface: 特定家纹受保护不得擅用
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4275,7 +4275,7 @@ items:
 - id: C1087
   surface: 日本寺院本刻佛典
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4297,7 +4297,7 @@ items:
 - id: C1088
   surface: 活字传入前日本印刷进步甚微
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4319,7 +4319,7 @@ items:
 - id: C1089
   surface: 耶稣会日本刊本首为传教读者
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4341,7 +4341,7 @@ items:
 - id: C1090
   surface: 秀吉夺朝鲜印具归日
   type: event
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4363,7 +4363,7 @@ items:
 - id: C1091
   surface: 皇家版本
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4385,7 +4385,7 @@ items:
 - id: C1092
   surface: 家康十万雕版与中籍大批刊印
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4407,7 +4407,7 @@ items:
 - id: C1093
   surface: 科尼克基论日本私人用活字
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4429,7 +4429,7 @@ items:
 - id: C1094
   surface: 廉价刊本面向更广读者
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4451,7 +4451,7 @@ items:
 - id: C1095
   surface: 日本活字于 17 世纪 50 年代被弃而复起
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4473,7 +4473,7 @@ items:
 - id: C1096
   surface: 日本因成本与刻技多用木活字
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4495,7 +4495,7 @@ items:
 - id: C1097
   surface: 日文字形多致活字模板繁重
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4517,7 +4517,7 @@ items:
 - id: C1098
   surface: 浮世绘三家与城市生活题材
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4539,7 +4539,7 @@ items:
 - id: C1099
   surface: 锁国前日本海外贸易活跃
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4561,7 +4561,7 @@ items:
 - id: C1100
   surface: 欧人惊于日本工艺而源于资源稀缺
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4583,7 +4583,7 @@ items:
 - id: C1101
   surface: 锁国令（1633—1639）
   type: event
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4605,7 +4605,7 @@ items:
 - id: C1102
   surface: 锁国中的荷兰与中国例外
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4627,7 +4627,7 @@ items:
 - id: C1103
   surface: 佩里 1853 年率舰抵日
   type: event
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4649,7 +4649,7 @@ items:
 - id: C1104
   surface: 《神奈川条约》
   type: event
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4671,7 +4671,7 @@ items:
 - id: C1105
   surface: 二百年锁国致日本技术落后
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4693,7 +4693,7 @@ items:
 - id: C1106
   surface: 朝鲜早期印本多已毁灭
   type: concept
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4715,7 +4715,7 @@ items:
 - id: C1107
   surface: 米勒《中美洲艺术——从奥尔梅克到阿兹特克》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4738,7 +4738,7 @@ items:
 - id: C1108
   surface: 斯通·米勒《安第斯艺术——从查文到印加》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4761,7 +4761,7 @@ items:
 - id: C1109
   surface: 贝穆德斯《图形与国家风格》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4784,7 +4784,7 @@ items:
 - id: C1110
   surface: 波特《现代黑人艺术》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4807,7 +4807,7 @@ items:
 - id: C1111
   surface: 瑞瑟〈英属北美印刷业的第一个百年〉
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4830,7 +4830,7 @@ items:
 - id: C1112
   surface: 柯沙文《印度印刷与出版史》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4853,7 +4853,7 @@ items:
 - id: C1113
   surface: 普里奥尔卡《印度出版社》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4876,7 +4876,7 @@ items:
 - id: C1114
   surface: 波林纳、汉德勒《住房的好伙伴》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4899,7 +4899,7 @@ items:
 - id: C1115
   surface: 杭间、郭秋惠《中国传统工艺》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4922,7 +4922,7 @@ items:
 - id: C1116
   surface: 罗兰〈耶稣会出版社在日本〉
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4945,7 +4945,7 @@ items:
 - id: C1117
   surface: 史密斯《创造世界经济》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4967,7 +4967,7 @@ items:
 - id: C1118
   surface: 奥利弗、法吉《非洲简史》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -4989,7 +4989,7 @@ items:
 - id: C1119
   surface: 查斯汀《生于血与火》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -5011,7 +5011,7 @@ items:
 - id: C1120
   surface: 基恩、沃瑟曼《拉丁美洲简史》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -5033,7 +5033,7 @@ items:
 - id: C1121
   surface: 德·施韦尼茨《英属印度的兴衰》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -5055,7 +5055,7 @@ items:
 - id: C1122
   surface: 伯德莱《中国家具》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -5077,7 +5077,7 @@ items:
 - id: C1123
   surface: 柯律格《中国家具》
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0
@@ -5099,7 +5099,7 @@ items:
 - id: C1124
   surface: 克里斯滕森〈东亚印刷传统是否影响欧洲文艺复兴〉
   type: publication
-  sub_type: ''
+  sub_type:
   proposal: hold
   suggested: build
   score: 0

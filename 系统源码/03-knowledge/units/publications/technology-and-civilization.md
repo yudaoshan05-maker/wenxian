@@ -38,4 +38,4 @@ confidence: medium
 
 ## 关系
 
-- 著者（authored_by）：[刘易斯·芒福德](../persons/lewis-mumford.md)。L21「他在《技术与文明》一书中提到」；正向镜像见芒福德卡。
+- 著者（authored_by）：[刘易斯·芒福德](../persons/lewis-mumford-ch04.md)。L21「他在《技术与文明》一书中提到」；正向镜像见芒福德卡。

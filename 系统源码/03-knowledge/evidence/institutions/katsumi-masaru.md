@@ -1,0 +1,9 @@
+# 证据表 · 比如设计理论家卡苏米·玛萨鲁
+
+- `ku_id`: `units/institutions/katsumi-masaru`
+- `source_id`: `margolin-world-design-history`
+- `independence_group`: `book_margolin-world-design-history`
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-katsumi-masaru-001 | units/institutions/katsumi-masaru | description | margolin-world-design-history | ch37 L360 | 但是讽刺的是，与此同时她还被一些工艺美术研究所的年轻现代主义者所批判，比如设计理论家卡苏米·玛萨鲁（Katsumi Masaru）、设计师山本伊沃（Yamawaki Iwao）和肯莫奇·伊萨穆（Kenmochi Isamu），后两者都受到布鲁诺·陶特（Bruno Taut）的极大影响。 | source_claim | book_margolin-world-design-history | — |

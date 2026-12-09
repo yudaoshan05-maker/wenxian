@@ -1,0 +1,39 @@
+---
+title: "帕维勒·比哈耶照片封面"
+name_en: "Pavle Bihalji's photo covers"
+type: person
+sub_type:
+sources:
+- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 25 章〈中欧和东欧〉.
+  location: L666
+  doc_id: margolin-world-design-history
+created: '2026-12-07'
+updated:
+- date: '2026-12-07'
+  note: 精读小节提取知识元（1.3.18 第 25 章；字段全用受控组）（台账 C4468）
+status: active
+evidence_status: unverified
+confidence: low
+---
+
+## 描述
+
+《新文学》区别于其他社会导向杂志之处是其受赫特菲尔德影响强烈的照片与照片封面。
+
+**English:** Pavle Bihalji's photomontage covers influenced by John Heartfield.
+
+## 知识主体
+
+**description**: 使得《新文学》区别于其他社会导向杂志的是帕维勒·比哈耶的照片 [S1 L666]
+
+**contribution_scope**: 其照片受到约翰·赫特菲尔德的作品的强烈影响 [S1 L666]
+
+## 来源语境
+
+**已核范围**：L666 引文逐字比对 ch25/original.md，同一行内片段互不重叠。
+
+**范围限制**：本章未给更多信息；不据此外推、不补缺字、不跨断行拼接。
+
+## 关系
+
+- （本章无可立边的关系：证据不足者见下，未进边表。）

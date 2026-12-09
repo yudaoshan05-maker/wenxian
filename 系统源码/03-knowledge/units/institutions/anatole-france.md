@@ -1,0 +1,37 @@
+---
+title: "的外籍作家还包括安尔·弗朗斯"
+name_en: "Anatole France"
+type: institution
+sub_type:
+sources:
+- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 29 章〈拉丁美洲：古巴、墨西哥和巴西〉.
+  location: L316
+  doc_id: margolin-world-design-history
+created: '2026-12-07'
+updated:
+- date: '2026-12-07'
+  note: 精读小节提取知识元（1.3.18 第 29 章；字段全用受控组）（台账 C5431）
+status: active
+evidence_status: unverified
+confidence: low
+---
+
+## 描述
+
+该公司的外籍作家还包括安尔·弗朗斯（Anatole France）、保罗·维莱因（Paul Verlaine）和葡萄牙现实主义作家何塞·玛丽亚·德·埃卡德·凯罗斯（José Maria de Eçade Queiroz）。
+
+**English:** Anatole France
+
+## 知识主体
+
+**description**: 该公司的外籍作家还包括安尔·弗朗斯（Anatole France）、保罗·维莱因（Paul Verlaine）和葡萄牙现实主义作家何塞·玛丽亚·德·埃卡德·凯罗斯（José Maria de Eçade Queiroz）。 [S1 L316]
+
+## 来源语境
+
+**已核范围**：L316 引文逐字比对 ch29/original.md，同一行内片段互不重叠。
+
+**范围限制**：本章未给更多信息；不据此外推、不补缺字、不跨断行拼接。
+
+## 关系
+
+- （本章无可立边的关系：证据不足者见下，未进边表。）

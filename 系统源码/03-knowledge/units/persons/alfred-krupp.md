@@ -40,4 +40,4 @@ confidence: medium
 
 - 由…创作（creator_of）：[50 吨级加农炮](../works/krupp-cannon.md)。L127「这是世界上有史以来最大的大炮」；正向镜像见加农炮卡。
 - 由…创作（creator_of）：[无缝钢火车车轮](../works/krupp-seamless-wheel.md)。L125「该产品使他进入了欧洲工业家前列」；正向镜像见车轮卡。
-- 领导（leader_of）：[克虏伯公司](../institutions/krupp.md)。L123「1843年在维也纳附近开设了一家工厂以生产桌上使用的钢制餐具」；正向镜像见克虏伯公司卡。
+- 领导（leader_of）：[克虏伯公司](../institutions/krupp-ch27.md)。L123「1843年在维也纳附近开设了一家工厂以生产桌上使用的钢制餐具」；正向镜像见克虏伯公司卡。

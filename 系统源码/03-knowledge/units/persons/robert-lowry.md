@@ -1,8 +1,7 @@
 ---
-title: "人物是罗伯特·罗瑞"
+title: "罗伯特·罗瑞"
 name_en: "Robert Lowry"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 31 章〈英联邦国家：加拿大、澳大利亚和新西兰〉.
   location: L615
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 31 章；字段全用受控组）（台账 C7706）
+  note: 精读小节提取知识元（1.3.18 第 31 章；字段全用受控组）（台账 C9548）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,21 @@ confidence: low
 
 ## 描述
 
-这些印刷业的核心人物是罗伯特·罗瑞（Robert Lowry, 1912—1963）。
+1912—1963 年，精细印刷核心人物，从《凤凰》杂志起步并提升奥克兰大学印刷标准。
 
-**English:** Robert Lowry
+**English:** Robert Lowry championed fine printing in New Zealand.
 
 ## 知识主体
 
-**description**: 这些印刷业的核心人物是罗伯特·罗瑞（Robert Lowry, 1912—1963）。 [S1 L615]
+**birth_death**: 罗伯特·罗瑞（Robert Lowry, 1912—1963） [S1 L615]
+
+**occupation**: 这些印刷业的核心人物 [S1 L615]
+
+**contribution_scope**: 他首次表现出对于精细印刷的兴趣，是在他还是四期《凤凰》（Phoenix）杂志的印刷员时 [S1 L615]
+
+**education**: 该杂志是1932年至1933年在奥克兰大学（Auckland University）出版的一本文学杂志 [S1 L615]
+
+**contribution_scope**: 在罗恩·霍洛维（Ron Holloway, 1909—2003）的推荐下，罗瑞加入了这所大学，并在其帮助下提高了学校的印刷标准 [S1 L615]
 
 ## 来源语境
 

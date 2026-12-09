@@ -1,8 +1,7 @@
 ---
-title: "号角"
+title: "《号角》"
 name_en: "Klaxon"
 type: publication
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 29 章〈拉丁美洲：古巴、墨西哥和巴西〉.
   location: L489
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 29 章；字段全用受控组）（台账 C5539）
+  note: 精读小节提取知识元（1.3.18 第 29 章；字段全用受控组）（台账 C8890）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,19 @@ confidence: low
 
 ## 描述
 
-紧随艺术周，包括马里奥·德·安德拉德在内的一些展览组织者创办了一本文化评论期刊，并命名为《号角》（Klaxon），标志着他们期望大张旗鼓宣传这种新兴文化的出现。
+现代艺术周后创办的文化评论期刊，仅持续 9 期，完全引入苏联先锋派视觉语言，广告也具创造性。
 
-**English:** Klaxon
+**English:** Klaxon was a Brazilian cultural review that ran only nine issues.
 
 ## 知识主体
 
-**description**: 紧随艺术周，包括马里奥·德·安德拉德在内的一些展览组织者创办了一本文化评论期刊，并命名为《号角》（Klaxon），标志着他们期望大张旗鼓宣传这种新兴文化的出现。 [S1 L489]
+**title_original**: 《号角》（Klaxon） [S1 L489]
+
+**active_period**: 这本评论期刊，持续了仅9期 [S1 L489]
+
+**visual_features**: 完全引入了苏联先锋派的视觉语言 [S1 L489]
+
+**contents**: 该评论期刊的广告也十分有创意，甚至包括了对某家工厂的广告戏仿 [S1 L491]
 
 ## 来源语境
 

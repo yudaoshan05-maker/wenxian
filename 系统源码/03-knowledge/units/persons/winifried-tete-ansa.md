@@ -1,8 +1,7 @@
 ---
-title: "恩萨"
+title: "温弗里德·特特-恩萨"
 name_en: "Winifried Tete-Ansa"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 33 章〈非洲〉.
   location: L144
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 33 章；字段全用受控组）（台账 C6488）
+  note: 精读小节提取知识元（1.3.18 第 33 章；字段全用受控组）（台账 C10016）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,15 @@ confidence: low
 
 ## 描述
 
-对推动大会项目发展最具贡献的是温弗里德·特特-恩萨（Winifried Tete-Ansa, 1889—1941），这位商人在创建如下企业方面发挥了重要作用，即银行、西非联合制造以及美国的一家公司。
+商人，在银行、西非联合制造及美国可可购买公司创建中发挥重要作用。
 
-**English:** Winifried Tete-Ansa
+**English:** A merchant who helped found banks and a manufacturing association.
 
 ## 知识主体
 
-**description**: 对推动大会项目发展最具贡献的是温弗里德·特特-恩萨（Winifried Tete-Ansa, 1889—1941），这位商人在创建如下企业方面发挥了重要作用，即银行、西非联合制造以及美国的一家公司。 [S1 L144]
+**contribution_scope**: 对推动大会项目发展最具贡献的是温弗里德·特特-恩萨（Winifried Tete-Ansa, 1889—1941），这位商人在创建如下企业方面发挥了重要作用，即银行、西非联合制造以及美国的一家公司。 [S1 L144]
+
+**context**: 美国的这家公司可以购买可可，并以便宜的价格向非洲出售制成品。 [S1 L144]
 
 ## 来源语境
 

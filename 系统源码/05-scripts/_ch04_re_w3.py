@@ -32,7 +32,7 @@ ITEMS = [
           ("publication_year", "L141", "他于610年昭示了"),
           ("contents", "L141", "随后阿拉伯语成为伊斯兰教的正式语言"),
           ("bibliographic_boundary", "L149", "抄写员最初将《古兰经》抄在用动物毛皮制成的皮纸上")],
-         sub="scripture", section="伊斯兰书写艺术、手工艺品和发明",
+         sub="", section="伊斯兰书写艺术、手工艺品和发明",
          limits="本章未给卷次、章数与定本年代；「610 年昭示」照录为宗教纪年表述，不作成书年。"),
 
     card("C670", "kufic", "term", "库法体", "Kufic", "L151",

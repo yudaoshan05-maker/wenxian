@@ -1,8 +1,7 @@
 ---
-title: "约瑟夫"
+title: "法蒂玛·阿尔-约瑟夫"
 name_en: "Fatima al-Yusuf"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 32 章〈近东及中东地区〉.
   location: L208
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 32 章；字段全用受控组）（台账 C6106）
+  note: 精读小节提取知识元（1.3.18 第 32 章；字段全用受控组）（台账 C9688）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,15 +17,13 @@ confidence: low
 
 ## 描述
 
-《剪贴报》（al-Kashkul, Scrapbook）的主要竞争对手是艺术文化类刊物《罗斯·阿尔-约瑟夫》（Ruz al-Yusuf, Rose al-Yusuf），由著名女演员法蒂玛·阿尔-约瑟夫（Fatima al-Yusuf）于1928年创刊（图32.14）。
+著名女演员，1928 年创刊《罗斯·阿尔-约瑟夫》。
 
-**English:** Fatima al-Yusuf
+**English:** Fatima al-Yusuf founded Ruz al-Yusuf in 1928.
 
 ## 知识主体
 
-**description**: 《剪贴报》（al-Kashkul, Scrapbook）的主要竞争对手是艺术文化类刊物《罗斯·阿尔-约瑟夫》（Ruz al-Yusuf, Rose al-Yusuf），由著名女演员法蒂玛·阿尔-约瑟夫（Fatima al-Yusuf）于1928年创刊（图32.14）。 [S1 L208]
-
-**context**: 在阿尔-泰比依（al-Tabi'i）担任主编期间，《罗斯·阿尔-约瑟夫》（Ruz al-Yusuf）起初支持华夫脱党（Wafd），之后又分道扬镳。 [S1 L208]
+**contribution_scope**: 由著名女演员法蒂玛·阿尔-约瑟夫（Fatima al-Yusuf）于1928年创刊（图32.14） [S1 L208]
 
 ## 来源语境
 

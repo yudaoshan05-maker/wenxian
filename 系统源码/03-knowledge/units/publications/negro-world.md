@@ -1,8 +1,7 @@
 ---
-title: "黑人世界"
+title: "《黑人世界》"
 name_en: "Negro World"
 type: publication
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 33 章〈非洲〉.
   location: L142
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 33 章；字段全用受控组）（台账 C6486）
+  note: 精读小节提取知识元（1.3.18 第 33 章；字段全用受控组）（台账 C10012）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,15 @@ confidence: low
 
 ## 描述
 
-他还创办了通用印刷厂（the Universal Printing House）、黑人制造公司（the Negro Factories Corporation），以及获得成功的报纸期刊《黑人世界》（Negro World）。
+加维创办的成功报纸期刊，另有通用印刷厂与黑人制造公司。
 
-**English:** Negro World
+**English:** Garvey's successful newspaper alongside his printing house and factories corp.
 
 ## 知识主体
 
-**description**: 他还创办了通用印刷厂（the Universal Printing House）、黑人制造公司（the Negro Factories Corporation），以及获得成功的报纸期刊《黑人世界》（Negro World）。 [S1 L142]
+**title_original**: 以及获得成功的报纸期刊《黑人世界》（Negro World）。 [S1 L142]
+
+**context**: 他还创办了通用印刷厂（the Universal Printing House）、黑人制造公司（the Negro Factories Corporation） [S1 L142]
 
 ## 来源语境
 

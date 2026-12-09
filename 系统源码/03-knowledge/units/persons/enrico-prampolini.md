@@ -2,7 +2,6 @@
 title: "安里科·普兰波利尼"
 name_en: "Enrico Prampolini"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 27 章〈意大利、德国、苏联和葡萄牙〉.
   location: L109
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C4703）
+  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C7661）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-在展示设计方面，安里科·普兰波利尼（Enrico Prampolini, 1894—1956）是未来主义者中最重要的人物。
+未来主义运动早期成员、展示设计中最重要的人物（1894—1956），以抽象绘画与舞台设计闻名，为法西斯政权设计法西斯革命展房间、矿产展、海外领土展等。
 
-**English:** Enrico Prampolini
+**English:** Enrico Prampolini, the futurists' leading exhibition designer.
 
 ## 知识主体
 
-**description**: 在展示设计方面，安里科·普兰波利尼（Enrico Prampolini, 1894—1956）是未来主义者中最重要的人物。 [S1 L109]
+**birth_death**: 安里科·普兰波利尼（Enrico Prampolini, 1894—1956） [S1 L109]
+
+**contribution_scope**: 作为未来主义运动的早期成员，他在欧洲以抽象绘画和舞台设计闻名 [S1 L109]
+
+**representative_works**: 普兰波利尼设计了电子展台，用巨大的弧形金属结构组织空间 [S1 L109]
 
 ## 来源语境
 

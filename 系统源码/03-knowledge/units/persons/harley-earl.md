@@ -1,8 +1,7 @@
 ---
-title: "年他聘用亨利·厄尔"
+title: "亨利·厄尔"
 name_en: "Harley Earl"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L443
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C5067）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8324）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-斯隆是第一位认识到造型的重要性的汽车管理者，1927年他聘用亨利·厄尔（Harley Earl, 1893—1969）领导通用公司新成立的“艺术与色彩部”。
+美国汽车造型之父（1893—1969），加州车身制造商出身；1927 年受斯隆之聘领导通用「艺术与色彩部」，把定制车身的做法引入大众市场车型，并以油泥全比例模型与分组竞争的方式组织设计。
 
-**English:** Harley Earl
+**English:** Harley Earl, who brought custom-body practice to mass-market cars.
 
 ## 知识主体
 
-**description**: 斯隆是第一位认识到造型的重要性的汽车管理者，1927年他聘用亨利·厄尔（Harley Earl, 1893—1969）领导通用公司新成立的“艺术与色彩部”。 [S1 L443]
+**birth_death**: 亨利·厄尔（Harley Earl, 1893—1969） [S1 L443]
+
+**occupation**: 厄尔曾是一位加利福尼亚的车身制造商 [S1 L443]
+
+**contribution_scope**: 领导通用公司新成立的“艺术与色彩部” [S1 L443]
 
 ## 来源语境
 

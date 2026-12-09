@@ -3,7 +3,7 @@
 数据源：系统源码/03-knowledge 与 建设报告/，全部只读；生成物统一落在 docs/。
 复现：cd 系统源码 && python 05-scripts/build_site.py
 """
-import json, re, math, random, html, shutil, collections, datetime
+import json, re, math, random, html, shutil, collections, datetime, os
 from pathlib import Path
 from urllib.parse import quote
 
@@ -306,14 +306,22 @@ if docx.exists():
     (DOCS / 'report').mkdir(parents=True, exist_ok=True)
     shutil.copy2(docx, DOCS / 'report' / docx.name)
 fig_files = sorted(p.name for p in (DOCS / 'figures').glob('*.png'))
+N_CARDS = len(cards)
+N_UNIQUE = len({c['slug'] for c in cards.values()})
+N_EVID = evd_count_total
+N_EDGES = len(edges)
+N_CONNECTED = len(adj)
+N_COMPS = len(comps)
+N_LARGEST = meta['largest']
+N_SUPPORTED = sum(1 for e in edges if e.get('st') == 'supported')
 
 # ---------- 5. 页面 ----------
 def entry_table():
     rows = [
         ('知识库首页', '', '规模看板、在线入口、3 张统计图与复现命令'),
-        ('知识图谱', 'knowledge-graph.html', '7452 节点 / 262 边银白星云交互图谱：星球按类型分彩、拖动松手回弹、自转、双指缩放、章节导航、名称搜索、点击星球看详情与关系、图谱解说朗读'),
+        ('知识图谱', 'knowledge-graph.html', '%d 节点 / %d 边银白星云交互图谱：星球按类型分彩、拖动松手回弹、自转、双指缩放、章节导航、名称搜索、点击星球看详情与关系、图谱解说朗读' % (N_CARDS, N_EDGES)),
         ('统计图表', 'charts.html', '3 张 300 dpi 图 + 类型分布、章节密度条形图'),
-        ('知识元索引', 'knowledge/', '7452 个知识元，按类型 / 章节 / 子类型筛选'),
+        ('知识元索引', 'knowledge/', '%d 个知识元，按类型 / 章节 / 子类型筛选' % N_CARDS),
         ('概念表', 'concept-table.html', 'concept 类知识元专表'),
         ('层级总览', 'knowledge/hierarchy/', '15 类 → 受控子类型 → 数量'),
         ('人物索引', 'person-index.html', 'person 类知识元专表'),
@@ -324,9 +332,9 @@ def entry_table():
     return ('<table class="data"><thead><tr><th>入口</th><th>地址</th><th>内容</th></tr></thead>'
             '<tbody>' + body + '</tbody></table>')
 
-kpis = [('7452', '知识元卡片'), ('14511', '逐字证据行'), ('262', '知识关系边'),
-        ('15', '实体类型'), ('44', '正向谓词'), ('23', '已精读章节'),
-        ('384', '有边节点'), ('130', '连通分量')]
+kpis = [(str(N_CARDS), '知识元卡片'), (str(N_EVID), '逐字证据行'), (str(N_EDGES), '知识关系边'),
+        ('15', '实体类型'), ('44', '正向谓词'), ('37', '已落盘章节'),
+        (str(N_CONNECTED), '有边节点'), (str(N_COMPS), '连通分量')]
 kpi_html = ''.join('<div class="kpi"><b>%s</b><span>%s</span></div>' % x for x in kpis)
 fig_html = ''.join('<h3>%s</h3><p><a href="figures/%s"><img class="chart-img" src="figures/%s" alt="%s"></a></p>'
                    % (esc(n), quote(f), quote(f), esc(n))
@@ -338,15 +346,15 @@ home = ('<div class="hero"><h1>《设计史论》专题知识库 · my-agent</h1
         '<div class="card"><h2>在线入口（GitHub Pages）</h2>' + entry_table() +
         '<p class="hint">单元页格式：<code>units/&lt;type&gt;/&lt;id&gt;.html</code>，例如 '
         '<a href="units/concepts/art-deco-style.html">units/concepts/art-deco-style.html</a>。'
-        '全部 7452 个知识元均有独立单元页，含描述、逐字证据表与关联关系。</p></div>'
+        '全部 %d 个知识元均有独立单元页，含描述、逐字证据表与关联关系。</p></div>' % N_CARDS +
         '<div class="card"><h2>核心结构可视化</h2>' + ''.join(
             '<h3>%s</h3><p><a href="%s"><img class="chart-img" src="%s" alt="%s"></a></p>'
             % (esc(n), 'knowledge-graph.html' if i == 2 else 'charts.html', 'figures/' + quote(f), esc(n))
             for i, (n, f) in enumerate(zip(['图 1　15 类知识元分布', '图 2　ch01—ch37 密度', '图 3　最大连通分量局部关系网络'], fig_files))
         ) + '<p><a class="badge" href="knowledge-graph.html">打开交互式知识图谱 →</a></p></div>'
         '<div class="card"><h2>数据与口径</h2><div class="callout">本库为单来源知识库：同书不同章不算独立第二来源。'
-        '关系层仅覆盖 ch01—ch17，ch18—ch23 因「证据不足不立边」暂未建边；262 条边中 supported 3 / pending 259。'
-        '机器校验基线：错误 3 · 警告 5，均为已登记的预期项，详见建设报告 4.4、4.6。</div>'
+        '关系边覆盖 ch01—ch37；%d 条边中 supported %d / pending %d。'
+        '机器校验基线：错误 0 · 警告 6，均为已登记的预期项，详见建设报告 4.4、4.6。</div>' % (N_EDGES, N_SUPPORTED, N_EDGES - N_SUPPORTED) +
         '<h3>复现命令</h3><pre><code>cd 系统源码\n'
         'find 03-knowledge/units -name "*.md" | wc -l\n'
         'grep -rh "^| evd-" 03-knowledge/evidence/ | wc -l\n'
@@ -359,17 +367,17 @@ write(DOCS / 'index.html', shell('知识库首页', home, '', 'home'))
 
 graph_page = ('<div class="crumb"><a href="index.html">首页</a> / 知识图谱</div>'
   '<div class="card" style="padding-bottom:12px"><h2>知识图谱与关联可视化</h2>'
-  '<p class="hint">数据来自 <code>系统源码/03-knowledge/graph.json</code>（7452 节点 / 262 边），由 '
+  '<p class="hint">数据来自 <code>系统源码/03-knowledge/graph.json</code>（%d 节点 / %d 边），由 ' % (N_CARDS, N_EDGES) +
   '<code>系统源码/05-scripts/graph.py</code> 归一、<code>build_site.py</code> 预布局。'
   '节点按 15 类着色、大小按关联度；滚轮缩放、拖拽平移、点击节点查看详情与关系谓词。'
-  '默认仅显示有边的 384 个节点，可在上方切换视图。</p>'
+  '默认仅显示有边的 %d 个节点，可在上方切换视图。</p>' % N_CONNECTED +
   '<div class="tabs"><button data-tab="graph" class="active">图谱视图</button>'
-  '<button data-tab="table">关系表（262 条）</button></div></div>'
+  '<button data-tab="table">关系表（%d 条）</button></div></div>' % N_EDGES +
   '<div id="tab-graph">'
   '<div class="card" style="padding-bottom:14px"><div class="controls">'
-  '<button data-mode="connected" class="active">关系网络（384）</button>'
+  '<button data-mode="connected" class="active">关系网络（%d）</button>' % N_CONNECTED +
   '<button data-mode="largest" class="ghost">最大连通分量（%d）</button>' % meta['largest'] +
-  '<button data-mode="all" class="ghost">全部节点（7452，含孤立点）</button>'
+  '<button data-mode="all" class="ghost">全部节点（%d，含孤立点）</button>' % N_CARDS +
   '<button id="btn-reset" class="ghost">重置视图</button>'
   '<button id="btn-labels" class="ghost">节点标签</button>'
   '<input id="q" placeholder="搜索知识元标题或 slug"><span id="q-info" class="hint"></span></div>'
@@ -378,7 +386,7 @@ graph_page = ('<div class="crumb"><a href="index.html">首页</a> / 知识图谱
   '「最大连通分量」即报告图 3 所对应的拉斯金—莫里斯工艺美术运动关系网络。</p></div>'
   '<div class="graph-layout"><div id="graph-wrap"><svg id="graph-svg"></svg></div>'
   '<div id="detail"><h3>节点详情</h3><p class="hint">点击任意节点查看标题、类型、证据行数、章节与全部关联关系。</p></div></div></div>'
-  '<div id="tab-table" class="card hidden"><h2>关系表（262 条）</h2>'
+  '<div id="tab-table" class="card hidden"><h2>关系表（%d 条）</h2>' % N_EDGES +
   '<div class="controls"><input id="rel-q" placeholder="筛选谓词 / 知识元"><span class="hint">显示 <b id="rel-count"></b> 条</span></div>'
   '<table class="data"><thead><tr><th>谓词</th><th>谓词 id</th><th>主语</th><th>宾语</th><th>门禁</th></tr></thead>'
   '<tbody id="rel-body"></tbody></table>'
@@ -398,12 +406,12 @@ def bars(counter, limit=None, width=560):
                    % (esc(k), max(2, int(v / mx * width)), v) for k, v in items)
 charts = ('<div class="crumb"><a href="index.html">首页</a> / 统计图表</div>'
   '<div class="card"><h2>量化成果</h2><table class="data"><thead><tr><th>指标</th><th>数值</th><th>口径</th></tr></thead><tbody>'
-  '<tr><td>知识元</td><td><b>7452</b> 个卡片文件 / 7372 唯一 slug</td><td><code>系统源码/03-knowledge/units/</code></td></tr>'
-  '<tr><td>逐字证据行</td><td><b>14511</b> 条</td><td><code>系统源码/03-knowledge/evidence/</code> 9 列表，含 <code>chNN L行号</code></td></tr>'
-  '<tr><td>知识关系</td><td><b>262</b> 条边</td><td><code>relations.json</code>；supported 3 / pending 259</td></tr>'
-  '<tr><td>有边节点 / 连通分量</td><td>384 / 130</td><td>最大分量 28 节点 29 边</td></tr>'
+  '<tr><td>知识元</td><td><b>%d</b> 个卡片文件 / %d 唯一 slug</td><td><code>系统源码/03-knowledge/units/</code></td></tr>' % (N_CARDS, N_UNIQUE) +
+  '<tr><td>逐字证据行</td><td><b>%d</b> 条</td><td><code>系统源码/03-knowledge/evidence/</code> 9 列表，含 <code>chNN L行号</code></td></tr>' % N_EVID +
+  '<tr><td>知识关系</td><td><b>%d</b> 条边</td><td><code>relations.json</code>；supported %d / pending %d</td></tr>' % (N_EDGES, N_SUPPORTED, N_EDGES - N_SUPPORTED) +
+  '<tr><td>有边节点 / 连通分量</td><td>%d / %d</td><td>最大分量 %d 节点</td></tr>' % (N_CONNECTED, N_COMPS, N_LARGEST) +
   '<tr><td>分类体系 / 谓词</td><td>15 类 / 44 个正向谓词</td><td><code>01-rules/type-rules.yml</code>、<code>predicates.yml</code></td></tr>'
-  '<tr><td>覆盖章节</td><td>37 章（ch01—ch37）</td><td>均以逐字证据行落盘，可用复现命令核算</td></tr>'
+  '<tr><td>覆盖章节</td><td>37 章（ch01—ch37）</td><td>均已落盘，可用复现命令核算</td></tr>'
   '</tbody></table></div>'
   '<div class="card"><h2>15 类知识元分布</h2>' + bars(collections.Counter({TYPE_ZH.get(k, k): v for k, v in by_type.items()})) + '</div>'
   '<div class="card"><h2>章节密度（按知识元主章节）</h2>' + bars(by_ch) + '</div>')
@@ -425,7 +433,7 @@ TABLE_HTML = ('<div class="crumb"><a href="%sindex.html">首页</a> / %s</div>'
   '<script>window.TABLE_CFG=%s;</script>'
   '<script src="%sdata/units-data.js"></script><script src="%sassets/table.js"></script>')
 write(DOCS / 'knowledge' / 'index.html', shell('知识元索引', TABLE_HTML % (
-    '../', '知识元索引', '知识元索引（7452）',
+    '../', '知识元索引', '知识元索引（%d）' % N_CARDS,
     '按类型 / 章节 / 子类型筛选，默认按证据行数降序；点击标题进入单元页。',
     json.dumps({'base': '../units/'}, ensure_ascii=False), '../', '../'), '../', 'index'))
 write(DOCS / 'concept-table.html', shell('概念表', TABLE_HTML % (
@@ -506,6 +514,16 @@ for c in cards.values():
                c['ev'], evd_table(c['ev_lines']), len(rels), rel_html))
     write(DOCS / 'units' / c['dir'] / (c['slug'] + '.html'),
           shell(c['t'], body, '../../', ''))
+
+# 清理旧版单元页：只保留本次卡片清单对应的 HTML，避免站点里残留已归档废稿
+expected_units = {str(DOCS / 'units' / c['u'].replace('/', os.sep)) for c in cards.values()}
+for dp, _, fn in os.walk(DOCS / 'units'):
+    for name in fn:
+        if not name.endswith('.html'):
+            continue
+        p = os.path.join(dp, name)
+        if str(p).replace('\\', '/') not in {e.replace('\\', '/') for e in expected_units}:
+            os.remove(p)
 
 print('OK  cards=%d  evidence_lines=%d  edges=%d  connected=%d  components=%d  largest=%d'
       % (len(cards), evd_count_total, len(edges), len(adj), len(comps), meta['largest']))

@@ -1,8 +1,7 @@
 ---
-title: "尤里奥·达·米兰诺"
+title: "吉尤里奥·达·米兰诺"
 name_en: "Giulio da Milano"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 27 章〈意大利、德国、苏联和葡萄牙〉.
   location: L353
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C4827）
+  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C7798）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,15 @@ confidence: low
 
 ## 描述
 
-另一种更具原创性的现代字体是1935年由画家吉尤里奥·达·米兰诺（Giulio da Milano, 1895—1990）设计的“霓虹”体（Neon）。
+画家与字体设计师（1895—1990），1935 年设计霓虹体，曾任内比奥罗铸字厂字体设计总监。
 
-**English:** Giulio da Milano
+**English:** Giulio da Milano, designer of the Neon typeface.
 
 ## 知识主体
 
-**description**: 另一种更具原创性的现代字体是1935年由画家吉尤里奥·达·米兰诺（Giulio da Milano, 1895—1990）设计的“霓虹”体（Neon）。 [S1 L353]
+**contribution_scope**: 另一种更具原创性的现代字体是1935年由画家吉尤里奥·达·米兰诺（Giulio da Milano, 1895—1990）设计的“霓虹”体（Neon） [S1 L353]
+
+**occupation**: 是内比奥罗铸字厂的字体设计总监 [S1 L353]
 
 ## 来源语境
 

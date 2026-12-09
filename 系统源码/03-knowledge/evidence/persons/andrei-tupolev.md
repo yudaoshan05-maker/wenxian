@@ -6,4 +6,5 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-andrei-tupolev-001 | units/persons/andrei-tupolev | birth_death | margolin-world-design-history | ch20 L219 | 十月革命后，安德烈·图波列夫（Andrei Tupolev, 1889—1972）成为苏联主要的飞机设计师。 | source_claim | book_margolin-world-design-history | — |
+| evd-andrei-tupolev-001 | units/persons/andrei-tupolev | occupation | margolin-world-design-history | ch27 L591 | 安德烈·图波列夫（Andrei Tupolev）设计了“马克西姆·高尔基” | source_claim | book_margolin-world-design-history | — |
+| evd-andrei-tupolev-002 | units/persons/andrei-tupolev | contribution_scope | margolin-world-design-history | ch27 L591 | 图波列夫为了实现这一构思，使用轻质金属硬铝合金代替铸铁制造了一台印刷机 | source_claim | book_margolin-world-design-history | — |

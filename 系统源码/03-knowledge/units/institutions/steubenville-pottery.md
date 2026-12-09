@@ -1,8 +1,7 @@
 ---
-title: "俄亥俄州的斯托本维尔陶器公司"
+title: "斯托本维尔陶器公司"
 name_en: "Steubenville Pottery"
 type: institution
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L208
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C4984）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8137）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,15 @@ confidence: low
 
 ## 描述
 
-这套餐具由俄亥俄州的斯托本维尔陶器公司（Steubenville Pottery）制造，彻底拯救了这家濒临破产的公司的命运。
+俄亥俄陶瓷企业，制造赖特晚宴餐具，由此摆脱濒临破产的命运；该套餐具在 1959 年退出市场前被认为是美国历史上最畅销的产品。
 
-**English:** Steubenville Pottery
+**English:** Steubenville Pottery, saved by Wright's dinnerware.
 
 ## 知识主体
 
-**description**: 这套餐具由俄亥俄州的斯托本维尔陶器公司（Steubenville Pottery）制造，彻底拯救了这家濒临破产的公司的命运。 [S1 L208]
+**official_name**: 斯托本维尔陶器公司（Steubenville Pottery） [S1 L208]
+
+**institution_type**: 彻底拯救了这家濒临破产的公司的命运 [S1 L208]
 
 ## 来源语境
 

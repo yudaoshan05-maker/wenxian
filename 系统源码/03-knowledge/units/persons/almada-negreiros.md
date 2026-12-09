@@ -1,8 +1,7 @@
 ---
-title: "尔马达·尼格瑞若斯"
+title: "阿尔马达·尼格瑞若斯"
 name_en: "Almada Negreiros"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 27 章〈意大利、德国、苏联和葡萄牙〉.
   location: L612
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C4891）
+  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C7905）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,15 @@ confidence: low
 
 ## 描述
 
-阿尔马达·尼格瑞若斯（Almada Negreiros, 1893—1970）是一位杂志美术总监，也是1915年创办的葡萄牙现代文学杂志《Orpheu》的创始人之一。
+葡萄牙现代主义画家与杂志美术总监（1893—1970），1915 年《Orpheu》杂志创办人之一，后为宣传秘书处设计。
 
-**English:** Almada Negreiros
+**English:** Almada Negreiros, modernist painter and art director of Orpheu.
 
 ## 知识主体
 
-**description**: 阿尔马达·尼格瑞若斯（Almada Negreiros, 1893—1970）是一位杂志美术总监，也是1915年创办的葡萄牙现代文学杂志《Orpheu》的创始人之一。 [S1 L612]
+**birth_death**: 阿尔马达·尼格瑞若斯（Almada Negreiros, 1893—1970）是一位杂志美术总监 [S1 L612]
+
+**contribution_scope**: 1915年创办的葡萄牙现代文学杂志《Orpheu》的创始人之一 [S1 L612]
 
 ## 来源语境
 

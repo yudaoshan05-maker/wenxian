@@ -2,7 +2,6 @@
 title: "唐纳德·多纳"
 name_en: "Donald Dohner"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L343
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C5043）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8253）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,19 @@ confidence: low
 
 ## 描述
 
-唐纳德·多纳（Donald Dohner, 1897—1943），开始曾担任匹兹堡的西屋电器公司的顾问，同时在卡耐基理工学院任教，1930年前后成为西屋工程部的设计总监。
+美国工业设计师（1897—1943），曾任西屋电器顾问并在卡耐基理工学院任教，1930 年前后成为西屋工程部设计总监；直接加入工程团队，与把设计师当作「造型和色彩男孩」的惯例形成对比。
 
-**English:** Donald Dohner
+**English:** Donald Dohner, who joined Westinghouse's engineering team.
 
 ## 知识主体
 
-**description**: 唐纳德·多纳（Donald Dohner, 1897—1943），开始曾担任匹兹堡的西屋电器公司的顾问，同时在卡耐基理工学院任教，1930年前后成为西屋工程部的设计总监。 [S1 L343]
+**birth_death**: 唐纳德·多纳（Donald Dohner, 1897—1943） [S1 L343]
+
+**occupation**: 开始曾担任匹兹堡的西屋电器公司的顾问，同时在卡耐基理工学院任教 [S1 L343]
+
+**contribution_scope**: 1930年前后成为西屋工程部的设计总监 [S1 L343]
+
+**critique**: 和蒙哥马利·沃德百货公司的安·斯文森不同，多纳直接加入公司的工程团队 [S1 L343]
 
 ## 来源语境
 

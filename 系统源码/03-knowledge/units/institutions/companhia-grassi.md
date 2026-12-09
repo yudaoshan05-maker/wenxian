@@ -1,8 +1,7 @@
 ---
-title: "位于圣保罗的格拉西公司"
+title: "格拉西公司"
 name_en: "Companhia Grassi"
 type: institution
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 29 章〈拉丁美洲：古巴、墨西哥和巴西〉.
   location: L448
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 29 章；字段全用受控组）（台账 C5509）
+  note: 精读小节提取知识元（1.3.18 第 29 章；字段全用受控组）（台账 C8873）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,19 @@ confidence: low
 
 ## 描述
 
-位于圣保罗的格拉西公司（Companhia Grassi），一家本地的客车制造公司，在进口底盘的基础上设计并生产了许多城际巴士和其他类型的车辆。
+圣保罗本地客车制造公司，在进口底盘基础上设计生产城际巴士；1933 年为通用运输公司设计「金刚」巴士。
 
-**English:** Companhia Grassi
+**English:** Companhia Grassi designed intercity buses on imported chassis in São Paulo.
 
 ## 知识主体
 
-**description**: 位于圣保罗的格拉西公司（Companhia Grassi），一家本地的客车制造公司，在进口底盘的基础上设计并生产了许多城际巴士和其他类型的车辆。 [S1 L448]
+**official_name**: 格拉西公司（Companhia Grassi） [S1 L448]
+
+**location**: 位于圣保罗 [S1 L448]
+
+**publishing_roles**: 一家本地的客车制造公司，在进口底盘的基础上设计并生产了许多城际巴士和其他类型的车辆 [S1 L448]
+
+**collections**: 1933年，格拉西为圣保罗铁路公司（Sao Paulo Railway Company）的子公司通用运输公司（General Transport Company）设计了一辆公共汽车 [S1 L448]
 
 ## 来源语境
 

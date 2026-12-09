@@ -1,8 +1,7 @@
 ---
-title: "在圣地亚哥创办了蜿蜒出版社"
+title: "蜿蜒出版社"
 name_en: "Editorial Zig-Zag"
 type: institution
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 30 章〈拉丁美洲：智利、阿根廷〉.
   location: L107
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 30 章；字段全用受控组）（台账 C5671）
+  note: 精读小节提取知识元（1.3.18 第 30 章；字段全用受控组）（台账 C8967）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-1905年，奥古斯丁·爱德华兹·马克-克鲁尔（Agustín Edwards Mac-Clure）在圣地亚哥创办了蜿蜒出版社（Editorial Zig-Zag）。
+1905 年爱德华兹·马克-克鲁尔在圣地亚哥创办，数年内成为拥有众多杂志报纸的大型出版集团。
 
-**English:** Editorial Zig-Zag
+**English:** Editorial Zig-Zag was founded in Santiago in 1905.
 
 ## 知识主体
 
-**description**: 1905年，奥古斯丁·爱德华兹·马克-克鲁尔（Agustín Edwards Mac-Clure）在圣地亚哥创办了蜿蜒出版社（Editorial Zig-Zag）。 [S1 L107]
+**official_name**: 蜿蜒出版社（Editorial Zig-Zag） [S1 L107]
+
+**location**: 在圣地亚哥创办 [S1 L107]
+
+**publishing_roles**: 仅仅几年之内，便发展成为一家拥有众多杂志和报纸的大型出版集团 [S1 L107]
 
 ## 来源语境
 

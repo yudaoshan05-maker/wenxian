@@ -1,8 +1,7 @@
 ---
-title: "业生艾琳·帕森斯基"
+title: "艾琳·帕森斯基"
 name_en: "Irene Pasinski"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L378
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C5053）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8280）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,15 @@ confidence: low
 
 ## 描述
 
-在某些例子中，制造商相信女性设计师比男性能更好地感觉到客户的需求，并且事实上这种态度会造就一些女性设计师，例如安·斯文森（Ann Swainson）、艾伦·曼德菲尔德（Ellen Manderfield）以及在这个领域非常成功的卡耐基理工学院工业设计专业的毕业生艾琳·帕森斯基（Irene Pasinski, 1923—2002）。
+卡耐基理工学院工业设计专业毕业生（1923—2002），在该领域非常成功的少数女性设计师之一。
 
-**English:** Irene Pasinski
+**English:** Irene Pasinski, among the few women to succeed in industrial design.
 
 ## 知识主体
 
-**description**: 在某些例子中，制造商相信女性设计师比男性能更好地感觉到客户的需求，并且事实上这种态度会造就一些女性设计师，例如安·斯文森（Ann Swainson）、艾伦·曼德菲尔德（Ellen Manderfield）以及在这个领域非常成功的卡耐基理工学院工业设计专业的毕业生艾琳·帕森斯基（Irene Pasinski, 1923—2002）。 [S1 L378]
+**birth_death**: 艾琳·帕森斯基（Irene Pasinski, 1923—2002） [S1 L378]
+
+**education**: 卡耐基理工学院工业设计专业的毕业生 [S1 L378]
 
 ## 来源语境
 

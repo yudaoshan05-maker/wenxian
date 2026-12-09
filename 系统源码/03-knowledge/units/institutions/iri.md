@@ -1,8 +1,7 @@
 ---
-title: "政府成立了工业重建委员会"
+title: "工业重建委员会"
 name_en: "IRI"
 type: institution
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 27 章〈意大利、德国、苏联和葡萄牙〉.
   location: L206
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C4755）
+  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C7702）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,15 +17,17 @@ confidence: low
 
 ## 描述
 
-1933年，政府成立了工业重建委员会（IRI），接管了许多工业融资项目，从银行将工业整合到政治系统中，这样严重削弱了它的自主性。
+1933 年设立的意大利国家控股机构，接管大量工业融资项目，把工业从银行整合进政治系统，从而控制最大企业的绝大部分股份。
 
-**English:** IRI
+**English:** IRI, the Institute for Industrial Reconstruction created in 1933.
 
 ## 知识主体
 
-**description**: 1933年，政府成立了工业重建委员会（IRI），接管了许多工业融资项目，从银行将工业整合到政治系统中，这样严重削弱了它的自主性。 [S1 L206]
+**official_name**: 工业重建委员会（IRI） [S1 L206]
 
-**context**: 结果，IRI控制了意大利最大企业的绝大部分股份。 [S1 L206]
+**institution_type**: 接管了许多工业融资项目，从银行将工业整合到政治系统中 [S1 L206]
+
+**collections**: IRI控制了意大利最大企业的绝大部分股份 [S1 L206]
 
 ## 来源语境
 

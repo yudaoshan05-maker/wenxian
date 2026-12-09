@@ -2,7 +2,6 @@
 title: "马克思·贺伯"
 name_en: "Max Huber"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 27 章〈意大利、德国、苏联和葡萄牙〉.
   location: L380
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C4844）
+  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C7808）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,15 @@ confidence: low
 
 ## 描述
 
-瑞士设计师马克思·贺伯（Max Huber, 1919—1992）1940年加入工作室后，作品的这种特点得到强化。
+瑞士设计师（1919—1992），1940 年加入博格瑞工作室，强化了工作室的瑞士新版式特征。
 
-**English:** Max Huber
+**English:** Max Huber, the Swiss designer who joined Boggeri in 1940.
 
 ## 知识主体
 
-**description**: 瑞士设计师马克思·贺伯（Max Huber, 1919—1992）1940年加入工作室后，作品的这种特点得到强化。 [S1 L380]
+**birth_death**: 瑞士设计师马克思·贺伯（Max Huber, 1919—1992） [S1 L380]
+
+**contribution_scope**: 1940年加入工作室后，作品的这种特点得到强化 [S1 L380]
 
 ## 来源语境
 

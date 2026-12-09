@@ -2,7 +2,6 @@
 title: "奥利·哈林顿"
 name_en: "Ollie Harrington"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L835
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C5200）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8663）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-1935年起，奥利·哈林顿（Ollie Harrington, 1912—1995）开始为纽约《阿姆斯特丹新闻报》绘制日常的单版卡通画《黑笑话》（Dark Laughter）。
+1935 年起为纽约《阿姆斯特丹新闻报》绘制单版卡通《黑笑话》，以幽默表达对种族歧视的仇恨。
 
-**English:** Ollie Harrington
+**English:** Ollie Harrington drew Dark Laughter for the Amsterdam News from 1935, using humor against racism.
 
 ## 知识主体
 
-**description**: 1935年起，奥利·哈林顿（Ollie Harrington, 1912—1995）开始为纽约《阿姆斯特丹新闻报》绘制日常的单版卡通画《黑笑话》（Dark Laughter）。 [S1 L835]
+**birth_death**: 奥利·哈林顿（Ollie Harrington, 1912—1995） [S1 L835]
+
+**occupation**: 开始为纽约《阿姆斯特丹新闻报》绘制日常的单版卡通画《黑笑话》（Dark Laughter） [S1 L835]
+
+**contribution_scope**: 幽默是哈林顿表达对种族歧视的仇恨的方式，他将它体现在他著名的角色“波特丝”（Bootsie）身上 [S1 L835]
 
 ## 来源语境
 

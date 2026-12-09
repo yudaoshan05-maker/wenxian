@@ -1,8 +1,7 @@
 ---
-title: "究员罗素·斯拉伊特"
+title: "罗素·斯拉伊特"
 name_en: "Russell Slayter"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L15
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C4910）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C7978）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,15 @@ confidence: low
 
 ## 描述
 
-有机玻璃是1933年发明的一种丙烯酸树脂塑料，玻璃纤维是1938年由欧文斯-康宁公司（Owens-Corning）的研究员罗素·斯拉伊特（Russell Slayter, 1896—1964）发明的一种用成束玻璃纤维制成的耐用材料。
+欧文斯-康宁公司研究员（1896—1964），1938 年发明玻璃纤维。
 
-**English:** Russell Slayter
+**English:** Russell Slayter, inventor of fibreglass.
 
 ## 知识主体
 
-**description**: 有机玻璃是1933年发明的一种丙烯酸树脂塑料，玻璃纤维是1938年由欧文斯-康宁公司（Owens-Corning）的研究员罗素·斯拉伊特（Russell Slayter, 1896—1964）发明的一种用成束玻璃纤维制成的耐用材料。 [S1 L15]
+**birth_death**: 罗素·斯拉伊特（Russell Slayter, 1896—1964） [S1 L15]
+
+**contribution_scope**: 发明的一种用成束玻璃纤维制成的耐用材料 [S1 L15]
 
 ## 来源语境
 

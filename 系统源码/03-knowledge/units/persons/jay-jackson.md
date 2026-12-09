@@ -2,7 +2,6 @@
 title: "杰伊·杰克逊"
 name_en: "Jay Jackson"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L835
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C5197）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8661）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-杰伊·杰克逊（Jay Jackson, 1904—1953）1933年加入《卫报》，一方面他是一位强硬的社论漫画家，同时他也画自己的漫画超级英雄“速度贾克森”（Speed Jaxon），从1920年起他开始为《卫报》画这套漫画。
+1933 年加入《芝加哥卫报》的社论漫画家，也创作漫画超级英雄「速度贾克森」。
 
-**English:** Jay Jackson
+**English:** Jay Jackson joined the Chicago Defender in 1933 as an editorial cartoonist and created Speed Jaxon.
 
 ## 知识主体
 
-**description**: 杰伊·杰克逊（Jay Jackson, 1904—1953）1933年加入《卫报》，一方面他是一位强硬的社论漫画家，同时他也画自己的漫画超级英雄“速度贾克森”（Speed Jaxon），从1920年起他开始为《卫报》画这套漫画。 [S1 L835]
+**birth_death**: 杰伊·杰克逊（Jay Jackson, 1904—1953） [S1 L835]
+
+**occupation**: 1933年加入《卫报》，一方面他是一位强硬的社论漫画家 [S1 L835]
+
+**representative_works**: 同时他也画自己的漫画超级英雄“速度贾克森”（Speed Jaxon），从1920年起他开始为《卫报》画这套漫画 [S1 L835]
 
 ## 来源语境
 

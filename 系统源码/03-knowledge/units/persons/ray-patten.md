@@ -1,8 +1,7 @@
 ---
-title: "年雷·帕滕"
+title: "雷·帕滕"
 name_en: "Ray Patten"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L341
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C5042）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8251）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,15 @@ confidence: low
 
 ## 描述
 
-20世纪20年代初，通用电气公司建立了“产品造型”委员会，1928年雷·帕滕（Ray Patten, 1897—1948）加入这家公司指导家电产品的设计。
+美国设计师（1897—1948），1928 年加入通用电气，指导家电产品的设计工作。
 
-**English:** Ray Patten
+**English:** Ray Patten, who directed appliance design at GE.
 
 ## 知识主体
 
-**description**: 20世纪20年代初，通用电气公司建立了“产品造型”委员会，1928年雷·帕滕（Ray Patten, 1897—1948）加入这家公司指导家电产品的设计。 [S1 L341]
+**birth_death**: 雷·帕滕（Ray Patten, 1897—1948） [S1 L341]
+
+**occupation**: 加入这家公司指导家电产品的设计 [S1 L341]
 
 ## 来源语境
 

@@ -1,8 +1,7 @@
 ---
-title: "巴勒斯坦"
+title: "《巴勒斯坦》报"
 name_en: "Filastin"
 type: publication
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 32 章〈近东及中东地区〉.
   location: L481
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 32 章；字段全用受控组）（台账 C6245）
+  note: 精读小节提取知识元（1.3.18 第 32 章；字段全用受控组）（台账 C9806）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,15 +17,13 @@ confidence: low
 
 ## 描述
 
-《巴勒斯坦》（Filastin）是最流行的地方报纸，在20世纪30年代它作为日报发行时，配有照片和引人注目的图像排版。
+最流行的地方报纸，20世纪30年代作为日报发行，配照片与醒目图像排版。
 
-**English:** Filastin
+**English:** The most popular local paper, a daily in the 1930s with photos and bold layout.
 
 ## 知识主体
 
-**description**: 《巴勒斯坦》（Filastin）是最流行的地方报纸，在20世纪30年代它作为日报发行时，配有照片和引人注目的图像排版。 [S1 L481]
-
-**context**: 1908年的土耳其革命大大增加了出版发行的自由，使巴勒斯坦和奥斯曼其他地区的报纸发行量快速增长。 [S1 L481]
+**contents**: 《巴勒斯坦》（Filastin）是最流行的地方报纸，在20世纪30年代它作为日报发行时，配有照片和引人注目的图像排版。 [S1 L481]
 
 ## 来源语境
 

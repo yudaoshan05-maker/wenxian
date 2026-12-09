@@ -1,8 +1,7 @@
 ---
 title: "格伦·洪格尔"
-name_en: "Goran Hongell"
+name_en: "Göran Hongell"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 26 章〈斯堪的纳维亚〉.
   location: L187
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 26 章；字段全用受控组）（台账 C4579）
+  note: 精读小节提取知识元（1.3.18 第 26 章；字段全用受控组）（台账 C7550）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-格伦·洪格尔（Goran Hongell, 1902—1973）作为一名在工业艺术中心学校训练有素的装饰艺术家，于1932年被卡尔胡拉公司聘用为兼职艺术顾问。
+工业艺术中心学校出身的装饰艺术家（1902—1973），1932 年任卡尔胡拉兼职艺术顾问，1938 年推出压制玻璃丝绸系列。
 
-**English:** Goran Hongell
+**English:** Göran Hongell, decorative artist and part-time art adviser at Karhula from 1932.
 
 ## 知识主体
 
-**description**: 格伦·洪格尔（Goran Hongell, 1902—1973）作为一名在工业艺术中心学校训练有素的装饰艺术家，于1932年被卡尔胡拉公司聘用为兼职艺术顾问。 [S1 L187]
+**occupation**: 格伦·洪格尔（Goran Hongell, 1902—1973）作为一名在工业艺术中心学校训练有素的装饰艺术家 [S1 L187]
+
+**contribution_scope**: 于1932年被卡尔胡拉公司聘用为兼职艺术顾问 [S1 L187]
+
+**representative_works**: 然而卡尔胡拉-伊塔拉公司在1938年推出了格伦·洪格尔的压制玻璃丝绸（Silko） [S1 L191]
 
 ## 来源语境
 

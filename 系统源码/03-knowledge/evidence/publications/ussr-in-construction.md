@@ -1,4 +1,4 @@
-# 证据表 · 建设中的苏联
+# 证据表 · 《建设中的苏联》
 
 - `ku_id`: `units/publications/ussr-in-construction`
 - `source_id`: `margolin-world-design-history`
@@ -6,4 +6,6 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-ussr-in-construction-001 | units/publications/ussr-in-construction | description | margolin-world-design-history | ch35 L207 | 在20世纪20年代，一些设计师和摄影家开始对俄罗斯构成主义平面艺术产生兴趣，尤其是亚历山大·罗德琴科（Alexander Rodchenko）以及他为《建设中的苏联》（USSR in Construction）等苏维埃画报工作的构成派艺术家的摄影作品更具吸引力。 | source_claim | book_margolin-world-design-history | — |
+| evd-ussr-in-construction-001 | units/publications/ussr-in-construction | title_original | margolin-world-design-history | ch27 L538 | 20世纪30年代最大胆的出版物是《建设中的苏联》（USSR in Construction） | source_claim | book_margolin-world-design-history | — |
+| evd-ussr-in-construction-002 | units/publications/ussr-in-construction | contents | margolin-world-design-history | ch27 L538 | 它的目的是“用图像展现苏联的全景和正在进行中的各种建设工作” | source_claim | book_margolin-world-design-history | — |
+| evd-ussr-in-construction-003 | units/publications/ussr-in-construction | bibliographic_boundary | margolin-world-design-history | ch27 L540 | 这本杂志最初以俄语、英语、德语和法语等四种语言发行，后来增加了西班牙版 | source_claim | book_margolin-world-design-history | — |

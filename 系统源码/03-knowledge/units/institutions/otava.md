@@ -1,8 +1,7 @@
 ---
-title: "维克斯特专为奥塔瓦"
+title: "奥塔瓦出版社"
 name_en: "Otava"
 type: institution
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 26 章〈斯堪的纳维亚〉.
   location: L310
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 26 章；字段全用受控组）（台账 C4646）
+  note: 精读小节提取知识元（1.3.18 第 26 章；字段全用受控组）（台账 C7610）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,15 @@ confidence: low
 
 ## 描述
 
-作为一个独立的艺术家，维克斯特专为奥塔瓦（Otava）出版社设计了很多图书封面，并于1923年加盟奥塔瓦出版社，成为常驻图书设计师（图26.20）。
+芬兰出版社，1923 年聘维克斯特为常驻图书设计师，其封面从古典转向立体派风格。
 
-**English:** Otava
+**English:** Otava, the Finnish publisher that employed Vikstedt as resident book designer.
 
 ## 知识主体
 
-**description**: 作为一个独立的艺术家，维克斯特专为奥塔瓦（Otava）出版社设计了很多图书封面，并于1923年加盟奥塔瓦出版社，成为常驻图书设计师（图26.20）。 [S1 L310]
+**official_name**: 奥塔瓦（Otava）出版社 [S1 L310]
+
+**publishing_roles**: 成为常驻图书设计师 [S1 L310]
 
 ## 来源语境
 

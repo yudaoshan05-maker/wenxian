@@ -2,7 +2,6 @@
 title: "费德里克·塞涅卡"
 name_en: "Federico Seneca"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 27 章〈意大利、德国、苏联和葡萄牙〉.
   location: L325
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C4806）
+  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C7774）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-费德里克·塞涅卡（Federico Seneca, 1891—1976）最初受到马塞洛·杜多维奇的影响，但在与大型食品公司比托尼-佩鲁吉娜（Buitoni-Perugina）合作的多年中，形成了自己的海报风格，这家公司以比托尼（Buitoni）的品牌销售意大利面，以佩鲁吉娜（Perugina）品牌销售巧克力。
+意大利海报艺术家（1891—1976），先受杜多维奇影响，后在与比托尼-佩鲁吉娜长期合作中形成风格：彩底衬托抽象如商标的单一人像，无面部特征、强调圆润体形。
 
-**English:** Federico Seneca
+**English:** Federico Seneca, whose trademark-like figures animated Buitoni and Perugina posters.
 
 ## 知识主体
 
-**description**: 费德里克·塞涅卡（Federico Seneca, 1891—1976）最初受到马塞洛·杜多维奇的影响，但在与大型食品公司比托尼-佩鲁吉娜（Buitoni-Perugina）合作的多年中，形成了自己的海报风格，这家公司以比托尼（Buitoni）的品牌销售意大利面，以佩鲁吉娜（Perugina）品牌销售巧克力。 [S1 L325]
+**birth_death**: 费德里克·塞涅卡（Federico Seneca, 1891—1976） [S1 L325]
+
+**contribution_scope**: 擅长用彩色背景衬托单一形象，但这些形象比卡皮耶罗的设计更加抽象 [S1 L325]
+
+**representative_works**: 塞涅卡将它们画得像商标，没有面部特征，强调身体的圆润造型 [S1 L325]
 
 ## 来源语境
 

@@ -1,4 +1,4 @@
-# 证据表 · 托瓦尔·宾德斯波尔
+# 证据表 · 托瓦德·宾斯保尔
 
 - `ku_id`: `units/persons/torvald-bindesboll`
 - `source_id`: `margolin-world-design-history`
@@ -6,6 +6,6 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-torvald-bindesboll-001 | units/persons/torvald-bindesboll | birth_death | margolin-world-design-history | ch12 L501 | 托瓦尔·宾德斯波尔（Torvald Bindesbøll, 1846—1908年） | source_claim | book_margolin-world-design-history | — |
-| evd-torvald-bindesboll-002 | units/persons/torvald-bindesboll | contribution_scope | margolin-world-design-history | ch12 L501 | 创作出有着强烈颜色的粗犷旋曲陶器样式，挑战了餐具的典雅传统 | source_claim | book_margolin-world-design-history | — |
-| evd-torvald-bindesboll-003 | units/persons/torvald-bindesboll | associated_institutions | margolin-world-design-history | ch12 L501 | 他开始是在乌特莱乌（Utterslev）的沃曼陶器厂，后来是在渥尔比（Valby）的科本哈文·莱沃瑞法布里克（København Lervarefabrik）工作 | source_claim | book_margolin-world-design-history | — |
+| evd-torvald-bindesboll-001 | units/persons/torvald-bindesboll | occupation | margolin-world-design-history | ch26 L294 | 建筑师和艺术家托瓦德·宾斯保尔（Torvald Bindesbøll, 1846—1908） | source_claim | book_margolin-world-design-history | — |
+| evd-torvald-bindesboll-002 | units/persons/torvald-bindesboll | contribution_scope | margolin-world-design-history | ch26 L294 | 在1904年为丹麦大型啤酒厂嘉士伯（Carlsberg）设计的标识和啤酒标签 | source_claim | book_margolin-world-design-history | — |
+| evd-torvald-bindesboll-003 | units/persons/torvald-bindesboll | representative_works | margolin-world-design-history | ch26 L294 | 同时宾斯保尔也是著名的陶瓷器艺术家 | source_claim | book_margolin-world-design-history | — |

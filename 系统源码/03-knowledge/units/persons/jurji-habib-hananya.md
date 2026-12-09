@@ -1,8 +1,7 @@
 ---
-title: "徒哈比卜·哈纳尼亚"
+title: "哈比卜·哈纳尼亚"
 name_en: "Jurji Habib Hananya"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 32 章〈近东及中东地区〉.
   location: L481
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 32 章；字段全用受控组）（台账 C6242）
+  note: 精读小节提取知识元（1.3.18 第 32 章；字段全用受控组）（台账 C9803）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,13 @@ confidence: low
 
 ## 描述
 
-阿亚隆（Ayalon）描写了一位耶路撒冷的希腊东正教徒哈比卜·哈纳尼亚（Jurji Habib Hananya, 1857—1920）在土耳其革命以后，开始发行一种半周刊的阿拉伯报纸——《耶路撒冷报》（al-Quds）。
+耶路撒冷希腊东正教徒，革命后发行半周刊阿拉伯报纸《耶路撒冷报》。
 
-**English:** Jurji Habib Hananya
+**English:** A Jerusalem Greek Orthodox who launched the semiweekly al-Quds.
 
 ## 知识主体
 
-**description**: 阿亚隆（Ayalon）描写了一位耶路撒冷的希腊东正教徒哈比卜·哈纳尼亚（Jurji Habib Hananya, 1857—1920）在土耳其革命以后，开始发行一种半周刊的阿拉伯报纸——《耶路撒冷报》（al-Quds）。 [S1 L481]
+**contribution_scope**: 阿亚隆（Ayalon）描写了一位耶路撒冷的希腊东正教徒哈比卜·哈纳尼亚（Jurji Habib Hananya, 1857—1920）在土耳其革命以后，开始发行一种半周刊的阿拉伯报纸——《耶路撒冷报》（al-Quds）。 [S1 L481]
 
 ## 来源语境
 

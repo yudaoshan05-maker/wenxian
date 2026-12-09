@@ -1,8 +1,7 @@
 ---
-title: "哈里森"
+title: "华莱士·K.哈里森"
 name_en: "Wallace K. Harrison"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L686
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C5146）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8555）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,15 @@ confidence: low
 
 ## 描述
 
-纽约世博会的中心标志建筑物——“三角塔和球体”由华莱士·K.哈里森（Wallace K. Harrison, 1895—1981）和安德烈·富尤（André Fouilhoux, 1879—1945）的建筑事务所设计。
+美国建筑师（1895—1981），与富尤的事务所共同设计纽约世博会的三角塔与球体。
 
-**English:** Wallace K. Harrison
+**English:** Wallace K. Harrison, co-designer of the Trylon.
 
 ## 知识主体
 
-**description**: 纽约世博会的中心标志建筑物——“三角塔和球体”由华莱士·K.哈里森（Wallace K. Harrison, 1895—1981）和安德烈·富尤（André Fouilhoux, 1879—1945）的建筑事务所设计。 [S1 L686]
+**birth_death**: 华莱士·K.哈里森（Wallace K. Harrison, 1895—1981） [S1 L686]
+
+**contribution_scope**: 安德烈·富尤（André Fouilhoux, 1879—1945）的建筑事务所设计 [S1 L686]
 
 ## 来源语境
 

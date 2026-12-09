@@ -1,4 +1,4 @@
-# 证据表 · 沃尔特·汤普森
+# 证据表 · 智威汤逊广告公司
 
 - `ku_id`: `units/institutions/j-walter-thompson`
 - `source_id`: `margolin-world-design-history`
@@ -6,4 +6,5 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-j-walter-thompson-001 | units/institutions/j-walter-thompson | description | margolin-world-design-history | ch29 L571 | 同年，沃尔特·汤普森（J. Walter Thompson）在巴西开设了一间工作室，并且将美式高效的设计方式带到了巴西广告界。 | source_claim | book_margolin-world-design-history | — |
+| evd-j-walter-thompson-001 | units/institutions/j-walter-thompson | official_name | margolin-world-design-history | ch28 L263 | 智威汤逊广告公司 | source_claim | book_margolin-world-design-history | — |
+| evd-j-walter-thompson-002 | units/institutions/j-walter-thompson | institution_type | margolin-world-design-history | ch28 L263 | 他们可以将工业设计师推荐给他们的客户 | source_claim | book_margolin-world-design-history | — |

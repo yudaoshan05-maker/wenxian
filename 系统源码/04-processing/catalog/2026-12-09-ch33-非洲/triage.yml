@@ -1,0 +1,4254 @@
+meta:
+  workdir: 2026-12-09-ch33-非洲
+  source: 02-sources/margolin-world-design-history/ch33/original.md
+  generated: '2026-12-09'
+  rules_version: 1.4.0
+  total: 193
+  note: 逐小节精读，人工裁定建卡，脚本只排版落盘。原始 OCR 照录，图版字样、跨页断句一律排除取证。
+items:
+- id: C9951
+  surface: 瓜分非洲与殖民体系
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 7
+  section: 非洲·殖民主义总论
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L7 瓜分非洲与殖民体系
+  merged_into: ''
+  card: scramble-for-africa
+  admission:
+    assertion: L7 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9952
+  surface: 1884年柏林会议
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 9
+  section: 非洲·殖民主义总论
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L9 1884年柏林会议
+  merged_into: ''
+  card: berlin-conference-1884
+  admission:
+    assertion: L9 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9953
+  surface: 各殖民势力范围
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 11
+  section: 非洲·殖民主义总论
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L11 各殖民势力范围
+  merged_into: ''
+  card: colonial-territories
+  admission:
+    assertion: L11 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9954
+  surface: 殖民主义后果
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 13
+  section: 非洲·殖民主义总论
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L13 殖民主义后果
+  merged_into: ''
+  card: colonialism-consequences
+  admission:
+    assertion: L13 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9955
+  surface: 殖民经济模式
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 15
+  section: 非洲·殖民主义总论
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L15 殖民经济模式
+  merged_into: ''
+  card: colonial-economic-model
+  admission:
+    assertion: L15 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9956
+  surface: 1929年殖民地发展法案
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 17
+  section: 非洲·殖民主义总论
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L17 1929年殖民地发展法案
+  merged_into: ''
+  card: colonial-development-act-1929
+  admission:
+    assertion: L17 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9957
+  surface: 高压劳工制度
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 21
+  section: 非洲·殖民主义总论
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L21 高压劳工制度
+  merged_into: ''
+  card: forced-labor-system
+  admission:
+    assertion: L21 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9958
+  surface: 非洲基础设施建设
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 23
+  section: 非洲·殖民主义总论
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L23 非洲基础设施建设
+  merged_into: ''
+  card: africa-infrastructure
+  admission:
+    assertion: L23 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9959
+  surface: 非洲运输服务
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 25
+  section: 非洲·殖民主义总论
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L25 非洲运输服务
+  merged_into: ''
+  card: african-transport-services
+  admission:
+    assertion: L25 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9960
+  surface: 比利时刚果工业
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 27
+  section: 非洲·殖民主义总论
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L27 比利时刚果工业
+  merged_into: ''
+  card: belgian-congo-industry
+  admission:
+    assertion: L27 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9961
+  surface: 无中产阶级与有限消费
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 29
+  section: 非洲·殖民主义总论
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L29 无中产阶级与有限消费
+  merged_into: ''
+  card: absent-middle-class
+  admission:
+    assertion: L29 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9962
+  surface: 外围资本主义
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 31
+  section: 非洲·殖民主义总论
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L31 外围资本主义
+  merged_into: ''
+  card: peripheral-capitalism
+  admission:
+    assertion: L31 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9963
+  surface: 殖民城市化
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 33
+  section: 非洲·殖民主义总论
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L33 殖民城市化
+  merged_into: ''
+  card: colonial-urbanization
+  admission:
+    assertion: L33 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9964
+  surface: 殖民前手工业经济
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 39
+  section: 非洲·手工业实践
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L39 殖民前手工业经济
+  merged_into: ''
+  card: precolonial-handicraft-economy
+  admission:
+    assertion: L39 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9965
+  surface: 手工业进入国际市场
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 41
+  section: 非洲·手工业实践
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L41 手工业进入国际市场
+  merged_into: ''
+  card: handicraft-international-market
+  admission:
+    assertion: L41 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9966
+  surface: 《黑色拜占庭》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 43
+  section: 非洲·手工业实践
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L43 《黑色拜占庭》
+  merged_into: ''
+  card: black-byzantium-nadel
+  admission:
+    assertion: L43 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9967
+  surface: 努佩行会工艺
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 43
+  section: 非洲·手工业实践
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L43 努佩行会工艺
+  merged_into: ''
+  card: nupe-guild-crafts
+  admission:
+    assertion: L43 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9968
+  surface: 努佩学徒制度
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 43
+  section: 非洲·手工业实践
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L43 努佩学徒制度
+  merged_into: ''
+  card: nupe-apprenticeship
+  admission:
+    assertion: L43 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9969
+  surface: 努佩铁匠与黄铜匠
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 45
+  section: 非洲·手工业实践
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L45 努佩铁匠与黄铜匠
+  merged_into: ''
+  card: nupe-blacksmith-brass
+  admission:
+    assertion: L45 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9970
+  surface: 比达玻璃珠饰
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 47
+  section: 非洲·手工业实践
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L47 比达玻璃珠饰
+  merged_into: ''
+  card: bida-glass-beads
+  admission:
+    assertion: L47 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9971
+  surface: 努佩女性陶器
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 49
+  section: 非洲·手工业实践
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L49 努佩女性陶器
+  merged_into: ''
+  card: nupe-pottery-women
+  admission:
+    assertion: L49 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9972
+  surface: 旅游艺术
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 51
+  section: 非洲·手工业实践
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L51 旅游艺术
+  merged_into: ''
+  card: tourist-art-graburn
+  admission:
+    assertion: L51 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9973
+  surface: 手工业质量与社会关系
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 51
+  section: 非洲·手工业实践
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L51 手工业质量与社会关系
+  merged_into: ''
+  card: craft-quality-social-relations
+  admission:
+    assertion: L51 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9974
+  surface: 手工业抵制现代化
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 53
+  section: 非洲·手工业实践
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L53 手工业抵制现代化
+  merged_into: ''
+  card: craft-resistance-modernization
+  admission:
+    assertion: L53 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9975
+  surface: 东非印度工匠
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 55
+  section: 非洲·手工业实践
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L55 东非印度工匠
+  merged_into: ''
+  card: indian-artisans-east-africa
+  admission:
+    assertion: L55 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9976
+  surface: 印度人培训非洲学徒
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 57
+  section: 非洲·手工业实践
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L57 印度人培训非洲学徒
+  merged_into: ''
+  card: indian-apprentices-africans
+  admission:
+    assertion: L57 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9977
+  surface: 欧洲进口商品竞争
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 59
+  section: 非洲·手工业实践
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L59 欧洲进口商品竞争
+  merged_into: ''
+  card: european-import-competition
+  admission:
+    assertion: L59 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9978
+  surface: 贸易公司的角色
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 61
+  section: 非洲·手工业实践
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L61 贸易公司的角色
+  merged_into: ''
+  card: trading-companies-role
+  admission:
+    assertion: L61 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9979
+  surface: 艾德琳·厄派纳
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 63
+  section: 非洲·手工业实践
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L63 艾德琳·厄派纳
+  merged_into: ''
+  card: adeline-apena-imports
+  admission:
+    assertion: L63 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9980
+  surface: 进口分销系统
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 65
+  section: 非洲·手工业实践
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L65 进口分销系统
+  merged_into: ''
+  card: import-distribution-system
+  admission:
+    assertion: L65 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9981
+  surface: 利华伍尔沃思式商店失败
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 67
+  section: 非洲·手工业实践
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L67 利华伍尔沃思式商店失败
+  merged_into: ''
+  card: lever-woolworths-failure
+  admission:
+    assertion: L67 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9982
+  surface: 安东尼·霍普金斯
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 69
+  section: 非洲·手工业实践
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L69 安东尼·霍普金斯
+  merged_into: ''
+  card: hopkins-handicraft-survival
+  admission:
+    assertion: L69 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9983
+  surface: 传统锻造业
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 71
+  section: 非洲·手工业变迁
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L71 传统锻造业
+  merged_into: ''
+  card: iron-forging-tradition
+  admission:
+    assertion: L71 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9984
+  surface: 铁匠转向新产品
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 76
+  section: 非洲·手工业变迁
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L76 铁匠转向新产品
+  merged_into: ''
+  card: smiths-new-products
+  admission:
+    assertion: L76 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9985
+  surface: 葫芦器皿业
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 76
+  section: 非洲·手工业变迁
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L76 葫芦器皿业
+  merged_into: ''
+  card: calabash-craft
+  admission:
+    assertion: L76 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9986
+  surface: 女性陶器与编织
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 76
+  section: 非洲·手工业变迁
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L76 女性陶器与编织
+  merged_into: ''
+  card: women-pottery-basketry
+  admission:
+    assertion: L76 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9987
+  surface: 福布斯独木舟研究
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 78
+  section: 非洲·手工业变迁
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L78 福布斯独木舟研究
+  merged_into: ''
+  card: forbes-canoes-1933
+  admission:
+    assertion: L78 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9988
+  surface: 路易丝·杰斐逊
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 78
+  section: 非洲·手工业变迁
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L78 路易丝·杰斐逊
+  merged_into: ''
+  card: jefferson-gold-coast-boats
+  admission:
+    assertion: L78 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9989
+  surface: 独木舟推进方式
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 80
+  section: 非洲·手工业变迁
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L80 独木舟推进方式
+  merged_into: ''
+  card: canoe-propulsion
+  admission:
+    assertion: L80 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9990
+  surface: 非洲农民抵制犁
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 82
+  section: 非洲·手工业变迁
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L82 非洲农民抵制犁
+  merged_into: ''
+  card: african-resistance-plough
+  admission:
+    assertion: L82 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9991
+  surface: 适宜小型农具
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 84
+  section: 非洲·手工业变迁
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L84 适宜小型农具
+  merged_into: ''
+  card: appropriate-small-tools
+  admission:
+    assertion: L84 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9992
+  surface: 传教士手工艺培训
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 88
+  section: 非洲·手工艺教育
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L88 传教士手工艺培训
+  merged_into: ''
+  card: missionary-craft-training
+  admission:
+    assertion: L88 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9993
+  surface: 皮内特-拉普拉特学校
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 88
+  section: 非洲·手工艺教育
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L88 皮内特-拉普拉特学校
+  merged_into: ''
+  card: ecole-pinet-laprade
+  admission:
+    assertion: L88 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9994
+  surface: 崇真会黄金海岸培训
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 90
+  section: 非洲·手工艺教育
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L90 崇真会黄金海岸培训
+  merged_into: ''
+  card: basel-mission-gold-coast
+  admission:
+    assertion: L90 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9995
+  surface: 殖民手工艺教育政策
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 92
+  section: 非洲·手工艺教育
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L92 殖民手工艺教育政策
+  merged_into: ''
+  card: colonial-craft-education-policy
+  admission:
+    assertion: L92 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9996
+  surface: 英国在尼日利亚的学校
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 94
+  section: 非洲·手工艺教育
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L94 英国在尼日利亚的学校
+  merged_into: ''
+  card: british-schools-nigeria
+  admission:
+    assertion: L94 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9997
+  surface: 马凯雷雷学院
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 96
+  section: 非洲·手工艺教育
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L96 马凯雷雷学院
+  merged_into: ''
+  card: makerere-college-1921
+  admission:
+    assertion: L96 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9998
+  surface: 阿奇莫塔学院
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 96
+  section: 非洲·手工艺教育
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L96 阿奇莫塔学院
+  merged_into: ''
+  card: achimota-college-1924
+  admission:
+    assertion: L96 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9999
+  surface: 玛格丽特·特罗韦尔
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 98
+  section: 非洲·手工艺教育
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L98 玛格丽特·特罗韦尔
+  merged_into: ''
+  card: margaret-trowell
+  admission:
+    assertion: L98 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10000
+  surface: 《非洲艺术与手工艺》
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 100
+  section: 非洲·手工艺教育
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L100 《非洲艺术与手工艺》
+  merged_into: ''
+  card: african-art-crafts-book
+  admission:
+    assertion: L100 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10001
+  surface: 阿奇莫塔传统物教学
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 106
+  section: 非洲·手工艺教育
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L106 阿奇莫塔传统物教学
+  merged_into: ''
+  card: achimota-traditional-objects
+  admission:
+    assertion: L106 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10002
+  surface: H.V.迈耶罗维茨
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 108
+  section: 非洲·手工艺教育
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L108 H.V.迈耶罗维茨
+  merged_into: ''
+  card: hans-meyerowitz
+  admission:
+    assertion: L108 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10003
+  surface: 西非研究机构计划
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 110
+  section: 非洲·手工艺教育
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L110 西非研究机构计划
+  merged_into: ''
+  card: west-african-research-institute
+  admission:
+    assertion: L110 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10004
+  surface: 哈里·戴维斯
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 112
+  section: 非洲·制造业努力
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L112 哈里·戴维斯
+  merged_into: ''
+  card: harry-davis-ceramics
+  admission:
+    assertion: L112 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10005
+  surface: 戴维斯陶瓷企业
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 112
+  section: 非洲·制造业努力
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L112 戴维斯陶瓷企业
+  merged_into: ''
+  card: davis-ceramic-enterprise
+  admission:
+    assertion: L112 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10006
+  surface: 迈克尔·卡迪尤
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 114
+  section: 非洲·制造业努力
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L114 迈克尔·卡迪尤
+  merged_into: ''
+  card: michael-cardew
+  admission:
+    assertion: L114 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10007
+  surface: 研究所关闭
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 114
+  section: 非洲·制造业努力
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L114 研究所关闭
+  merged_into: ''
+  card: institute-demise-1945
+  admission:
+    assertion: L114 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10008
+  surface: 本土产业与政治修辞
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 140
+  section: 非洲·制造业努力
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L140 本土产业与政治修辞
+  merged_into: ''
+  card: local-industry-political-rhetoric
+  admission:
+    assertion: L140 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10009
+  surface: 马库斯·加维
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 140
+  section: 非洲·制造业努力
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L140 马库斯·加维
+  merged_into: ''
+  card: marcus-garvey
+  admission:
+    assertion: L140 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10010
+  surface: 加维与华盛顿对比
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 140
+  section: 非洲·制造业努力
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L140 加维与华盛顿对比
+  merged_into: ''
+  card: garvey-washington-comparison
+  admission:
+    assertion: L140 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10011
+  surface: 黑人之星航线
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 142
+  section: 非洲·制造业努力
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L142 黑人之星航线
+  merged_into: ''
+  card: black-star-line
+  admission:
+    assertion: L142 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10012
+  surface: 《黑人世界》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 142
+  section: 非洲·制造业努力
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L142 《黑人世界》
+  merged_into: ''
+  card: negro-world
+  admission:
+    assertion: L142 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10013
+  surface: 黑人制造公司
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 142
+  section: 非洲·制造业努力
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L142 黑人制造公司
+  merged_into: ''
+  card: negro-factories-corporation
+  admission:
+    assertion: L142 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10014
+  surface: 阿尔弗雷德·萨姆
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 142
+  section: 非洲·制造业努力
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L142 阿尔弗雷德·萨姆
+  merged_into: ''
+  card: alfred-sam
+  admission:
+    assertion: L142 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10015
+  surface: 1920年英属西非国民议会
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 144
+  section: 非洲·制造业努力
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L144 1920年英属西非国民议会
+  merged_into: ''
+  card: west-african-national-council-1920
+  admission:
+    assertion: L144 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10016
+  surface: 温弗里德·特特-恩萨
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 144
+  section: 非洲·制造业努力
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L144 温弗里德·特特-恩萨
+  merged_into: ''
+  card: winifried-tete-ansa
+  admission:
+    assertion: L144 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10017
+  surface: J.B.丹卡
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 146
+  section: 非洲·制造业努力
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L146 J.B.丹卡
+  merged_into: ''
+  card: j-b-danquah
+  admission:
+    assertion: L146 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10018
+  surface: 进口替代的制约
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 148
+  section: 非洲·制造业努力
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L148 进口替代的制约
+  merged_into: ''
+  card: import-substitution-constraints
+  admission:
+    assertion: L148 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10019
+  surface: 阿里迪纳·卫斯兰
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 118
+  section: 非洲·本土企业与机械化
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L118 阿里迪纳·卫斯兰
+  merged_into: ''
+  card: allidina-visram
+  admission:
+    assertion: L118 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10020
+  surface: 本土企业意义
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 118
+  section: 非洲·本土企业与机械化
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L118 本土企业意义
+  merged_into: ''
+  card: local-enterprise-significance
+  admission:
+    assertion: L118 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10021
+  surface: 尼日利亚锯木厂与家具厂
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 120
+  section: 非洲·本土企业与机械化
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L120 尼日利亚锯木厂与家具厂
+  merged_into: ''
+  card: nigeria-sawmills-factory
+  admission:
+    assertion: L120 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10022
+  surface: 卡诺布
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 122
+  section: 非洲·本土企业与机械化
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L122 卡诺布
+  merged_into: ''
+  card: kano-cloth
+  admission:
+    assertion: L122 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10023
+  surface: W.安苏明·维拉
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 124
+  section: 非洲·本土企业与机械化
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L124 W.安苏明·维拉
+  merged_into: ''
+  card: essuman-gwira-machine
+  admission:
+    assertion: L124 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10024
+  surface: 土著人权益保护协会
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 124
+  section: 非洲·本土企业与机械化
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L124 土著人权益保护协会
+  merged_into: ''
+  card: native-rights-protection-society
+  admission:
+    assertion: L124 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10025
+  surface: duchscher 压力机
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 126
+  section: 非洲·本土企业与机械化
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L126 duchscher 压力机
+  merged_into: ''
+  card: duchscher-press
+  admission:
+    assertion: L126 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10026
+  surface: 维拉发明的评价
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 130
+  section: 非洲·本土企业与机械化
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L130 维拉发明的评价
+  merged_into: ''
+  card: gwira-vs-duchscher
+  admission:
+    assertion: L130 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10027
+  surface: 米勒手动压油机
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 132
+  section: 非洲·本土企业与机械化
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L132 米勒手动压油机
+  merged_into: ''
+  card: miller-hand-press-1939
+  admission:
+    assertion: L132 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10028
+  surface: 先锋油磨
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 132
+  section: 非洲·本土企业与机械化
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L132 先锋油磨
+  merged_into: ''
+  card: pioneer-oil-mill
+  admission:
+    assertion: L132 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10029
+  surface: 油磨的问题
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 134
+  section: 非洲·本土企业与机械化
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L134 油磨的问题
+  merged_into: ''
+  card: oil-mill-problems
+  admission:
+    assertion: L134 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10030
+  surface: 榨油坊影响
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 136
+  section: 非洲·本土企业与机械化
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L136 榨油坊影响
+  merged_into: ''
+  card: oil-mill-impact-susan-martin
+  admission:
+    assertion: L136 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10031
+  surface: 机械化对手艺人机会
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 138
+  section: 非洲·本土企业与机械化
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L138 机械化对手艺人机会
+  merged_into: ''
+  card: mechanization-artisan-opportunities
+  admission:
+    assertion: L138 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10032
+  surface: 法属北非殖民
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 152
+  section: 非洲·法属北非
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L152 法属北非殖民
+  merged_into: ''
+  card: french-north-africa-colonial
+  admission:
+    assertion: L152 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10033
+  surface: 法国手工艺政策
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 154
+  section: 非洲·法属北非
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L154 法国手工艺政策
+  merged_into: ''
+  card: french-craft-policy
+  admission:
+    assertion: L154 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10034
+  surface: 查尔斯·杰拉德
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 156
+  section: 非洲·法属北非
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L156 查尔斯·杰拉德
+  merged_into: ''
+  card: charles-jonnart
+  admission:
+    assertion: L156 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10035
+  surface: 马里乌斯·瓦尚
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 156
+  section: 非洲·法属北非
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L156 马里乌斯·瓦尚
+  merged_into: ''
+  card: marius-vachon
+  admission:
+    assertion: L156 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10036
+  surface: 亚森·亚历山大
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 158
+  section: 非洲·法属北非
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L158 亚森·亚历山大
+  merged_into: ''
+  card: arsene-alexandre
+  admission:
+    assertion: L158 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10037
+  surface: 图案册与传统配方
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 160
+  section: 非洲·法属北非
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L160 图案册与传统配方
+  merged_into: ''
+  card: pattern-books
+  admission:
+    assertion: L160 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10038
+  surface: 本土艺术办公室
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 160
+  section: 非洲·法属北非
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L160 本土艺术办公室
+  merged_into: ''
+  card: native-art-office
+  admission:
+    assertion: L160 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10039
+  surface: 阿尔及利亚职业手工艺学校
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 162
+  section: 非洲·法属北非
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L162 阿尔及利亚职业手工艺学校
+  merged_into: ''
+  card: vocational-craft-schools-algeria
+  admission:
+    assertion: L162 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10040
+  surface: 突尼斯妇女职业学校
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 164
+  section: 非洲·法属北非
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L164 突尼斯妇女职业学校
+  merged_into: ''
+  card: tunisia-craft-schools
+  admission:
+    assertion: L164 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10041
+  surface: 路易斯-赫伯特·利奥泰
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 166
+  section: 非洲·法属北非
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L166 路易斯-赫伯特·利奥泰
+  merged_into: ''
+  card: lyautey-morocco
+  admission:
+    assertion: L166 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10042
+  surface: 1915卡萨布兰卡展会
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 168
+  section: 非洲·法属北非
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L168 1915卡萨布兰卡展会
+  merged_into: ''
+  card: casablanca-fair-1915
+  admission:
+    assertion: L168 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10043
+  surface: 拉巴特与菲斯办事处
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 170
+  section: 非洲·法属北非
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L170 拉巴特与菲斯办事处
+  merged_into: ''
+  card: rabat-fez-offices
+  admission:
+    assertion: L170 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10044
+  surface: 摩洛哥地毯目录
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 172
+  section: 非洲·法属北非
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L172 摩洛哥地毯目录
+  merged_into: ''
+  card: moroccan-carpet-catalog
+  admission:
+    assertion: L172 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10045
+  surface: 摩洛哥本土工艺工业办事处
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 174
+  section: 非洲·法属北非
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L174 摩洛哥本土工艺工业办事处
+  merged_into: ''
+  card: native-craft-industry-office-morocco
+  admission:
+    assertion: L174 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10046
+  surface: 卡萨布兰卡美术学院
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 176
+  section: 非洲·法属北非
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L176 卡萨布兰卡美术学院
+  merged_into: ''
+  card: casablanca-school-fine-arts
+  admission:
+    assertion: L176 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10047
+  surface: 1930年摩洛哥职业学校
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 178
+  section: 非洲·法属北非
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L178 1930年摩洛哥职业学校
+  merged_into: ''
+  card: morocco-vocational-schools-1930
+  admission:
+    assertion: L178 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10048
+  surface: 摩洛哥手工业困境
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 180
+  section: 非洲·法属北非
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L180 摩洛哥手工业困境
+  merged_into: ''
+  card: moroccan-craft-decline-1929
+  admission:
+    assertion: L180 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10049
+  surface: 手工业转向与战时需求
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 182
+  section: 非洲·法属北非
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L182 手工业转向与战时需求
+  merged_into: ''
+  card: craft-reorientation-wwii
+  admission:
+    assertion: L182 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10050
+  surface: 法国手工艺出口目标
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 184
+  section: 非洲·法属北非
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L184 法国手工艺出口目标
+  merged_into: ''
+  card: french-craft-export-goal
+  admission:
+    assertion: L184 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10051
+  surface: 意大利殖民扩张
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 188
+  section: 非洲·意属北非
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L188 意大利殖民扩张
+  merged_into: ''
+  card: italian-colonial-expansion
+  admission:
+    assertion: L188 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10052
+  surface: 意大利移民定居
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 188
+  section: 非洲·意属北非
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L188 意大利移民定居
+  merged_into: ''
+  card: italian-settlers
+  admission:
+    assertion: L188 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10053
+  surface: 殖民建筑装饰艺术
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 190
+  section: 非洲·意属北非
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L190 殖民建筑装饰艺术
+  merged_into: ''
+  card: colonial-architecture-art-deco
+  admission:
+    assertion: L190 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10054
+  surface: 的黎波里贸易展览会
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 196
+  section: 非洲·意属北非
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L196 的黎波里贸易展览会
+  merged_into: ''
+  card: tripoli-trade-fair
+  admission:
+    assertion: L196 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10055
+  surface: 首届展会布局
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 198
+  section: 非洲·意属北非
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L198 首届展会布局
+  merged_into: ''
+  card: first-tripoli-fair-layout
+  admission:
+    assertion: L198 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10056
+  surface: 本土应用艺术政府办公室
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 200
+  section: 非洲·意属北非
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L200 本土应用艺术政府办公室
+  merged_into: ''
+  card: native-applied-arts-office
+  admission:
+    assertion: L200 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10057
+  surface: 1936利比亚艺术馆
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 211
+  section: 非洲·意属北非
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L211 1936利比亚艺术馆
+  merged_into: ''
+  card: libya-art-pavilion-1936
+  admission:
+    assertion: L211 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10058
+  surface: 意大利手工艺政策
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 209
+  section: 非洲·意属北非
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L209 意大利手工艺政策
+  merged_into: ''
+  card: italian-craft-policy
+  admission:
+    assertion: L209 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10059
+  surface: 巴多利奥手工艺研究
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 213
+  section: 非洲·意属北非
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L213 巴多利奥手工艺研究
+  merged_into: ''
+  card: badoglio-craft-study
+  admission:
+    assertion: L213 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10060
+  surface: 穆斯林本土艺术和手工艺学校
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 215
+  section: 非洲·意属北非
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L215 穆斯林本土艺术和手工艺学校
+  merged_into: ''
+  card: muslim-indigenous-crafts-school
+  admission:
+    assertion: L215 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10061
+  surface: 法西斯社团主义工艺
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 217
+  section: 非洲·意属北非
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L217 法西斯社团主义工艺
+  merged_into: ''
+  card: fascist-corporatist-craft
+  admission:
+    assertion: L217 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10062
+  surface: 手工艺作为文化象征
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 219
+  section: 非洲·意属北非
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L219 手工艺作为文化象征
+  merged_into: ''
+  card: craft-as-cultural-symbol
+  admission:
+    assertion: L219 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10063
+  surface: 卡洛·恩里科·拉瓦
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 221
+  section: 非洲·意属北非
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L221 卡洛·恩里科·拉瓦
+  merged_into: ''
+  card: carlo-enrico-rava
+  admission:
+    assertion: L221 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10064
+  surface: 1940米兰三年展殖民地设计
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 223
+  section: 非洲·意属北非
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L223 1940米兰三年展殖民地设计
+  merged_into: ''
+  card: milan-triennale-1940
+  admission:
+    assertion: L223 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10065
+  surface: 游牧生活家具
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 225
+  section: 非洲·意属北非
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L225 游牧生活家具
+  merged_into: ''
+  card: nomadism-furniture
+  admission:
+    assertion: L225 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10066
+  surface: 材料实验
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 225
+  section: 非洲·意属北非
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L225 材料实验
+  merged_into: ''
+  card: material-experiments
+  admission:
+    assertion: L225 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10067
+  surface: 拉瓦的手工艺复兴立场
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 227
+  section: 非洲·意属北非
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L227 拉瓦的手工艺复兴立场
+  merged_into: ''
+  card: rava-craft-revival-stance
+  admission:
+    assertion: L227 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10068
+  surface: 南非制造业文化
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 231
+  section: 非洲·南非背景
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L231 南非制造业文化
+  merged_into: ''
+  card: south-africa-manufacturing-culture
+  admission:
+    assertion: L231 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10069
+  surface: 南非原住民国民大会
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 231
+  section: 非洲·南非背景
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L231 南非原住民国民大会
+  merged_into: ''
+  card: sannc-1912
+  admission:
+    assertion: L231 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10070
+  surface: 约翰·杜比
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 233
+  section: 非洲·南非背景
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L233 约翰·杜比
+  merged_into: ''
+  card: john-dube
+  admission:
+    assertion: L233 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10071
+  surface: 欧兰芝研究所课程
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 235
+  section: 非洲·南非背景
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L235 欧兰芝研究所课程
+  merged_into: ''
+  card: ohlange-curriculum
+  admission:
+    assertion: L235 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10072
+  surface: 祖鲁传统工艺
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 237
+  section: 非洲·南非背景
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L237 祖鲁传统工艺
+  merged_into: ''
+  card: zulu-traditional-crafts
+  admission:
+    assertion: L237 给出 5 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10073
+  surface: 本土培训学校
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 239
+  section: 非洲·南非背景
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L239 本土培训学校
+  merged_into: ''
+  card: native-training-schools
+  admission:
+    assertion: L239 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10074
+  surface: 1926年有色人种障碍法
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 239
+  section: 非洲·南非背景
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L239 1926年有色人种障碍法
+  merged_into: ''
+  card: color-bar-act-1926
+  admission:
+    assertion: L239 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10075
+  surface: 南非白人消费阶层
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 241
+  section: 非洲·南非背景
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L241 南非白人消费阶层
+  merged_into: ''
+  card: south-africa-consumer-class
+  admission:
+    assertion: L241 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10076
+  surface: 牛拉车与大迁徙
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 241
+  section: 非洲·南非背景
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L241 牛拉车与大迁徙
+  merged_into: ''
+  card: ox-wagon-great-trek
+  admission:
+    assertion: L241 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10077
+  surface: 开普家具风格
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 250
+  section: 非洲·南非背景
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L250 开普家具风格
+  merged_into: ''
+  card: cape-furniture-style
+  admission:
+    assertion: L250 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10078
+  surface: 开普金属器皿
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 252
+  section: 非洲·南非背景
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L252 开普金属器皿
+  merged_into: ''
+  card: cape-metalware
+  admission:
+    assertion: L252 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10079
+  surface: 1902年后开普家具变化
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 254
+  section: 非洲·南非背景
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L254 1902年后开普家具变化
+  merged_into: ''
+  card: cape-furniture-1902-change
+  admission:
+    assertion: L254 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10080
+  surface: 开普乡村家具
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 256
+  section: 非洲·南非背景
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L256 开普乡村家具
+  merged_into: ''
+  card: cape-cottage-furniture
+  admission:
+    assertion: L256 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10081
+  surface: 海曼·奥斯波瓦特
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 258
+  section: 非洲·南非现代设计
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L258 海曼·奥斯波瓦特
+  merged_into: ''
+  card: hyman-ospovat
+  admission:
+    assertion: L258 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10082
+  surface: 杜洛斯公司
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 258
+  section: 非洲·南非现代设计
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L258 杜洛斯公司
+  merged_into: ''
+  card: duros-company
+  admission:
+    assertion: L258 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10083
+  surface: 德兰士瓦陶瓷工作室
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 258
+  section: 非洲·南非现代设计
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L258 德兰士瓦陶瓷工作室
+  merged_into: ''
+  card: transvaal-pottery-studio
+  admission:
+    assertion: L258 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10084
+  surface: 迪波提·巴贾特
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 258
+  section: 非洲·南非现代设计
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L258 迪波提·巴贾特
+  merged_into: ''
+  card: dipti-bhagat
+  admission:
+    assertion: L258 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10085
+  surface: 约翰内斯堡现代化
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 264
+  section: 非洲·南非现代设计
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L264 约翰内斯堡现代化
+  merged_into: ''
+  card: johannesburg-modernity
+  admission:
+    assertion: L264 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10086
+  surface: 1936年帝国展览
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 264
+  section: 非洲·南非现代设计
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L264 1936年帝国展览
+  merged_into: ''
+  card: empire-exhibition-1936
+  admission:
+    assertion: L264 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10087
+  surface: 灯塔
+  type: building
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 266
+  section: 非洲·南非现代设计
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L266 灯塔
+  merged_into: ''
+  card: tower-of-light
+  admission:
+    assertion: L266 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: building 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10088
+  surface: 詹尼弗·罗宾逊
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 268
+  section: 非洲·南非现代设计
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L268 詹尼弗·罗宾逊
+  merged_into: ''
+  card: jennifer-robinson-exhibition
+  admission:
+    assertion: L268 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10089
+  surface: 展览的种族特权
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 270
+  section: 非洲·南非现代设计
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L270 展览的种族特权
+  merged_into: ''
+  card: exhibition-racial-privilege
+  admission:
+    assertion: L270 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10090
+  surface: 南罗得西亚经济
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 278
+  section: 非洲·南非现代设计
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L278 南罗得西亚经济
+  merged_into: ''
+  card: southern-rhodesia-economy
+  admission:
+    assertion: L278 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10091
+  surface: 南罗得西亚工业化与国有化
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 280
+  section: 非洲·南非现代设计
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L280 南罗得西亚工业化与国有化
+  merged_into: ''
+  card: southern-rhodesia-nationalization
+  admission:
+    assertion: L280 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10092
+  surface: 涉非欧洲平面设计三形式
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 282
+  section: 非洲·南非现代设计
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L282 涉非欧洲平面设计三形式
+  merged_into: ''
+  card: african-graphic-design-forms
+  admission:
+    assertion: L282 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10093
+  surface: 非洲人形象表达
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 284
+  section: 非洲·南非现代设计
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L284 非洲人形象表达
+  merged_into: ''
+  card: african-image-representation
+  admission:
+    assertion: L284 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10094
+  surface: 非洲读写与语言
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 288
+  section: 非洲·文字与出版起步
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L288 非洲读写与语言
+  merged_into: ''
+  card: african-literacy-languages
+  admission:
+    assertion: L288 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10095
+  surface: 传教出版社
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 294
+  section: 非洲·文字与出版起步
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L294 传教出版社
+  merged_into: ''
+  card: missionary-presses
+  admission:
+    assertion: L294 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10096
+  surface: 塞拉利昂公司印刷机
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 294
+  section: 非洲·文字与出版起步
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L294 塞拉利昂公司印刷机
+  merged_into: ''
+  card: sierra-leone-company-press
+  admission:
+    assertion: L294 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10097
+  surface: 葡萄牙官方出版社法令
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 296
+  section: 非洲·文字与出版起步
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L296 葡萄牙官方出版社法令
+  merged_into: ''
+  card: portuguese-official-press-1836
+  admission:
+    assertion: L296 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10098
+  surface: 法语殖民推行
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 298
+  section: 非洲·文字与出版起步
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L298 法语殖民推行
+  merged_into: ''
+  card: french-language-colonial
+  admission:
+    assertion: L298 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10099
+  surface: 阿哈马杜·迪亚涅
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 298
+  section: 非洲·文字与出版起步
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L298 阿哈马杜·迪亚涅
+  merged_into: ''
+  card: ahmadou-diagne
+  admission:
+    assertion: L298 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10100
+  surface: 南非传教出版
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 300
+  section: 非洲·文字与出版起步
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L300 南非传教出版
+  merged_into: ''
+  card: southern-africa-mission-presses
+  admission:
+    assertion: L300 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10101
+  surface: 两大传教出版中心
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 302
+  section: 非洲·文字与出版起步
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L302 两大传教出版中心
+  merged_into: ''
+  card: two-mission-press-centers
+  admission:
+    assertion: L302 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10102
+  surface: 《沙卡》
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 302
+  section: 非洲·文字与出版起步
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L302 《沙卡》
+  merged_into: ''
+  card: chaka
+  admission:
+    assertion: L302 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10103
+  surface: 塞缪尔·克罗塞
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 304
+  section: 非洲·文字与出版起步
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L304 塞缪尔·克罗塞
+  merged_into: ''
+  card: samuel-crowther
+  admission:
+    assertion: L304 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10104
+  surface: Iwe Irohim 杂志
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 304
+  section: 非洲·文字与出版起步
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L304 Iwe Irohim 杂志
+  merged_into: ''
+  card: iwe-irohim
+  admission:
+    assertion: L304 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10105
+  surface: 埃塞俄比亚政府出版社
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 306
+  section: 非洲·文字与出版起步
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L306 埃塞俄比亚政府出版社
+  merged_into: ''
+  card: ethiopia-government-press-1911
+  admission:
+    assertion: L306 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10106
+  surface: 光与和平出版社
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 308
+  section: 非洲·文字与出版起步
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L308 光与和平出版社
+  merged_into: ''
+  card: berhanena-salam-press
+  admission:
+    assertion: L308 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10107
+  surface: 战前非洲印刷设计
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 310
+  section: 非洲·文字与出版起步
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L310 战前非洲印刷设计
+  merged_into: ''
+  card: prewar-african-print-design
+  admission:
+    assertion: L310 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10108
+  surface: 非洲音节文字
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 312
+  section: 非洲·文字与出版起步
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L312 非洲音节文字
+  merged_into: ''
+  card: african-syllabaries
+  admission:
+    assertion: L312 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10109
+  surface: 巴姆穆文字
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 314
+  section: 非洲·文字与出版起步
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L314 巴姆穆文字
+  merged_into: ''
+  card: bamum-script-njoya
+  admission:
+    assertion: L314 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10110
+  surface: 传教士报纸出版
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 320
+  section: 非洲·报纸和杂志
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L320 传教士报纸出版
+  merged_into: ''
+  card: missionary-newspaper-publishing
+  admission:
+    assertion: L320 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10111
+  surface: 《新闻发布者》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 322
+  section: 非洲·报纸和杂志
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L322 《新闻发布者》
+  merged_into: ''
+  card: umshumayeli-wendaba
+  admission:
+    assertion: L322 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10112
+  surface: 约翰·坦恩格·伽巴乌
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 322
+  section: 非洲·报纸和杂志
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L322 约翰·坦恩格·伽巴乌
+  merged_into: ''
+  card: john-tengo-jabavu
+  admission:
+    assertion: L322 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10113
+  surface: 所罗门·普拉特耶
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 324
+  section: 非洲·报纸和杂志
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L324 所罗门·普拉特耶
+  merged_into: ''
+  card: solomon-plaatje
+  admission:
+    assertion: L324 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10114
+  surface: 贝专纳印刷厂
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 326
+  section: 非洲·报纸和杂志
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L326 贝专纳印刷厂
+  merged_into: ''
+  card: bechuana-printing-works
+  admission:
+    assertion: L326 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10115
+  surface: 《贝专纳人之友》与《人民之友》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 326
+  section: 非洲·报纸和杂志
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L326 《贝专纳人之友》与《人民之友》
+  merged_into: ''
+  card: tsala-ea-becoana-and-batho
+  admission:
+    assertion: L326 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10116
+  surface: 约翰·朗格里巴拉勒·杜博
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 328
+  section: 非洲·报纸和杂志
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L328 约翰·朗格里巴拉勒·杜博
+  merged_into: ''
+  card: john-langalibalele-dube
+  admission:
+    assertion: L328 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10117
+  surface: 早期黑人报刊的生存限制
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 328
+  section: 非洲·报纸和杂志
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L328 早期黑人报刊的生存限制
+  merged_into: ''
+  card: early-black-press-constraints
+  admission:
+    assertion: L328 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10118
+  surface: 《班图世界》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 330
+  section: 非洲·报纸和杂志
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L330 《班图世界》
+  merged_into: ''
+  card: bantu-world
+  admission:
+    assertion: L330 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10119
+  surface: 伯特伦·佩弗
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 330
+  section: 非洲·报纸和杂志
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L330 伯特伦·佩弗
+  merged_into: ''
+  card: bertram-paver
+  admission:
+    assertion: L330 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10120
+  surface: 阿尔戈斯印刷公司
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 330
+  section: 非洲·报纸和杂志
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L330 阿尔戈斯印刷公司
+  merged_into: ''
+  card: argus-printing-company
+  admission:
+    assertion: L330 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10121
+  surface: 《班图世界》的视觉与内容扩展
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 332
+  section: 非洲·报纸和杂志
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L332 《班图世界》的视觉与内容扩展
+  merged_into: ''
+  card: bantu-world-visual-culture
+  admission:
+    assertion: L332 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10122
+  surface: 《工人先驱》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 334
+  section: 非洲·报纸和杂志
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L334 《工人先驱》
+  merged_into: ''
+  card: workers-herald
+  admission:
+    assertion: L334 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10123
+  surface: 工商业工会
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 334
+  section: 非洲·报纸和杂志
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L334 工商业工会
+  merged_into: ''
+  card: industrial-and-commercial-workers-union
+  admission:
+    assertion: L334 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10124
+  surface: 南非白人报刊与采矿业
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 336
+  section: 非洲·报纸和杂志
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L336 南非白人报刊与采矿业
+  merged_into: ''
+  card: white-south-african-press
+  admission:
+    assertion: L336 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10125
+  surface: Umlindi we Nyanga
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 338
+  section: 非洲·报纸和杂志
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L338 Umlindi we Nyanga
+  merged_into: ''
+  card: umlindi-we-nyanga
+  admission:
+    assertion: L338 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10126
+  surface: 1930年代图片新闻试验
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 338
+  section: 非洲·报纸和杂志
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L338 1930年代图片新闻试验
+  merged_into: ''
+  card: photo-news-experiments
+  admission:
+    assertion: L338 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10127
+  surface: 东非与西非黑人报业机会
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 340
+  section: 非洲·报纸和杂志
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L340 东非与西非黑人报业机会
+  merged_into: ''
+  card: black-newspaper-entrepreneurship-east-west-africa
+  admission:
+    assertion: L340 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10128
+  surface: 泛非洲报刊思想影响
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 340
+  section: 非洲·报纸和杂志
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L340 泛非洲报刊思想影响
+  merged_into: ''
+  card: pan-african-press-influences
+  admission:
+    assertion: L340 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10129
+  surface: 约瑟夫·卡斯李-福德
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 340
+  section: 非洲·报纸和杂志
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L340 约瑟夫·卡斯李-福德
+  merged_into: ''
+  card: joseph-casely-hayford
+  admission:
+    assertion: L340 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10130
+  surface: 塞拉利昂报刊群
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 340
+  section: 非洲·报纸和杂志
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L340 塞拉利昂报刊群
+  merged_into: ''
+  card: sierra-leone-press-landscape
+  admission:
+    assertion: L340 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10131
+  surface: 尼日利亚报刊1880—1937
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 340
+  section: 非洲·报纸和杂志
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L340 尼日利亚报刊1880—1937
+  merged_into: ''
+  card: nigerian-press-1880-1937
+  admission:
+    assertion: L340 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10132
+  surface: 纳姆迪·阿兹珂瓦
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 340
+  section: 非洲·报纸和杂志
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L340 纳姆迪·阿兹珂瓦
+  merged_into: ''
+  card: nnamdi-azikiwe
+  admission:
+    assertion: L340 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10133
+  surface: 欧洲人所有的东非报刊
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 340
+  section: 非洲·报纸和杂志
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L340 欧洲人所有的东非报刊
+  merged_into: ''
+  card: european-owned-east-african-press
+  admission:
+    assertion: L340 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10134
+  surface: 黑人报刊的广告业务
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 352
+  section: 非洲·广告标志与包装
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L352 黑人报刊的广告业务
+  merged_into: ''
+  card: black-press-advertising
+  admission:
+    assertion: L352 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10135
+  surface: 南非广告视觉转向
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 350
+  section: 非洲·广告标志与包装
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L350 南非广告视觉转向
+  merged_into: ''
+  card: south-african-ad-visual-shift
+  admission:
+    assertion: L350 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10136
+  surface: 外来广告文案与插图
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 354
+  section: 非洲·广告标志与包装
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L354 外来广告文案与插图
+  merged_into: ''
+  card: imported-advertising-illustration
+  admission:
+    assertion: L354 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10137
+  surface: 非洲徽章式商标
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 356
+  section: 非洲·广告标志与包装
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L356 非洲徽章式商标
+  merged_into: ''
+  card: african-emblem-trademarks
+  admission:
+    assertion: L356 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10138
+  surface: 基佐国王多孔罐徽章
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 356
+  section: 非洲·广告标志与包装
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L356 基佐国王多孔罐徽章
+  merged_into: ''
+  card: gezo-perforated-pot-emblem
+  admission:
+    assertion: L356 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10139
+  surface: 约翰·沃克登拉各斯商店
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 356
+  section: 非洲·广告标志与包装
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L356 约翰·沃克登拉各斯商店
+  merged_into: ''
+  card: john-walkden-lagos-store
+  admission:
+    assertion: L356 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10140
+  surface: 公司标志中的非洲符号
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 358
+  section: 非洲·广告标志与包装
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L358 公司标志中的非洲符号
+  merged_into: ''
+  card: company-african-symbols
+  admission:
+    assertion: L358 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10141
+  surface: 出口棉布标签
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 360
+  section: 非洲·广告标志与包装
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L360 出口棉布标签
+  merged_into: ''
+  card: export-fabric-labels
+  admission:
+    assertion: L360 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10142
+  surface: 查卡面料标签
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 362
+  section: 非洲·广告标志与包装
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L362 查卡面料标签
+  merged_into: ''
+  card: chaka-fabric-label
+  admission:
+    assertion: L362 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C10143
+  surface: umfaan 与蓝色幻想标签
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 362
+  section: 非洲·广告标志与包装
+  status: build
+  reason: 人工精读补录：1.4.0 第 33 章，L362 umfaan 与蓝色幻想标签
+  merged_into: ''
+  card: umfaan-and-fancy-blue-labels
+  admission:
+    assertion: L362 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡

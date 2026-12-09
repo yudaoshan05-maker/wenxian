@@ -1,0 +1,156 @@
+# -*- coding: utf-8 -*-
+"""ch33 第 7 批：法属北非手工艺政策（L152—L184）。"""
+import _chapter_util as U
+U.CHAPTER = "ch33"
+U.CHAPTER_ZH = "非洲（1900—1945）"
+U.VERSION = "1.4.0"
+from _chapter_util import card
+
+PS = "非洲·法属北非"
+
+ITEMS = [
+    card("C10032", "french-north-africa-colonial", "concept", "法属北非殖民", "French North Africa", "L152",
+         "法占阿尔及利亚突尼斯摩洛哥，试图使殖民地与法国价值观一致。",
+         "France occupied Algeria, Tunisia and Morocco, imposing French values.",
+         [("thesis", "L152", "1830年，法国占领阿尔及利亚，随后占领突尼斯。突尼斯于1881年成为法国保护国，摩洛哥1912年成为法国保护国。"),
+          ("critique", "L152", "与英国不同，英国促成了其殖民地相当自主的政策，法国试图使其殖民地与法国的价值观相一致，在殖民帝国的社会等级结构中设定它们的地位。")],
+         section=PS),
+
+    card("C10033", "french-craft-policy", "concept", "法国手工艺政策", "French craft policy", "L154",
+         "法国殖民管理者重视手工艺，争夺自主行会并整合进法国利益项目。",
+         "French administrators valued crafts and folded guilds into French-led projects.",
+         [("thesis", "L154", "英国没有给予东非和西非殖民地手工业发展以较高的优先权，但是法国殖民地管理者重视手工业生产，尽管他们致力于从当地自主的行会系统中进行争夺，进而将其整合到明确由法国利益指导的经营和生产项目中。")],
+         section=PS),
+
+    card("C10034", "charles-jonnart", "person", "查尔斯·杰拉德", "Charles-Celéstin Jonnart", "L156",
+         "1900阿尔及利亚总督，制工艺工业计划保护本土传统，委托手工艺调查。",
+         "Governor of Algeria who commissioned surveys of native arts.",
+         [("active_period", "L156", "1900年，查尔斯-塞勒斯汀·杰拉德（Charles-Celéstin Jonnart）在阿尔及利亚担任总督。"),
+          ("contribution_scope", "L156", "他制定了一个工艺工业计划，以此说明他关注保护阿尔及利亚的本土传统。"),
+          ("contribution_scope", "L156", "杰拉德到任后不久，委托装饰艺术改革专家马里乌斯·瓦尚（Marius Vachon, 1850—1928）对阿尔及利亚的艺术产业进行调查。")],
+         section=PS),
+
+    card("C10035", "marius-vachon", "person", "马里乌斯·瓦尚", "Marius Vachon", "L156",
+         "装饰艺术改革专家，积极评估阿尔及利亚手工业，反击其将消亡的预测。",
+         "An arts reformer who gave a positive assessment of Algerian crafts.",
+         [("birth_death", "L156", "马里乌斯·瓦尚（Marius Vachon, 1850—1928）"),
+          ("contribution_scope", "L156", "瓦尚给出了一个积极的评估，以此反击那些认为当地手工业即将消亡的预测，这种预测认为当地手工业产品难以抵挡机械化和国外产品的竞争，如来自德国的假冒金属制品和从突尼斯与摩洛哥偷运到阿尔及利亚的违禁地毯。")],
+         section=PS),
+
+    card("C10036", "arsene-alexandre", "person", "亚森·亚历山大", "Arsène Alexandre", "L158",
+         "巴黎艺术评论家，强调加强本土手工艺，认传统学徒制低于学院教学，改作坊为学校。",
+         "A Paris critic who reworked native apprenticeship into French-method schools.",
+         [("contribution_scope", "L158", "亚森·亚历山大（Arsène Alexandre, 1859—1937）是一位杰出的巴黎艺术评论家，他强调加强当地手工艺品的重要性。"),
+          ("critique", "L158", "但是亚历山大（Arsène Alexandre）认为传统学徒制比学院绘画教学的效率低。"),
+          ("result", "L158", "他对此进行了尝试，将设置在阿拉伯麦地那市进行本土学徒制培训的作坊，重新安置到使用法国教学方法进行教学的学校里。")],
+         section=PS),
+
+    card("C10037", "pattern-books", "concept", "图案册与传统配方", "Pattern books and recipes", "L160",
+         "杰拉德赞助收集地毯刺绣图案与染色配方，分发工作坊学校作新创作基础。",
+         "Jonnart sponsored collecting patterns and dye recipes for workshop schools.",
+         [("thesis", "L160", "杰拉德（Jonnart）赞助一个团队收集地毯和刺绣的图案书籍，以及纺织染料的传统配方。"),
+          ("result", "L160", "其目的是将它们分发给众多工作坊学校中的年轻学生，在这里，这些资料被作为进行新创作的基础。")],
+         section=PS),
+
+    card("C10038", "native-art-office", "institution", "本土艺术办公室", "Office of Native Arts", "L160",
+         "1908杰拉德成立，里卡德经营陈列室，如实展示阿尔及利亚传统工艺供工作坊临摹。",
+         "A 1908 office displaying Algerian crafts as models for workshops.",
+         [("active_period", "L160", "1908年，杰拉德（Jonnart）成立了本土艺术办公室，聘请普洛斯珀·里卡德（Prosper Ricard, 1874—1952）经营本土艺术办公室的陈列室，里卡德是北非建筑和装饰艺术方面的专家。"),
+          ("collections", "L160", "陈列室的任务是用照片或者绘画形式如实展示阿尔及利亚的传统工艺，尤其是建筑的细部与高品质的手工制品。"),
+          ("result", "L160", "这些资料随后会分发给各工作坊，那里的学生被指导根据展示的模型来创作装饰艺术。")],
+         section=PS),
+
+    card("C10039", "vocational-craft-schools-algeria", "institution", "阿尔及利亚职业手工艺学校", "Vocational craft schools in Algeria", "L162",
+         "杰拉德创校让学生学徒工匠共作，1924年Oeuvre d'Artisinat助工匠成个体经营者。",
+         "Schools where students worked with artisans, plus a 1924 artisan scheme.",
+         [("active_period", "L162", "杰拉德（Jonnart）还创建了职业手工艺学校，学生、学徒与技艺精湛的工匠们一起工作。"),
+          ("active_period", "L162", "1924年，政府发起了“the Oeuvre d'Artisinat”项目，帮助阿尔及利亚各地的本土工匠成为个体经营者。")],
+         section=PS),
+
+    card("C10040", "tunisia-craft-schools", "concept", "突尼斯妇女职业学校", "Tunisian women's vocational schools", "L164",
+         "突尼斯仿阿尔及利亚建妇女学校恢复刺绣，1914艺术与手工艺学院，1929设基金。",
+         "Tunisia copied Algeria with girls' schools and a 1914 crafts institute.",
+         [("thesis", "L164", "突尼斯的法国官员模仿阿尔及利亚的做法，也创建了许多妇女职业学校。"),
+          ("context", "L164", "早期的学校恢复了当地正濒临消亡的传统刺绣技艺。"),
+          ("result", "L164", "1914年，政府成立了艺术与手工艺学院，目的是实现手工业行业的现代化，并于1929年创立了一个基金，在财政上资助当地的手工业合作社。")],
+         section=PS),
+
+    card("C10041", "lyautey-morocco", "person", "路易斯-赫伯特·利奥泰", "Louis-Hubert Lyautey", "L166",
+         "1912—1925摩洛哥总督，仿杰拉德保护本土工艺并融入法国生产系统出口。",
+         "Morocco's resident-general who protected crafts and tied them to French export.",
+         [("active_period", "L166", "1912年到1925年在职的摩洛哥总督路易斯-赫伯特·利奥泰（Louis-Hubert Lyautey），将杰拉德（Jonnart）在阿尔及利亚保护装饰艺术的尝试（编纂整理图集或模型，供学生临摹）作为一个范本进行模仿。"),
+          ("contribution_scope", "L166", "和杰拉德（Jonnart）类似，他支持并保护本土传统工艺。"),
+          ("contribution_scope", "L166", "因此，利奥泰（Lyautey）支持保护摩洛哥手工技艺，但试图将它们融入法国的生产系统，这将确保有稳定的货源在国外销售。")],
+         section=PS),
+
+    card("C10042", "casablanca-fair-1915", "event", "1915卡萨布兰卡展会", "Casablanca Franco-Moroccan Fair", "L168",
+         "利奥泰办展展示地毯镶嵌木家具银饰与儿童绘画，分区独立展馆。",
+         "A 1915 fair displaying Moroccan crafts in regional pavilions.",
+         [("date", "L168", "利奥泰（Lyautey）于1915年举办了卡萨布兰卡法国-摩洛哥展览会（the Casablanca Franco-Moroccan Fair）。"),
+          ("context", "L168", "展览会在不同地区的独立展馆中展示了当地出产的产品。展示的手工艺品包括地毯与毯子、镶嵌木头、雕刻和绘有图案的木家具以及银首饰。"),
+          ("result", "L168", "摩洛哥儿童的绘画展览使法国当局相信，他们可以开办学校培养年轻一代成为高级手工艺人。")],
+         section=PS),
+
+    card("C10043", "rabat-fez-offices", "institution", "拉巴特与菲斯办事处", "Rabat and Fez offices", "L170",
+         "法国设办事处提升本地手工制品质量，建博物馆展示复制品，设国家工作坊。",
+         "Offices and museums to improve and display Moroccan crafts.",
+         [("active_period", "L170", "为了开发针对国外市场的产品，法国政府在拉巴特（Rabat）和菲斯（Fez）设立了办事处，以提升种类丰富的本地手工制品的质量。"),
+          ("collections", "L170", "在普洛斯珀·里卡德（Prosper Ricard）的指导下，在几个城市建立了博物馆，展示传统物品的复制品。"),
+          ("context", "L170", "政府巡视员委托最优秀的手工艺人来工作，并成立了为专家级手工艺人提供薪水和材料的国家工作坊。"),
+          ("result", "L170", "这一策略的效果显著，使得地毯在巴黎的几个展览中深受喜爱。")],
+         section=PS),
+
+    card("C10044", "moroccan-carpet-catalog", "work", "摩洛哥地毯目录", "Moroccan carpet catalogue", "L172",
+         "里卡德编撰四卷本地毯目录1923—1934出版，重组销售但边缘化古怪设计。",
+         "A four-volume carpet catalogue that standardized designs for export.",
+         [("creator", "L172", "普洛斯珀·里卡德（Prosper Ricard）指导摩洛哥地毯的大型产品目录的编撰，并在1923年和1934年之间以一套四卷本的形式出版。"),
+          ("context", "L172", "罗杰·本杰明（Roger Benjamin）指出，这些图书旨在在法国殖民地工业政策限制范围内，促进高品质地毯的生产。"),
+          ("critique", "L172", "本杰明进一步陈述道，地毯行业的重组促进了销售，但边缘化了大量非常规的古怪的设计，此类产品因无法获得官方许可而失去出口资格。")],
+         section=PS),
+
+    card("C10045", "native-craft-industry-office-morocco", "institution", "摩洛哥本土工艺工业办事处", "Native Craft Industry Office in Morocco", "L174",
+         "1918利奥泰设办事处统管工艺品外销，里卡德团队鼓励复制最商业化范本。",
+         "A 1918 office centralizing craft exports and urging commercial copies.",
+         [("active_period", "L174", "1918年，正如哈米德·伊尔布（Hamid Irbouh）所写到的，利奥泰（Lyautey）建立了一个本土工艺工业办事处，其目的是集中管理所有与生产摩洛哥工艺品在国外销售的相关活动。"),
+          ("contribution_scope", "L174", "里卡德（Ricard）和助手团队前往整个摩洛哥，鼓励工匠们参与产业革新，敦促他们复制被认为最适合商业化的范本。"),
+          ("result", "L174", "本土工艺办公室还创建了工作坊，并在当地画廊展出他们的成果。")],
+         section=PS),
+
+    card("C10046", "casablanca-school-fine-arts", "institution", "卡萨布兰卡美术学院", "Casablanca School of Fine Arts", "L176",
+         "20年代初创，培训摩洛哥毕业生应用艺术，摩洛哥人学工艺为法国建筑师助手。",
+         "A school training Moroccan graduates in applied arts for French architects.",
+         [("active_period", "L176", "在20世纪20年代初，法国政府创建了卡萨布兰卡美术学院（Casablanca School of Fine Arts），培训摩洛哥高中毕业生成为应用艺术方面的职业人才。"),
+          ("context", "L176", "当时正在为法国等欧洲移民建造新城镇的建筑需求，决定了卡萨布兰卡美术学院所开设的课程。"),
+          ("result", "L176", "当欧洲学生学习美术准备参加在巴黎的艺术学院的考试时，摩洛哥人被引导学习工艺课程，训练木工、金属冶金和石工技艺。他们被培训成为法国建筑师的绘图助手以及建筑模型师。")],
+         section=PS),
+
+    card("C10047", "morocco-vocational-schools-1930", "concept", "1930年摩洛哥职业学校", "Moroccan vocational schools by 1930", "L178",
+         "1930年14所职校，10所重金属木工，办学为体面生活防反叛，反对理论教育。",
+         "By 1930 fourteen schools emphasized metalwork and carpentry.",
+         [("date", "L178", "到 1930 年，法国在摩洛哥建立了 14 所职业学校。"),
+          ("context", "L178", "其中有 10 所学校强调金属加工和木工，这两者都与欧洲工业有直接关系。另外 4 所学校坐落在主要的工艺中心地区，注重橱柜制造、皮制品（为游客制造皮革制品）和陶瓷领域。"),
+          ("critique", "L178", "正如一位评论家所指出的，其办学目的是让学生获得体面的生活，这将确保他们不会成为不满分子或反叛者。摩洛哥官员支持职业学校满足学生的迫切需要，反对他们认为的对学生来说没有价值的理论教")],
+         section=PS),
+
+    card("C10048", "moroccan-craft-decline-1929", "event", "摩洛哥手工业困境", "Moroccan craft decline after 1929", "L180",
+         "利奥泰1925离任后项目失倡导者，1929金融危机与日本廉价货竞争致产业困难。",
+         "After Lyautey left, crisis and Japanese competition strained crafts.",
+         [("date", "L180", "利奥泰（Lyautey）于1925年离开摩洛哥后，他所实施的政府项目还在持续，但是失去了强有力的倡导者。"),
+          ("cause", "L180", "虽然利奥泰（Lyautey）的改革惠及了少数手工艺人，但是1929年的国际金融危机和廉价的日本大批量生产的货物的竞争，以及吸收了大部分产品的国内市场的萎缩，这些因素导致了整个手工艺产业的发展困难。")],
+         section=PS),
+
+    card("C10049", "craft-reorientation-wwii", "concept", "手工业转向与战时需求", "Craft reorientation and wartime demand", "L182",
+         "1931巴黎展成功后委员会助贷款拓市场，引导鞍匠转皮具，二战需军需品。",
+         "Committees shifted artisans to new trades and wartime military goods.",
+         [("context", "L182", "受摩洛哥手工业成果在1931年巴黎殖民地展览会上大获成功的鼓舞，手工业委员会讨论寻求加强这些行业的方法。"),
+          ("result", "L182", "委员会采取的策略之一是将日益萎缩的国内市场中的老产业，如制鞍产业中的工匠，引导到可以雇用类似技能的新产业中，例如生产皮革钱包、皮带和旅行者手袋。"),
+          ("result", "L182", "第二次世界大战带来了对新产品的进一步需求，特别是法国和摩洛哥军队的军需品，包括制服、鞋、腰带和步枪吊索。")],
+         section=PS),
+
+    card("C10050", "french-craft-export-goal", "concept", "法国手工艺出口目标", "French craft export goal", "L184",
+         "法国支持手工业终为按国外购买意愿生产，敦促复制样本忽略原创。",
+         "French support aimed at export, urging copies over original work.",
+         [("thesis", "L184", "虽然法国政府对摩洛哥的手工业提供了大量支持，但其最终目标是通过确保工匠们按照国外消费者的购买愿意进行生产，将其整合到出口市场。"),
+          ("critique", "L184", "为了达到这一目的，他们敦促手工艺人复制选择的样本，从而忽略了这些手艺人富有个人风格特点的原创作品的可能性，重新把他们的工作定义为技能型劳动，其劳动产品以市场成功为导向。")],
+         section=PS),
+]

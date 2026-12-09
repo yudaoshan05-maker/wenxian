@@ -1,0 +1,143 @@
+# -*- coding: utf-8 -*-
+"""ch30 第 11 批：哥伦比亚工业化与百年展（L281—L319）。"""
+import _chapter_util as U
+U.CHAPTER = "ch30"
+U.CHAPTER_ZH = "拉丁美洲：智利、阿根廷、哥伦比亚、委内瑞拉和乌拉圭"
+U.VERSION = "1.4.0"
+from _chapter_util import card
+
+CO = "拉丁美洲·哥伦比亚工业化"
+COE = "拉丁美洲·哥伦比亚展览"
+
+ITEMS = [
+    card("C9075", "thousand-days-war-colombia", "event", "千日战争", "Thousand Days War", "L283",
+         "哥伦比亚以保守党与自由党间的千日战争迎来 20 世纪，1899—1902 年致自由党失败与大量死亡。",
+         "Colombia entered the 20th century with the Thousand Days War.",
+         [("thesis", "L283", "哥伦比亚在保守党和自由党之间的千日战争（Thousand Days War）中迎来了20世纪"),
+          ("date", "L285", "从1899年到1902年，战争导致了自由党的失败和大量人员的死亡")],
+         section=CO),
+
+    card("C9076", "panama-canal-secession", "event", "巴拿马运河与分离", "Panama canal and secession", "L285",
+         "1903 年哥伦比亚议会拒绝美国建运河建议，巴拿马人反抗并与美国商定建运河条约。",
+         "Panama seceded from Colombia after the canal proposal was rejected.",
+         [("date", "L285", "1903年年初"),
+          ("cause", "L285", "哥伦比亚议会拒绝了美国提出的建造一条横跨巴拿马地峡（Isthmus of Panama）运河的建议"),
+          ("result", "L285", "由于该运河与哥伦比亚接壤，导致巴拿马人奋起反抗哥伦比亚，并与美国商定建造运河的条约")],
+         section=CO),
+
+    card("C9077", "rafael-reyes-industrial-policy", "person", "拉斐尔·雷耶斯·佩雷托", "Rafael Reyes Prieto", "L287",
+         "1904 年任总统，将发展重点转向工业并大力支持六年至 1909 年，坚信工业能力是现代性重要体现。",
+         "Rafael Reyes shifted Colombia's development focus to industry.",
+         [("contribution_scope", "L287", "1904年，拉斐尔·雷耶斯·佩雷托（Rafael Reyes Prieto）担任总统，他将发展重点转移到工业上，并在自己的任期内给予了长达6年的大力支持，直至1909年下台"),
+          ("contribution_scope", "L287", "雷耶斯曾于19世纪90年代初在拉斐尔·努涅斯（Rafael Núñez）总统手下担任推广和商业部长"),
+          ("contribution_scope", "L287", "他坚信工业能力是一个国家现代性的重要体现")],
+         section=CO),
+
+    card("C9078", "colombia-coffee-economy", "concept", "哥伦比亚咖啡经济", "Colombia's coffee economy", "L287",
+         "20 世纪初咖啡主导哥伦比亚经济，约占世界咖啡出口 3% 份额。",
+         "Coffee dominated Colombia's early-20th-century economy.",
+         [("thesis", "L287", "20世纪初，咖啡主导了哥伦比亚的经济，哥伦比亚约占世界咖啡出口 $3\\%$ 的份额")],
+         section=CO),
+
+    card("C9079", "panama-hat-workshops", "concept", "巴拿马帽子作坊", "Panama hat workshops", "L289",
+         "哥伦比亚经济由成千上万小作坊组成，主产巴拿马帽子，多由女性用当地纤维制成，1892 年出口约 32 万顶。",
+         "Panama hats were Colombia's main workshop product.",
+         [("thesis", "L289", "哥伦比亚经济主要由成千上万的小作坊组成，其中商品主要是依赖于手工生产"),
+          ("constitutive_terms", "L289", "这些作坊的主要产品是巴拿马帽子，大部分由女性手工艺人用当地纤维制成"),
+          ("context", "L289", "1892年，约有32万顶帽子出口到世界不同地区"),
+          ("context", "L291", "安蒂奥基亚省拥有哥伦比亚至少一半数量的车间，这使之成为哥伦比亚领先的工业区之一"),
+          ("context", "L291", "哥伦比亚创办了几所学校以训练工人生产巴拿马帽子，不过这些学校大都倾向于保留传统工艺方法，而不是探索效率更高的机械化技术"),
+          ("context", "L291", "19世纪90年代早期，桑坦德省1600多个小型编织车间补充了安蒂奥基亚省巴拿马帽子的生产")],
+         section=CO),
+
+    card("C9080", "colombia-workshop-weaving", "concept", "哥伦比亚作坊织造", "Colombian workshop weaving", "L291",
+         "小型编织车间中妇女在木制织机上织造布料、毯子、床罩、披风与吊床。",
+         "Women wove cloth and household goods on wooden looms.",
+         [("thesis", "L291", "小型编织车间中，妇女在木制织机上进行织造，生产布料以及毯子、床罩、披风和吊床")],
+         section=CO),
+
+    card("C9081", "bogota-medellin-workshops", "concept", "波哥大与麦德林城市车间", "Urban workshops in Bogotá and Medellín", "L297",
+         "城市小车间由木匠、家具制造商、锁匠、鞋匠、裁缝、炼铁工与铁匠组成，多为家庭成员、不超四五人。",
+         "Urban workshops were family-run and employed few workers.",
+         [("thesis", "L297", "与以纺织品为中心的农村企业相比，波哥大和安蒂奥基亚省首府麦德林等城市的小型车间由木匠、家具制造商、锁匠、鞋匠、裁缝、炼铁工人和铁匠组成，他们主要从事手工工作"),
+          ("context", "L297", "这些车间大部分由家庭成员组成，一般不超过四五名员工"),
+          ("context", "L297", "他们可以生产精致或廉价的家具以及服装和其他定制商品")],
+         section=CO),
+
+    card("C9082", "colombia-machinery-adoption", "concept", "哥伦比亚机械生产", "Mechanization in Colombia", "L299",
+         "19 世纪 80 年代后期部分车间使用进口机器，少数自制；机械生产用于咖啡、采矿与农业，梅厄·莫拉比作欧洲工业革命企业家。",
+         "Mechanization spread in Colombia's most stable industries.",
+         [("thesis", "L299", "到19世纪80年代后期，一些车间已经开始使用进口机器，少数车间正自己制造机器"),
+          ("context", "L299", "自制机器中一部分是从国外进口的机器的复制品"),
+          ("constitutive_terms", "L299", "机械生产被运用于最稳定的行业中，特别是咖啡种植业、采矿业和农业"),
+          ("context", "L299", "历史学家阿尔贝托·梅厄·莫拉（Alberto Mayor Mora）将这些机器的发明者比作欧洲早期工业革命的企业家")],
+         section=CO),
+
+    card("C9083", "coltejer-textile", "institution", "柯特耶尔纺织厂", "Coltejer", "L301",
+         "1907 年成立于麦德林的纺织厂，受雷耶斯高关税保护政策扶持发展，电力引入为工厂关键。",
+         "Coltejer was a textile mill founded in Medellín in 1907.",
+         [("official_name", "L301", "柯特耶尔（Coltejer）作为一家1907年成立于麦德林的纺织厂"),
+          ("context", "L301", "是1902年至1909年期间，受雷耶斯总统支持发展起来的部分企业之一"),
+          ("context", "L301", "雷耶斯建立了高关税制度，以保护本土工业免受外国进口冲击"),
+          ("context", "L301", "其他受支持的行业包括贝洛纺织厂（Bello）和生产火柴的奥拉诺（Olano）工厂"),
+          ("context", "L301", "不过，支持这些工厂顺利运营的关键是电力的引入，它是工厂机器运行的必备条件")],
+         section=CO),
+
+    card("C9084", "colombia-centenary-expo", "event", "哥伦比亚百年展", "Colombia's Centenary Exposition", "L305",
+         "1907 年雷耶斯成立委员会纪念独立百年并推动现代工业化国家形象，含工业农业展览，1909 年后由冈萨雷斯继续。",
+         "Colombia's 1910 centenary exposition promoted an industrial image.",
+         [("date", "L305", "雷耶斯总统在1907年成立了一个组织百年纪念活动的委员会"),
+          ("cause", "L305", "为纪念哥伦比亚脱离西班牙获得独立，并推动哥伦比亚作为现代工业化国家的形象"),
+          ("result", "L305", "这次纪念活动还包含一个专门针对工业和农业的展览"),
+          ("context", "L305", "此类展览兴起于19世纪，如1871年在海港城市巴兰基亚开幕的“农业工业展览会”（Exposición Agroindustrial）"),
+          ("context", "L305", "在拉丁美洲其他地方举办此类展览也有先例，如1900年在墨西哥和1908年在巴西举办的博览会"),
+          ("context", "L307", "1909年，雷耶斯被免职，继任总统拉蒙·冈萨雷斯·瓦伦西亚（Ramón González Valencia）继续致力于百年展览的组织")],
+         section=COE),
+
+    card("C9085", "colombia-centenary-pavilions", "building", "哥伦比亚百年展展馆", "Centenary exposition pavilions", "L309",
+         "委员会建工业与机械两馆，机械馆仿 1889 巴黎世博会机器展廊，首席建筑师桑斯折中欧洲风格、偏新艺术而非现代。",
+         "The centenary pavilions echoed the 1889 Paris Galerie des Machines.",
+         [("building_type", "L309", "委员会建造了两个展馆，一个专门用于展出工业产品，另一个则用于机械设备"),
+          ("structure", "L309", "后者无疑仿照了1889年巴黎世博会中杜特尔特(Duter)与康泰明(Contamin)的“机器展廊”（Galerie des Machines）"),
+          ("commissioner", "L309", "工业馆的首席建筑师是马里亚诺·桑斯（Mariano Sanz de Sanatmaría, 1857—1915）"),
+          ("what_it_encodes", "L309", "它回溯借鉴的主要是新艺术风格，而不是向前展望现代"),
+          ("context", "L309", "他还设计过市政剧院（Municipal Theater），一个折中了欧洲各种风格元素的风格拼凑的作品，此类建筑在当时的哥伦比亚建筑中颇为典型")],
+         section=COE),
+
+    card("C9086", "colombia-centenary-exhibits", "concept", "百年展展品", "Centenary exposition exhibits", "L311",
+         "两馆展示各类产品，纺织品突出，另有玻璃、电动时钟、咖啡研磨机、化妆品、化肥等以体量震撼观众。",
+         "Textiles and machinery dominated the centenary exhibits.",
+         [("thesis", "L311", "两个展馆均展示了各种各样的产品"),
+          ("constitutive_terms", "L311", "其中，纺织品尤其突出，各类纺织品、室内装饰织物和各种面料的样品都得到了展示"),
+          ("constitutive_terms", "L311", "不同的展厅还陈列有玻璃、电动时钟、咖啡研磨机、马蹄铁、化妆品、化肥、抛光机、面条机以及其他旨在通过其绝对体量给观众留下深刻印象的众多其他产品")],
+         section=COE),
+
+    card("C9087", "colombia-post-1910-industrialization", "concept", "1910 年后哥伦比亚工业化", "Post-1910 industrialization in Colombia", "L315",
+         "展览后工厂数量增长，纺织业机械化程度高，工业化零散集中于波哥大与麦德林，手工艺人被工厂工人取代。",
+         "Industrialization concentrated in Bogotá and Medellín after 1910.",
+         [("thesis", "L315", "1910年展览后的几年中，工厂数量持续增长"),
+          ("context", "L315", "虽然麦德林的哥伦比亚烟草公司（Compañía Colombiana de Tabaco）是机械化程度最高的公司之一，但机械化程度高的大部分还是纺织工厂"),
+          ("context", "L315", "不过，工业化很零散，并主要集中在大型城市，特别是波哥大和麦德林"),
+          ("result", "L315", "随着工厂数量的增加，手工艺人阶级衰退，并被工厂工人取代"),
+          ("influence", "L315", "实业家对美国和法国提高效率的论著尤其感兴趣，如弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）的《科学管理原理》（Principles of Scientific Management）和亨利·法约尔（Henri Fayol）关于工业管理的论述")],
+         section=CO),
+
+    card("C9088", "colombia-import-substitution-1925", "event", "1925—1930 进口替代", "Import substitution 1925-1930", "L317",
+         "1925—1930 年哥伦比亚难以进口货物，采取进口替代，工业化剧烈；新生代企业家意识到需最先进生产技术。",
+         "Import substitution accelerated Colombian industrialization in 1925-30.",
+         [("date", "L317", "在 1925 年至 1930 年期间"),
+          ("cause", "L317", "哥伦比亚和其他拉美国家难以从国外进口货物，不得不采取进口替代方案，国内工业化进程尤其剧烈"),
+          ("participants", "L317", "例如安蒂奥基亚省的豪尔赫·埃夸瓦里亚（Jorge Echavarria）和佩德罗·奈尔·奥斯皮纳（Pedro Nel Ospina）这类新一代的企业家"),
+          ("result", "L317", "如果哥伦比亚工业要在和欧洲、美国制造的产品的竞争中成功，则需要最先进的生产技术")],
+         section=CO),
+
+    card("C9089", "colombia-industrial-centers-1930s", "concept", "哥伦比亚 1930 年代工业中心", "Colombia's 1930s industrial centers", "L319",
+         "麦德林与安蒂奥基亚为主要工业中心，20 年代企业产啤酒、水泥、纺织品、香烟，工业工程师备受重视。",
+         "Medellín and Antioquia led Colombia's industrial growth.",
+         [("thesis", "L319", "麦德林和安蒂奥基亚省基本上算是哥伦比亚两个主要的工业中心"),
+          ("constitutive_terms", "L319", "在20世纪20年代成立的企业中，主要是生产啤酒、水泥、纺织品和香烟的公司"),
+          ("context", "L319", "20世纪30年代，这些行业不断壮大，其成功带来的后果是，手工艺人数急剧下降"),
+          ("context", "L319", "与其他拉美国家一样，哥伦比亚在食品、啤酒和香烟等消费品的生产方面最为成功"),
+          ("context", "L319", "工业工程师受到了主要工业的高度重视，而工程师们与提高制造效率及组织生产线的相关知识，为哥伦比亚众多企业的成功提供了帮助")],
+         section=CO),
+]

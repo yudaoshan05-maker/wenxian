@@ -1,8 +1,7 @@
 ---
-title: "家奥古斯塔·萨维奇"
+title: "奥古斯塔·萨维奇"
 name_en: "Augusta Savage"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L651
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C5138）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8521）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-直到1938年之前，中心主管是女雕刻家奥古斯塔·萨维奇（Augusta Savage, 1892—1962），她也是一名著名的艺术教育家。
+女雕刻家、著名艺术教育家（1892—1962），1938 年之前任哈莱姆社区艺术中心主管。
 
-**English:** Augusta Savage
+**English:** Augusta Savage, the centre's first director.
 
 ## 知识主体
 
-**description**: 直到1938年之前，中心主管是女雕刻家奥古斯塔·萨维奇（Augusta Savage, 1892—1962），她也是一名著名的艺术教育家。 [S1 L651]
+**birth_death**: 奥古斯塔·萨维奇（Augusta Savage, 1892—1962） [S1 L651]
+
+**occupation**: 女雕刻家 [S1 L651]
+
+**contribution_scope**: 她也是一名著名的艺术教育家 [S1 L651]
 
 ## 来源语境
 
@@ -34,4 +37,4 @@ confidence: low
 
 ## 关系
 
-- （本章无可立边的关系：证据不足者见下，未进边表。）
+- 受雇于（employed_by）：[哈莱姆社区艺术中心](../../units/institutions/harlem-community-art-center.md)。L651 载其为中心主管。

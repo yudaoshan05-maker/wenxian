@@ -1,16 +1,15 @@
 ---
-title: "汤姆·珀维斯"
+title: "汤姆·普维斯"
 name_en: "Tom Purvis"
 type: person
-sub_type: artist
 sources:
-- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 23 章〈英国〉.
-  location: L223
+- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 31 章〈英联邦国家：加拿大、澳大利亚和新西兰〉.
+  location: L228
   doc_id: margolin-world-design-history
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 23 章；字段全用受控组）（台账 C4023）
+  note: 精读小节提取知识元（1.3.18 第 31 章；字段全用受控组）（台账 C9301）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,21 +17,21 @@ confidence: low
 
 ## 描述
 
-（1888—1959）伦敦与东北地区铁路公司最有名的图像设计者，其海报色彩单调、缺乏表现力线条，这反映了该公司 20 世纪 20 年代早期的情境；其人物与霍尔维恩的海报关系密切，但霍尔维恩早已不再使用单调色彩。
+1888—1959 年，英国平面设计师，受 CPR 委托设计海报，并为 LNER 与奥斯汀·里德塑造现代形象。
 
-**English:** Tom Purvis (1888–1959), the LNER's best-known image maker, whose monochrome, flat-line posters typified the company in the early 1920s.
+**English:** Tom Purvis designed modernizing posters for LNER and Austin Reed.
 
 ## 知识主体
 
-**birth_death**: 汤姆·珀维斯（Tom Purvis, 1888—1959） [S1 L221]
+**birth_death**: 汤姆·普维斯（Tom Purvis, 1888—1959） [S1 L228]
 
-**contribution_scope**: 他所设计的海报色彩单调，且缺乏具有表现力的线条，但这是伦敦与东北地区铁路公司在20世纪20年代早期所显现的情境 [S1 L221]
+**occupation**: 英国的平面设计师 [S1 L228]
 
-**associated_institutions**: 这家公司最有名的图像是汤姆·珀维斯 [S1 L221]
+**contribution_scope**: 这位设计师给伦敦东北铁路（London and North Eastern Railway，简称LNER）和伦敦裁缝奥斯汀·里德（Austin Reed）设计的海报，均为这些客户塑造了更为现代的形象 [S1 L228]
 
 ## 来源语境
 
-**已核范围**：L223 引文逐字比对 ch23/original.md，同一行内片段互不重叠。
+**已核范围**：L228 引文逐字比对 ch31/original.md，同一行内片段互不重叠。
 
 **范围限制**：本章未给更多信息；不据此外推、不补缺字、不跨断行拼接。
 

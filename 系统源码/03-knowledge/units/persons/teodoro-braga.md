@@ -1,8 +1,7 @@
 ---
-title: "括特奥多·罗布拉加"
+title: "特奥多·罗布拉加"
 name_en: "Teodoro Braga"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 29 章〈拉丁美洲：古巴、墨西哥和巴西〉.
   location: L414
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 29 章；字段全用受控组）（台账 C5487）
+  note: 精读小节提取知识元（1.3.18 第 29 章；字段全用受控组）（台账 C8859）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-在陶瓷方面，巴西的领军人物包括特奥多·罗布拉加（Teodoro Braga, 1872—1935），及其学生马努尔·帕斯塔纳（Manocel Pastana, 1888—？
+巴西陶瓷领域领军人物之一，画家身份，与帕斯塔纳、迪亚士一样更重视源自巴西本土的文化创造。
 
-**English:** Teodoro Braga
+**English:** Teodoro Braga was a leading figure in Brazilian ceramics and a painter.
 
 ## 知识主体
 
-**description**: 在陶瓷方面，巴西的领军人物包括特奥多·罗布拉加（Teodoro Braga, 1872—1935），及其学生马努尔·帕斯塔纳（Manocel Pastana, 1888—？ [S1 L414]
+**birth_death**: 特奥多·罗布拉加（Teodoro Braga, 1872—1935） [S1 L414]
+
+**contribution_scope**: 在陶瓷方面，巴西的领军人物包括特奥多·罗布拉加 [S1 L414]
+
+**contribution_scope**: 相比于欧洲范式的作品，他们对源自巴西本土的文化创 [S1 L414]
 
 ## 来源语境
 

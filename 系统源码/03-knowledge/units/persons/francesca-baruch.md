@@ -2,7 +2,6 @@
 title: "弗朗西斯卡·巴鲁克"
 name_en: "Francesca Baruch"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 32 章〈近东及中东地区〉.
   location: L641
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 32 章；字段全用受控组）（台账 C6321）
+  note: 精读小节提取知识元（1.3.18 第 32 章；字段全用受控组）（台账 C9876）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,15 +17,19 @@ confidence: low
 
 ## 描述
 
-贝特霍尔铸造厂（Berthold Foundry）推出了许多希伯来字体，其中包括斯塔姆（Stam），这种字体是对早期德系犹太风格的回归，设计者弗朗西斯卡·巴鲁克（Francesca Baruch, 1901—1989）在柏林的艺术学院（Kunstgewerbeschule）学习图形设计和刻字，1933年移民巴勒斯坦。
+1933年移居巴勒斯坦，在柏林学图形设计与刻字，设计Stam与Schocken-Baruch字体。
 
-**English:** Francesca Baruch
+**English:** Emigrant of 1933 who designed Stam and Schocken-Baruch typefaces.
 
 ## 知识主体
 
-**description**: 贝特霍尔铸造厂（Berthold Foundry）推出了许多希伯来字体，其中包括斯塔姆（Stam），这种字体是对早期德系犹太风格的回归，设计者弗朗西斯卡·巴鲁克（Francesca Baruch, 1901—1989）在柏林的艺术学院（Kunstgewerbeschule）学习图形设计和刻字，1933年移民巴勒斯坦。 [S1 L641]
+**birth_death**: 弗朗西斯卡·巴鲁克（Francesca Baruch, 1901—1989） [S1 L641]
 
-**context**: Frank-Rühl 字体并不是直接从历史起源发展来的，弗朗西斯卡·巴鲁克设计的字体也是如此。 [S1 L641]
+**education**: 在柏林的艺术学院（Kunstgewerbeschule）学习图形设计和刻字，1933年移民巴勒斯坦。 [S1 L641]
+
+**contribution_scope**: 20世纪20年代期间，巴鲁克在德国的出版社（Schocken Verlag）工作，出版社是一位犹太人开设的，出版了一些希伯来文本，以及使用德语和希伯来语写成的双语文本。 [S1 L641]
+
+**contribution_scope**: 为出版社工作时，她在早期意大利画家们的西班牙系犹太人字母的基础上设计了 Schocken-Baruch 字体，而并不是基于阿什肯纳兹犹太人（Ashkenazic）字母的斯塔姆字体。 [S1 L641]
 
 ## 来源语境
 

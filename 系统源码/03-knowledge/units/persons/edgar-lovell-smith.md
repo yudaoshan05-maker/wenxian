@@ -1,8 +1,7 @@
 ---
-title: "史密斯"
+title: "埃德加·洛维尔-史密斯"
 name_en: "Edgar Lovell-Smith"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 31 章〈英联邦国家：加拿大、澳大利亚和新西兰〉.
   location: L633
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 31 章；字段全用受控组）（台账 C7729）
+  note: 精读小节提取知识元（1.3.18 第 31 章；字段全用受控组）（台账 C9561）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,19 @@ confidence: low
 
 ## 描述
 
-埃德加·洛维尔-史密斯（Edgar Lovell-Smith, 1875—1950）是户外广告部承接设计委托的艺术家之一，他是一位平版印刷工、插画师和画家，他常用色彩缤纷的插图来描绘动人的风景，例如弗朗茨约瑟夫冰川（Franz Josef Glacier）和一些著名景点，如汤加里罗城堡的游客场面。
+1875—1950 年，平版印刷工、插画师和画家，常以缤纷插图描绘风景与游客。
 
-**English:** Edgar Lovell-Smith
+**English:** Lovell-Smith painted vivid landscape posters.
 
 ## 知识主体
 
-**description**: 埃德加·洛维尔-史密斯（Edgar Lovell-Smith, 1875—1950）是户外广告部承接设计委托的艺术家之一，他是一位平版印刷工、插画师和画家，他常用色彩缤纷的插图来描绘动人的风景，例如弗朗茨约瑟夫冰川（Franz Josef Glacier）和一些著名景点，如汤加里罗城堡的游客场面。 [S1 L633]
+**birth_death**: 埃德加·洛维尔-史密斯（Edgar Lovell-Smith, 1875—1950） [S1 L633]
+
+**occupation**: 他是一位平版印刷工、插画师和画家 [S1 L633]
+
+**associated_institutions**: 是户外广告部承接设计委托的艺术家之一 [S1 L633]
+
+**representative_works**: 他常用色彩缤纷的插图来描绘动人的风景，例如弗朗茨约瑟夫冰川（Franz Josef Glacier）和一些著名景点，如汤加里罗城堡的游客场面 [S1 L633]
 
 ## 来源语境
 

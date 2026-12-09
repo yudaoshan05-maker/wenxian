@@ -1,8 +1,7 @@
 ---
-title: "廉姆·霍利·鲍鲁斯"
+title: "威廉姆·霍利·鲍鲁斯"
 name_en: "William Hawley Bowlus"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L504
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C5092）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8375）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,15 @@ confidence: low
 
 ## 描述
 
-20世纪30年代，拜厄姆与威廉姆·霍利·鲍鲁斯（William Hawley Bowlus, 1896—1967）联合起来，他是查尔斯·林德伯格（Charles Lindbergh）的“圣路易斯精神”飞机的建造指导，也是一位受认可的滑翔机设计师，曾用冷轧铝板建造过一辆拖车。
+美国航空工程师与滑翔机设计师（1896—1967），曾指导林德伯格「圣路易斯精神」号的建造；以冷轧铝板造拖车，1936 年破产后设备与工人被拜厄姆接收。
 
-**English:** William Hawley Bowlus
+**English:** Bowlus, who taught Airstream how to build like an aircraft.
 
 ## 知识主体
 
-**description**: 20世纪30年代，拜厄姆与威廉姆·霍利·鲍鲁斯（William Hawley Bowlus, 1896—1967）联合起来，他是查尔斯·林德伯格（Charles Lindbergh）的“圣路易斯精神”飞机的建造指导，也是一位受认可的滑翔机设计师，曾用冷轧铝板建造过一辆拖车。 [S1 L504]
+**birth_death**: 威廉姆·霍利·鲍鲁斯（William Hawley Bowlus, 1896—1967） [S1 L504]
+
+**contribution_scope**: 他是查尔斯·林德伯格（Charles Lindbergh）的“圣路易斯精神”飞机的建造指导，也是一位受认可的滑翔机设计师 [S1 L504]
 
 ## 来源语境
 

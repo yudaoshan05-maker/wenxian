@@ -40,4 +40,3 @@ confidence: medium
 
 ## 关系
 
-- 由…创作（created_by）：[凯尔姆斯哥特印刷厂](../institutions/kelmscott-press.md)。L276「凯尔姆斯哥特印刷厂的至高无上荣耀」；正向镜像见印刷厂卡。

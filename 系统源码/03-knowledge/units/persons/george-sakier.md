@@ -1,8 +1,7 @@
 ---
-title: "之一的乔治·夏凯尔"
+title: "乔治·夏凯尔"
 name_en: "George Sakier"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L233
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C5000）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8157）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,15 @@ confidence: low
 
 ## 描述
 
-前杂志美编和美国最早的工业设计师之一的乔治·夏凯尔（George Sakier, 1897—1988）为福斯托里亚玻璃公司（Fostoria Glass Company）
+前杂志美编、美国最早的工业设计师之一（1897—1988），为福斯托里亚玻璃公司设计带刻花与棱纹的花瓶。
 
-**English:** George Sakier
+**English:** George Sakier, magazine art director turned industrial designer.
 
 ## 知识主体
 
-**description**: 前杂志美编和美国最早的工业设计师之一的乔治·夏凯尔（George Sakier, 1897—1988）为福斯托里亚玻璃公司（Fostoria Glass Company） [S1 L233]
+**birth_death**: 乔治·夏凯尔（George Sakier, 1897—1988） [S1 L233]
+
+**occupation**: 前杂志美编和美国最早的工业设计师之一 [S1 L233]
 
 ## 来源语境
 

@@ -1,0 +1,38 @@
+---
+title: "埃及剧场及影院公司"
+name_en: "Egyptian Theatre and Cinema Company"
+type: institution
+sources:
+- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 32 章〈近东及中东地区〉.
+  location: L244
+  doc_id: margolin-world-design-history
+created: '2026-12-07'
+updated:
+- date: '2026-12-07'
+  note: 精读小节提取知识元（1.3.18 第 32 章；字段全用受控组）（台账 C9699）
+status: active
+evidence_status: unverified
+confidence: low
+---
+
+## 描述
+
+1925 年由埃及银行建立，四年后购入显影、印刷和干膜实验室。
+
+**English:** The company built laboratory capacity after 1925.
+
+## 知识主体
+
+**active_period**: 1925年，埃及电影业迎来了其发展史上的重大突破，即埃及银行建立了埃及剧场及影院公司 [S1 L244]
+
+**collections**: 4年后，埃及剧场购买了一个实验室，配备了显影、印刷及干膜 [S1 L244]
+
+## 来源语境
+
+**已核范围**：L244 引文逐字比对 ch32/original.md，同一行内片段互不重叠。
+
+**范围限制**：本章未给更多信息；不据此外推、不补缺字、不跨断行拼接。
+
+## 关系
+
+- （本章无可立边的关系：证据不足者见下，未进边表。）

@@ -75,4 +75,4 @@ confidence: low
 
 ### 参见
 
-- [印度河流域文明](../../units/cultures/indus-valley-civilization.md)：所属文明（instantiates / exemplified_by）。
+- [印度河流域文明](../civilizations/indus-valley-civilization.md)：所属文明（instantiates / exemplified_by）。

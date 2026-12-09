@@ -1,8 +1,7 @@
 ---
-title: "华纳"
+title: "弗雷德里克·比恩荷纳-华纳"
 name_en: "Frederic Buehner-Warner"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L105
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C4946）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8049）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,15 @@ confidence: low
 
 ## 描述
 
-保罗的其他学生还有1929年来到美国的弗雷德里克·比恩荷纳-华纳（Frederic Buehner-Warner, 1908—1971），他擅长铝质家居产品设计，并为这些产品注册了商标比尼鲁姆（Buenilum）。
+布鲁诺·保罗的学生（1908—1971），1929 年赴美，专攻铝质家居产品设计，并为其注册商标「比尼鲁姆」。
 
-**English:** Frederic Buehner-Warner
+**English:** Buehner-Warner, designer of aluminium household goods.
 
 ## 知识主体
 
-**description**: 保罗的其他学生还有1929年来到美国的弗雷德里克·比恩荷纳-华纳（Frederic Buehner-Warner, 1908—1971），他擅长铝质家居产品设计，并为这些产品注册了商标比尼鲁姆（Buenilum）。 [S1 L105]
+**birth_death**: 弗雷德里克·比恩荷纳-华纳（Frederic Buehner-Warner, 1908—1971） [S1 L105]
+
+**contribution_scope**: 他擅长铝质家居产品设计，并为这些产品注册了商标比尼鲁姆（Buenilum） [S1 L105]
 
 ## 来源语境
 

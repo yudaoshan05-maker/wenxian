@@ -1,8 +1,7 @@
 ---
-title: "师是迪诺·阿尔菲里"
+title: "迪诺·阿尔菲里"
 name_en: "Dino Alfieri"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 27 章〈意大利、德国、苏联和葡萄牙〉.
   location: L52
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C4677）
+  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C7622）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-主管和首席设计师是迪诺·阿尔菲里（Dino Alfieri, 1886—1966），这位法西斯政治家后来成为新闻和宣传部副部长以及后来的人民文化部部长。
+法西斯政治家（1886—1966），法西斯革命展的主管与首席设计师，后任新闻和宣传部副部长、人民文化部部长。
 
-**English:** Dino Alfieri
+**English:** Dino Alfieri, Fascist politician and chief designer of the 1932 exhibition.
 
 ## 知识主体
 
-**description**: 主管和首席设计师是迪诺·阿尔菲里（Dino Alfieri, 1886—1966），这位法西斯政治家后来成为新闻和宣传部副部长以及后来的人民文化部部长。 [S1 L52]
+**birth_death**: 迪诺·阿尔菲里（Dino Alfieri, 1886—1966） [S1 L52]
+
+**contribution_scope**: 这位法西斯政治家后来成为新闻和宣传部副部长 [S1 L52]
+
+**occupation**: 以及后来的人民文化部部长 [S1 L52]
 
 ## 来源语境
 

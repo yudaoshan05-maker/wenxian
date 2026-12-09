@@ -1,8 +1,7 @@
 ---
-title: "恩公司成为桑普森·马修斯公司"
+title: "桑普森·马修斯公司"
 name_en: "Sampson Matthews"
 type: institution
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 31 章〈英联邦国家：加拿大、澳大利亚和新西兰〉.
   location: L196
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 31 章；字段全用受控组）（台账 C5983）
+  note: 精读小节提取知识元（1.3.18 第 31 章；字段全用受控组）（台账 C9276）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,15 @@ confidence: low
 
 ## 描述
 
-1927年，卡森离开罗斯曼恩公司成为桑普森·马修斯公司（Sampson Matthews）的艺术总监，该公司是一家将丝网漏印法（serigraphy）或称丝网印刷技术（screen-printing）引进加拿大的印刷公司。
+卡森于 1927 年任职的印刷公司，把丝网漏印法或丝网印刷技术引进加拿大。
 
-**English:** Sampson Matthews
+**English:** Sampson Matthews introduced serigraphy or screen-printing to Canada.
 
 ## 知识主体
 
-**description**: 1927年，卡森离开罗斯曼恩公司成为桑普森·马修斯公司（Sampson Matthews）的艺术总监，该公司是一家将丝网漏印法（serigraphy）或称丝网印刷技术（screen-printing）引进加拿大的印刷公司。 [S1 L196]
+**official_name**: 桑普森·马修斯公司（Sampson Matthews） [S1 L196]
+
+**publishing_roles**: 该公司是一家将丝网漏印法（serigraphy）或称丝网印刷技术（screen-printing）引进加拿大的印刷公司 [S1 L196]
 
 ## 来源语境
 

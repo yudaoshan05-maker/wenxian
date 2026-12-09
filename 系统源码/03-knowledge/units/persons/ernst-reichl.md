@@ -2,7 +2,6 @@
 title: "厄恩斯特·赖克尔"
 name_en: "Ernst Reichl"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L858
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C5222）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8682）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-厄恩斯特·赖克尔（Ernst Reichl, 1900—1980）1926年来到美国前，曾经是慕尼黑的一位书籍设计师，每年都为许多主要的商业出版商设计大量书籍。
+1926 年从慕尼黑来到美国的书籍设计师，相信书籍设计应服从文本，以「简约」为风格标签。
 
-**English:** Ernst Reichl
+**English:** Ernst Reichl came from Munich in 1926 and labeled his style 'simplicity'.
 
 ## 知识主体
 
-**description**: 厄恩斯特·赖克尔（Ernst Reichl, 1900—1980）1926年来到美国前，曾经是慕尼黑的一位书籍设计师，每年都为许多主要的商业出版商设计大量书籍。 [S1 L858]
+**birth_death**: 厄恩斯特·赖克尔（Ernst Reichl, 1900—1980） [S1 L858]
+
+**education**: 1926年来到美国前，曾经是慕尼黑的一位书籍设计师 [S1 L858]
+
+**contribution_scope**: 和德威金斯一样，赖克尔相信书籍设计应该服从文本，他将“简约”作为他的风格标签 [S1 L858]
 
 ## 来源语境
 

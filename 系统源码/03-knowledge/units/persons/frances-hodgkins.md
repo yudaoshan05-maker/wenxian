@@ -2,7 +2,6 @@
 title: "弗朗西斯·霍奇金斯"
 name_en: "Frances Hodgkins"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 31 章〈英联邦国家：加拿大、澳大利亚和新西兰〉.
   location: L613
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 31 章；字段全用受控组）（台账 C7703）
+  note: 精读小节提取知识元（1.3.18 第 31 章；字段全用受控组）（台账 C9545）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-其他为《新西兰画刊》撰稿的插画师还包括新西兰第一批现代画家之一弗朗西斯·霍奇金斯（Frances Hodgkins, 1869—1947）以及安德鲁·肯纳威·亨德森（Andrew Kennaway Henderson, 1879—1960），他于1904年开始担任《周刊》（The Weekly Press）的商业与平版印刷画家。
+1869—1947 年，新西兰第一批现代画家之一，为《新西兰画刊》供稿。
 
-**English:** Frances Hodgkins
+**English:** Frances Hodgkins contributed illustrations to the magazine.
 
 ## 知识主体
 
-**description**: 其他为《新西兰画刊》撰稿的插画师还包括新西兰第一批现代画家之一弗朗西斯·霍奇金斯（Frances Hodgkins, 1869—1947）以及安德鲁·肯纳威·亨德森（Andrew Kennaway Henderson, 1879—1960），他于1904年开始担任《周刊》（The Weekly Press）的商业与平版印刷画家。 [S1 L613]
+**birth_death**: 弗朗西斯·霍奇金斯（Frances Hodgkins, 1869—1947） [S1 L613]
+
+**occupation**: 新西兰第一批现代画家之一 [S1 L613]
+
+**associated_institutions**: 其他为《新西兰画刊》撰稿的插画师还包括 [S1 L613]
 
 ## 来源语境
 

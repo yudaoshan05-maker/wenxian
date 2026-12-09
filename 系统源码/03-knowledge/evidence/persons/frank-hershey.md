@@ -6,4 +6,6 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-frank-hershey-001 | units/persons/frank-hershey | description | margolin-world-design-history | ch28 L457 | 弗兰克·赫尔希（Frank Hershey, 1907—1997），曾经在加利福尼亚从事过车身定制，1933年为“庞蒂亚克”车增加了一条银色的镀铬条纹，成为这款汽车保留多年的特征。 | source_claim | book_margolin-world-design-history | — |
+| evd-frank-hershey-001 | units/persons/frank-hershey | birth_death | margolin-world-design-history | ch28 L457 | 弗兰克·赫尔希（Frank Hershey, 1907—1997） | source_claim | book_margolin-world-design-history | — |
+| evd-frank-hershey-002 | units/persons/frank-hershey | contribution_scope | margolin-world-design-history | ch28 L457 | 1933年为“庞蒂亚克”车增加了一条银色的镀铬条纹，成为这款汽车保留多年的特征 | source_claim | book_margolin-world-design-history | — |
+| evd-frank-hershey-003 | units/persons/frank-hershey | representative_works | margolin-world-design-history | ch28 L457 | 二战后，赫尔希继续设计了福特“雷鸟” | source_claim | book_margolin-world-design-history | — |

@@ -13,7 +13,7 @@ ITEMS = [
          [("title_original", "L304", "推出一本名叫《方块》（Blok）的杂志，以在波兰推广建构主义"),
           ("contribution_scope", "L311", "厚重的黑色着墨将文本分区，与图片交替出现"),
           ("context", "L311", "一年之内，《方块》集团分裂成两个派别")],
-         section=PLAV, sub="magazine"),
+         section=PLAV, sub="periodical"),
 
     card("C4343", "wladyslaw-strzeminski", "person", "瓦德斯拉夫·歇米斯基", "Władysław Strzemiński", "L304",
          "波兰建构主义艺术家（1893—1952），俄出生，马列维奇 UNOVIS 集团代表；《方块》联合组织者，后创革命艺术家协会(a.r.)并建罗兹现代艺术博物馆。",
@@ -44,7 +44,7 @@ ITEMS = [
          "Unism, Stażewski's theory of art as an autonomous practice affecting life.",
          [("thesis", "L311", "一个基于斯塔夫斯基的联合（Unizm）理论，它将艺术定义为一个可以影响生活的自主实践活动"),
           ("context", "L311", "另一个派生于斯杜卡的功利理论，认为艺术应该由社会需求决定")],
-         section=PLAV, sub="concept"),
+         section=PLAV, sub=""),
 
     card("C4347", "przesens-magazine", "publication", "《现在》杂志", "Praesens", "L317",
          "1925 年由建筑师西库斯等创办的波兰建筑杂志与同名协会，比《方块》更重实效，将波兰住房与城镇规划问题对接欧洲现代主义讨论。",
@@ -52,14 +52,14 @@ ITEMS = [
          [("title_original", "L317", "新杂志《现在》（Praesens）与《方块》的灭亡几乎同时出现"),
           ("contribution_scope", "L317", "西库斯和国外多位现代主义建筑师联系，并希望将波兰住房和城镇规划问题与常规的欧洲讨论对接"),
           ("context", "L317", "发起，《现在》比《方块》更注重实效")],
-         section=PLAV, sub="magazine"),
+         section=PLAV, sub="periodical"),
 
     card("C4348", "minimum-unit-exhibition", "event", "华沙最小单元展", "Warsaw Minimum Unit Exhibition", "L321",
          "1930 年华沙展览，探讨国际建筑师协会辩论的最小住宅问题；住房合作社分配 20 套供现代建筑师做廉价内部设计。",
          "The 1930 Warsaw Minimum Unit exhibition on minimum dwelling space.",
          [("contribution_scope", "L321", "华沙住房合作社分配了20套，以供现代建筑师实行廉价的内部设计"),
           ("context", "L321", "展览的前提是探讨当前正处于国际建筑师协会激烈辩论中的最小住宅空间问题")],
-         section=PLAV, sub="exhibition"),
+         section=PLAV, sub=""),
 
     card("C4349", "szymon-syrkus", "person", "斯奇蒙·西库斯", "Szymon Syrkus", "L317",
          "波兰建筑师（1893—1964），《现在》发起人；与妻设计最小住宅展金属家具，包括不用时可立在角落的金属床。",
@@ -83,20 +83,20 @@ ITEMS = [
          [("birth_death", "L347", "塔迪乌斯·格诺夫斯基（Tadeusz Gronowski, 1894—1990）"),
           ("contribution_scope", "L347", "他可能是波兰第一位拥抱海报广告现代风格的艺术家"),
           ("context", "L349", "卡桑德尔（Cassandre）对格诺夫斯基影响很大")],
-         section=PLGR, sub="designer"),
+         section=PLGR, sub=""),
 
     card("C4352", "plakat-studio", "institution", "「海报」广告工作室", "Plakat", "L347",
          "1923 年由格诺夫斯基与耶日·格尔巴德等共创的波兰第一个广告工作室。",
          "Plakat, the first Polish advertising studio founded in 1923.",
          [("official_name", "L347", "共同创立了波兰第一个广告工作室")],
-         section=PLGR, sub="studio"),
+         section=PLGR, sub=""),
 
     card("C4353", "lot-logo", "work", "波兰 LOT 航空标志", "LOT airline logo", "L351",
          "格诺夫斯基为 1928 年成立的波兰国家航空公司 LOT 设计的第一个标志——飞行中起重机的抽象图像，并配海报塑造时尚体验。",
          "Gronowski's first logo for LOT, the Polish national airline founded in 1928.",
          [("description", "L351", "格诺夫斯基为航空公司设计了第一个标志，这是飞行中起重机的抽象图像"),
           ("context", "L351", "由民航运输部于1928年建立")],
-         section=PLGR, sub="logo"),
+         section=PLGR, sub=""),
 
     card("C4354", "mewa-studio", "institution", "「海鸥」工作室", "Mewa", "L357",
          "1933 年由曼提夫、瓦沃德和华德奇三位华沙美术学院毕业生组成的工作室，被认为是两次大战间波兰最重要的工作室，从事海报邮票与壁画。",
@@ -104,7 +104,7 @@ ITEMS = [
          [("official_name", "L357", "三个人组成了一个工作室“海鸥”（Mewa）"),
           ("contribution_scope", "L357", "一些人认为这个工作室是波兰在两次世界大战期间最重要的工作室"),
           ("context", "L357", "三位主要设计师多才多艺，能够从事海报、邮票设计以及大型彩绘壁画的一系列工作")],
-         section=PLGR, sub="studio"),
+         section=PLGR, sub=""),
 
     card("C4355", "lewitt-him", "institution", "莱维特-赫姆工作室", "Lewitt-Him", "L359",
          "扬·莱维特与耶瑟·赫姆 1933 年合作成立的平面设计组合，以幽默方式制作海报广告；1937 年迁伦敦。",
@@ -112,7 +112,7 @@ ITEMS = [
          [("official_name", "L359", "合作形成了莱维特-赫姆"),
           ("contribution_scope", "L359", "以幽默的方式制作海报和广告"),
           ("context", "L359", "他们于1937年搬到伦敦")],
-         section=PLGR, sub="studio"),
+         section=PLGR, sub=""),
 
     card("C4356", "poltawski-antiqua", "publication", "博达夫斯基古字体", "Antykwa Półtawskiego", "L369",
          "博达夫斯基 1928 年设计的波兰字体，为其语言特殊字母设计形式；1931 年华沙铸造厂投产，二战后重铸成波兰最受欢迎字体之一。",
@@ -120,7 +120,7 @@ ITEMS = [
          [("title_original", "L369", "博达夫斯基古字体（Antykwa Półtawskiego）"),
           ("contribution_scope", "L369", "他为某些字母设计了特殊的形式，否则在打印时会看起来扭曲"),
           ("context", "L369", "它后来成为波兰一段时间内最受欢迎的字体")],
-         section=PLGR, sub="typeface"),
+         section=PLGR, sub=""),
 
     card("C4357", "reklama-mechano", "institution", "广告机械师代理公司", "Reklama Mechano", "L381",
          "沃特、斯特恩与贝勒维 1924 年创办的广告代理公司；承诺高速度低成本与智慧简洁美丽，代表项目为 Plutos 巧克力宣传册。",
@@ -128,7 +128,7 @@ ITEMS = [
          [("official_name", "L381", "合作创办了广告代理公司，名为“广告机械师”（Reklama Mechano）"),
           ("contribution_scope", "L383", "期间一个主要项目是Plutos巧克力的宣传册"),
           ("context", "L383", "沃特为公司的宣传册写了一份副本，其中承诺客户高速度和低成本，以及智慧、简洁和美丽")],
-         section=PLAV, sub="agency"),
+         section=PLAV, sub=""),
 
     card("C4358", "henryk-berlewi", "person", "亨利克·贝勒维", "Henryk Berlewi", "L381",
          "波兰艺术家（1894—1967），受利西茨基影响转向构成主义，创非客观艺术形式 Mechno-Faktur；广告机械师代理公司合伙人。",
@@ -152,14 +152,14 @@ ITEMS = [
          [("official_name", "L415", "革命艺术家协会（a.r.）的一个前卫团体所出版"),
           ("contribution_scope", "L417", "在罗兹建立了现代艺术博物馆，到现在仍然是波兰最好的建构主义绘画和雕塑的宝库"),
           ("context", "L415", "该团体成立于1929年，持续到1936年")],
-         section=PLAV, sub="organization"),
+         section=PLAV, sub=""),
 
     card("C4361", "stylistyka-druku", "publication", "《排版设计》波兰版", "Druk nowoczesny", "L419",
          "斯塔夫斯基 1938 年出版的波兰版《排版设计》(Typographische Gestaltung)，以《现代字体设计》之名在波兰印行，倡导现代排版。",
          "Druk nowoczesny, the Polish edition of Tschichold's Typographische Gestaltung published in 1938.",
          [("title_original", "L419", "他又出版了波兰版的书，名叫《排版设计》（Typographische Gestaltung）"),
           ("context", "L419", "其被当作《现代字体设计》（Druk nowoczesny）在波兰进行出版印刷")],
-         section=PLAV, sub="book"),
+         section=PLAV, sub="monograph"),
 
     card("C4362", "spacja-forma", "publication", "《空间与形式》杂志", "Tér és Forma", "L558",
          "匈牙利进步建筑与设计杂志，1928 年创刊至 1945 年；促进家具向功能主义方法转变，围绕最小生活空间开展辩论。",
@@ -167,7 +167,7 @@ ITEMS = [
          [("title_original", "L558", "进步性的建筑和设计杂志《空间与形式》（Térés Forma）诞生"),
           ("contribution_scope", "L558", "杂志1928年创刊，一直持续出版到1945年"),
           ("context", "L558", "也促进了向更多功能性家具的转变")],
-         section="匈牙利", sub="magazine"),
+         section="匈牙利", sub="periodical"),
 
     card("C4363", "magyar-werkbund", "institution", "匈牙利制造联盟", "Magyar Mühely-Szövetség", "L562",
          "1932 年由克兹玛等帮助建立的匈牙利组织，前身 1913 年质量工作协会；旨在提高工业产品质量，受德意志制造联盟与白院聚落影响。",
@@ -175,5 +175,5 @@ ITEMS = [
          [("official_name", "L562", "克兹玛帮助建立了匈牙利工人联盟（Magyar Mühely-Szövetség），这个组织以其另一个名字更为人所知，匈牙利制造联盟"),
           ("contribution_scope", "L562", "目的是提高工业产品的质量"),
           ("context", "L562", "它是通过在1927年对魏森霍夫住宅区白院聚落的赞助来实现的")],
-         section="匈牙利", sub="organization"),
+         section="匈牙利", sub=""),
 ]

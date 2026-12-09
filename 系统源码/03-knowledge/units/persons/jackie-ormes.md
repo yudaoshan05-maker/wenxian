@@ -1,8 +1,7 @@
 ---
-title: "生涯的杰基·奥姆斯"
+title: "杰基·奥姆斯"
 name_en: "Jackie Ormes"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L835
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C5199）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8662）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-从《匹兹堡信报》开始漫画师的职业生涯的杰基·奥姆斯（Jackie Ormes, 1911—1985），他为《卫报》绘制的四格卡通Patty-Jo'n'Ginger战后非常成功。
+从《匹兹堡信报》起步的漫画师，为《卫报》绘制的四格卡通 Patty-Jo'n'Ginger 在战后非常成功。
 
-**English:** Jackie Ormes
+**English:** Jackie Ormes drew the four-panel cartoon Patty-Jo'n'Ginger for the Chicago Defender.
 
 ## 知识主体
 
-**description**: 从《匹兹堡信报》开始漫画师的职业生涯的杰基·奥姆斯（Jackie Ormes, 1911—1985），他为《卫报》绘制的四格卡通Patty-Jo'n'Ginger战后非常成功。 [S1 L835]
+**birth_death**: 杰基·奥姆斯（Jackie Ormes, 1911—1985） [S1 L835]
+
+**occupation**: 从《匹兹堡信报》开始漫画师的职业生涯的杰基·奥姆斯 [S1 L835]
+
+**representative_works**: 他为《卫报》绘制的四格卡通Patty-Jo'n'Ginger战后非常成功 [S1 L835]
 
 ## 来源语境
 

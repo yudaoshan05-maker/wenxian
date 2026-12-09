@@ -1,8 +1,7 @@
 ---
-title: "计师福克·曼纳斯特"
+title: "福克·曼纳斯特"
 name_en: "Folke Mannerstedt"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 26 章〈斯堪的纳维亚〉.
   location: L72
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 26 章；字段全用受控组）（台账 C4524）
+  note: 精读小节提取知识元（1.3.18 第 26 章；字段全用受控组）（台账 C7478）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-大约在1929年，工程师兼设计师福克·曼纳斯特（Folke Mannerstedt, 1901—1987）加入该公司以提高该公司摩托车在
+工程师兼设计师（1901—1987），1929 年加入富世华，以轻质合金改进发动机与车身，使公司在欧洲市场取得优势。
 
-**English:** Folke Mannerstedt
+**English:** Folke Mannerstedt, engineer-designer at Husqvarna who introduced light alloys.
 
 ## 知识主体
 
-**description**: 大约在1929年，工程师兼设计师福克·曼纳斯特（Folke Mannerstedt, 1901—1987）加入该公司以提高该公司摩托车在 [S1 L72]
+**occupation**: 工程师兼设计师福克·曼纳斯特（Folke Mannerstedt, 1901—1987） [S1 L72]
+
+**contribution_scope**: 他善于在发动机以及车身设计上利用轻质合金 [S1 L76]
+
+**influence**: 曼纳斯特帮助公司逐渐发展壮大，成为市场的佼佼者 [S1 L76]
 
 ## 来源语境
 

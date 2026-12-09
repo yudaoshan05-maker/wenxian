@@ -2,7 +2,6 @@
 title: "伯纳德·鲁道夫斯基"
 name_en: "Bernard Rudofsky"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 29 章〈拉丁美洲：古巴、墨西哥和巴西〉.
   location: L30
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 29 章；字段全用受控组）（台账 C5291）
+  note: 精读小节提取知识元（1.3.18 第 29 章；字段全用受控组）（台账 C8748）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,13 @@ confidence: low
 
 ## 描述
 
-不少获奖的作品是由移民到拉丁美洲的欧洲建筑师或设计师设计的：如巴西的伯纳德·鲁道夫斯基（Bernard Rudofsky, 1905—1988）和墨西哥的两位前包豪斯学生迈克尔·凡·博伊伦（Michael van Beuren, 1911—2004）和克劳斯·格拉贝（Klaus Grabe, 生卒不详）。
+移居巴西的欧洲建筑师或设计师，在 1940 年 MoMA 拉丁美洲工业设计竞赛中有获奖作品。
 
-**English:** Bernard Rudofsky
+**English:** Bernard Rudofsky was a European émigré designer in Brazil who won a MoMA competition prize.
 
 ## 知识主体
 
-**description**: 不少获奖的作品是由移民到拉丁美洲的欧洲建筑师或设计师设计的：如巴西的伯纳德·鲁道夫斯基（Bernard Rudofsky, 1905—1988）和墨西哥的两位前包豪斯学生迈克尔·凡·博伊伦（Michael van Beuren, 1911—2004）和克劳斯·格拉贝（Klaus Grabe, 生卒不详）。 [S1 L30]
+**contribution_scope**: 如巴西的伯纳德·鲁道夫斯基（Bernard Rudofsky, 1905—1988） [S1 L30]
 
 ## 来源语境
 

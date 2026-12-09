@@ -1,8 +1,7 @@
 ---
-title: "年施温"
+title: "施温公司"
 name_en: "Schwinn"
 type: institution
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L603
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C5114）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8438）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,15 @@ confidence: low
 
 ## 描述
 
-20世纪二三十年代，印第安摩托车制造公司也为“印第安首席”款（Indian Chief）摩托车设计了流线型的造型，而1934年施温（Schwinn）推出了一款流线型自行车“飞行自行车”（Aerocycle）。
+1934 年推出流线型自行车「飞行自行车」的美国自行车制造商。
 
-**English:** Schwinn
+**English:** Schwinn, maker of the Aerocycle.
 
 ## 知识主体
 
-**description**: 20世纪二三十年代，印第安摩托车制造公司也为“印第安首席”款（Indian Chief）摩托车设计了流线型的造型，而1934年施温（Schwinn）推出了一款流线型自行车“飞行自行车”（Aerocycle）。 [S1 L603]
+**official_name**: 施温（Schwinn） [S1 L603]
+
+**collections**: 推出了一款流线型自行车“飞行自行车”（Aerocycle） [S1 L603]
 
 ## 来源语境
 

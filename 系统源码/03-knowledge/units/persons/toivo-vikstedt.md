@@ -1,8 +1,7 @@
 ---
-title: "有托伊沃·维克斯特"
+title: "托伊沃·维克斯特"
 name_en: "Toivo Vikstedt"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 26 章〈斯堪的纳维亚〉.
   location: L310
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 26 章；字段全用受控组）（台账 C4644）
+  note: 精读小节提取知识元（1.3.18 第 26 章；字段全用受控组）（台账 C7609）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-一个早期芬兰本地的广告和广告海报设计公司“三”（De Tre）成立于1913年左右，创始人有托伊沃·维克斯特（Toivo Vikstedt, 1891—1930）、布鲁诺·塔克坎内（Bruno Tuukkanen, 1891—1979）和哈瑞·诺纳霍姆（Harry Röneholm, 1892—1951）。
+芬兰插画师与书籍设计师（1891—1930），奥塔瓦出版社常驻设计师，1926 年创办中心学校平面设计学院，开芬兰平面设计教育。
 
-**English:** Toivo Vikstedt
+**English:** Toivo Vikstedt, Otava's book designer and founder of Finland's graphic design school.
 
 ## 知识主体
 
-**description**: 一个早期芬兰本地的广告和广告海报设计公司“三”（De Tre）成立于1913年左右，创始人有托伊沃·维克斯特（Toivo Vikstedt, 1891—1930）、布鲁诺·塔克坎内（Bruno Tuukkanen, 1891—1979）和哈瑞·诺纳霍姆（Harry Röneholm, 1892—1951）。 [S1 L310]
+**occupation**: 托伊沃·维克斯特（Toivo Vikstedt, 1891—1930） [S1 L310]
+
+**contribution_scope**: 作为一个插画师和出版社设计师继续工作 [S1 L310]
+
+**influence**: 1926年，维克斯特成为艺术与工艺中心学校之平面设计学院的创始人 [S1 L310]
 
 ## 来源语境
 

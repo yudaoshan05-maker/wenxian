@@ -1,8 +1,7 @@
 ---
-title: "立于热那亚附近的古奇摩托公司"
+title: "古奇摩托公司"
 name_en: "Moto Guzzi"
 type: institution
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 27 章〈意大利、德国、苏联和葡萄牙〉.
   location: L277
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C4781）
+  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C7748）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-1921年成立于热那亚附近的古奇摩托公司（Moto Guzzi）规模不大，但是意大利的顶级摩托车制造商。
+1921 年成立于热那亚附近，规模不大却是意大利顶级摩托车制造商；车型由前飞机工程师卡罗·古奇设计。
 
-**English:** Moto Guzzi
+**English:** Moto Guzzi, Italy's leading motorcycle maker from 1921.
 
 ## 知识主体
 
-**description**: 1921年成立于热那亚附近的古奇摩托公司（Moto Guzzi）规模不大，但是意大利的顶级摩托车制造商。 [S1 L277]
+**official_name**: 古奇摩托公司（Moto Guzzi） [S1 L277]
+
+**institution_type**: 意大利的顶级摩托车制造商 [S1 L277]
+
+**location**: 1921年成立于热那亚附近 [S1 L277]
 
 ## 来源语境
 

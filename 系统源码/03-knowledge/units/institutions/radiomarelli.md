@@ -2,7 +2,6 @@
 title: "马瑞利收音机公司"
 name_en: "Radiomarelli"
 type: institution
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 27 章〈意大利、德国、苏联和葡萄牙〉.
   location: L220
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C4762）
+  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C7716）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-1930年，马瑞利收音机公司（Radiomarelli），一家由汽车电池制造商马瑞利电力公司（Magneti Marelli factory）创办的公司开始生产大批量制造的收音机来满足日益增长的大众需求。
+由汽车电池制造商马瑞利电力公司于 1930 年创办，开始大批量制造收音机以满足大众需求；此前意大利收音机多为工匠制作的木质外壳家具。
 
-**English:** Radiomarelli
+**English:** Radiomarelli, founded by Magneti Marelli to mass-produce radio sets.
 
 ## 知识主体
 
-**description**: 1930年，马瑞利收音机公司（Radiomarelli），一家由汽车电池制造商马瑞利电力公司（Magneti Marelli factory）创办的公司开始生产大批量制造的收音机来满足日益增长的大众需求。 [S1 L220]
+**official_name**: 马瑞利收音机公司（Radiomarelli） [S1 L220]
+
+**parent_institution**: 一家由汽车电池制造商马瑞利电力公司（Magneti Marelli factory）创办的公司 [S1 L220]
+
+**collections**: 开始生产大批量制造的收音机来满足日益增长的大众需求 [S1 L220]
 
 ## 来源语境
 

@@ -1,8 +1,7 @@
 ---
-title: "世界画报"
+title: "《世界画报》"
 name_en: "El Mundo Ilustrado"
 type: publication
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 29 章〈拉丁美洲：古巴、墨西哥和巴西〉.
   location: L217
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 29 章；字段全用受控组）（台账 C5375）
+  note: 精读小节提取知识元（1.3.18 第 29 章；字段全用受控组）（台账 C8804）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,15 +17,21 @@ confidence: low
 
 ## 描述
 
-在迪亚斯时期发行的画报数量颇丰，其中最受欢迎的是《世界画报》（El Mundo Ilustrado），这是一本1894年创刊，原名为《世界画报周刊》（El Mundo Semanario Ilustrado）的杂志，于1900年改名。
+迪亚斯时期最受欢迎的画报，1894 年创刊原名《世界画报周刊》，1900 年改名；用进口轮转印刷机与排字机印制。
 
-**English:** El Mundo Ilustrado
+**English:** El Mundo Ilustrado was Mexico's most popular illustrated magazine in the Porfiriato.
 
 ## 知识主体
 
-**description**: 在迪亚斯时期发行的画报数量颇丰，其中最受欢迎的是《世界画报》（El Mundo Ilustrado），这是一本1894年创刊，原名为《世界画报周刊》（El Mundo Semanario Ilustrado）的杂志，于1900年改名。 [S1 L217]
+**title_original**: 《世界画报》（El Mundo Ilustrado） [S1 L217]
 
-**context**: 尽管该杂志也对时尚及社会事件有所涉及，《世界画报》依然是一本严肃刊物，涵盖了经济、科学、文学和艺术等各领域（图29.05），该刊物的目标旨在表现的是迪亚斯执政期现代性的进程，而不是站在一个批评的对立面上。 [S1 L217]
+**publication_year**: 这是一本1894年创刊，原名为《世界画报周刊》（El Mundo Semanario Ilustrado）的杂志，于1900年改名 [S1 L217]
+
+**medium**: 这份刊物使用最新的进口印刷设备印制，包 [S1 L219]
+
+**medium**: 括轮转印刷机和排字机 [S1 L234]
+
+**context**: 1910年，随着迪亚斯政权的结束和墨西哥革命的开始，曾在迪亚斯时代蓬勃发展的各类杂志和报纸都在那几年先后停刊或者受到影响 [S1 L217]
 
 ## 来源语境
 

@@ -1,8 +1,7 @@
 ---
-title: "槌子"
+title: "《槌子》"
 name_en: "O Malho"
 type: publication
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 29 章〈拉丁美洲：古巴、墨西哥和巴西〉.
   location: L536
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 29 章；字段全用受控组）（台账 C5576）
+  note: 精读小节提取知识元（1.3.18 第 29 章；字段全用受控组）（台账 C8909）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,19 @@ confidence: low
 
 ## 描述
 
-在新世纪第一批出现的画报中，包括成立于1902年的《槌子》（O Malho）、三年后出现的儿童杂志O Tico-Tico以及于1908年首发的Fon-Fon！
+1902 年成立的巴西画报，描绘现代城市生活，倚重新一代讽刺漫画家绘制封面、插图与卡通。
 
-**English:** O Malho
+**English:** O Malho was a Brazilian illustrated magazine founded in 1902.
 
 ## 知识主体
 
-**description**: 在新世纪第一批出现的画报中，包括成立于1902年的《槌子》（O Malho）、三年后出现的儿童杂志O Tico-Tico以及于1908年首发的Fon-Fon！ [S1 L536]
+**title_original**: 《槌子》（O Malho） [S1 L536]
+
+**publication_year**: 成立于1902年 [S1 L536]
+
+**contents**: 这些杂志致力于描绘现代城市生活 [S1 L536]
+
+**contents**: 它们不依靠纯艺术家，而是倚重于新一代的讽刺漫画家，他们能绘制封面、插图和卡通 [S1 L536]
 
 ## 来源语境
 

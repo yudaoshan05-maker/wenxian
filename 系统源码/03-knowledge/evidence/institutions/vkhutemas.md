@@ -1,4 +1,4 @@
-# 证据表 · 闭了莫斯科高等艺术暨技术学院
+# 证据表 · 莫斯科高等艺术暨技术学院
 
 - `ku_id`: `units/institutions/vkhutemas`
 - `source_id`: `margolin-world-design-history`
@@ -6,4 +6,6 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-vkhutemas-001 | units/institutions/vkhutemas | description | margolin-world-design-history | ch27 L12 | 他关闭了莫斯科高等艺术暨技术学院（Vkhutemas），设定了一种“社会主义现实主义”的纪念式风格，用于从文学、绘画到摄影、展览和建筑等所有艺术形式。 | source_claim | book_margolin-world-design-history | — |
+| evd-vkhutemas-001 | units/institutions/vkhutemas | official_name | margolin-world-design-history | ch27 L564 | 莫斯科高等艺术暨技术学院 | source_claim | book_margolin-world-design-history | — |
+| evd-vkhutemas-002 | units/institutions/vkhutemas | active_period | margolin-world-design-history | ch27 L564 | 苏联已经没有类似培养工业设计师的学院 | source_claim | book_margolin-world-design-history | — |
+| evd-vkhutemas-003 | units/institutions/vkhutemas | collections | margolin-world-design-history | ch27 L564 | 工厂或者依赖于过去设的设计师，或者将手工艺用于工业生产，或者抄袭来自西方的样式 | source_claim | book_margolin-world-design-history | — |

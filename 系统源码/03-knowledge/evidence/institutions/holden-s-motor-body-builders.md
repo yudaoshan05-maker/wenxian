@@ -1,9 +1,0 @@
-# 证据表 · 产行业的是霍尔顿汽身制造公司
-
-- `ku_id`: `units/institutions/holden-s-motor-body-builders`
-- `source_id`: `margolin-world-design-history`
-- `independence_group`: `book_margolin-world-design-history`
-
-| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
-|---|---|---|---|---|---|---|---|---|
-| evd-holden-s-motor-body-builders-001 | units/institutions/holden-s-motor-body-builders | description | margolin-world-design-history | ch31 L314 | 引导标准化车身生产行业的是霍尔顿汽身制造公司（Holden's Motor Body Builders），该公司和理查兹父子公司（T.J. Richards and Sons）、联合汽车利益公司（Allied Motor Interests）、史密斯和瓦丁顿公司（Smith and Waddington）和加勒特有限公司（Garrett's Ltd）等一起是当时为数不多的大型制造商之一。 | source_claim | book_margolin-world-design-history | — |

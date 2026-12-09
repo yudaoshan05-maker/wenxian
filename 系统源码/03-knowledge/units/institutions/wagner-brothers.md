@@ -1,8 +1,7 @@
 ---
-title: "骑士家庭建立的瓦格纳兄弟公司"
+title: "瓦格纳兄弟公司"
 name_en: "Wagner Brothers"
 type: institution
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 32 章〈近东及中东地区〉.
   location: L401
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 32 章；字段全用受控组）（台账 C6186）
+  note: 精读小节提取知识元（1.3.18 第 32 章；字段全用受控组）（台账 C9753）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,13 @@ confidence: low
 
 ## 描述
 
-这两家公司中，一个是由圣殿骑士家庭建立的瓦格纳兄弟公司（Wagner Brothers），另一个是犹太人斯泰因（Leo Stein，生卒不详）的斯泰因公司（L. Stein and Company）。
+由圣殿骑士家庭建立的灌溉设备公司，位于雅法门。
 
-**English:** Wagner Brothers
+**English:** A Templer-family firm supplying irrigation equipment at Jaffa Gate.
 
 ## 知识主体
 
-**description**: 这两家公司中，一个是由圣殿骑士家庭建立的瓦格纳兄弟公司（Wagner Brothers），另一个是犹太人斯泰因（Leo Stein，生卒不详）的斯泰因公司（L. Stein and Company）。 [S1 L401]
+**official_name**: 一个是由圣殿骑士家庭建立的瓦格纳兄弟公司（Wagner Brothers） [S1 L401]
 
 ## 来源语境
 

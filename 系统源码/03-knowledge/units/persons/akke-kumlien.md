@@ -1,8 +1,7 @@
 ---
-title: "术家阿克·科穆丽亚"
+title: "阿克·科穆丽亚"
 name_en: "Akke Kumlien"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 26 章〈斯堪的纳维亚〉.
   location: L277
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 26 章；字段全用受控组）（台账 C4616）
+  note: 精读小节提取知识元（1.3.18 第 26 章；字段全用受控组）（台账 C7590）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-正像协会鼓励奥列佛工厂雇用艺术家爱德华德·哈尔德和西蒙·戈特那样，协会也鼓励 Norstedt & Sonsto 出版商聘请艺术家阿克·科穆丽亚（Akke Kumlien, 1884—1949）作为全职艺术顾问。
+瑞典书籍设计师（1884—1949），受协会推荐任 Norstedt 出版社全职艺术顾问，以新古典风格作大量封面，并创科穆丽亚字体。
 
-**English:** Akke Kumlien
+**English:** Akke Kumlien, Swedish book designer and designer of the Kumlien typeface.
 
 ## 知识主体
 
-**description**: 正像协会鼓励奥列佛工厂雇用艺术家爱德华德·哈尔德和西蒙·戈特那样，协会也鼓励 Norstedt & Sonsto 出版商聘请艺术家阿克·科穆丽亚（Akke Kumlien, 1884—1949）作为全职艺术顾问。 [S1 L277]
+**occupation**: 艺术家阿克·科穆丽亚（Akke Kumlien, 1884—1949） [S1 L277]
+
+**contribution_scope**: 科穆丽亚设计了无数新古典主义风格的书籍封面及标题页 [S1 L277]
+
+**representative_works**: 他还创造了一种重要的且使用广泛的瑞典字体——科穆丽亚，由邮票铸造厂（Stempel）于1943年在德国发布 [S1 L277]
 
 ## 来源语境
 

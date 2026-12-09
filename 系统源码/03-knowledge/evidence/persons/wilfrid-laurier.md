@@ -6,5 +6,6 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-wilfrid-laurier-001 | units/persons/wilfrid-laurier | occupation | margolin-world-design-history | ch14 L37 | 加拿大首相，法裔加拿大人威尔弗里德·劳雷尔（Wilfrid Laurier）执政期间，经济的繁荣来自于各个方面，其中之一是小麦的生产 | source_claim | book_margolin-world-design-history | — |
-| evd-wilfrid-laurier-002 | units/persons/wilfrid-laurier | contribution_scope | margolin-world-design-history | ch14 L64 | 劳雷尔（Laurier）首相不断反对加拿大自主权的减少，而他对于英帝国的贪欲的抵制也导致了“英联邦”这一概念的形成 | source_claim | book_margolin-world-design-history | — |
+| evd-wilfrid-laurier-001 | units/persons/wilfrid-laurier | contribution_scope | margolin-world-design-history | ch31 L9 | 1896 年至 1911 年间任加拿大总理的威尔弗里德·劳雷尔（Wilfrid Laurier），是一名坚定的民族主义者 | source_claim | book_margolin-world-design-history | — |
+| evd-wilfrid-laurier-002 | units/persons/wilfrid-laurier | contribution_scope | margolin-world-design-history | ch31 L9 | 他期待联合各省份及各地区创建一个统一的政治实体。1905 年，这项工作得以完成 | source_claim | book_margolin-world-design-history | — |
+| evd-wilfrid-laurier-003 | units/persons/wilfrid-laurier | contribution_scope | margolin-world-design-history | ch31 L9 | 劳雷尔希望加拿大政策能与英国分离，并使加拿大成为在大英帝国内的一个独立国家 | source_claim | book_margolin-world-design-history | — |

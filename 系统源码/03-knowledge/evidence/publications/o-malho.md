@@ -1,4 +1,4 @@
-# 证据表 · 槌子
+# 证据表 · 《槌子》
 
 - `ku_id`: `units/publications/o-malho`
 - `source_id`: `margolin-world-design-history`
@@ -6,4 +6,7 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-o-malho-001 | units/publications/o-malho | description | margolin-world-design-history | ch29 L536 | 在新世纪第一批出现的画报中，包括成立于1902年的《槌子》（O Malho）、三年后出现的儿童杂志O Tico-Tico以及于1908年首发的Fon-Fon！ | source_claim | book_margolin-world-design-history | — |
+| evd-o-malho-001 | units/publications/o-malho | title_original | margolin-world-design-history | ch29 L536 | 《槌子》（O Malho） | source_claim | book_margolin-world-design-history | — |
+| evd-o-malho-002 | units/publications/o-malho | publication_year | margolin-world-design-history | ch29 L536 | 成立于1902年 | source_claim | book_margolin-world-design-history | — |
+| evd-o-malho-003 | units/publications/o-malho | contents | margolin-world-design-history | ch29 L536 | 这些杂志致力于描绘现代城市生活 | source_claim | book_margolin-world-design-history | — |
+| evd-o-malho-004 | units/publications/o-malho | contents | margolin-world-design-history | ch29 L536 | 它们不依靠纯艺术家，而是倚重于新一代的讽刺漫画家，他们能绘制封面、插图和卡通 | source_claim | book_margolin-world-design-history | — |

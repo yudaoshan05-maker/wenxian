@@ -1,16 +1,15 @@
 ---
-title: "有哈罗德·凡·杜伦"
+title: "哈罗德·凡·杜伦"
 name_en: "Harold Van Doren"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
-  location: L345
+  location: L158
   doc_id: margolin-world-design-history
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C5044）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8093）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,17 +17,21 @@ confidence: low
 
 ## 描述
 
-20世纪30年代初在纽约之外的地方成立设计事务所的设计师还有哈罗德·凡·杜伦（Harold Van Doren, 1895—1957）和约翰·戈登·里德奥特（John Gordon Rideout, 1898—1951），他们1933年在俄亥俄州的托莱多开设事务所。
+经验丰富的美国工业设计师，1940 年著经典教科书《工业设计：实用手册》，认为「包豪斯的方式缺乏我们美国人无论对错都要求的现实品质」，其深奥观念难以适配美国产业。
 
-**English:** Harold Van Doren
+**English:** Harold Van Doren, sceptic of the Bauhaus in American industry.
 
 ## 知识主体
 
-**description**: 20世纪30年代初在纽约之外的地方成立设计事务所的设计师还有哈罗德·凡·杜伦（Harold Van Doren, 1895—1957）和约翰·戈登·里德奥特（John Gordon Rideout, 1898—1951），他们1933年在俄亥俄州的托莱多开设事务所。 [S1 L345]
+**occupation**: 在经验丰富的工业设计师哈罗德·凡·杜伦（Harold Van Doren）看来 [S1 L156]
+
+**representative_works**: 他在1940年撰写的经典教科书《工业设计：实用手册》 [S1 L156]
+
+**critique**: 包豪斯的方式缺乏我们美国人无论对错都要求的现实品质 [S1 L156]
 
 ## 来源语境
 
-**已核范围**：L345 引文逐字比对 ch28/original.md，同一行内片段互不重叠。
+**已核范围**：L158 引文逐字比对 ch28/original.md，同一行内片段互不重叠。
 
 **范围限制**：本章未给更多信息；不据此外推、不补缺字、不跨断行拼接。
 

@@ -1,8 +1,7 @@
 ---
-title: "是画家的乔治·保利"
+title: "乔治·保利"
 name_en: "Georg Pauli"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 26 章〈斯堪的纳维亚〉.
   location: L277
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 26 章；字段全用受控组）（台账 C4620）
+  note: 精读小节提取知识元（1.3.18 第 26 章；字段全用受控组）（台账 C7592）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,15 @@ confidence: low
 
 ## 描述
 
-早期在杂志《女孩》（fammen）中的现代化排版风格倾向非常明显，《女孩》的编辑同时也是画家的乔治·保利（Georg Pauli, 1855—1935）是瑞典时尚立体主义的倡导者。
+瑞典画家与《女孩》杂志编辑（1855—1935），时尚立体主义倡导者，其新版式取法马拉美与马里内蒂的自由排版。
 
-**English:** Georg Pauli
+**English:** Georg Pauli, painter-editor whose layouts followed Mallarmé and Marinetti.
 
 ## 知识主体
 
-**description**: 早期在杂志《女孩》（fammen）中的现代化排版风格倾向非常明显，《女孩》的编辑同时也是画家的乔治·保利（Georg Pauli, 1855—1935）是瑞典时尚立体主义的倡导者。 [S1 L277]
+**occupation**: 《女孩》的编辑同时也是画家的乔治·保利（Georg Pauli, 1855—1935）是瑞典时尚立体主义的倡导者 [S1 L277]
+
+**contribution_scope**: 保利的新版式来源于玛拉美（Mallarmé）和马里内蒂（Marinetti）诗歌的自由排版 [S1 L277]
 
 ## 来源语境
 

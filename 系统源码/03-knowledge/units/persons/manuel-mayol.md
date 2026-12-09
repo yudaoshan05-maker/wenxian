@@ -1,16 +1,15 @@
 ---
-title: "曼努埃尔·马约尔"
+title: "曼努埃尔·梅奥尔"
 name_en: "Manuel Mayol"
 type: person
-sub_type: artist
 sources:
-- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 I 卷）第 15 章〈其他各个地区的初步工业化〉.
-  location: L242
+- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 30 章〈拉丁美洲：智利、阿根廷〉.
+  location: L228
   doc_id: margolin-world-design-history
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 15 章；字段全用受控组）（台账 C2293）
+  note: 精读小节提取知识元（1.3.18 第 30 章；字段全用受控组）（台账 C9046）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,21 +17,21 @@ confidence: low
 
 ## 描述
 
-阿根廷画家（1865—1929），《面孔和面具》社职员，为杂志画封面、素描与政治讽刺画。
+西班牙艺术家，曾以笔名“赫拉克利特”在《唐吉诃德》发表图画，与佩利塞尔重启《面孔与面具》，提升杂志艺术性。
 
-**English:** Argentine painter (1865–1929) on the staff of Caras y Caretas, drawing covers, sketches and political caricature.
+**English:** Manuel Mayol improved the artistic quality of Caras y Caretas.
 
 ## 知识主体
 
-**birth_death**: 曼努埃尔·马约尔（Manuel Mayol, 1865—1929年） [S1 L256]
+**birth_death**: 曼努埃尔·梅奥尔（Manuel Mayol, 1865—1929） [S1 L228]
 
-**contribution_scope**: 他们为杂志画了许多封面画以及许多素描和政治讽刺画 [S1 L256]
+**contribution_scope**: 梅奥尔早期曾以笔名“赫拉克利特”（Heraclitus）在《唐吉诃德》杂志上发表图画，并在提升杂志的艺术性方面发挥了重要作用 [S1 L228]
 
 ## 来源语境
 
-**已核范围**：L242 引文逐字比对 ch15/original.md，同一行内片段互不重叠。
+**已核范围**：L228 引文逐字比对 ch30/original.md，同一行内片段互不重叠。
 
-**范围限制**：未给其代表作。
+**范围限制**：本章未给更多信息；不据此外推、不补缺字、不跨断行拼接。
 
 ## 关系
 

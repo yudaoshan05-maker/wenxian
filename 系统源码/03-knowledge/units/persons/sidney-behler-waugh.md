@@ -1,8 +1,7 @@
 ---
-title: "家西德尼·贝勒·沃"
+title: "西德尼·贝勒·沃"
 name_en: "Sidney Behler Waugh"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L225
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C4993）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8151）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,19 @@ confidence: low
 
 ## 描述
 
-1936年，康宁公司雇佣了雕塑家西德尼·贝勒·沃（Sidney Behler Waugh, 1904—1963）重组史都本分公司，沃一直担任史都本的主设计师，直到1963年去世。
+美国雕塑家（1904—1963），1936 年受康宁公司之托重组史都本分公司并任主设计师至去世；作品突出无彩水晶，多作带刻花的神话人物或动物碗碟，风格近奥勒福什的瑞典刻花玻璃。
 
-**English:** Sidney Behler Waugh
+**English:** Sidney Waugh, who made Steuben crystal an elite product.
 
 ## 知识主体
 
-**description**: 1936年，康宁公司雇佣了雕塑家西德尼·贝勒·沃（Sidney Behler Waugh, 1904—1963）重组史都本分公司，沃一直担任史都本的主设计师，直到1963年去世。 [S1 L225]
+**birth_death**: 西德尼·贝勒·沃（Sidney Behler Waugh, 1904—1963） [S1 L225]
+
+**occupation**: 雕塑家 [S1 L225]
+
+**contribution_scope**: 沃一直担任史都本的主设计师 [S1 L225]
+
+**representative_works**: 他设计了大量带刻花的水晶碗碟，通常是神话人物或动物 [S1 L225]
 
 ## 来源语境
 

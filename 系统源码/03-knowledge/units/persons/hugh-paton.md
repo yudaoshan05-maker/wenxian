@@ -2,7 +2,6 @@
 title: "休·帕顿"
 name_en: "Hugh Paton"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 31 章〈英联邦国家：加拿大、澳大利亚和新西兰〉.
   location: L388
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 31 章；字段全用受控组）（台账 C7557）
+  note: 精读小节提取知识元（1.3.18 第 31 章；字段全用受控组）（台账 C9417）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,19 @@ confidence: low
 
 ## 描述
 
-在墨尔本，自称为“广告保护者”（advertect）的休·帕顿（Hugh Paton, 1871—1951）于1904年开设了帕顿广告服务（Paton Advertising Service）。
+1871—1951 年，自称广告保护者，1904 年开设帕顿广告服务并推动行业合法化。
 
-**English:** Hugh Paton
+**English:** Hugh Paton defined the role of the advertising agent.
 
 ## 知识主体
 
-**description**: 在墨尔本，自称为“广告保护者”（advertect）的休·帕顿（Hugh Paton, 1871—1951）于1904年开设了帕顿广告服务（Paton Advertising Service）。 [S1 L388]
+**birth_death**: 休·帕顿（Hugh Paton, 1871—1951） [S1 L388]
+
+**occupation**: 自称为“广告保护者”（advertect） [S1 L388]
+
+**active_period**: 于1904年开设了帕顿广告服务（Paton Advertising Service） [S1 L388]
+
+**contribution_scope**: 他还带头成立了维多利亚广告研究所（Victorian Institute of Advertising）等这样的行业协会来使自己的职业合法化 [S1 L388]
 
 ## 来源语境
 

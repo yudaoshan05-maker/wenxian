@@ -1,8 +1,7 @@
 ---
-title: "学生玛雅·海金海默"
+title: "玛雅·海金海默"
 name_en: "Maija Heikinheimo"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 26 章〈斯堪的纳维亚〉.
   location: L217
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 26 章；字段全用受控组）（台账 C4600）
+  note: 精读小节提取知识元（1.3.18 第 26 章；字段全用受控组）（台账 C7571）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-恩格博姆和另一韦斯特的学生玛雅·海金海默（Maija Heikinheimo, 1908—1963）同时为阿斯克家具公司（Asko）工作。
+韦斯特的学生（1908—1963），阿斯克家具首位永久雇员，1932—1935 年任职艺术公司，后转入阿尔泰克工作三十年。
 
-**English:** Maija Heikinheimo
+**English:** Maija Heikinheimo, first permanent designer at Asko.
 
 ## 知识主体
 
-**description**: 恩格博姆和另一韦斯特的学生玛雅·海金海默（Maija Heikinheimo, 1908—1963）同时为阿斯克家具公司（Asko）工作。 [S1 L217]
+**occupation**: 玛雅·海金海默（Maija Heikinheimo, 1908—1963） [S1 L217]
+
+**contribution_scope**: 海金海默成为该公司第一位永久雇员 [S1 L217]
+
+**influence**: 海金海默从1932年到1935年加盟艺术公司（Arte） [S1 L217]
 
 ## 来源语境
 

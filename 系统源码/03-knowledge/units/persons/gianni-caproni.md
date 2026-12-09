@@ -1,8 +1,7 @@
 ---
-title: "程师詹尼·卡普罗尼"
+title: "詹尼·卡普罗尼"
 name_en: "Gianni Caproni"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 27 章〈意大利、德国、苏联和葡萄牙〉.
   location: L283
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C4784）
+  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C7753）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,15 @@ confidence: low
 
 ## 描述
 
-意大利卡普罗尼公司由工程师詹尼·卡普罗尼（Gianni Caproni, 1886—1957）创建于1908年，当时使用另外一个名字。
+工程师（1886—1957），1908 年创建卡普罗尼公司；一战后转向客货机原型，同时继续生产轰炸机。
 
-**English:** Gianni Caproni
+**English:** Gianni Caproni, engineer and founder of the Caproni works.
 
 ## 知识主体
 
-**description**: 意大利卡普罗尼公司由工程师詹尼·卡普罗尼（Gianni Caproni, 1886—1957）创建于1908年，当时使用另外一个名字。 [S1 L283]
+**birth_death**: 工程师詹尼·卡普罗尼（Gianni Caproni, 1886—1957） [S1 L283]
+
+**contribution_scope**: 一战后，公司将注意力转向乘用和货用飞机的原型机设计 [S1 L283]
 
 ## 来源语境
 

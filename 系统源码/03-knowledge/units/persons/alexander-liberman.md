@@ -1,8 +1,7 @@
 ---
-title: "的亚力山大·利伯曼"
+title: "亚力山大·利伯曼"
 name_en: "Alexander Liberman"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L821
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C5187）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8650）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,13 @@ confidence: low
 
 ## 描述
 
-阿加博士1943年离开泰德纳仕建立了自己的顾问公司，美术总监的职位由曾在巴黎为Vu杂志工作的亚力山大·利伯曼（Alexander Liberman, 1912—1999）接替。
+曾在巴黎为 Vu 杂志工作，1943 年接替阿加任纳仕美术总监。
 
-**English:** Alexander Liberman
+**English:** Alexander Liberman, formerly of Paris's Vu, succeeded Agha as Nast's art director in 1943.
 
 ## 知识主体
 
-**description**: 阿加博士1943年离开泰德纳仕建立了自己的顾问公司，美术总监的职位由曾在巴黎为Vu杂志工作的亚力山大·利伯曼（Alexander Liberman, 1912—1999）接替。 [S1 L821]
+**associated_institutions**: 美术总监的职位由曾在巴黎为Vu杂志工作的亚力山大·利伯曼（Alexander Liberman, 1912—1999）接替 [S1 L821]
 
 ## 来源语境
 

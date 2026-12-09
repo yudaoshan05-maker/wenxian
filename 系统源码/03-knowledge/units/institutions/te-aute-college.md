@@ -1,8 +1,7 @@
 ---
-title: "些改革者大部分都与特奥特学院"
+title: "特奥特学院"
 name_en: "Te Aute College"
 type: institution
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 31 章〈英联邦国家：加拿大、澳大利亚和新西兰〉.
   location: L548
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 31 章；字段全用受控组）（台账 C7664）
+  note: 精读小节提取知识元（1.3.18 第 31 章；字段全用受控组）（台账 C9506）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-这些改革者大部分都与特奥特学院（Te Aute College）有关，这是一所成立于1854年的英国圣公会毛利学校。
+1854 年成立的英国圣公会毛利学校。
 
-**English:** Te Aute College
+**English:** Te Aute College was an Anglican Maori school.
 
 ## 知识主体
 
-**description**: 这些改革者大部分都与特奥特学院（Te Aute College）有关，这是一所成立于1854年的英国圣公会毛利学校。 [S1 L548]
+**official_name**: 特奥特学院（Te Aute College） [S1 L548]
+
+**institution_type**: 英国圣公会毛利学校 [S1 L548]
+
+**active_period**: 成立于1854年 [S1 L548]
 
 ## 来源语境
 

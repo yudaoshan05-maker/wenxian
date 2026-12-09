@@ -1,0 +1,165 @@
+# -*- coding: utf-8 -*-
+"""第 27 章 · 第 10 批：意大利·商业平面设计与广告业（L300—L335）。"""
+import _chapter_util as U
+
+U.CHAPTER = "ch27"
+U.CHAPTER_ZH = "意大利、德国、苏联和葡萄牙"
+U.VERSION = "1.4.0"
+from _chapter_util import card
+
+GR = "意大利·商业平面设计"
+
+ITEMS = [
+    card("C7767", "leonetto-cappiello", "person", "雷奥纳多·卡皮耶罗", "Leonetto Cappiello", "L302",
+         "意大利海报艺术家（1875—1942），1897 年赴巴黎；脱离谢雷的叙事场景，偏爱实色背景上的单一形象，以奇思妙想的人物与产品直接关联。",
+         "Leonetto Cappiello, master of the single startling figure on a flat colour ground.",
+         [("birth_death", "L302", "雷奥纳多·卡皮耶罗（Leonetto Cappiello, 1875—1942）"),
+          ("contribution_scope", "L304", "卡皮耶罗是1897年搬到巴黎的意大利人"),
+          ("representative_works", "L304", "卡皮耶罗脱离了谢雷那种更具叙事性的场景，偏好实体颜色背景下的单一形象")],
+         section=GR, sub=""),
+
+    card("C7768", "achille-mauzan", "person", "阿吉利·毛赞", "Achille Mauzan", "L302",
+         "法国出生、1905 年移居意大利的海报艺术家（1883—1952），一战征兵海报为其最有力之作，战后转向法国时装画式的插画风格。",
+         "Achille Mauzan, poster artist and author of a powerful 1915 recruitment poster.",
+         [("birth_death", "L302", "阿吉利·毛赞（Achille Mauzan, 1883—1952）"),
+          ("contribution_scope", "L304", "毛赞生于法国，1905年移民到意大利"),
+          ("representative_works", "L304", "毛赞曾经在一战时期创作过一张海报，是最有力的意大利征兵海报之一")],
+         section=GR, sub=""),
+
+    card("C7769", "studio-maga", "institution", "马戈工作室", "Studio Maga", "L309",
+         "1916 年由马戈诺利在博洛尼亚创办的广告代理公司，代理卡皮耶罗与毛赞，并聚起一支意大利最优秀海报艺术家的稳定团队。",
+         "Studio Maga, the Bologna advertising agency behind Italy's leading poster artists.",
+         [("official_name", "L309", "马戈工作室（Studio Maga）"),
+          ("active_period", "L309", "这是一家由吉尤斯皮·马戈诺利（Giuseppe Magagnoli, 1879—1933）于1916年在博洛尼亚创办的广告代理公司"),
+          ("collections", "L333", "第一次世界大战之后，马戈工作室成为了最大的广告海报制造商之一")],
+         section=GR, sub=""),
+
+    card("C7770", "giuseppe-magagnoli", "person", "吉尤斯皮·马戈诺利", "Giuseppe Magagnoli", "L309",
+         "马戈工作室创办人（1879—1933），更像企业家而非艺术家；委托前先与客户讨论广告概念，以求视觉上的出其不意。",
+         "Giuseppe Magagnoli, entrepreneur-founder of Studio Maga.",
+         [("birth_death", "L309", "吉尤斯皮·马戈诺利（Giuseppe Magagnoli, 1879—1933）"),
+          ("occupation", "L309", "马戈诺利本人更像企业家，而不是艺术家"),
+          ("contribution_scope", "L309", "他联系卡皮耶罗和毛赞，成为他们在意大利的代理")],
+         section=GR, sub=""),
+
+    card("C7771", "aleardo-terzi", "person", "阿里亚多·特尔奇", "Aleardo Terzi", "L309",
+         "意大利海报艺术家（1870—1943），马戈工作室稳定团队的核心成员之一。",
+         "Aleardo Terzi, one of Studio Maga's core poster artists.",
+         [("birth_death", "L309", "阿里亚多·特尔奇（Aleardo Terzi, 1870—1943）"),
+          ("contribution_scope", "L309", "这些艺术家们有充分的自由去发展自己的风格")],
+         section=GR, sub=""),
+
+    card("C7772", "severo-pozzati", "person", "塞韦罗·波查提", "Severo Pozzati", "L320",
+         "笔名「塞波」的海报艺术家（1895—1983），1920 年迁巴黎，融合立体主义与纯粹主义的简化构成；1932 年自创 IDEA 工作室，为诺文泰斯特做系列衬衫海报。",
+         "Severo Pozzati ('Sepo'), who fused Cubist and Purist devices into poster series.",
+         [("birth_death", "L320", "塞韦罗·波查提（Severo Pozzati, 1895—1983），笔名为“塞波”"),
+          ("contribution_scope", "L320", "1920年他搬迁到巴黎"),
+          ("representative_works", "L320", "一方面吸收了立体主义的形式法则，另一方面学习了纯粹主义者的减少的形式构成技巧")],
+         section=GR, sub=""),
+
+    card("C7773", "noveltex", "work", "诺文泰斯特衬衫海报系列", "Noveltex posters", "L320",
+         "1928 年塞波经多兰德工作室为衬衫商诺文泰斯特创作的系列海报，以几何形状与有限色彩的平面构成统一企业形象。",
+         "Sepo's Noveltex shirt poster series of 1928.",
+         [("title_original", "L320", "诺文泰斯特（Noveltex）"),
+          ("visual_features", "L320", "创造了一系列海报，其中既有描绘一件衬衫的设计，也有在几何形状和有限的颜色的平面上的衬衫领子"),
+          ("what_it_encodes", "L320", "整个系列采用了一致的形式构成，每个构成中的公司名称有着相同的比例和位置")],
+         section=GR, sub=""),
+
+    card("C7774", "federico-seneca", "person", "费德里克·塞涅卡", "Federico Seneca", "L325",
+         "意大利海报艺术家（1891—1976），先受杜多维奇影响，后在与比托尼-佩鲁吉娜长期合作中形成风格：彩底衬托抽象如商标的单一人像，无面部特征、强调圆润体形。",
+         "Federico Seneca, whose trademark-like figures animated Buitoni and Perugina posters.",
+         [("birth_death", "L325", "费德里克·塞涅卡（Federico Seneca, 1891—1976）"),
+          ("contribution_scope", "L325", "擅长用彩色背景衬托单一形象，但这些形象比卡皮耶罗的设计更加抽象"),
+          ("representative_works", "L325", "塞涅卡将它们画得像商标，没有面部特征，强调身体的圆润造型")],
+         section=GR, sub=""),
+
+    card("C7775", "buitoni", "institution", "比托尼", "Buitoni", "L325",
+         "意大利面品牌，与佩鲁吉娜同属一家食品公司；塞涅卡为其设计绿色修女与端意大利面的厨师等著名形象。",
+         "Buitoni, the pasta brand served by Seneca's poster figures.",
+         [("official_name", "L325", "比托尼（Buitoni）"),
+          ("institution_type", "L325", "以佩鲁吉娜（Perugina）品牌销售巧克力"),
+          ("collections", "L325", "他为比托尼设计的著名的绿色修女和拿着一碗意大利面的厨师")],
+         section=GR, sub=""),
+
+    card("C7776", "perugina", "institution", "佩鲁吉娜", "Perugina", "L325",
+         "同一食品公司的巧克力品牌，塞涅卡为其设计带几篮可可豆的裸胸非洲女人等广告形象。",
+         "Perugina, the chocolate brand in the same Buitoni-Perugina group.",
+         [("official_name", "L325", "佩鲁吉娜（Perugina）"),
+          ("collections", "L325", "为佩鲁吉娜设计的带着几篮可可豆的裸胸的非洲女人")],
+         section=GR, sub=""),
+
+    card("C7777", "advertising-technician", "term", "广告技师", "advertising technician", "L318",
+         "一战后意大利出现的新型职业：多无艺术背景，把广告当销售问题而非艺术，主张创意从属于科学的说服策略；遭马戈工作室内刊攻击为「神秘的公式」。",
+         "The 'advertising technician', who treated advertising as a sales problem rather than art.",
+         [("term_original", "L318", "一种更应该称为“广告技师”（advertising technician）的新型职业出现了"),
+          ("definition", "L318", "他们将广告当作销售问题而非艺术"),
+          ("scope_note", "L318", "现代广告要求艺术家的创意应该从属于科学的说服策略")],
+         section=GR, sub=""),
+
+    card("C7778", "luciano-ramo", "person", "卢西亚诺·雷默", "Luciano Ramo", "L318",
+         "意大利海报艺术家（1886—1959），1917 年即提出广告创意应从属于科学的说服策略。",
+         "Luciano Ramo, who argued in 1917 for a scientific approach to advertising.",
+         [("birth_death", "L318", "卢西亚诺·雷默（Luciano Ramo, 1886—1959）"),
+          ("contribution_scope", "L318", "就提出现代广告要求艺术家的创意应该从属于科学的说服策略")],
+         section=GR, sub=""),
+
+    card("C7779", "a-punch-in-the-eye", "publication", "《直击双眼》", "A Punch in the Eye", "L318",
+         "马戈工作室的内刊，撰文攻击「广告技师」的神秘公式，称其只能应付低能观众。",
+         "A Punch in the Eye, Studio Maga's house journal against the advertising technicians.",
+         [("title_original", "L318", "《直击双眼》（A Punch in the Eye）"),
+          ("contents", "L318", "马戈工作室的内刊"),
+          ("bibliographic_boundary", "L318", "攻击他们的“神秘的公式”")],
+         section=GR, sub=""),
+
+    card("C7780", "gino-boccasile", "person", "吉诺·布卡赛尔", "Gino Boccasile", "L331",
+         "意大利插画家与海报画家（1901—1952），以丰满裸女形象著称；二战期间为法西斯首席海报宣传画家，制作贬低犹太人与黑人的种族主义图像，战后转回商业广告。",
+         "Gino Boccasile, commercial illustrator turned chief Fascist poster propagandist.",
+         [("birth_death", "L331", "吉诺·布卡赛尔（Gino Boccasile, 1901—1952）"),
+          ("contribution_scope", "L331", "逐渐精于绘制裸女画"),
+          ("representative_works", "L331", "布卡赛尔在二战期间也是法西斯的首席海报宣传画家")],
+         section=GR, sub=""),
+
+    card("C7781", "acme-dalmonte", "institution", "ACME-戴尔蒙提广告公司", "ACME-Dalmonte", "L333",
+         "1922 年由达尔蒙泰·卡索尼创建的意大利第一家、也可能是最重要的广告代理公司，以整体策划取代单纯平面设计。",
+         "ACME-Dalmonte, Italy's first full-service advertising agency.",
+         [("official_name", "L333", "ACME-戴尔蒙提广告公司（ACME-Dalmonte agency）"),
+          ("institution_type", "L333", "它是第一所也可能是最重要的一家"),
+          ("active_period", "L333", "1922年由前插图画家、平面艺术家路易吉·戴尔蒙提·卡索尼（Luigi Dalmonte Casoni, 1881—1966）创建")],
+         section=GR, sub=""),
+
+    card("C7782", "dalmonte-casoni", "person", "路易吉·戴尔蒙提·卡索尼", "Luigi Dalmonte Casoni", "L333",
+         "前插图画家与平面艺术家（1881—1966），曾短期在纽约广告公司工作，回国后创办 ACME-戴尔蒙提。",
+         "Luigi Dalmonte Casoni, illustrator turned agency founder.",
+         [("birth_death", "L333", "路易吉·戴尔蒙提·卡索尼（Luigi Dalmonte Casoni, 1881—1966）"),
+          ("contribution_scope", "L333", "他曾经短暂地在纽约的广告公司工作过")],
+         section=GR, sub=""),
+
+    card("C7783", "balza-ricc", "institution", "巴尔扎-瑞斯", "Balza-Ricc", "L333",
+         "1931 年由瑞斯阿迪与「文艺复兴」商场广告部前领导巴尔扎雷蒂合办的广告代理公司。",
+         "Balza-Ricc, the 1931 Milan advertising agency.",
+         [("official_name", "L333", "巴尔扎-瑞斯（Balza-Ricc）"),
+          ("active_period", "L333", "1931年由吉乌里奥·瑞斯阿迪（Giulio Ricciardi，生卒不详）"),
+          ("institution_type", "L333", "米兰“文艺复兴”商场广告部的前领导皮埃尔·路易吉·巴尔扎雷蒂（Pier Luigi Balzaretti，生卒不详）创建")],
+         section=GR, sub=""),
+
+    card("C7784", "modern-office-publication", "publication", "《现代办公室》", "The Modern Office", "L335",
+         "当时探讨广告代理理论与方法的重要出版物。",
+         "The Modern Office, a key journal on advertising-agency method.",
+         [("title_original", "L335", "《现代办公室》（The Modern Office）"),
+          ("contents", "L335", "是当时重要的探讨广告代理的理论和方法的出版物")],
+         section=GR, sub=""),
+
+    card("C7785", "plinio-codognato", "person", "皮里尼奥·科多格纳托", "Plinio Codognato", "L327",
+         "意大利海报艺术家（1878—1940），在动感强烈的汽车与赛车海报中保留了未来主义传统。",
+         "Plinio Codognato, who kept a futurist dynamism in motor-racing posters.",
+         [("birth_death", "L327", "皮里尼奥·科多格纳托（Plinio Codognato, 1878—1940）"),
+          ("contribution_scope", "L327", "在他充满动感的汽车和赛车海报中保留了未来主义的传统")],
+         section=GR, sub=""),
+
+    card("C7786", "franz-lenhart", "person", "弗兰兹·兰哈特", "Franz Lenhart", "L327",
+         "奥地利海报艺术家（1898—1992），以旅游海报宣传蒂罗尔与意大利名胜，是意大利此一体裁的重要作者。",
+         "Franz Lenhart, Austrian-born author of Italian and Tyrolean travel posters.",
+         [("birth_death", "L327", "弗兰兹·兰哈特（Franz Lenhart, 1898—1992）"),
+          ("contribution_scope", "L327", "用旅游海报宣传奥地利的蒂罗尔和意大利的名胜古迹")],
+         section=GR, sub=""),
+]

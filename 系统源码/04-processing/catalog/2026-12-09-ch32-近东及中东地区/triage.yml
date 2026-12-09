@@ -1,0 +1,8346 @@
+meta:
+  workdir: 2026-12-09-ch32-近东及中东地区
+  source: 02-sources/margolin-world-design-history/ch32/original.md
+  generated: '2026-12-09'
+  rules_version: 1.4.0
+  total: 379
+  note: 逐小节精读，人工裁定建卡，脚本只排版落盘。原始 OCR 照录，图版字样、跨页断句一律排除取证。
+items:
+- id: C9572
+  surface: 奥斯曼帝国晚期疆域
+  type: polity
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 7
+  section: 近东中东·奥斯曼帝国
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L7 奥斯曼帝国晚期疆域
+  merged_into: ''
+  card: ottoman-empire-late-territory
+  admission:
+    assertion: L7 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: polity 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9573
+  surface: 坦志麦特改革
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 7
+  section: 近东中东·奥斯曼帝国
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L7 坦志麦特改革
+  merged_into: ''
+  card: tanzimat-reforms
+  admission:
+    assertion: L7 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9574
+  surface: 青年土耳其革命
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 7
+  section: 近东中东·奥斯曼帝国
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L7 青年土耳其革命
+  merged_into: ''
+  card: young-turk-revolution
+  admission:
+    assertion: L7 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9575
+  surface: 奥斯曼帝国瓦解
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 7
+  section: 近东中东·奥斯曼帝国
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L7 奥斯曼帝国瓦解
+  merged_into: ''
+  card: ottoman-dissolution
+  admission:
+    assertion: L7 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9576
+  surface: 土耳其独立战争
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 9
+  section: 近东中东·奥斯曼帝国
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L9 土耳其独立战争
+  merged_into: ''
+  card: turkish-war-of-independence
+  admission:
+    assertion: L9 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9577
+  surface: 托管划分与埃及独立
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 9
+  section: 近东中东·奥斯曼帝国
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L9 托管划分与埃及独立
+  merged_into: ''
+  card: mandate-partition-and-egypt
+  admission:
+    assertion: L9 给出 5 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9578
+  surface: 阿拉伯半岛独立国家
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 9
+  section: 近东中东·奥斯曼帝国
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L9 阿拉伯半岛独立国家
+  merged_into: ''
+  card: arabian-peninsula-states
+  admission:
+    assertion: L9 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9579
+  surface: 奥斯曼东西文化交汇
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 11
+  section: 近东中东·奥斯曼帝国
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L11 奥斯曼东西文化交汇
+  merged_into: ''
+  card: ottoman-east-west-culture
+  admission:
+    assertion: L11 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9580
+  surface: 奥斯曼电话、汽车与街车
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 11
+  section: 近东中东·奥斯曼帝国
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L11 奥斯曼电话、汽车与街车
+  merged_into: ''
+  card: ottoman-telephone-cars-trams
+  admission:
+    assertion: L11 给出 5 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9581
+  surface: 奥斯曼农业、空军与制鞋业
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 13
+  section: 近东中东·奥斯曼帝国
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L13 奥斯曼农业、空军与制鞋业
+  merged_into: ''
+  card: ottoman-economy-handicraft
+  admission:
+    assertion: L13 给出 5 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9582
+  surface: 东方地毯制造有限公司
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 15
+  section: 近东中东·奥斯曼帝国
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L15 东方地毯制造有限公司
+  merged_into: ''
+  card: eastern-carpet-manufacturing-company
+  admission:
+    assertion: L15 给出 5 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9583
+  surface: 地毯生产的非技能化与东方主义
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 15
+  section: 近东中东·奥斯曼帝国
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L15 地毯生产的非技能化与东方主义
+  merged_into: ''
+  card: carpet-deskilling-and-orientalism
+  admission:
+    assertion: L15 给出 6 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9584
+  surface: 本土工业发展困境
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 17
+  section: 近东中东·奥斯曼帝国
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L17 本土工业发展困境
+  merged_into: ''
+  card: local-industry-obstacles
+  admission:
+    assertion: L17 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9585
+  surface: 汉志铁路
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 17
+  section: 近东中东·奥斯曼帝国
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L17 汉志铁路
+  merged_into: ''
+  card: hijaz-railway
+  admission:
+    assertion: L17 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9586
+  surface: 巴格达铁路
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 17
+  section: 近东中东·奥斯曼帝国
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L17 巴格达铁路
+  merged_into: ''
+  card: baghdad-railway
+  admission:
+    assertion: L17 给出 5 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9587
+  surface: 1908 年后的工业化举措
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 19
+  section: 近东中东·奥斯曼帝国
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L19 1908 年后的工业化举措
+  merged_into: ''
+  card: post-1908-industrialization
+  admission:
+    assertion: L19 给出 5 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9588
+  surface: 奥斯曼书写与出版
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 21
+  section: 近东中东·奥斯曼帝国
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L21 奥斯曼书写与出版
+  merged_into: ''
+  card: ottoman-literacy-publishing
+  admission:
+    assertion: L21 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9589
+  surface: 凯末尔·阿塔图尔克
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 29
+  section: 近东中东·土耳其共和国
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L29 凯末尔·阿塔图尔克
+  merged_into: ''
+  card: kemal-ataturk
+  admission:
+    assertion: L29 给出 5 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9590
+  surface: 土耳其共和国建立
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 29
+  section: 近东中东·土耳其共和国
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L29 土耳其共和国建立
+  merged_into: ''
+  card: turkish-republic-foundation
+  admission:
+    assertion: L29 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9591
+  surface: 革命人民党
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 31
+  section: 近东中东·土耳其共和国
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L31 革命人民党
+  merged_into: ''
+  card: revolutionary-peoples-party
+  admission:
+    assertion: L31 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9592
+  surface: Iş Bankası
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 31
+  section: 近东中东·土耳其共和国
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L31 Iş Bankası
+  merged_into: ''
+  card: is-bankasi
+  admission:
+    assertion: L31 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9593
+  surface: 国有土耳其工业和矿业银行
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 31
+  section: 近东中东·土耳其共和国
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L31 国有土耳其工业和矿业银行
+  merged_into: ''
+  card: turkish-industrial-and-mining-bank
+  admission:
+    assertion: L31 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9594
+  surface: 贸易行会恢复
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 31
+  section: 近东中东·土耳其共和国
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L31 贸易行会恢复
+  merged_into: ''
+  card: trade-guilds-revived
+  admission:
+    assertion: L31 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9595
+  surface: TOMTAS 公司
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 33
+  section: 近东中东·土耳其共和国
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L33 TOMTAS 公司
+  merged_into: ''
+  card: tomtas
+  admission:
+    assertion: L33 给出 7 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9596
+  surface: Devlet Hava Yollari 国家航空公司
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 33
+  section: 近东中东·土耳其共和国
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L33 Devlet Hava Yollari 国家航空公司
+  merged_into: ''
+  card: devlet-hava-yollari
+  admission:
+    assertion: L33 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9597
+  surface: 福特汽车装配车间
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 35
+  section: 近东中东·土耳其共和国
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L35 福特汽车装配车间
+  merged_into: ''
+  card: ford-assembly-plant
+  admission:
+    assertion: L35 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9598
+  surface: 土耳其共和国国家铁路
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 35
+  section: 近东中东·土耳其共和国
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L35 土耳其共和国国家铁路
+  merged_into: ''
+  card: turkish-state-railways
+  admission:
+    assertion: L35 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9599
+  surface: Eskişehir 铁路修配商店
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 35
+  section: 近东中东·土耳其共和国
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L35 Eskişehir 铁路修配商店
+  merged_into: ''
+  card: eskisehir-railway-workshop
+  admission:
+    assertion: L35 给出 5 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9600
+  surface: 1927 年工业激励法
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 37
+  section: 近东中东·土耳其共和国
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L37 1927 年工业激励法
+  merged_into: ''
+  card: 1927-industrial-incentives
+  admission:
+    assertion: L37 给出 6 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9601
+  surface: 农业技术停滞
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 39
+  section: 近东中东·土耳其共和国
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L39 农业技术停滞
+  merged_into: ''
+  card: agrarian-stagnation
+  admission:
+    assertion: L39 给出 5 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9602
+  surface: 服饰与家庭改革
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 45
+  section: 近东中东·土耳其共和国
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L45 服饰与家庭改革
+  merged_into: ''
+  card: clothing-reform
+  admission:
+    assertion: L45 给出 5 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9603
+  surface: 拉丁字母改革
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 49
+  section: 近东中东·土耳其共和国
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L49 拉丁字母改革
+  merged_into: ''
+  card: latin-alphabet-reform
+  admission:
+    assertion: L49 给出 7 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9604
+  surface: 六支箭
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 53
+  section: 近东中东·土耳其国家主义
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L53 六支箭
+  merged_into: ''
+  card: six-arrows
+  admission:
+    assertion: L53 给出 7 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9605
+  surface: 国家主义原则
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 53
+  section: 近东中东·土耳其国家主义
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L53 国家主义原则
+  merged_into: ''
+  card: statism-principle
+  admission:
+    assertion: L53 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9606
+  surface: 苏美尔银行
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 55
+  section: 近东中东·土耳其国家主义
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L55 苏美尔银行
+  merged_into: ''
+  card: sumerbank
+  admission:
+    assertion: L55 给出 5 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9607
+  surface: 土耳其五年计划
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 57
+  section: 近东中东·土耳其国家主义
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L57 土耳其五年计划
+  merged_into: ''
+  card: five-year-plans
+  admission:
+    assertion: L57 给出 5 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9608
+  surface: 国民经济与储蓄协会
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 59
+  section: 近东中东·土耳其国家主义
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L59 国民经济与储蓄协会
+  merged_into: ''
+  card: national-economy-and-savings-association
+  admission:
+    assertion: L59 给出 5 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9609
+  surface: 协会分支与展会推广
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 61
+  section: 近东中东·土耳其国家主义
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L61 协会分支与展会推广
+  merged_into: ''
+  card: savings-association-branches
+  admission:
+    assertion: L61 给出 7 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9610
+  surface: 1933 年国民经济博览会
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 63
+  section: 近东中东·土耳其国家主义
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L63 1933 年国民经济博览会
+  merged_into: ''
+  card: 1933-national-economy-exhibition
+  admission:
+    assertion: L63 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9611
+  surface: 工业国家主义愿景
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 63
+  section: 近东中东·土耳其国家主义
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L63 工业国家主义愿景
+  merged_into: ''
+  card: industry-nationalism-future
+  admission:
+    assertion: L63 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9612
+  surface: 展览海报技巧的输出
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 65
+  section: 近东中东·土耳其国家主义
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L65 展览海报技巧的输出
+  merged_into: ''
+  card: exhibition-poster-techniques
+  admission:
+    assertion: L65 给出 5 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9613
+  surface: 伊兹密尔国际博览会
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 67
+  section: 近东中东·土耳其国家主义
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L67 伊兹密尔国际博览会
+  merged_into: ''
+  card: izmir-international-fair
+  admission:
+    assertion: L67 给出 7 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9614
+  surface: 黎凡特展览会与伊兹密尔博览会
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 67
+  section: 近东中东·土耳其国家主义
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L67 黎凡特展览会与伊兹密尔博览会
+  merged_into: ''
+  card: levant-fair-comparison
+  admission:
+    assertion: L67 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9615
+  surface: 现代化生活愿景与进口家电
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 69
+  section: 近东中东·土耳其国家主义
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L69 现代化生活愿景与进口家电
+  merged_into: ''
+  card: modern-life-publicity
+  admission:
+    assertion: L69 给出 6 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9616
+  surface: 现代建筑与家具缺口
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 71
+  section: 近东中东·土耳其国家主义
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L71 现代建筑与家具缺口
+  merged_into: ''
+  card: modern-furniture-gap
+  admission:
+    assertion: L71 给出 7 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9617
+  surface: 厨房与女子学院
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 73
+  section: 近东中东·土耳其国家主义
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L73 厨房与女子学院
+  merged_into: ''
+  card: kitchen-and-girls-institutes
+  admission:
+    assertion: L73 给出 7 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9618
+  surface: 阿拉伯文到拉丁文印刷
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 77
+  section: 近东中东·土耳其平面设计
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L77 阿拉伯文到拉丁文印刷
+  merged_into: ''
+  card: arabic-to-latin-print
+  admission:
+    assertion: L77 给出 6 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9619
+  surface: 现代商业艺术家缺口
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 81
+  section: 近东中东·土耳其平面设计
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L81 现代商业艺术家缺口
+  merged_into: ''
+  card: lack-of-commercial-artists
+  admission:
+    assertion: L81 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9620
+  surface: 伊哈珀·胡鲁斯·戈里
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 81
+  section: 近东中东·土耳其平面设计
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L81 伊哈珀·胡鲁斯·戈里
+  merged_into: ''
+  card: ihap-hulusi-gorey
+  admission:
+    assertion: L81 给出 7 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9621
+  surface: 戈里返国与开设工作室
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 83
+  section: 近东中东·土耳其平面设计
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L83 戈里返国与开设工作室
+  merged_into: ''
+  card: gorey-return-and-studio
+  admission:
+    assertion: L83 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9622
+  surface: 戈里的训练优势
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 83
+  section: 近东中东·土耳其平面设计
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L83 戈里的训练优势
+  merged_into: ''
+  card: gorey-training-advantage
+  admission:
+    assertion: L83 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9623
+  surface: 拉克俱乐部标签
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 85
+  section: 近东中东·土耳其平面设计
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L85 拉克俱乐部标签
+  merged_into: ''
+  card: kulup-rakisi-label
+  admission:
+    assertion: L85 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9624
+  surface: 戈里的人物广告法
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 85
+  section: 近东中东·土耳其平面设计
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L85 戈里的人物广告法
+  merged_into: ''
+  card: gorey-figure-advertising
+  admission:
+    assertion: L85 给出 6 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9625
+  surface: 戈里与国家视觉形象
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 99
+  section: 近东中东·土耳其平面设计
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L99 戈里与国家视觉形象
+  merged_into: ''
+  card: gorey-state-visual-identity
+  admission:
+    assertion: L99 给出 5 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9626
+  surface: 戈里的苏美尔银行海报
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 99
+  section: 近东中东·土耳其平面设计
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L99 戈里的苏美尔银行海报
+  merged_into: ''
+  card: gorey-sumerbank-posters
+  admission:
+    assertion: L99 给出 6 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9627
+  surface: 新旧对比的政权类比
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 101
+  section: 近东中东·土耳其平面设计
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L101 新旧对比的政权类比
+  merged_into: ''
+  card: old-new-contrast
+  admission:
+    assertion: L101 给出 6 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9628
+  surface: 戈里的对比商品海报
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 101
+  section: 近东中东·土耳其平面设计
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L101 戈里的对比商品海报
+  merged_into: ''
+  card: gorey-comparison-posters
+  admission:
+    assertion: L101 给出 6 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9629
+  surface: 戈里的航空与旅游海报
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 107
+  section: 近东中东·土耳其平面设计
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L107 戈里的航空与旅游海报
+  merged_into: ''
+  card: gorey-airline-poster
+  admission:
+    assertion: L107 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9630
+  surface: 字母教科书委托
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 113
+  section: 近东中东·土耳其平面设计
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L113 字母教科书委托
+  merged_into: ''
+  card: alphabet-primer-commission
+  admission:
+    assertion: L113 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9631
+  surface: 拉丁字母后的插图期刊潮
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 123
+  section: 近东中东·土耳其杂志
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L123 拉丁字母后的插图期刊潮
+  merged_into: ''
+  card: illustrated-press-after-latin-alphabet
+  admission:
+    assertion: L123 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9632
+  surface: 《邻里之间》封面与早期刊行
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 123
+  section: 近东中东·土耳其杂志
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L123 《邻里之间》封面与早期刊行
+  merged_into: ''
+  card: muhit-cover-and-early-issue
+  admission:
+    assertion: L123 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9633
+  surface: 杂志作为现代化奋斗目标
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 123
+  section: 近东中东·土耳其杂志
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L123 杂志作为现代化奋斗目标
+  merged_into: ''
+  card: magazines-as-aspirational-modernity
+  admission:
+    assertion: L123 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9634
+  surface: 杂志插画家与字体限制
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 125
+  section: 近东中东·土耳其杂志
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L125 杂志插画家与字体限制
+  merged_into: ''
+  card: magazine-illustrators-and-type-limits
+  admission:
+    assertion: L125 给出 5 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9635
+  surface: 《基马尔主义的土耳其》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 131
+  section: 近东中东·土耳其杂志
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L131 《基马尔主义的土耳其》
+  merged_into: ''
+  card: kemalist-turkey-magazine
+  admission:
+    assertion: L131 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9636
+  surface: 韦达特·奈迪姆
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 133
+  section: 近东中东·土耳其杂志
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L133 韦达特·奈迪姆
+  merged_into: ''
+  card: vedat-nedim-tor
+  admission:
+    assertion: L133 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9637
+  surface: 奥斯马·法尔斯基
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 133
+  section: 近东中东·土耳其杂志
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L133 奥斯马·法尔斯基
+  merged_into: ''
+  card: othmar-pferschy
+  admission:
+    assertion: L133 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9638
+  surface: 《基马尔主义的土耳其》现代化形象
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 135
+  section: 近东中东·土耳其杂志
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L135 《基马尔主义的土耳其》现代化形象
+  merged_into: ''
+  card: kemalist-turkey-modernization-image
+  admission:
+    assertion: L135 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9639
+  surface: 法尔斯基摄影风格
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 135
+  section: 近东中东·土耳其杂志
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L135 法尔斯基摄影风格
+  merged_into: ''
+  card: pferschy-photographic-style
+  admission:
+    assertion: L135 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9640
+  surface: 埃及殖民工业约束
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 141
+  section: 近东中东·埃及工业化
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L141 埃及殖民工业约束
+  merged_into: ''
+  card: egypt-colonial-industrial-constraint
+  admission:
+    assertion: L141 给出 5 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9641
+  surface: 劳德·克罗莫
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 143
+  section: 近东中东·埃及工业化
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L143 劳德·克罗莫
+  merged_into: ''
+  card: lord-cromer
+  admission:
+    assertion: L143 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9642
+  surface: 埃及经济与识字率
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 145
+  section: 近东中东·埃及工业化
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L145 埃及经济与识字率
+  merged_into: ''
+  card: egypt-economy-and-literacy-1907-1917
+  admission:
+    assertion: L145 给出 5 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9643
+  surface: 开罗购物文化
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 147
+  section: 近东中东·埃及工业化
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L147 开罗购物文化
+  merged_into: ''
+  card: cairo-shopping-culture
+  admission:
+    assertion: L147 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9644
+  surface: 乔治·帕尔克
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 147
+  section: 近东中东·埃及工业化
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L147 乔治·帕尔克
+  merged_into: ''
+  card: george-parcq
+  admission:
+    assertion: L147 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9645
+  surface: 百货商店与现代化参与
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 149
+  section: 近东中东·埃及工业化
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L149 百货商店与现代化参与
+  merged_into: ''
+  card: department-stores-and-modernity
+  admission:
+    assertion: L149 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9646
+  surface: 手工业者联盟
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 151
+  section: 近东中东·埃及工业化
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L151 手工业者联盟
+  merged_into: ''
+  card: manual-trade-workers-union
+  admission:
+    assertion: L151 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9647
+  surface: 1919 年埃及民族主义起义
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 151
+  section: 近东中东·埃及工业化
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L151 1919 年埃及民族主义起义
+  merged_into: ''
+  card: egypt-1919-nationalist-uprising
+  admission:
+    assertion: L151 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9648
+  surface: 1916 年工商业委员会
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 153
+  section: 近东中东·埃及工业化
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L153 1916 年工商业委员会
+  merged_into: ''
+  card: board-of-commerce-and-industry-1916
+  admission:
+    assertion: L153 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9649
+  surface: 埃及银行工业集团
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 155
+  section: 近东中东·埃及工业化
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L155 埃及银行工业集团
+  merged_into: ''
+  card: misr-bank-industrial-group
+  admission:
+    assertion: L155 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9650
+  surface: 埃及纺纱织造公司规模
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 155
+  section: 近东中东·埃及工业化
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L155 埃及纺纱织造公司规模
+  merged_into: ''
+  card: misr-spinning-and-weaving-scale
+  admission:
+    assertion: L155 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9651
+  surface: 埃及 1930 年关税自主
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 155
+  section: 近东中东·埃及工业化
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L155 埃及 1930 年关税自主
+  merged_into: ''
+  card: egypt-tariff-autonomy-1930
+  admission:
+    assertion: L155 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9652
+  surface: 两次大战间埃及消费品工业
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 157
+  section: 近东中东·埃及工业化
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L157 两次大战间埃及消费品工业
+  merged_into: ''
+  card: interwar-egyptian-consumer-industry
+  admission:
+    assertion: L157 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9653
+  surface: 埃及家政教科书
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 159
+  section: 近东中东·埃及交通与家政
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L159 埃及家政教科书
+  merged_into: ''
+  card: domestic-science-books-egypt
+  admission:
+    assertion: L159 给出 5 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9654
+  surface: 埃及缺乏现代室内设计运动
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 159
+  section: 近东中东·埃及交通与家政
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L159 埃及缺乏现代室内设计运动
+  merged_into: ''
+  card: egypt-no-modern-interior-movement
+  admission:
+    assertion: L159 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9655
+  surface: 埃及汽车进口与使用
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 161
+  section: 近东中东·埃及交通与家政
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L161 埃及汽车进口与使用
+  merged_into: ''
+  card: cars-in-egypt
+  admission:
+    assertion: L161 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9656
+  surface: 埃及福特公司
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 163
+  section: 近东中东·埃及交通与家政
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L163 埃及福特公司
+  merged_into: ''
+  card: ford-egypt
+  admission:
+    assertion: L163 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9657
+  surface: 埃及 1920 年代道路规划
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 163
+  section: 近东中东·埃及交通与家政
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L163 埃及 1920 年代道路规划
+  merged_into: ''
+  card: egypt-road-planning-1920s
+  admission:
+    assertion: L163 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9658
+  surface: 埃及铁路与旅游
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 165
+  section: 近东中东·埃及交通与家政
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L165 埃及铁路与旅游
+  merged_into: ''
+  card: egyptian-railway-tourism
+  admission:
+    assertion: L165 给出 5 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9659
+  surface: 埃及国家铁路局
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 173
+  section: 近东中东·埃及交通与家政
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L173 埃及国家铁路局
+  merged_into: ''
+  card: egyptian-state-railways
+  admission:
+    assertion: L173 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9660
+  surface: 埃及航空公司
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 179
+  section: 近东中东·埃及交通与家政
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L179 埃及航空公司
+  merged_into: ''
+  card: misr-airlines
+  admission:
+    assertion: L179 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9661
+  surface: 埃及航空的东方主义图像
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 179
+  section: 近东中东·埃及交通与家政
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L179 埃及航空的东方主义图像
+  merged_into: ''
+  card: egypt-air-orientalist-imagery
+  admission:
+    assertion: L179 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9662
+  surface: 阿拉伯字母中心转移到埃及
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 185
+  section: 近东中东·埃及书法与印刷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L185 阿拉伯字母中心转移到埃及
+  merged_into: ''
+  card: arabic-letter-center-egypt
+  admission:
+    assertion: L185 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9663
+  surface: 阿拉伯语言研究院
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 185
+  section: 近东中东·埃及书法与印刷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L185 阿拉伯语言研究院
+  merged_into: ''
+  card: arabic-language-academy
+  admission:
+    assertion: L185 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9664
+  surface: 阿拉伯字母改革争论
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 185
+  section: 近东中东·埃及书法与印刷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L185 阿拉伯字母改革争论
+  merged_into: ''
+  card: arabic-alphabet-reform-debate
+  admission:
+    assertion: L185 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9665
+  surface: 阿卜杜勒·阿齐兹·法赫米
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 185
+  section: 近东中东·埃及书法与印刷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L185 阿卜杜勒·阿齐兹·法赫米
+  merged_into: ''
+  card: abdul-aziz-fahmi
+  admission:
+    assertion: L185 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9666
+  surface: 威尔海姆·斯比塔
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 185
+  section: 近东中东·埃及书法与印刷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L185 威尔海姆·斯比塔
+  merged_into: ''
+  card: wilhelm-spitta
+  admission:
+    assertion: L185 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9667
+  surface: 伊莱亚斯·阿卡维
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 185
+  section: 近东中东·埃及书法与印刷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L185 伊莱亚斯·阿卡维
+  merged_into: ''
+  card: elias-akkawi
+  admission:
+    assertion: L185 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9668
+  surface: 叙利亚出版商与埃及报业
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 192
+  section: 近东中东·埃及出版
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L192 叙利亚出版商与埃及报业
+  merged_into: ''
+  card: syrian-publishers-egyptian-press
+  admission:
+    assertion: L192 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9669
+  surface: 叙利亚人创办的日报
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 192
+  section: 近东中东·埃及出版
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L192 叙利亚人创办的日报
+  merged_into: ''
+  card: syrian-founded-dailies
+  admission:
+    assertion: L192 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9670
+  surface: 阿里·约瑟夫
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 192
+  section: 近东中东·埃及出版
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L192 阿里·约瑟夫
+  merged_into: ''
+  card: ali-yusuf
+  admission:
+    assertion: L192 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9671
+  surface: 穆斯塔法·卡米尔
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 192
+  section: 近东中东·埃及出版
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L192 穆斯塔法·卡米尔
+  merged_into: ''
+  card: mustafa-kamil
+  admission:
+    assertion: L192 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9672
+  surface: 埃及报纸激增 1900—1914
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 192
+  section: 近东中东·埃及出版
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L192 埃及报纸激增 1900—1914
+  merged_into: ''
+  card: egypt-newspaper-boom-1900-1914
+  admission:
+    assertion: L192 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9673
+  surface: 阿拉伯打字机字体
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 192
+  section: 近东中东·埃及出版
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L192 阿拉伯打字机字体
+  merged_into: ''
+  card: arabic-typewriter-fonts
+  admission:
+    assertion: L192 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9674
+  surface: 希拉·布莱尔
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 192
+  section: 近东中东·埃及出版
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L192 希拉·布莱尔
+  merged_into: ''
+  card: sheila-blair
+  admission:
+    assertion: L192 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9675
+  surface: 纳比·迦罗迪字体设计
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 192
+  section: 近东中东·埃及出版
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L192 纳比·迦罗迪字体设计
+  merged_into: ''
+  card: nabih-jaroudi-type-design
+  admission:
+    assertion: L192 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9676
+  surface: 报纸版式与插图
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 194
+  section: 近东中东·埃及出版
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L194 报纸版式与插图
+  merged_into: ''
+  card: newspaper-layout-and-illustration
+  admission:
+    assertion: L194 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9677
+  surface: 1906 年电力轮转印刷机
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 194
+  section: 近东中东·埃及出版
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L194 1906 年电力轮转印刷机
+  merged_into: ''
+  card: electric-rotary-press-1906
+  admission:
+    assertion: L194 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9678
+  surface: 埃及周刊与杂志
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 196
+  section: 近东中东·埃及出版
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L196 埃及周刊与杂志
+  merged_into: ''
+  card: weeklies-and-magazines-egypt
+  admission:
+    assertion: L196 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9679
+  surface: 《新月》杂志
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 196
+  section: 近东中东·埃及出版
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L196 《新月》杂志
+  merged_into: ''
+  card: al-hilal-magazine
+  admission:
+    assertion: L196 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9680
+  surface: 朱瑞·扎依丹
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 196
+  section: 近东中东·埃及出版
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L196 朱瑞·扎依丹
+  merged_into: ''
+  card: jurji-zaidan
+  admission:
+    assertion: L196 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9681
+  surface: 《新月》视觉与广告
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 198
+  section: 近东中东·埃及出版
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L198 《新月》视觉与广告
+  merged_into: ''
+  card: al-hilal-visual-and-advertising
+  admission:
+    assertion: L198 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9682
+  surface: 《插画》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 200
+  section: 近东中东·埃及画报与出版
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L200 《插画》
+  merged_into: ''
+  card: al-musawar
+  admission:
+    assertion: L200 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9683
+  surface: 《星期一》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 200
+  section: 近东中东·埃及画报与出版
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L200 《星期一》
+  merged_into: ''
+  card: al-ithnayn
+  admission:
+    assertion: L200 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9684
+  surface: 胡安·森特斯
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 200
+  section: 近东中东·埃及画报与出版
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L200 胡安·森特斯
+  merged_into: ''
+  card: juan-sintes
+  admission:
+    assertion: L200 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9685
+  surface: 《星期一》照片封面
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 200
+  section: 近东中东·埃及画报与出版
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L200 《星期一》照片封面
+  merged_into: ''
+  card: al-ithnayn-photo-covers
+  admission:
+    assertion: L200 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9686
+  surface: 《剪贴报》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 206
+  section: 近东中东·埃及画报与出版
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L206 《剪贴报》
+  merged_into: ''
+  card: al-kashkul
+  admission:
+    assertion: L206 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9687
+  surface: 《罗斯·阿尔-约瑟夫》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 208
+  section: 近东中东·埃及画报与出版
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L208 《罗斯·阿尔-约瑟夫》
+  merged_into: ''
+  card: ruz-al-yusuf
+  admission:
+    assertion: L208 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9688
+  surface: 法蒂玛·阿尔-约瑟夫
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 208
+  section: 近东中东·埃及画报与出版
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L208 法蒂玛·阿尔-约瑟夫
+  merged_into: ''
+  card: fatima-al-yusuf
+  admission:
+    assertion: L208 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9689
+  surface: 亚历山大·萨罗汉恩
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 208
+  section: 近东中东·埃及画报与出版
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L208 亚历山大·萨罗汉恩
+  merged_into: ''
+  card: alexander-saroukhan
+  admission:
+    assertion: L208 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9690
+  surface: al-Misri Effendi 漫画形象
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 218
+  section: 近东中东·埃及画报与出版
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L218 al-Misri Effendi 漫画形象
+  merged_into: ''
+  card: al-misri-effendi
+  admission:
+    assertion: L218 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9691
+  surface: 1922 年后埃及图书出版
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 220
+  section: 近东中东·埃及画报与出版
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L220 1922 年后埃及图书出版
+  merged_into: ''
+  card: egypt-book-publishing-after-1922
+  admission:
+    assertion: L220 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9692
+  surface: 马里夫出版公司儿童图画书
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 220
+  section: 近东中东·埃及画报与出版
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L220 马里夫出版公司儿童图画书
+  merged_into: ''
+  card: dar-al-maarif-children-books
+  admission:
+    assertion: L220 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9693
+  surface: 埃及报刊广告兴起
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 224
+  section: 近东中东·埃及广告
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L224 埃及报刊广告兴起
+  merged_into: ''
+  card: egypt-press-advertising
+  admission:
+    assertion: L224 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9694
+  surface: 东方广告社团
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 230
+  section: 近东中东·埃及广告
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L230 东方广告社团
+  merged_into: ''
+  card: societe-orientale-de-publicite
+  admission:
+    assertion: L230 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9695
+  surface: 埃及进口商品广告
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 236
+  section: 近东中东·埃及广告
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L236 埃及进口商品广告
+  merged_into: ''
+  card: imported-goods-advertising-egypt
+  admission:
+    assertion: L236 给出 6 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9696
+  surface: 国货广告与民族认同
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 238
+  section: 近东中东·埃及广告
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L238 国货广告与民族认同
+  merged_into: ''
+  card: national-product-advertising
+  admission:
+    assertion: L238 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9697
+  surface: 广告插图风格
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 240
+  section: 近东中东·埃及广告
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L240 广告插图风格
+  merged_into: ''
+  card: advertising-illustration-style
+  admission:
+    assertion: L240 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9698
+  surface: 埃及电影业兴起
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 244
+  section: 近东中东·埃及电影旅游
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L244 埃及电影业兴起
+  merged_into: ''
+  card: egypt-film-industry-rise
+  admission:
+    assertion: L244 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9699
+  surface: 埃及剧场及影院公司
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 244
+  section: 近东中东·埃及电影旅游
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L244 埃及剧场及影院公司
+  merged_into: ''
+  card: egyptian-theatre-and-cinema-company
+  admission:
+    assertion: L244 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9700
+  surface: 埃及工作室
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 244
+  section: 近东中东·埃及电影旅游
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L244 埃及工作室
+  merged_into: ''
+  card: egyptian-studios
+  admission:
+    assertion: L244 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9701
+  surface: 电影入场券与海报
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 246
+  section: 近东中东·埃及电影旅游
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L246 电影入场券与海报
+  merged_into: ''
+  card: film-lobby-cards-and-posters
+  admission:
+    assertion: L246 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9702
+  surface: 彩色石印电影海报
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 250
+  section: 近东中东·埃及电影旅游
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L250 彩色石印电影海报
+  merged_into: ''
+  card: colour-lithographic-film-posters
+  admission:
+    assertion: L250 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9703
+  surface: 1911 年铁路旅游宣传
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 254
+  section: 近东中东·埃及电影旅游
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L254 1911 年铁路旅游宣传
+  merged_into: ''
+  card: railway-tourist-campaign-1911
+  admission:
+    assertion: L254 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9704
+  surface: 东方主义铁路图像
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 254
+  section: 近东中东·埃及电影旅游
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L254 东方主义铁路图像
+  merged_into: ''
+  card: orientalist-railway-imagery
+  admission:
+    assertion: L254 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9705
+  surface: 图坦卡蒙墓室发现与旅游
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 262
+  section: 近东中东·埃及电影旅游
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L262 图坦卡蒙墓室发现与旅游
+  merged_into: ''
+  card: tutankhamun-tourism-impact
+  admission:
+    assertion: L262 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9706
+  surface: 戈里为埃及铁路设计海报
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 262
+  section: 近东中东·埃及电影旅游
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L262 戈里为埃及铁路设计海报
+  merged_into: ''
+  card: gorey-egypt-railway-posters
+  admission:
+    assertion: L262 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9707
+  surface: 阿特里耶·卡尔法清真寺海报
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 262
+  section: 近东中东·埃及电影旅游
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L262 阿特里耶·卡尔法清真寺海报
+  merged_into: ''
+  card: ateliers-kalfa-mosque-poster
+  admission:
+    assertion: L262 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9708
+  surface: 伊拉克的奥斯曼选择性现代化
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 266
+  section: 近东中东·伊拉克与外约旦
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L266 伊拉克的奥斯曼选择性现代化
+  merged_into: ''
+  card: iraq-ottoman-selective-modernization
+  admission:
+    assertion: L266 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9709
+  surface: 米德哈特·帕沙
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 268
+  section: 近东中东·伊拉克与外约旦
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L268 米德哈特·帕沙
+  merged_into: ''
+  card: midhat-pasha
+  admission:
+    assertion: L268 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9710
+  surface: 米德哈特在巴格达的现代化
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 268
+  section: 近东中东·伊拉克与外约旦
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L268 米德哈特在巴格达的现代化
+  merged_into: ''
+  card: midhat-baghdad-modernization
+  admission:
+    assertion: L268 给出 5 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9711
+  surface: 伊拉克农业与手工作坊
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 272
+  section: 近东中东·伊拉克与外约旦
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L272 伊拉克农业与手工作坊
+  merged_into: ''
+  card: iraq-agriculture-and-workshops
+  admission:
+    assertion: L272 给出 5 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9712
+  surface: 伊拉克造船业
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 284
+  section: 近东中东·伊拉克与外约旦
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L284 伊拉克造船业
+  merged_into: ''
+  card: iraq-boatbuilding
+  admission:
+    assertion: L284 给出 6 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9713
+  surface: 土耳其石油公司
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 286
+  section: 近东中东·伊拉克与外约旦
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L286 土耳其石油公司
+  merged_into: ''
+  card: turkish-petroleum-company
+  admission:
+    assertion: L286 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9714
+  surface: 1927 年伊拉克石油发现
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 286
+  section: 近东中东·伊拉克与外约旦
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L286 1927 年伊拉克石油发现
+  merged_into: ''
+  card: iraq-oil-discovery-1927
+  admission:
+    assertion: L286 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9715
+  surface: 外约旦分离与准独立
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 290
+  section: 近东中东·伊拉克与外约旦
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L290 外约旦分离与准独立
+  merged_into: ''
+  card: transjordan-separation-1921
+  admission:
+    assertion: L290 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9716
+  surface: 外约旦农业与手工艺
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 292
+  section: 近东中东·伊拉克与外约旦
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L292 外约旦农业与手工艺
+  merged_into: ''
+  card: transjordan-crafts
+  admission:
+    assertion: L292 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9717
+  surface: 安曼工艺美术学校
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 294
+  section: 近东中东·伊拉克与外约旦
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L294 安曼工艺美术学校
+  merged_into: ''
+  card: amman-arts-and-crafts-school
+  admission:
+    assertion: L294 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9718
+  surface: 奥斯曼边缘的巴勒斯坦
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 298
+  section: 近东中东·巴勒斯坦贝扎雷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L298 奥斯曼边缘的巴勒斯坦
+  merged_into: ''
+  card: palestine-ottoman-periphery
+  admission:
+    assertion: L298 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9719
+  surface: 第一次犹太移民浪潮
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 300
+  section: 近东中东·巴勒斯坦贝扎雷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L300 第一次犹太移民浪潮
+  merged_into: ''
+  card: first-jewish-immigration
+  admission:
+    assertion: L300 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9720
+  surface: 1897 年犹太复国主义运动
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 304
+  section: 近东中东·巴勒斯坦贝扎雷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L304 1897 年犹太复国主义运动
+  merged_into: ''
+  card: zionist-movement-1897
+  admission:
+    assertion: L304 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9721
+  surface: 西奥多·郝茨尔
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 304
+  section: 近东中东·巴勒斯坦贝扎雷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L304 西奥多·郝茨尔
+  merged_into: ''
+  card: theodore-herzl
+  admission:
+    assertion: L304 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9722
+  surface: 鲍里斯·斯科特兹
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 304
+  section: 近东中东·巴勒斯坦贝扎雷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L304 鲍里斯·斯科特兹
+  merged_into: ''
+  card: boris-schatz
+  admission:
+    assertion: L304 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9723
+  surface: 全球犹太教联盟耶路撒冷学校
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 306
+  section: 近东中东·巴勒斯坦贝扎雷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L306 全球犹太教联盟耶路撒冷学校
+  merged_into: ''
+  card: alliance-israelite-school-jerusalem
+  admission:
+    assertion: L306 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9724
+  surface: 贝扎雷艺术与手工艺学校
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 308
+  section: 近东中东·巴勒斯坦贝扎雷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L308 贝扎雷艺术与手工艺学校
+  merged_into: ''
+  card: bezalel-school-founding
+  admission:
+    assertion: L308 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9725
+  surface: 贝扎雷董事会与斯科特兹分歧
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 308
+  section: 近东中东·巴勒斯坦贝扎雷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L308 贝扎雷董事会与斯科特兹分歧
+  merged_into: ''
+  card: bezalel-board-vs-schatz
+  admission:
+    assertion: L308 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9726
+  surface: 贝扎雷三部分结构
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 310
+  section: 近东中东·巴勒斯坦贝扎雷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L310 贝扎雷三部分结构
+  merged_into: ''
+  card: bezalel-three-parts
+  admission:
+    assertion: L310 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9727
+  surface: 贝扎雷教师群体
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 312
+  section: 近东中东·巴勒斯坦贝扎雷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L312 贝扎雷教师群体
+  merged_into: ''
+  card: bezalel-teachers
+  admission:
+    assertion: L312 给出 5 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9728
+  surface: 贝扎雷犹太风格
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 314
+  section: 近东中东·巴勒斯坦贝扎雷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L314 贝扎雷犹太风格
+  merged_into: ''
+  card: bezalel-jewish-style
+  admission:
+    assertion: L314 给出 6 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9729
+  surface: 贝扎雷产品与旅游市场
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 316
+  section: 近东中东·巴勒斯坦贝扎雷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L316 贝扎雷产品与旅游市场
+  merged_into: ''
+  card: bezalel-products-and-tourism
+  admission:
+    assertion: L316 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9730
+  surface: 贝扎雷独立工作室
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 324
+  section: 近东中东·巴勒斯坦贝扎雷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L324 贝扎雷独立工作室
+  merged_into: ''
+  card: bezalel-independent-workshops
+  admission:
+    assertion: L324 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9731
+  surface: 贝扎雷工作室名称
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 326
+  section: 近东中东·巴勒斯坦贝扎雷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L326 贝扎雷工作室名称
+  merged_into: ''
+  card: bezalel-workshop-names
+  admission:
+    assertion: L326 给出 5 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9732
+  surface: 英国托管行政建立
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 336
+  section: 近东中东·英国托管耶路撒冷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L336 英国托管行政建立
+  merged_into: ''
+  card: british-mandate-administration
+  admission:
+    assertion: L336 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9733
+  surface: 贝尔福宣言
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 338
+  section: 近东中东·英国托管耶路撒冷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L338 贝尔福宣言
+  merged_into: ''
+  card: balfour-declaration
+  admission:
+    assertion: L338 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9734
+  surface: 1927 年托管邮票
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 340
+  section: 近东中东·英国托管耶路撒冷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L340 1927 年托管邮票
+  merged_into: ''
+  card: mandate-stamps-1927
+  admission:
+    assertion: L340 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9735
+  surface: 查尔斯·罗伯特·阿什比
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 346
+  section: 近东中东·英国托管耶路撒冷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L346 查尔斯·罗伯特·阿什比
+  merged_into: ''
+  card: ashbee-jerusalem-adviser
+  admission:
+    assertion: L346 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9736
+  surface: 罗纳德·斯托尔斯
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 351
+  section: 近东中东·英国托管耶路撒冷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L351 罗纳德·斯托尔斯
+  merged_into: ''
+  card: storrs-orientalist-conservatism
+  admission:
+    assertion: L351 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9737
+  surface: 耶路撒冷支持社团
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 353
+  section: 近东中东·英国托管耶路撒冷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L353 耶路撒冷支持社团
+  merged_into: ''
+  card: pro-jerusalem-society
+  admission:
+    assertion: L353 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9738
+  surface: 圆顶清真寺陶瓷
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 357
+  section: 近东中东·英国托管耶路撒冷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L357 圆顶清真寺陶瓷
+  merged_into: ''
+  card: dome-of-the-rock-potteries
+  admission:
+    assertion: L357 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9739
+  surface: 戴维·欧迪安
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 357
+  section: 近东中东·英国托管耶路撒冷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L357 戴维·欧迪安
+  merged_into: ''
+  card: david-ohannessian
+  admission:
+    assertion: L357 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9740
+  surface: 政府大厦室内装修
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 369
+  section: 近东中东·英国托管耶路撒冷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L369 政府大厦室内装修
+  merged_into: ''
+  card: government-house-interiors
+  admission:
+    assertion: L369 给出 5 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9741
+  surface: 温布利巴勒斯坦展馆
+  type: building
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 373
+  section: 近东中东·英国托管耶路撒冷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L373 温布利巴勒斯坦展馆
+  merged_into: ''
+  card: wembley-palestine-pavilion
+  admission:
+    assertion: L373 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: building 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9742
+  surface: 贾马尔·巴德朗
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 377
+  section: 近东中东·英国托管耶路撒冷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L377 贾马尔·巴德朗
+  merged_into: ''
+  card: jamal-badran
+  admission:
+    assertion: L377 给出 5 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9743
+  surface: 伊斯兰孤儿院技术学校
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 381
+  section: 近东中东·英国托管耶路撒冷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L381 伊斯兰孤儿院技术学校
+  merged_into: ''
+  card: islamic-orphanage-craft-training
+  admission:
+    assertion: L381 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9744
+  surface: 贝扎雷学校1929年关闭
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 385
+  section: 近东中东·巴勒斯坦工业起步
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L385 贝扎雷学校1929年关闭
+  merged_into: ''
+  card: bezalel-closed-1929
+  admission:
+    assertion: L385 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9745
+  surface: 斯科特斯1921年贸易文章
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 387
+  section: 近东中东·巴勒斯坦工业起步
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L387 斯科特斯1921年贸易文章
+  merged_into: ''
+  card: schatz-trades-article-1921
+  admission:
+    assertion: L387 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9746
+  surface: 斯科特斯的手工艺分类
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 389
+  section: 近东中东·巴勒斯坦工业起步
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L389 斯科特斯的手工艺分类
+  merged_into: ''
+  card: schatz-craft-taxonomy
+  admission:
+    assertion: L389 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9747
+  surface: 斯科特斯转向工业化
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 391
+  section: 近东中东·巴勒斯坦工业起步
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L391 斯科特斯转向工业化
+  merged_into: ''
+  card: schatz-industrial-shift
+  admission:
+    assertion: L391 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9748
+  surface: 巴勒斯坦早期工业在农业领域
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 395
+  section: 近东中东·巴勒斯坦工业起步
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L395 巴勒斯坦早期工业在农业领域
+  merged_into: ''
+  card: palestine-agricultural-industry
+  admission:
+    assertion: L395 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9749
+  surface: 圣殿骑士引进农业机械
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 397
+  section: 近东中东·巴勒斯坦工业起步
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L397 圣殿骑士引进农业机械
+  merged_into: ''
+  card: templer-farm-machinery
+  admission:
+    assertion: L397 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9750
+  surface: 以色列犹太农业学校
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 397
+  section: 近东中东·巴勒斯坦工业起步
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L397 以色列犹太农业学校
+  merged_into: ''
+  card: miqwe-ysrael-agricultural-school
+  admission:
+    assertion: L397 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9751
+  surface: 阿拉伯人的传统农作
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 399
+  section: 近东中东·巴勒斯坦工业起步
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L399 阿拉伯人的传统农作
+  merged_into: ''
+  card: arab-traditional-farming
+  admission:
+    assertion: L399 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9752
+  surface: 钻井灌溉系统
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 401
+  section: 近东中东·巴勒斯坦工业起步
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L401 钻井灌溉系统
+  merged_into: ''
+  card: irrigation-drilling-system
+  admission:
+    assertion: L401 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9753
+  surface: 瓦格纳兄弟公司
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 401
+  section: 近东中东·巴勒斯坦工业起步
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L401 瓦格纳兄弟公司
+  merged_into: ''
+  card: wagner-brothers
+  admission:
+    assertion: L401 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9754
+  surface: 斯泰因公司
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 401
+  section: 近东中东·巴勒斯坦工业起步
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L401 斯泰因公司
+  merged_into: ''
+  card: stein-company
+  admission:
+    assertion: L401 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9755
+  surface: 斯泰因作坊的金属加工
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 403
+  section: 近东中东·巴勒斯坦工业起步
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L403 斯泰因作坊的金属加工
+  merged_into: ''
+  card: stein-workshop-metalwork
+  admission:
+    assertion: L403 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9756
+  surface: 金属木桶与铁制压榨机
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 403
+  section: 近东中东·巴勒斯坦工业起步
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L403 金属木桶与铁制压榨机
+  merged_into: ''
+  card: metal-barrel-and-press
+  admission:
+    assertion: L403 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9757
+  surface: 斯泰因工厂规模与关闭
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 405
+  section: 近东中东·巴勒斯坦工业起步
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L405 斯泰因工厂规模与关闭
+  merged_into: ''
+  card: stein-factory-scale
+  admission:
+    assertion: L405 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9758
+  surface: 两次大战间犹太移民潮
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 407
+  section: 近东中东·巴勒斯坦工业起步
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L407 两次大战间犹太移民潮
+  merged_into: ''
+  card: jewish-immigration-wave
+  admission:
+    assertion: L407 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9759
+  surface: 特拉维夫建城
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 407
+  section: 近东中东·巴勒斯坦工业起步
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L407 特拉维夫建城
+  merged_into: ''
+  card: tel-aviv-founding
+  admission:
+    assertion: L407 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9760
+  surface: 巴勒斯坦工厂数量增长
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 409
+  section: 近东中东·巴勒斯坦工业与新贝扎雷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L409 巴勒斯坦工厂数量增长
+  merged_into: ''
+  card: palestine-factory-count
+  admission:
+    assertion: L409 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9761
+  surface: 帕尔-贝尔公司
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 411
+  section: 近东中东·巴勒斯坦工业与新贝扎雷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L411 帕尔-贝尔公司
+  merged_into: ''
+  card: pal-bell-company
+  admission:
+    assertion: L411 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9762
+  surface: 莫里斯·阿斯卡隆
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 411
+  section: 近东中东·巴勒斯坦工业与新贝扎雷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L411 莫里斯·阿斯卡隆
+  merged_into: ''
+  card: maurice-ascalon
+  admission:
+    assertion: L411 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9763
+  surface: 铜绿工艺
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 411
+  section: 近东中东·巴勒斯坦工业与新贝扎雷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L411 铜绿工艺
+  merged_into: ''
+  card: green-patina-technique
+  admission:
+    assertion: L411 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9764
+  surface: ' Ze''ev 罗宾'
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 411
+  section: 近东中东·巴勒斯坦工业与新贝扎雷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L411  Ze'ev 罗宾
+  merged_into: ''
+  card: ze-eb-raban
+  admission:
+    assertion: L411 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9765
+  surface: 基布兹工业
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 413
+  section: 近东中东·巴勒斯坦工业与新贝扎雷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L413 基布兹工业
+  merged_into: ''
+  card: kibbutz-industry
+  admission:
+    assertion: L413 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9766
+  surface: 犹太人公会总工会
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 413
+  section: 近东中东·巴勒斯坦工业与新贝扎雷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L413 犹太人公会总工会
+  merged_into: ''
+  card: histadrut
+  admission:
+    assertion: L413 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9767
+  surface: 1935年工业机构创立
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 413
+  section: 近东中东·巴勒斯坦工业与新贝扎雷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L413 1935年工业机构创立
+  merged_into: ''
+  card: industrial-institutions-1935
+  admission:
+    assertion: L413 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9768
+  surface: 《重建耶路撒冷》
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 415
+  section: 近东中东·巴勒斯坦工业与新贝扎雷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L415 《重建耶路撒冷》
+  merged_into: ''
+  card: schatz-rebuilt-jerusalem
+  admission:
+    assertion: L415 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9769
+  surface: 贝扎雷陶瓷路牌提议
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 415
+  section: 近东中东·巴勒斯坦工业与新贝扎雷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L415 贝扎雷陶瓷路牌提议
+  merged_into: ''
+  card: bezalel-ceramic-signs-proposal
+  admission:
+    assertion: L415 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9770
+  surface: 新贝扎雷工艺美术学校
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 417
+  section: 近东中东·巴勒斯坦工业与新贝扎雷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L417 新贝扎雷工艺美术学校
+  merged_into: ''
+  card: new-bezalel-academy
+  admission:
+    assertion: L417 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9771
+  surface: 艾里特·门德尔松
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 419
+  section: 近东中东·巴勒斯坦工业与新贝扎雷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L419 艾里特·门德尔松
+  merged_into: ''
+  card: erich-mendelsohn
+  admission:
+    assertion: L419 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9772
+  surface: 约瑟夫·布德科
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 421
+  section: 近东中东·巴勒斯坦工业与新贝扎雷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L421 约瑟夫·布德科
+  merged_into: ''
+  card: joseph-budko
+  admission:
+    assertion: L421 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9773
+  surface: 鲁迪·多依奇
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 421
+  section: 近东中东·巴勒斯坦工业与新贝扎雷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L421 鲁迪·多依奇
+  merged_into: ''
+  card: rudy-deutsch
+  admission:
+    assertion: L421 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9774
+  surface: 舍希特尔
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 421
+  section: 近东中东·巴勒斯坦工业与新贝扎雷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L421 舍希特尔
+  merged_into: ''
+  card: yerachmiel-schechter
+  admission:
+    assertion: L421 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9775
+  surface: Yerushalmi 字体
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 427
+  section: 近东中东·巴勒斯坦工业与新贝扎雷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L427 Yerushalmi 字体
+  merged_into: ''
+  card: yerushalmi-typeface
+  admission:
+    assertion: L427 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9776
+  surface: 耶胡达·沃尔珀特
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 429
+  section: 近东中东·巴勒斯坦工业与新贝扎雷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L429 耶胡达·沃尔珀特
+  merged_into: ''
+  card: yehuda-wolpert
+  admission:
+    assertion: L429 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9777
+  surface: 莫迪凯·阿登
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 429
+  section: 近东中东·巴勒斯坦工业与新贝扎雷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L429 莫迪凯·阿登
+  merged_into: ''
+  card: mordechai-ardon
+  admission:
+    assertion: L429 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9778
+  surface: 新贝扎雷的局限
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 431
+  section: 近东中东·巴勒斯坦工业与新贝扎雷
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L431 新贝扎雷的局限
+  merged_into: ''
+  card: new-bezalel-limits
+  admission:
+    assertion: L431 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9779
+  surface: 20世纪20年代工业展览
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 433
+  section: 近东中东·工业展览与黎凡特展会
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L433 20世纪20年代工业展览
+  merged_into: ''
+  card: industrial-exhibitions-1920s
+  admission:
+    assertion: L433 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9780
+  surface: 亚历山大·泽尔
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 439
+  section: 近东中东·工业展览与黎凡特展会
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L439 亚历山大·泽尔
+  merged_into: ''
+  card: alexander-ezer
+  admission:
+    assertion: L439 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9781
+  surface: 第一届黎凡特展会
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 439
+  section: 近东中东·工业展览与黎凡特展会
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L439 第一届黎凡特展会
+  merged_into: ''
+  card: levant-fair-1932
+  admission:
+    assertion: L439 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9782
+  surface: 1934年黎凡特展会
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 441
+  section: 近东中东·工业展览与黎凡特展会
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L441 1934年黎凡特展会
+  merged_into: ''
+  card: levant-fair-1934
+  admission:
+    assertion: L441 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9783
+  surface: 展会的现代与传统之争
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 443
+  section: 近东中东·工业展览与黎凡特展会
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L443 展会的现代与传统之争
+  merged_into: ''
+  card: levant-fair-modern-tradition
+  admission:
+    assertion: L443 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9784
+  surface: 黎凡特展会科技办公室
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 445
+  section: 近东中东·工业展览与黎凡特展会
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L445 黎凡特展会科技办公室
+  merged_into: ''
+  card: levant-technical-office
+  admission:
+    assertion: L445 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9785
+  surface: 亚利耶·沙隆
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 445
+  section: 近东中东·工业展览与黎凡特展会
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L445 亚利耶·沙隆
+  merged_into: ''
+  card: arieh-sharon
+  admission:
+    assertion: L445 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9786
+  surface: 吉尼亚·埃弗巴克
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 445
+  section: 近东中东·工业展览与黎凡特展会
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L445 吉尼亚·埃弗巴克
+  merged_into: ''
+  card: genia-averbuch
+  admission:
+    assertion: L445 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9787
+  surface: 雅各·尼特辛
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 447
+  section: 近东中东·工业展览与黎凡特展会
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L447 雅各·尼特辛
+  merged_into: ''
+  card: yaakov-nitzan
+  admission:
+    assertion: L447 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9788
+  surface: 摩西·拉维夫
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 447
+  section: 近东中东·工业展览与黎凡特展会
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L447 摩西·拉维夫
+  merged_into: ''
+  card: moshe-raviv
+  admission:
+    assertion: L447 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9789
+  surface: 飞行中的骆驼标志
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 449
+  section: 近东中东·工业展览与黎凡特展会
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L449 飞行中的骆驼标志
+  merged_into: ''
+  card: flying-camel-logo
+  admission:
+    assertion: L449 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9790
+  surface: 1936年阿拉伯起义
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 449
+  section: 近东中东·工业展览与黎凡特展会
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L449 1936年阿拉伯起义
+  merged_into: ''
+  card: arab-revolt-1936
+  admission:
+    assertion: L449 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9791
+  surface: 黎凡特展会参加巴黎展览
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 451
+  section: 近东中东·工业展览与黎凡特展会
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L451 黎凡特展会参加巴黎展览
+  merged_into: ''
+  card: levant-paris-exhibitions
+  admission:
+    assertion: L451 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9792
+  surface: 迈耶·威斯格尔
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 451
+  section: 近东中东·工业展览与黎凡特展会
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L451 迈耶·威斯格尔
+  merged_into: ''
+  card: meyer-weisgal
+  admission:
+    assertion: L451 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9793
+  surface: 1939年纽约世博巴勒斯坦馆
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 451
+  section: 近东中东·工业展览与黎凡特展会
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L451 1939年纽约世博巴勒斯坦馆
+  merged_into: ''
+  card: new-york-pavilion-1939
+  admission:
+    assertion: L451 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9794
+  surface: 李·西门森
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 455
+  section: 近东中东·工业展览与黎凡特展会
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L455 李·西门森
+  merged_into: ''
+  card: lee-simonson
+  admission:
+    assertion: L455 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9795
+  surface: 展馆象征物与入口雕像
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 455
+  section: 近东中东·工业展览与黎凡特展会
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L455 展馆象征物与入口雕像
+  merged_into: ''
+  card: pavilion-symbolic-objects
+  admission:
+    assertion: L455 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9796
+  surface: 展馆天际航行画廊
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 461
+  section: 近东中东·工业展览与黎凡特展会
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L461 展馆天际航行画廊
+  merged_into: ''
+  card: pavilion-journey-gallery
+  admission:
+    assertion: L461 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9797
+  surface: 展馆动态实景模型
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 463
+  section: 近东中东·工业展览与黎凡特展会
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L463 展馆动态实景模型
+  merged_into: ''
+  card: pavilion-dioramas
+  admission:
+    assertion: L463 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9798
+  surface: 巴勒斯坦图形语言复杂
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 473
+  section: 近东中东·阿拉伯印刷文化
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L473 巴勒斯坦图形语言复杂
+  merged_into: ''
+  card: palestine-graphic-language
+  admission:
+    assertion: L473 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9799
+  surface: 希伯来语改造与意第绪语
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 475
+  section: 近东中东·阿拉伯印刷文化
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L475 希伯来语改造与意第绪语
+  merged_into: ''
+  card: hebrew-revival-yiddish
+  admission:
+    assertion: L475 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9800
+  surface: 艾米·阿亚隆
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 479
+  section: 近东中东·阿拉伯印刷文化
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L479 艾米·阿亚隆
+  merged_into: ''
+  card: ami-ayalon
+  admission:
+    assertion: L479 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9801
+  surface: 埃及与黎巴嫩印刷中心
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 479
+  section: 近东中东·阿拉伯印刷文化
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L479 埃及与黎巴嫩印刷中心
+  merged_into: ''
+  card: egypt-lebanon-print-centers
+  admission:
+    assertion: L479 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9802
+  surface: 1908年土耳其革命与出版自由
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 481
+  section: 近东中东·阿拉伯印刷文化
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L481 1908年土耳其革命与出版自由
+  merged_into: ''
+  card: young-turk-revolution-press
+  admission:
+    assertion: L481 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9803
+  surface: 哈比卜·哈纳尼亚
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 481
+  section: 近东中东·阿拉伯印刷文化
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L481 哈比卜·哈纳尼亚
+  merged_into: ''
+  card: jurji-habib-hananya
+  admission:
+    assertion: L481 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9804
+  surface: 《耶路撒冷报》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 481
+  section: 近东中东·阿拉伯印刷文化
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L481 《耶路撒冷报》
+  merged_into: ''
+  card: al-quds
+  admission:
+    assertion: L481 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9805
+  surface: 巴勒斯坦阿拉伯报纸群
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 481
+  section: 近东中东·阿拉伯印刷文化
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L481 巴勒斯坦阿拉伯报纸群
+  merged_into: ''
+  card: palestine-arabic-newspapers
+  admission:
+    assertion: L481 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9806
+  surface: 《巴勒斯坦》报
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 481
+  section: 近东中东·阿拉伯印刷文化
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L481 《巴勒斯坦》报
+  merged_into: ''
+  card: filastin
+  admission:
+    assertion: L481 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9807
+  surface: 阿拉伯报社小本经营
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 483
+  section: 近东中东·阿拉伯印刷文化
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L483 阿拉伯报社小本经营
+  merged_into: ''
+  card: arabic-press-small-business
+  admission:
+    assertion: L483 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9808
+  surface: 伊斯兰教孤儿院出版社
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 483
+  section: 近东中东·阿拉伯印刷文化
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L483 伊斯兰教孤儿院出版社
+  merged_into: ''
+  card: islamic-orphanage-press
+  admission:
+    assertion: L483 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9809
+  surface: 巴勒斯坦书籍出版稀少
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 485
+  section: 近东中东·阿拉伯印刷文化
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L485 巴勒斯坦书籍出版稀少
+  merged_into: ''
+  card: palestine-book-publishing
+  admission:
+    assertion: L485 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9810
+  surface: 公共阅读活动
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 485
+  section: 近东中东·阿拉伯印刷文化
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L485 公共阅读活动
+  merged_into: ''
+  card: public-reading-culture
+  admission:
+    assertion: L485 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9811
+  surface: 公共区域文本化
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 487
+  section: 近东中东·阿拉伯印刷文化
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L487 公共区域文本化
+  merged_into: ''
+  card: textualizing-public-space
+  admission:
+    assertion: L487 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9812
+  surface: 英军戒严法海报
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 489
+  section: 近东中东·阿拉伯印刷文化
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L489 英军戒严法海报
+  merged_into: ''
+  card: british-martial-law-poster
+  admission:
+    assertion: L489 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9813
+  surface: 巴勒斯坦政治告示
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 491
+  section: 近东中东·阿拉伯印刷文化
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L491 巴勒斯坦政治告示
+  merged_into: ''
+  card: palestinian-political-notices
+  admission:
+    assertion: L491 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9814
+  surface: 黑手党抵制海报
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 491
+  section: 近东中东·阿拉伯印刷文化
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L491 黑手党抵制海报
+  merged_into: ''
+  card: black-hand-boycott-poster
+  admission:
+    assertion: L491 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9815
+  surface: 阿拉伯人的巴勒斯坦标签
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 491
+  section: 近东中东·阿拉伯印刷文化
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L491 阿拉伯人的巴勒斯坦标签
+  merged_into: ''
+  card: arab-palestine-labels-1938
+  admission:
+    assertion: L491 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9816
+  surface: 阿拉伯印刷字体来源
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 497
+  section: 近东中东·阿拉伯印刷文化
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L497 阿拉伯印刷字体来源
+  merged_into: ''
+  card: arabic-type-sources
+  admission:
+    assertion: L497 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9817
+  surface: 亚瑟·沃科普爵士
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 499
+  section: 近东中东·阿拉伯印刷文化
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L499 亚瑟·沃科普爵士
+  merged_into: ''
+  card: arthur-wauchope
+  admission:
+    assertion: L499 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9818
+  surface: 埃里克·希尔
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 499
+  section: 近东中东·阿拉伯印刷文化
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L499 埃里克·希尔
+  merged_into: ''
+  card: eric-gill-arabic-type
+  admission:
+    assertion: L499 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9819
+  surface: 阿拉伯字体排版挑战
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 501
+  section: 近东中东·阿拉伯印刷文化
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L501 阿拉伯字体排版挑战
+  merged_into: ''
+  card: arabic-type-challenge
+  admission:
+    assertion: L501 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9820
+  surface: 希尔阿拉伯字体未竟
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 503
+  section: 近东中东·阿拉伯印刷文化
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L503 希尔阿拉伯字体未竟
+  merged_into: ''
+  card: gill-type-unrealized
+  admission:
+    assertion: L503 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9821
+  surface: 犹太复国主义图形
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 507
+  section: 近东中东·犹太复国主义图形
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L507 犹太复国主义图形
+  merged_into: ''
+  card: zionist-graphics-term
+  admission:
+    assertion: L507 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9822
+  surface: 圣经风格
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 507
+  section: 近东中东·犹太复国主义图形
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L507 圣经风格
+  merged_into: ''
+  card: biblical-style
+  admission:
+    assertion: L507 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9823
+  surface: 以法谨·摩西·利林
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 512
+  section: 近东中东·犹太复国主义图形
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L512 以法谨·摩西·利林
+  merged_into: ''
+  card: ephraim-moshe-lilien
+  admission:
+    assertion: L512 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9824
+  surface: 第五届犹太复国主义大会公告
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 512
+  section: 近东中东·犹太复国主义图形
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L512 第五届犹太复国主义大会公告
+  merged_into: ''
+  card: fifth-zionist-congress-notice
+  admission:
+    assertion: L512 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9825
+  surface: 利林贝扎雷校徽
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 514
+  section: 近东中东·犹太复国主义图形
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L514 利林贝扎雷校徽
+  merged_into: ''
+  card: lilien-bezalel-emblem
+  admission:
+    assertion: L514 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9826
+  surface: 罗宾（犹太复国主义图形）
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 516
+  section: 近东中东·犹太复国主义图形
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L516 罗宾（犹太复国主义图形）
+  merged_into: ''
+  card: ze-eb-raban-zionist
+  admission:
+    assertion: L516 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9827
+  surface: 1913年贝扎雷展会海报
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 522
+  section: 近东中东·犹太复国主义图形
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L522 1913年贝扎雷展会海报
+  merged_into: ''
+  card: bezalel-1913-exhibition-poster
+  admission:
+    assertion: L522 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9828
+  surface: 罗宾书籍插图
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 524
+  section: 近东中东·犹太复国主义图形
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L524 罗宾书籍插图
+  merged_into: ''
+  card: raban-book-illustrations
+  admission:
+    assertion: L524 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9829
+  surface: 《重建耶路撒冷》书名页
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 534
+  section: 近东中东·犹太复国主义图形
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L534 《重建耶路撒冷》书名页
+  merged_into: ''
+  card: jerusalem-rebuilt-title-page
+  admission:
+    assertion: L534 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9830
+  surface: Ruth香烟海报
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 534
+  section: 近东中东·犹太复国主义图形
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L534 Ruth香烟海报
+  merged_into: ''
+  card: ruth-cigarette-poster
+  admission:
+    assertion: L534 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9831
+  surface: 迈耶·古尔-阿里
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 534
+  section: 近东中东·犹太复国主义图形
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L534 迈耶·古尔-阿里
+  merged_into: ''
+  card: meier-gur-arie
+  admission:
+    assertion: L534 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9832
+  surface: 罗宾首位设计师地位
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 536
+  section: 近东中东·犹太复国主义图形
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L536 罗宾首位设计师地位
+  merged_into: ''
+  card: raban-leading-designer
+  admission:
+    assertion: L536 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9833
+  surface: 罗宾与莫里斯对比
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 536
+  section: 近东中东·犹太复国主义图形
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L536 罗宾与莫里斯对比
+  merged_into: ''
+  card: raban-morris-comparison
+  admission:
+    assertion: L536 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9834
+  surface: 耶路撒冷与特拉维夫分野
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 538
+  section: 近东中东·犹太复国主义图形
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L538 耶路撒冷与特拉维夫分野
+  merged_into: ''
+  card: jerusalem-tel-aviv-divide
+  admission:
+    assertion: L538 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9835
+  surface: 埃尔-哈纳尼商业海报
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 544
+  section: 近东中东·犹太复国主义图形
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L544 埃尔-哈纳尼商业海报
+  merged_into: ''
+  card: el-hanani-commercial-posters
+  admission:
+    assertion: L544 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9836
+  surface: 烟草海报
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 544
+  section: 近东中东·犹太复国主义图形
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L544 烟草海报
+  merged_into: ''
+  card: tobacco-poster
+  admission:
+    assertion: L544 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9837
+  surface: 特拉维夫商业膨胀
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 548
+  section: 近东中东·特拉维夫商业图形
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L548 特拉维夫商业膨胀
+  merged_into: ''
+  card: tel-aviv-commercial-expansion
+  admission:
+    assertion: L548 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9838
+  surface: 第五次移民潮与设计师
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 550
+  section: 近东中东·特拉维夫商业图形
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L550 第五次移民潮与设计师
+  merged_into: ''
+  card: fifth-aliyah-designers
+  admission:
+    assertion: L550 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9839
+  surface: 潘沙耶·埃沙
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 554
+  section: 近东中东·特拉维夫商业图形
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L554 潘沙耶·埃沙
+  merged_into: ''
+  card: pesach-irshay
+  admission:
+    assertion: L554 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9840
+  surface: 埃沙与罗宾对比
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 560
+  section: 近东中东·特拉维夫商业图形
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L560 埃沙与罗宾对比
+  merged_into: ''
+  card: irshay-raban-contrast
+  admission:
+    assertion: L560 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9841
+  surface: 埃沙的广告设计
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 562
+  section: 近东中东·特拉维夫商业图形
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L562 埃沙的广告设计
+  merged_into: ''
+  card: irshay-advertising-work
+  admission:
+    assertion: L562 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9842
+  surface: 弗朗茨·克劳兹
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 564
+  section: 近东中东·特拉维夫商业图形
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L564 弗朗茨·克劳兹
+  merged_into: ''
+  card: franz-krausz
+  admission:
+    assertion: L564 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9843
+  surface: 德国海报风格影响
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 568
+  section: 近东中东·特拉维夫商业图形
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L568 德国海报风格影响
+  merged_into: ''
+  card: german-poster-style
+  admission:
+    assertion: L568 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9844
+  surface: 克劳兹的客户与字体
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 570
+  section: 近东中东·特拉维夫商业图形
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L570 克劳兹的客户与字体
+  merged_into: ''
+  card: krausz-clients
+  admission:
+    assertion: L570 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9845
+  surface: Daon 香烟海报
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 576
+  section: 近东中东·特拉维夫商业图形
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L576 Daon 香烟海报
+  merged_into: ''
+  card: daon-cigarette-poster
+  admission:
+    assertion: L576 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9846
+  surface: 参观巴勒斯坦海报
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 576
+  section: 近东中东·特拉维夫商业图形
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L576 参观巴勒斯坦海报
+  merged_into: ''
+  card: visit-palestine-poster
+  admission:
+    assertion: L576 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9847
+  surface: 鲁迪·多伊奇（特拉维夫）
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 578
+  section: 近东中东·特拉维夫商业图形
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L578 鲁迪·多伊奇（特拉维夫）
+  merged_into: ''
+  card: rudy-deutsch-tel-aviv
+  admission:
+    assertion: L578 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9848
+  surface: Izhar 橄榄油设计
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 578
+  section: 近东中东·特拉维夫商业图形
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L578 Izhar 橄榄油设计
+  merged_into: ''
+  card: izhar-olive-oil
+  admission:
+    assertion: L578 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9849
+  surface: 《哈达尔》杂志
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 578
+  section: 近东中东·特拉维夫商业图形
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L578 《哈达尔》杂志
+  merged_into: ''
+  card: hadar-magazine
+  admission:
+    assertion: L578 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9850
+  surface: 埃利亚胡·科恩
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 584
+  section: 近东中东·特拉维夫商业图形
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L584 埃利亚胡·科恩
+  merged_into: ''
+  card: eliyahu-koren
+  admission:
+    assertion: L584 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9851
+  surface: 沙米尔兄弟工作室
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 586
+  section: 近东中东·特拉维夫商业图形
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L586 沙米尔兄弟工作室
+  merged_into: ''
+  card: shamir-brothers
+  admission:
+    assertion: L586 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9852
+  surface: 沙米尔1936黎凡特海报
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 588
+  section: 近东中东·特拉维夫商业图形
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L588 沙米尔1936黎凡特海报
+  merged_into: ''
+  card: shamir-levant-poster
+  admission:
+    assertion: L588 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9853
+  surface: 沙米尔兄弟与总工会
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 588
+  section: 近东中东·特拉维夫商业图形
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L588 沙米尔兄弟与总工会
+  merged_into: ''
+  card: shamir-histadrut-work
+  admission:
+    assertion: L588 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9854
+  surface: 奥特·万里斯
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 596
+  section: 近东中东·特拉维夫商业图形
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L596 奥特·万里斯
+  merged_into: ''
+  card: otte-wallish
+  admission:
+    assertion: L596 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9855
+  surface: 奥斯卡·莱克斯
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 600
+  section: 近东中东·特拉维夫商业图形
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L600 奥斯卡·莱克斯
+  merged_into: ''
+  card: oskar-lachs
+  admission:
+    assertion: L600 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9856
+  surface: 埃丝特·约尔-柏林
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 600
+  section: 近东中东·特拉维夫商业图形
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L600 埃丝特·约尔-柏林
+  merged_into: ''
+  card: esther-yoel-berlin
+  admission:
+    assertion: L600 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9857
+  surface: 犹太人商业艺术家联盟
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 602
+  section: 近东中东·特拉维夫商业图形
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L602 犹太人商业艺术家联盟
+  merged_into: ''
+  card: association-jewish-commercial-artists
+  admission:
+    assertion: L602 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9858
+  surface: 和平与战争中的商业艺术展
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 606
+  section: 近东中东·特拉维夫商业图形
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L606 和平与战争中的商业艺术展
+  merged_into: ''
+  card: palestine-peace-war-exhibition
+  admission:
+    assertion: L606 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9859
+  surface: 伊甸园电影院
+  type: building
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 610
+  section: 近东中东·特拉维夫电影海报
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L610 伊甸园电影院
+  merged_into: ''
+  card: eden-cinema-1914
+  admission:
+    assertion: L610 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: building 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9860
+  surface: 犹太复国主义对电影态度
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 610
+  section: 近东中东·特拉维夫电影海报
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L610 犹太复国主义对电影态度
+  merged_into: ''
+  card: zionist-attitude-to-cinema
+  admission:
+    assertion: L610 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9861
+  surface: 特拉维夫早期影院
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 610
+  section: 近东中东·特拉维夫电影海报
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L610 特拉维夫早期影院
+  merged_into: ''
+  card: early-tel-aviv-cinemas
+  admission:
+    assertion: L610 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9862
+  surface: 电影依赖进口
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 610
+  section: 近东中东·特拉维夫电影海报
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L610 电影依赖进口
+  merged_into: ''
+  card: imported-films-limit
+  admission:
+    assertion: L610 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9863
+  surface: 影院海报宣传
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 617
+  section: 近东中东·特拉维夫电影海报
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L617 影院海报宣传
+  merged_into: ''
+  card: cinema-poster-advertising
+  admission:
+    assertion: L617 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9864
+  surface: 电影海报艺术家群
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 617
+  section: 近东中东·特拉维夫电影海报
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L617 电影海报艺术家群
+  merged_into: ''
+  card: tel-aviv-poster-artists
+  admission:
+    assertion: L617 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9865
+  surface: 浮雕（油毡）技术
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 617
+  section: 近东中东·特拉维夫电影海报
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L617 浮雕（油毡）技术
+  merged_into: ''
+  card: linocut-technique
+  admission:
+    assertion: L617 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9866
+  surface: 开罗与特拉维夫海报对比
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 619
+  section: 近东中东·特拉维夫电影海报
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L619 开罗与特拉维夫海报对比
+  merged_into: ''
+  card: cairo-tel-aviv-poster-contrast
+  admission:
+    assertion: L619 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9867
+  surface: 海报的国外影响
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 621
+  section: 近东中东·特拉维夫电影海报
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L621 海报的国外影响
+  merged_into: ''
+  card: poster-foreign-influence
+  admission:
+    assertion: L621 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9868
+  surface: 电影海报主题类型
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 621
+  section: 近东中东·特拉维夫电影海报
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L621 电影海报主题类型
+  merged_into: ''
+  card: hstromberg-poster-themes
+  admission:
+    assertion: L621 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9869
+  surface: 《给你一些爱》海报
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 621
+  section: 近东中东·特拉维夫电影海报
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L621 《给你一些爱》海报
+  merged_into: ''
+  card: ein-bischen-liebe-poster
+  admission:
+    assertion: L621 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9870
+  surface: 特拉维夫电影海报时代终结
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 621
+  section: 近东中东·特拉维夫电影海报
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L621 特拉维夫电影海报时代终结
+  merged_into: ''
+  card: end-of-tel-aviv-poster-era
+  admission:
+    assertion: L621 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9871
+  surface: 埃利泽·本·耶胡达
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 629
+  section: 近东中东·希伯来印刷术
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L629 埃利泽·本·耶胡达
+  merged_into: ''
+  card: hebrew-revival-ben-yehuda
+  admission:
+    assertion: L629 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9872
+  surface: 希伯来语打字机
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 629
+  section: 近东中东·希伯来印刷术
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L629 希伯来语打字机
+  merged_into: ''
+  card: hebrew-typewriters
+  admission:
+    assertion: L629 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9873
+  surface: 希伯来语成为官方语言
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 631
+  section: 近东中东·希伯来印刷术
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L631 希伯来语成为官方语言
+  merged_into: ''
+  card: hebrew-official-language
+  admission:
+    assertion: L631 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9874
+  surface: 德系希伯来字体
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 637
+  section: 近东中东·希伯来印刷术
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L637 德系希伯来字体
+  merged_into: ''
+  card: ashkenazi-hebrew-type
+  admission:
+    assertion: L637 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9875
+  surface: Frank-Rühl 字体
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 639
+  section: 近东中东·希伯来印刷术
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L639 Frank-Rühl 字体
+  merged_into: ''
+  card: frank-ruhl-typeface
+  admission:
+    assertion: L639 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9876
+  surface: 弗朗西斯卡·巴鲁克
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 641
+  section: 近东中东·希伯来印刷术
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L641 弗朗西斯卡·巴鲁克
+  merged_into: ''
+  card: francesca-baruch
+  admission:
+    assertion: L641 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9877
+  surface: 希伯来字体两大趋势
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 641
+  section: 近东中东·希伯来印刷术
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L641 希伯来字体两大趋势
+  merged_into: ''
+  card: two-hebrew-type-trends
+  admission:
+    assertion: L641 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9878
+  surface: 无衬线希伯来趋势
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 643
+  section: 近东中东·希伯来印刷术
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L643 无衬线希伯来趋势
+  merged_into: ''
+  card: sans-serif-hebrew-trend
+  admission:
+    assertion: L643 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9879
+  surface: 埃沙依方形无衬线与哈伊姆字母
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 645
+  section: 近东中东·希伯来印刷术
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L645 埃沙依方形无衬线与哈伊姆字母
+  merged_into: ''
+  card: irshay-haim-lettering
+  admission:
+    assertion: L645 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9880
+  surface: 扬·勒维特
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 647
+  section: 近东中东·希伯来印刷术
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L647 扬·勒维特
+  merged_into: ''
+  card: jan-lewitt
+  admission:
+    assertion: L647 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9881
+  surface: 哈伊姆字体
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 659
+  section: 近东中东·希伯来印刷术
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L659 哈伊姆字体
+  merged_into: ''
+  card: haim-typeface-influence
+  admission:
+    assertion: L659 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9882
+  surface: Aharoni 字体
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 661
+  section: 近东中东·希伯来印刷术
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L661 Aharoni 字体
+  merged_into: ''
+  card: aharoni-typeface
+  admission:
+    assertion: L661 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9883
+  surface: 其他现代希伯来字体
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 663
+  section: 近东中东·希伯来印刷术
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L663 其他现代希伯来字体
+  merged_into: ''
+  card: other-modern-hebrew-types
+  admission:
+    assertion: L663 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9884
+  surface: 世俗希伯来视觉演变
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 665
+  section: 近东中东·希伯来印刷术
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L665 世俗希伯来视觉演变
+  merged_into: ''
+  card: secular-hebrew-visual-evolution
+  admission:
+    assertion: L665 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9885
+  surface: 耶塔马·本-艾维
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 667
+  section: 近东中东·希伯来印刷术
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L667 耶塔马·本-艾维
+  merged_into: ''
+  card: ittamar-ben-avi
+  admission:
+    assertion: L667 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9886
+  surface: 希伯来语拉丁化争论
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 667
+  section: 近东中东·希伯来印刷术
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L667 希伯来语拉丁化争论
+  merged_into: ''
+  card: hebrew-latinization-debate
+  admission:
+    assertion: L667 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9887
+  surface: 《新的希伯来印刷》
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 669
+  section: 近东中东·希伯来印刷术
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L669 《新的希伯来印刷》
+  merged_into: ''
+  card: schonfield-new-hebrew-typography
+  admission:
+    assertion: L669 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9888
+  surface: 斯坦利·莫里森的拉丁优越论
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 671
+  section: 近东中东·希伯来印刷术
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L671 斯坦利·莫里森的拉丁优越论
+  merged_into: ''
+  card: morison-latin-superiority
+  admission:
+    assertion: L671 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9889
+  surface: 叙利亚黎巴嫩宗教群体
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 675
+  section: 近东中东·叙利亚与黎巴嫩
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L675 叙利亚黎巴嫩宗教群体
+  merged_into: ''
+  card: syria-lebanon-communities
+  admission:
+    assertion: L675 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9890
+  surface: 大马士革与贝鲁特商业中心
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 677
+  section: 近东中东·叙利亚与黎巴嫩
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L677 大马士革与贝鲁特商业中心
+  merged_into: ''
+  card: damascus-beirut-centers
+  admission:
+    assertion: L677 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9891
+  surface: 圣雷莫会议
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 679
+  section: 近东中东·叙利亚与黎巴嫩
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L679 圣雷莫会议
+  merged_into: ''
+  card: san-remo-conference
+  admission:
+    assertion: L679 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9892
+  surface: 法国阻挠工业化
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 685
+  section: 近东中东·叙利亚与黎巴嫩
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L685 法国阻挠工业化
+  merged_into: ''
+  card: french-mandate-industry-block
+  admission:
+    assertion: L685 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9893
+  surface: 汉志铁路
+  type: building
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 687
+  section: 近东中东·叙利亚与黎巴嫩
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L687 汉志铁路
+  merged_into: ''
+  card: hejaz-railway
+  admission:
+    assertion: L687 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: building 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9894
+  surface: 机动车增长
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 689
+  section: 近东中东·叙利亚与黎巴嫩
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L689 机动车增长
+  merged_into: ''
+  card: vehicle-growth-1918-1939
+  admission:
+    assertion: L689 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9895
+  surface: 叙利亚手工业兴衰
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 693
+  section: 近东中东·叙利亚与黎巴嫩
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L693 叙利亚手工业兴衰
+  merged_into: ''
+  card: syrian-handicraft-decline
+  admission:
+    assertion: L693 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9896
+  surface: 20年代小工厂
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 695
+  section: 近东中东·叙利亚与黎巴嫩
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L695 20年代小工厂
+  merged_into: ''
+  card: small-factories-1920s
+  admission:
+    assertion: L695 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9897
+  surface: 贸易学校群
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 697
+  section: 近东中东·叙利亚与黎巴嫩
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L697 贸易学校群
+  merged_into: ''
+  card: trade-schools-1925
+  admission:
+    assertion: L697 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9898
+  surface: 贸易培训针对工厂员工
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 699
+  section: 近东中东·叙利亚与黎巴嫩
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L699 贸易培训针对工厂员工
+  merged_into: ''
+  card: trade-school-curriculum
+  admission:
+    assertion: L699 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9899
+  surface: 30年代大工厂与进口替代
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 701
+  section: 近东中东·叙利亚与黎巴嫩
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L701 30年代大工厂与进口替代
+  merged_into: ''
+  card: large-factories-1930s
+  admission:
+    assertion: L701 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9900
+  surface: 黎巴嫩宗教出版社传统
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 707
+  section: 近东中东·叙利亚与黎巴嫩
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L707 黎巴嫩宗教出版社传统
+  merged_into: ''
+  card: lebanon-religious-presses
+  admission:
+    assertion: L707 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9901
+  surface: 贝鲁特宗教出版社
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 709
+  section: 近东中东·叙利亚与黎巴嫩
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L709 贝鲁特宗教出版社
+  merged_into: ''
+  card: beirut-mission-presses
+  admission:
+    assertion: L709 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9902
+  surface: Americani 字体
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 711
+  section: 近东中东·叙利亚与黎巴嫩
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L711 Americani 字体
+  merged_into: ''
+  card: americani-typeface
+  admission:
+    assertion: L711 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9903
+  surface: Stambouli 字体
+  type: term
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 713
+  section: 近东中东·叙利亚与黎巴嫩
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L713 Stambouli 字体
+  merged_into: ''
+  card: stambouli-typeface
+  admission:
+    assertion: L713 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: term 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9904
+  surface: 黎巴嫩新闻业中心
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 715
+  section: 近东中东·叙利亚与黎巴嫩
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L715 黎巴嫩新闻业中心
+  merged_into: ''
+  card: lebanon-journalism-center
+  admission:
+    assertion: L715 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9905
+  surface: 托管时期贝鲁特出版
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 763
+  section: 近东中东·托管出版与半岛
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L763 托管时期贝鲁特出版
+  merged_into: ''
+  card: mandate- presses-beirut
+  admission:
+    assertion: L763 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9906
+  surface: 托管时期报刊
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 765
+  section: 近东中东·托管出版与半岛
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L765 托管时期报刊
+  merged_into: ''
+  card: syria-lebanon-newspapers-mandate
+  admission:
+    assertion: L765 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9907
+  surface: 《黄蜂》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 767
+  section: 近东中东·托管出版与半岛
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L767 《黄蜂》
+  merged_into: ''
+  card: al-dabbur
+  admission:
+    assertion: L767 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9908
+  surface: 《猎人》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 767
+  section: 近东中东·托管出版与半岛
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L767 《猎人》
+  merged_into: ''
+  card: al-sayyad
+  admission:
+    assertion: L767 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9909
+  surface: 《批判》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 767
+  section: 近东中东·托管出版与半岛
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L767 《批判》
+  merged_into: ''
+  card: al-naqid
+  admission:
+    assertion: L767 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9910
+  surface: 面向女性杂志群
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 769
+  section: 近东中东·托管出版与半岛
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L769 面向女性杂志群
+  merged_into: ''
+  card: women-magazines-1920s
+  admission:
+    assertion: L769 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9911
+  surface: 1945年专业杂志
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 771
+  section: 近东中东·托管出版与半岛
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L771 1945年专业杂志
+  merged_into: ''
+  card: professional-magazines-1945
+  admission:
+    assertion: L771 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9912
+  surface: PLM 旅游海报
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 773
+  section: 近东中东·托管出版与半岛
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L773 PLM 旅游海报
+  merged_into: ''
+  card: plm-tourism-posters
+  admission:
+    assertion: L773 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9913
+  surface: 达沃
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 775
+  section: 近东中东·托管出版与半岛
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L775 达沃
+  merged_into: ''
+  card: dabo-posters
+  admission:
+    assertion: L775 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9914
+  surface: 安德烈·弗雷蒙德
+  type: person
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 780
+  section: 近东中东·托管出版与半岛
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L780 安德烈·弗雷蒙德
+  merged_into: ''
+  card: andre-fremond
+  admission:
+    assertion: L780 给出 1 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: person 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9915
+  surface: 阿拉伯半岛与也门背景
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 784
+  section: 近东中东·托管出版与半岛
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L784 阿拉伯半岛与也门背景
+  merged_into: ''
+  card: arabian-peninsula-context
+  admission:
+    assertion: L784 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9916
+  surface: 也门单桅三角帆船
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 786
+  section: 近东中东·托管出版与半岛
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L786 也门单桅三角帆船
+  merged_into: ''
+  card: yemen-dhow-building
+  admission:
+    assertion: L786 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9917
+  surface: 也门犹太工匠
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 788
+  section: 近东中东·托管出版与半岛
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L788 也门犹太工匠
+  merged_into: ''
+  card: yemen-jewish-craftspeople
+  admission:
+    assertion: L788 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9918
+  surface: 巴林工艺与油气
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 790
+  section: 近东中东·托管出版与半岛
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L790 巴林工艺与油气
+  merged_into: ''
+  card: bahrain-crafts-and-oil
+  admission:
+    assertion: L790 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9919
+  surface: 波斯卡扎尔现代化
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 799
+  section: 近东中东·托管出版与半岛
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L799 波斯卡扎尔现代化
+  merged_into: ''
+  card: persia-qajar-modernization
+  admission:
+    assertion: L799 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9920
+  surface: 莫扎法立宪与分裂
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 801
+  section: 近东中东·托管出版与半岛
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L801 莫扎法立宪与分裂
+  merged_into: ''
+  card: mozaffar-constitution
+  admission:
+    assertion: L801 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9921
+  surface: 礼萨汗政变与王朝
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 803
+  section: 近东中东·波斯伊朗
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L803 礼萨汗政变与王朝
+  merged_into: ''
+  card: reza-khan-coup
+  admission:
+    assertion: L803 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9922
+  surface: 科荣笔下的波斯
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 807
+  section: 近东中东·波斯伊朗
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L807 科荣笔下的波斯
+  merged_into: ''
+  card: curzon-persia-1890
+  admission:
+    assertion: L807 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9923
+  surface: 波斯手工业条件
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 807
+  section: 近东中东·波斯伊朗
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L807 波斯手工业条件
+  merged_into: ''
+  card: persian-handicraft-conditions
+  admission:
+    assertion: L807 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9924
+  surface: 1900年工业尝试失败
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 809
+  section: 近东中东·波斯伊朗
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L809 1900年工业尝试失败
+  merged_into: ''
+  card: failed-industry-1900
+  admission:
+    assertion: L809 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9925
+  surface: 波斯工匠制品
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 811
+  section: 近东中东·波斯伊朗
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L811 波斯工匠制品
+  merged_into: ''
+  card: persian-crafts-products
+  admission:
+    assertion: L811 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9926
+  surface: Kamal-al-Molk艺术学校
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 813
+  section: 近东中东·波斯伊朗
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L813 Kamal-al-Molk艺术学校
+  merged_into: ''
+  card: kamal-al-molk-school
+  admission:
+    assertion: L813 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9927
+  surface: 波斯农业与农具
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 815
+  section: 近东中东·波斯伊朗
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L815 波斯农业与农具
+  merged_into: ''
+  card: persian-agriculture-1900
+  admission:
+    assertion: L815 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9928
+  surface: 波斯石油发现
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 817
+  section: 近东中东·波斯伊朗
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L817 波斯石油发现
+  merged_into: ''
+  card: persian-oil-1908
+  admission:
+    assertion: L817 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9929
+  surface: 1921年新工业政策
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 821
+  section: 近东中东·波斯伊朗
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L821 1921年新工业政策
+  merged_into: ''
+  card: 1921-industrial-policy
+  admission:
+    assertion: L821 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9930
+  surface: 1924年技术学院
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 823
+  section: 近东中东·波斯伊朗
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L823 1924年技术学院
+  merged_into: ''
+  card: technical-college-1924
+  admission:
+    assertion: L823 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9931
+  surface: 礼萨国王世俗化
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 825
+  section: 近东中东·波斯伊朗
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L825 礼萨国王世俗化
+  merged_into: ''
+  card: reza-shah-secularization
+  admission:
+    assertion: L825 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9932
+  surface: 伊朗国家银行
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 827
+  section: 近东中东·波斯伊朗
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L827 伊朗国家银行
+  merged_into: ''
+  card: bank-melli-1927
+  admission:
+    assertion: L827 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9933
+  surface: 跨伊朗铁路
+  type: building
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 829
+  section: 近东中东·波斯伊朗
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L829 跨伊朗铁路
+  merged_into: ''
+  card: trans-iranian-railway
+  admission:
+    assertion: L829 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: building 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9934
+  surface: 伊朗容克斯航空公司
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 831
+  section: 近东中东·波斯伊朗
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L831 伊朗容克斯航空公司
+  merged_into: ''
+  card: junkers-airline-iran
+  admission:
+    assertion: L831 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9935
+  surface: 30年代工业缺口
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 835
+  section: 近东中东·波斯伊朗
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L835 30年代工业缺口
+  merged_into: ''
+  card: iran-industrial-gaps-1930s
+  admission:
+    assertion: L835 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9936
+  surface: 30年代伊朗工厂
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 837
+  section: 近东中东·波斯伊朗
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L837 30年代伊朗工厂
+  merged_into: ''
+  card: iran-factories-1930s
+  admission:
+    assertion: L837 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9937
+  surface: 1934年德黑兰展会
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 839
+  section: 近东中东·波斯伊朗
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L839 1934年德黑兰展会
+  merged_into: ''
+  card: tehran-exhibition-1934
+  admission:
+    assertion: L839 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9938
+  surface: 地毯业例外
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 841
+  section: 近东中东·波斯伊朗
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L841 地毯业例外
+  merged_into: ''
+  card: carpet-industry-exception
+  admission:
+    assertion: L841 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9939
+  surface: 伊朗飞机工厂
+  type: building
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 845
+  section: 近东中东·波斯伊朗
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L845 伊朗飞机工厂
+  merged_into: ''
+  card: iran-aircraft-factory
+  admission:
+    assertion: L845 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: building 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9940
+  surface: 伊朗二战中立与参战
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 847
+  section: 近东中东·波斯伊朗
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L847 伊朗二战中立与参战
+  merged_into: ''
+  card: iran-wwii-neutrality
+  admission:
+    assertion: L847 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9941
+  surface: 波斯语书写
+  type: concept
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 853
+  section: 近东中东·波斯伊朗
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L853 波斯语书写
+  merged_into: ''
+  card: persian-script-naskh
+  admission:
+    assertion: L853 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: concept 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9942
+  surface: 卡加政府印刷部门
+  type: institution
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 855
+  section: 近东中东·波斯伊朗
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L855 卡加政府印刷部门
+  merged_into: ''
+  card: qajar-government-press
+  admission:
+    assertion: L855 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: institution 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9943
+  surface: 《大事年表》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 855
+  section: 近东中东·波斯伊朗
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L855 《大事年表》
+  merged_into: ''
+  card: vaqaye-ettefaqiyeh
+  admission:
+    assertion: L855 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9944
+  surface: 波斯纸币
+  type: work
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 857
+  section: 近东中东·波斯伊朗
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L857 波斯纸币
+  merged_into: ''
+  card: persian-banknotes-1888
+  admission:
+    assertion: L857 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: work 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9945
+  surface: 宪政革命与报刊
+  type: event
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 869
+  section: 近东中东·波斯伊朗
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L869 宪政革命与报刊
+  merged_into: ''
+  card: constitutional-press-1906
+  admission:
+    assertion: L869 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: event 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9946
+  surface: 《信息》报
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 873
+  section: 近东中东·波斯伊朗
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L873 《信息》报
+  merged_into: ''
+  card: ettelaat-newspaper
+  admission:
+    assertion: L873 给出 2 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9947
+  surface: 《人民报》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 873
+  section: 近东中东·波斯伊朗
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L873 《人民报》
+  merged_into: ''
+  card: khalq-newspaper
+  admission:
+    assertion: L873 给出 3 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9948
+  surface: 《迈赫尔甘》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 875
+  section: 近东中东·波斯伊朗
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L875 《迈赫尔甘》
+  merged_into: ''
+  card: mehregan-magazine
+  admission:
+    assertion: L875 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9949
+  surface: 《古代伊朗》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 877
+  section: 近东中东·波斯伊朗
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L877 《古代伊朗》
+  merged_into: ''
+  card: iran-e-bastan
+  admission:
+    assertion: L877 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡
+- id: C9950
+  surface: 《今日伊朗》
+  type: publication
+  sub_type: ''
+  proposal: hold
+  suggested: build
+  score: 0
+  confidence: human
+  density: 1
+  figures: []
+  lines:
+  - 881
+  section: 近东中东·波斯伊朗
+  status: build
+  reason: 人工精读补录：1.4.0 第 32 章，L881 《今日伊朗》
+  merged_into: ''
+  card: iran-e-emruz
+  admission:
+    assertion: L881 给出 4 处可逐字引用的独立陈述，涉及名称、角色、时间/材料/形制，达到 ≥2 句 + ≥3 字段门槛
+    endpoint: publication 类可指称端点，与本章其他对象不同指
+    distinction: 本章内无同名对象；与既有库卡无同名重复
+    role_gate: subject，可建卡

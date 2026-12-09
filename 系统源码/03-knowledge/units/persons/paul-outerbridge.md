@@ -1,8 +1,7 @@
 ---
-title: "括保罗·奥特布里奇"
+title: "保罗·奥特布里奇"
 name_en: "Paul Outerbridge"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L756
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C5160）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8605）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,15 @@ confidence: low
 
 ## 描述
 
-其中包括保罗·奥特布里奇（Paul Outerbridge, 1896—1958）、安东·布吕尔（Anton Bruehl, 1900—1983）、玛格丽特·伯克-怀特（Margaret Bourke-White, 1904—1971）、多萝西·兰格（Dorothea Lange, 1895—1965）和拉尔夫·斯坦纳（Ralph Steiner, 1899—1986）。
+怀特的学生、广告摄影师（1896—1958），以 1922 年为《名利场》所作的 Ide 衣领广告著称，对广告摄影的要求很高。
 
-**English:** Paul Outerbridge
+**English:** Paul Outerbridge, whose Ide collar ad became a landmark.
 
 ## 知识主体
 
-**description**: 其中包括保罗·奥特布里奇（Paul Outerbridge, 1896—1958）、安东·布吕尔（Anton Bruehl, 1900—1983）、玛格丽特·伯克-怀特（Margaret Bourke-White, 1904—1971）、多萝西·兰格（Dorothea Lange, 1895—1965）和拉尔夫·斯坦纳（Ralph Steiner, 1899—1986）。 [S1 L756]
+**occupation**: 保罗·奥特布里奇（Paul Outerbridge, 1896—1958） [S1 L756]
+
+**contribution_scope**: 奥特布里奇和布吕尔都对广告摄影要求很高 [S1 L758]
 
 ## 来源语境
 

@@ -2,7 +2,6 @@
 title: "斯温·博拉西"
 name_en: "Sven Brasch"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 26 章〈斯堪的纳维亚〉.
   location: L303
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 26 章；字段全用受控组）（台账 C4639）
+  note: 精读小节提取知识元（1.3.18 第 26 章；字段全用受控组）（台账 C7605）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-与他志同道合的人有托·博隆德（Tor Bøglund, 1890—1959）和斯温·博拉西（Sven Brasch, 1886—1970），其中博隆德对字体设计尤其感兴趣，并深受路西恩·伯恩哈德（Lucian Bernhard）和路德维希·霍尔温的影响，斯温·博拉西也许是战争期间丹麦最为多产的海报设计师和插画家。
+两次大战之间丹麦最多产的海报与插画家（1886—1970），约作五百张电影海报，长于描绘中产日常。
 
-**English:** Sven Brasch
+**English:** Sven Brasch, the most prolific Danish poster artist of the interwar years.
 
 ## 知识主体
 
-**description**: 与他志同道合的人有托·博隆德（Tor Bøglund, 1890—1959）和斯温·博拉西（Sven Brasch, 1886—1970），其中博隆德对字体设计尤其感兴趣，并深受路西恩·伯恩哈德（Lucian Bernhard）和路德维希·霍尔温的影响，斯温·博拉西也许是战争期间丹麦最为多产的海报设计师和插画家。 [S1 L303]
+**occupation**: 斯温·博拉西（Sven Brasch, 1886—1970） [S1 L303]
+
+**contribution_scope**: 也许是战争期间丹麦最为多产的海报设计师和插画家 [S1 L303]
+
+**representative_works**: 在一战和30年代之间，他制作了大约500个电影海报 [S1 L303]
 
 ## 来源语境
 

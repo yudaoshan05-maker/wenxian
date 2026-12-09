@@ -1,8 +1,7 @@
 ---
-title: "后来该公司改名为加拿大柯蒂斯"
+title: "加拿大柯蒂斯"
 name_en: "Curtiss-Canada"
 type: institution
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 31 章〈英联邦国家：加拿大、澳大利亚和新西兰〉.
   location: L154
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 31 章；字段全用受控组）（台账 C5955）
+  note: 精读小节提取知识元（1.3.18 第 31 章；字段全用受控组）（台账 C9253）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,19 @@ confidence: low
 
 ## 描述
 
-而格伦·柯蒂斯早已建立了柯蒂斯加拿大子公司，后来该公司改名为加拿大柯蒂斯（Curtiss-Canada）。
+柯蒂斯加拿大子公司改名，产首架美建美飞双引擎机柯蒂斯 H-4，并将 H 型飞船改良为陆用机 C-1。
 
-**English:** Curtiss-Canada
+**English:** Curtiss-Canada built early twin-engine aircraft.
 
 ## 知识主体
 
-**description**: 而格伦·柯蒂斯早已建立了柯蒂斯加拿大子公司，后来该公司改名为加拿大柯蒂斯（Curtiss-Canada）。 [S1 L154]
+**official_name**: 柯蒂斯加拿大子公司，后来该公司改名为加拿大柯蒂斯（Curtiss-Canada） [S1 L154]
+
+**context**: 一战之前，加拿大几乎没有其他的飞机设计活动 [S1 L154]
+
+**representative_works**: 该公司生产了柯蒂斯H-4（Curtiss H-4），首架在美国建造和飞行的双引擎飞机 [S1 L154]
+
+**contribution_scope**: 柯蒂斯加拿大子公司还将柯蒂斯H型飞船（Curtiss Model H flying boat）改良为陆用飞机C-1，并于1915年试飞成功 [S1 L154]
 
 ## 来源语境
 

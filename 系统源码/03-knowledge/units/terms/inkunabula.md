@@ -1,16 +1,15 @@
 ---
-title: "威尼斯字体"
+title: "Inkunabula 体"
 name_en: "Inkunabula"
 type: term
-sub_type: style_term
 sources:
-- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 I 卷）第 17 章〈欧美现代设计〉.
-  location: L437
+- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 27 章〈意大利、德国、苏联和葡萄牙〉.
+  location: L351
   doc_id: margolin-world-design-history
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 17 章；字段全用受控组）（台账 C2818）
+  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C7797）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,21 +17,23 @@ confidence: low
 
 ## 描述
 
-内比奥罗铸造厂 1911 年在都灵造出的字体，基于 1476 年拉特多尔特在威尼斯所用字母表；伯捷里为《复兴运动画报》选用之，但因字母间空隙过大而被批评，概念上被视为「一种折返，而不是创新」。
+1476 年拉多特「威尼斯体」的复制字体，1911 年由内比奥罗发行；因难以辨认而使用有限。
 
-**English:** Nebiolo's 1911 face after Ratdolt's 1476 Venetian alphabet; Bertieri used it for a magazine but critics faulted its loose spacing, calling it a return rather than an innovation.
+**English:** Inkunabula, the 1911 revival of Ratdolt's Venetian type.
 
 ## 知识主体
 
-**term_original**: 1911年，内比奥罗铸造厂（Nebiolo Foundry）在都灵创造出了威尼斯字体（Inkunabula），它基于1476年艾哈德·拉特多尔特（Erhard Ratdolt）在威尼斯使用的字母表 [S1 L437]
+**term_original**: 第一种是“Inkunabula” [S1 L351]
 
-**scope_note**: 虽然拉法洛·伯捷里（Rafaello Bertieri）为《复兴运动画报》选择了威尼斯字体，但是这种字体还是在形式上被批评的，因为字母间有太大空隙，并且它从概念上来讲是“一种折返，而不是创新” [S1 L437]
+**definition**: 这是1476年埃哈德·拉多特（Erhard Ratdolt）创造的“威尼斯体”（Venetian）的复制体，1911年发行 [S1 L351]
+
+**scope_note**: 它仍旧是一种因难以辨认而使用有限的字体 [S1 L351]
 
 ## 来源语境
 
-**已核范围**：L437 引文逐字比对 ch17/original.md，同一行内片段互不重叠。
+**已核范围**：L351 引文逐字比对 ch27/original.md，同一行内片段互不重叠。
 
-**范围限制**：未给字重与字号。
+**范围限制**：本章未给更多信息；不据此外推、不补缺字、不跨断行拼接。
 
 ## 关系
 

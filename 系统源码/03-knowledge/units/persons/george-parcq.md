@@ -1,8 +1,7 @@
 ---
-title: "设计师乔治·帕尔克"
+title: "乔治·帕尔克"
 name_en: "George Parcq"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 32 章〈近东及中东地区〉.
   location: L147
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 32 章；字段全用受控组）（台账 C6075）
+  note: 精读小节提取知识元（1.3.18 第 32 章；字段全用受控组）（台账 C9644）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,15 @@ confidence: low
 
 ## 描述
 
-这些商店大部分都属于犹太人，但其中一位业主是来自叙利亚的拿撒勒人瑟德纳欧（Sednaoui），瑟德纳欧（Sednaoui）百货公司由法国设计师乔治·帕尔克（George Parcq, 1874—1939）设计。
+1874—1939 年，法国设计师，为两次大战间的开罗设计新艺术风格建筑。
 
-**English:** George Parcq
+**English:** French designer of Art Nouveau-inspired Cairo buildings.
 
 ## 知识主体
 
-**description**: 这些商店大部分都属于犹太人，但其中一位业主是来自叙利亚的拿撒勒人瑟德纳欧（Sednaoui），瑟德纳欧（Sednaoui）百货公司由法国设计师乔治·帕尔克（George Parcq, 1874—1939）设计。 [S1 L147]
+**birth_death**: 乔治·帕尔克（George Parcq, 1874—1939） [S1 L147]
+
+**contribution_scope**: 这位设计师在两次世界大战期间，为开罗设计了许多新艺术风格（Art Nouveau-inspired）的建筑，包括开罗政券交易所 [S1 L147]
 
 ## 来源语境
 

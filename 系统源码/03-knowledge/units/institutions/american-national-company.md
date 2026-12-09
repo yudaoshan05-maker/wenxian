@@ -1,8 +1,7 @@
 ---
-title: "家托莱多的公司是美国国家公司"
+title: "美国国家公司"
 name_en: "American National Company"
 type: institution
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L345
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C5045）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8258）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,15 @@ confidence: low
 
 ## 描述
 
-另一家托莱多的公司是美国国家公司（American National Company），他们设计了一系列流线型的儿童滑板车、小手推车和三轮车，20世纪30年代初投放市场时，正是流线型开始被用于各种形式的交通工具的时候。
+托莱多的玩具车辆制造商，凡·杜伦与里德奥特为其设计流线型儿童滑板车、小手推车与三轮车，1930 年代初上市，正逢流线型开始用于各类交通工具。
 
-**English:** American National Company
+**English:** American National, maker of streamlined children's vehicles.
 
 ## 知识主体
 
-**description**: 另一家托莱多的公司是美国国家公司（American National Company），他们设计了一系列流线型的儿童滑板车、小手推车和三轮车，20世纪30年代初投放市场时，正是流线型开始被用于各种形式的交通工具的时候。 [S1 L345]
+**official_name**: 另一家托莱多的公司是美国国家公司（American National Company） [S1 L345]
+
+**collections**: 他们设计了一系列流线型的儿童滑板车、小手推车和三轮车 [S1 L345]
 
 ## 来源语境
 

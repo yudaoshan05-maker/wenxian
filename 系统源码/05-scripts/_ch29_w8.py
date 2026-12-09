@@ -1,0 +1,133 @@
+# -*- coding: utf-8 -*-
+"""ch29 第 8 批：巴西背景与装饰艺术家具（L402—L436）。"""
+import _chapter_util as U
+U.CHAPTER = "ch29"
+U.CHAPTER_ZH = "拉丁美洲：古巴、墨西哥和巴西"
+U.VERSION = "1.4.0"
+from _chapter_util import card
+
+BR = "拉丁美洲·巴西"
+
+ITEMS = [
+    card("C8856", "brazil-republic-modernization", "concept", "巴西共和国与现代化", "Brazil's republic and modernization", "L402",
+         "1889 年政变后巴西成为共和国、现代化加速；咖啡出口推动里约与圣保罗城市化，移民（尤意大利人）创立印刷业。",
+         "Brazil became a republic in 1889 and modernization accelerated.",
+         [("thesis", "L402", "在 1889 年政变推翻巴西君主制后，巴西成为共和国，现代化进程得到加速"),
+          ("constitutive_terms", "L402", "在 20 世纪初，咖啡是巴西主要的出口项目，咖啡工业的成功推动了首都里约热内卢的城市化扩张进程"),
+          ("constitutive_terms", "L402", "大批涌入巴西的移民，主要来自意大利、葡萄牙、西班牙和德国"),
+          ("constitutive_terms", "L402", "里约热内卢和圣保罗的印刷业便主要由移民，特别是意大利人创立的")],
+         section=BR),
+
+    card("C8857", "getulio-vargas", "person", "热图利奥·瓦加斯", "Getúlio Vargas", "L406",
+         "南里奥格兰德州前州长，1930 年统治精英被推翻后任总统，1937 年独揽大权建立新国家体制，1945 年被迫下野。",
+         "Getúlio Vargas became Brazil's president in 1930 and established the Estado Novo in 1937.",
+         [("active_period", "L406", "1930年，统治精英被推翻"),
+          ("contribution_scope", "L406", "成为新任总统"),
+          ("contribution_scope", "L406", "1937年，瓦加斯独揽大权，并建立了新的国家体制（Estado Novo）"),
+          ("contribution_scope", "L406", "直到1945年军事政变使他被迫下野")],
+         section=BR),
+
+    card("C8858", "liceu-de-artes-e-oficios-sao-paulo", "institution", "圣保罗艺术与贸易学院", "Liceu de Artes e Ofícios de São Paulo", "L410",
+         "巴西第一所为熟练工人设立的装饰艺术培训学校，前身 1873 年成立，1882 年课程改革后改名，追随莫里斯与工艺美术运动。",
+         "The Liceu de Artes e Ofícios was Brazil's first school training skilled workers in decorative arts.",
+         [("official_name", "L410", "圣保罗艺术与贸易学院（Liceu de Artes e Oficios de Sao Paulo）"),
+          ("active_period", "L410", "其前身是1873年成立的大众教学传播协会（Society for the Propagation of Popular Instruction），1882年课程改革后随之改名"),
+          ("publishing_roles", "L410", "追随威廉·莫里斯的理想和英国的工艺美术运动，学校旨在为本地工业训练工匠和工人"),
+          ("publishing_roles", "L412", "到1905年，该校的许多在读生和毕业生都参与到圣保罗市内的大量公共建筑的装饰元素的设计中")],
+         section=BR),
+
+    card("C8859", "teodoro-braga", "person", "特奥多·罗布拉加", "Teodoro Braga", "L414",
+         "巴西陶瓷领域领军人物之一，画家身份，与帕斯塔纳、迪亚士一样更重视源自巴西本土的文化创造。",
+         "Teodoro Braga was a leading figure in Brazilian ceramics and a painter.",
+         [("birth_death", "L414", "特奥多·罗布拉加（Teodoro Braga, 1872—1935）"),
+          ("contribution_scope", "L414", "在陶瓷方面，巴西的领军人物包括特奥多·罗布拉加"),
+          ("contribution_scope", "L414", "相比于欧洲范式的作品，他们对源自巴西本土的文化创")],
+         section=BR),
+
+    card("C8860", "manuel-pastana", "person", "马努尔·帕斯塔纳", "Manuel Pastana", "L416",
+         "罗布拉加的学生，用金属创作动物造型花瓶等，多为亚马逊部落符号传说的再创造，也绘制家具、灯具、茶具等设计效果图。",
+         "Manuel Pastana created metalwork and designs drawing on Amazonian motifs.",
+         [("education", "L414", "及其学生马努尔·帕斯塔纳（Manocel Pastana, 1888—？）"),
+          ("representative_works", "L416", "像罗布拉加一样，马努尔·帕斯塔纳也用金属创作了许多运用了动物造型的花瓶和其他物品"),
+          ("contribution_scope", "L416", "这些东西很多都是对源自亚马逊部落的符号和传说的再创造"),
+          ("contribution_scope", "L416", "这些产品从家具、灯具到咖啡及茶具、托盘，还有遮阳伞")],
+         section=BR),
+
+    card("C8861", "fernando-correia-dias", "person", "费尔南多·科里亚·迪亚士", "Fernando Correia Dias", "L418",
+         "1914 年从葡萄牙移居里约的艺术家，以绘有本土母题的陶瓷罐盘缸闻名；主业平面设计，以「民族主义」描述自己的设计。",
+         "Fernando Correia Dias used native motifs in ceramics and called his work 'nationalist'.",
+         [("birth_death", "L418", "费尔南多·科里亚·迪亚士（Fernando Correia Dias, 1893—1935）"),
+          ("active_period", "L418", "于1914年从葡萄牙移居到里约热内卢"),
+          ("contribution_scope", "L418", "以绘有本土母题的陶瓷罐、盘和缸而闻名"),
+          ("contribution_scope", "L418", "迪亚以“民族主义”来描述自己的小插画和陶瓷设计，并认为它们是对一种全新的巴西文化身份的确认")],
+         section=BR),
+
+    card("C8862", "laub-hirth", "institution", "劳布与赫斯公司", "Laub & Hirth", "L420",
+         "专门从事历史风格家具与室内设计的大型巴西公司，雇用超过 350 人，为客户定制完成现有历史风格样板。",
+         "Laub & Hirth was a large Brazilian firm making historical-style furniture.",
+         [("official_name", "L420", "劳布与赫斯（Laub&Hirth）公司"),
+          ("publishing_roles", "L420", "专门从事历史风格的家具和室内设计的大型公司之一"),
+          ("collections", "L420", "雇用超过350人，包括家具工、木匠、室内装潢师"),
+          ("publishing_roles", "L420", "能为公司客户定制完成现有历史风格样板的各类工种")],
+         section=BR),
+
+    card("C8863", "john-graz", "person", "约翰·格拉茨", "John Graz", "L422",
+         "1920 年来圣保罗的瑞士艺术家，曾在日内瓦、慕尼黑学习装饰艺术海报与广告，是将欧洲现代设计引入巴西的第一人。",
+         "John Graz brought European modern design to Brazil in 1920.",
+         [("active_period", "L422", "他是一位在1920年来到圣保罗的瑞士艺术家"),
+          ("education", "L422", "他曾在日内瓦美术学院（École de Beaux Arts in Geneva）主修装饰艺术、海报设计"),
+          ("contribution_scope", "L422", "欧洲现代设计在巴西第一次产生影响是通过约翰·格拉茨（John Graz, 1891—1980）的作品"),
+          ("contribution_scope", "L426", "人们不仅会把格拉茨当作巴西综合设计师第一人")],
+         section=BR),
+
+    card("C8864", "regina-gomide", "person", "丽贾娜·戈米德", "Regina Gomide", "L424",
+         "巴西手工艺家兼装饰艺术家，与格拉茨在欧洲邂逅后结为伉俪，开启室内设计领域的大量合作项目。",
+         "Regina Gomide collaborated with John Graz on interior design.",
+         [("birth_death", "L424", "丽贾娜·戈米德（Regina Gomide, 1897—1973）"),
+          ("contribution_scope", "L424", "巴西手工艺家兼装饰艺术家"),
+          ("contribution_scope", "L424", "这对伉俪早在多年前便曾在欧洲邂逅，并就此开启了此后在室内设计领域的大量合作项目")],
+         section=BR),
+
+    card("C8865", "graz-interiors", "concept", "格拉茨的室内设计", "Graz's interior design", "L426",
+         "20 年代末从插画转向室内设计，采用立体主义与法国装饰艺术母题、兼用几何造型，设计对象从金属门、壁画到浴室花园。",
+         "Graz turned to interior design in the late 1920s with Cubist and Art Deco motifs.",
+         [("thesis", "L426", "刚开始，格拉茨是一名插画家，并创作了不少绘画作品，但到了20世纪20年代末，他开始专注于室内设计"),
+          ("constitutive_terms", "L426", "他通常采用立体主义者和法国艺术装饰风格设计师的视觉母题进行设计，虽然在适当的地方也会用一些几何造型"),
+          ("constitutive_terms", "L426", "从金属门、手绘壁画、彩色玻璃窗到现代家具、浴室设施和花园")],
+         section=BR),
+
+    card("C8866", "gregori-warchavchik", "person", "格雷戈里·沃彻维奇克", "Gregori Warchavchik", "L428",
+         "俄罗斯移民建筑师，将现代建筑引入巴西；1928—1933 年开发整套遵从现代主义原则的家具，用木材、几何体量与镀铬钢管。",
+         "Gregori Warchavchik introduced modern architecture and furniture to Brazil.",
+         [("birth_death", "L428", "格雷戈里·沃彻维奇克（Gregori Warchavchik，1896—1972）"),
+          ("contribution_scope", "L428", "正是他将现代建筑引入巴西"),
+          ("active_period", "L430", "1928年至1933年间，沃彻维奇克开发了完整的一系列家具"),
+          ("contribution_scope", "L430", "他以木材进行制作，运用不同的几何平面和体量来设计餐桌、椅子、书桌和书架"),
+          ("contribution_scope", "L430", "他用弯曲的镀铬钢管和软垫设计过椅子")],
+         section=BR),
+
+    card("C8867", "lasar-segal", "person", "拉萨尔·塞加尔", "Lasar Segall", "L432",
+         "立陶宛艺术家，1912 年首次访巴西、1923 年定居；德累斯顿分离派创始人，也做家具设计，常用几何造型。",
+         "Lasar Segall was a Lithuanian artist who settled in Brazil and designed furniture.",
+         [("birth_death", "L432", "拉萨尔·塞加尔（Lasar Segall, 1891—1957）"),
+          ("active_period", "L432", "他于1912年首次访问巴西，1923年再次回到巴西并定居"),
+          ("contribution_scope", "L432", "塞加尔是德累斯顿分离派（Dresden Secession）的创始人"),
+          ("contribution_scope", "L432", "他也对家具设计感兴趣，虽然他不像沃彻维奇克那样极简，但他也常常运用几何造型")],
+         section=BR),
+
+    card("C8868", "brazil-furniture-limit", "concept", "巴西现代家具的市场局限", "Limits of Brazil's modern furniture market", "L434",
+         "建筑师艺术家的作品消解历史主义风格，但大众家具市场保守，巴西缺乏如索耐特、海伍德·韦克菲尔德般投资现代设计的公司。",
+         "Brazil lacked firms willing to invest in modern furniture design.",
+         [("thesis", "L434", "这些建筑师和艺术家的作品对于巴西家具设计的未来很重要，即使它们不是批量生产的"),
+          ("constitutive_terms", "L434", "消解了当时占主导地位的，由其他设计师为中产阶级及富裕的客户所做的那些历史主义风格的设计"),
+          ("constitutive_terms", "L434", "大众家具市场相当保守，因此巴西缺乏如欧洲的索耐特（Thonet）或美国的海伍德·韦克菲尔德（Heywood-Wakefield）这样准备投资现代设计的家具公司")],
+         section=BR),
+
+    card("C8869", "companhia-moveis-curvados", "institution", "曲面家具公司", "Companhia de Móveis Curvados", "L436",
+         "1890 年成立，找到用巴西本地木材、依索奈特弯木工艺批量生产弯木家具的方法。",
+         "Companhia de Móveis Curvados mass-produced bentwood furniture from local timber in 1890.",
+         [("official_name", "L436", "曲面家具公司（Companhia de Móveis Curvados）"),
+          ("active_period", "L436", "1890年"),
+          ("publishing_roles", "L436", "找到了用巴西本地木材，依照索奈特弯木加工工艺批量生产弯木家具的方法")],
+         section=BR),
+]

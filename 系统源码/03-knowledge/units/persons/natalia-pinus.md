@@ -1,8 +1,7 @@
 ---
-title: "生娜塔莉亚·皮纽斯"
+title: "娜塔莉亚·皮纽斯"
 name_en: "Natalia Pinus"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 27 章〈意大利、德国、苏联和葡萄牙〉.
   location: L529
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C4877）
+  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C7872）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,15 @@ confidence: low
 
 ## 描述
 
-1933年一套的题为《集体农场的妇女有力量》的三联张海报，设计者是克卡西斯的学生娜塔莉亚·皮纽斯（Natalia Pinus, 1901—1980），画面上斯大林两侧是两名妇女，一位开着拖拉机，另一位正在给麦子脱粒（图27.33）。
+克卡西斯的学生、苏联海报艺术家（1901—1980），1933 年三联张《集体农场的妇女有力量》画斯大林与两名劳动妇女。
 
-**English:** Natalia Pinus
+**English:** Natalia Pinus, author of the 1933 triptych on collective-farm women.
 
 ## 知识主体
 
-**description**: 1933年一套的题为《集体农场的妇女有力量》的三联张海报，设计者是克卡西斯的学生娜塔莉亚·皮纽斯（Natalia Pinus, 1901—1980），画面上斯大林两侧是两名妇女，一位开着拖拉机，另一位正在给麦子脱粒（图27.33）。 [S1 L529]
+**birth_death**: 娜塔莉亚·皮纽斯（Natalia Pinus, 1901—1980） [S1 L529]
+
+**contribution_scope**: 设计者是克卡西斯的学生 [S1 L529]
 
 ## 来源语境
 

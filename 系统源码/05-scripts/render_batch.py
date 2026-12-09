@@ -183,6 +183,14 @@ DIRS = {
 }
 
 
+def unit_rel(target):
+    """关系链接必须带类型目录：../../units/<dir>/<slug>.md。"""
+    for dirname in sorted(set(DIRS.values())):
+        if (UNITS / dirname / f"{target}.md").exists():
+            return f"../../units/{dirname}/{target}.md"
+    return f"../../units/{target}.md"
+
+
 def render_card(it, zh, tmap=None):
     d = DIRS[it["type"]]
     import json  # 标题含 ": " 时必须加引号，否则 YAML 按映射解析而报错
@@ -217,11 +225,11 @@ def render_card(it, zh, tmap=None):
         if title is None:
             raise SystemExit(f"[错误] {it['slug']} 的关系目标不存在且未给标题：{target}")
         label = zh.get(pred) or pred
-        rel_lines.append(f"- {label}（{pred}）：[{title}](../../units/{target}.md)。{note}")
+        rel_lines.append(f"- {label}（{pred}）：[{title}]({unit_rel(target)})。{note}")
     for target, note in it.get("pending") or []:
         title = (tmap or {}).get(target) or (card_title(target) if target else None)
         if title:
-            pend_lines.append(f"- [{title}](../../units/{target}.md)：{note}")
+            pend_lines.append(f"- [{title}]({unit_rel(target)})：{note}")
         else:
             pend_lines.append(f"- {target or note}：{note if target else ''}".rstrip("："))
     if not rel_lines:

@@ -1,8 +1,7 @@
 ---
-title: "画报评论"
+title: "《画报评论》"
 name_en: "Revista Illustrada"
 type: publication
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 29 章〈拉丁美洲：古巴、墨西哥和巴西〉.
   location: L532
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 29 章；字段全用受控组）（台账 C5574）
+  note: 精读小节提取知识元（1.3.18 第 29 章；字段全用受控组）（台账 C8907）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,19 @@ confidence: low
 
 ## 描述
 
-在19世纪后期，主要的杂志有1879年由意大利漫画家昂格洛·阿戈斯蒂尼（Ângelo Agostini）在里约创办的《画报评论》（Revista Illustrada）和亨利克·弗洛伊斯（Henrique Fleuiss）（见第15章）在圣保罗发行的《画报周刊》（Semana Illustrada）。
+1879 年由意大利漫画家昂格洛·阿戈斯蒂尼在里约创办的巴西主要杂志之一。
 
-**English:** Revista Illustrada
+**English:** Revista Illustrada was founded in Rio in 1879 by Ângelo Agostini.
 
 ## 知识主体
 
-**description**: 在19世纪后期，主要的杂志有1879年由意大利漫画家昂格洛·阿戈斯蒂尼（Ângelo Agostini）在里约创办的《画报评论》（Revista Illustrada）和亨利克·弗洛伊斯（Henrique Fleuiss）（见第15章）在圣保罗发行的《画报周刊》（Semana Illustrada）。 [S1 L532]
+**title_original**: 《画报评论》（Revista Illustrada） [S1 L532]
+
+**publication_year**: 1879年 [S1 L532]
+
+**editor**: 由意大利漫画家昂格洛·阿戈斯蒂尼（Ângelo Agostini）在里约创办 [S1 L532]
+
+**context**: 画报杂志在巴西有着很长的历史 [S1 L532]
 
 ## 来源语境
 

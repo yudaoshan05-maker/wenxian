@@ -1,8 +1,7 @@
 ---
-title: "是建筑师吉奥·庞帝"
+title: "吉奥·庞蒂"
 name_en: "Gio Ponti"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 27 章〈意大利、德国、苏联和葡萄牙〉.
   location: L123
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C4712）
+  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C7678）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-1927年的三年展上，最引人注目的意大利参展商都是一些应用艺术家，一马当先的是建筑师吉奥·庞帝（Gio Ponti, 1891—1979），他曾经与“20世纪艺术运动”联系在一起。
+意大利建筑师与设计师（1891—1979），20 世纪艺术运动核心成员；1923—1930 年任理查德-吉诺里艺术总监创作近千款陶瓷，1926 年与蓝旗亚办工作室推多姆斯·诺娃家具，1928 年创办《多姆斯》。
 
-**English:** Gio Ponti
+**English:** Gio Ponti, architect-designer, art director of Richard-Ginori and founder of Domus.
 
 ## 知识主体
 
-**description**: 1927年的三年展上，最引人注目的意大利参展商都是一些应用艺术家，一马当先的是建筑师吉奥·庞帝（Gio Ponti, 1891—1979），他曾经与“20世纪艺术运动”联系在一起。 [S1 L123]
+**birth_death**: 建筑师吉奥·庞帝（Gio Ponti, 1891—1979） [S1 L123]
+
+**contribution_scope**: 1923年进入托斯卡纳陶瓷制造商理查德-吉诺里（Richard-Ginori）公司担任艺术总监 [S1 L125]
+
+**representative_works**: 他创作了近1000款作品 [S1 L125]
 
 ## 来源语境
 

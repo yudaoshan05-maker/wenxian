@@ -1,8 +1,7 @@
 ---
-title: "义者赫拉尔多·托里"
+title: "赫拉尔多·托里"
 name_en: "Gerardo Dottori"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 27 章〈意大利、德国、苏联和葡萄牙〉.
   location: L109
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C4704）
+  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C7662）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,15 @@ confidence: low
 
 ## 描述
 
-较早期的作品之一是1932年他和另一名未来主义者赫拉尔多·托里(Gerardo Dottori, 1884—1977)合作为“法西斯革命展”设计的一个房间。
+意大利未来主义画家（1884—1977），1932 年与普兰波利尼合作设计法西斯革命展的一个房间。
 
-**English:** Gerardo Dottori
+**English:** Gerardo Dottori, futurist painter and Prampolini's collaborator.
 
 ## 知识主体
 
-**description**: 较早期的作品之一是1932年他和另一名未来主义者赫拉尔多·托里(Gerardo Dottori, 1884—1977)合作为“法西斯革命展”设计的一个房间。 [S1 L109]
+**birth_death**: 赫拉尔多·托里(Gerardo Dottori, 1884—1977) [S1 L109]
+
+**contribution_scope**: 合作为“法西斯革命展”设计的一个房间 [S1 L109]
 
 ## 来源语境
 

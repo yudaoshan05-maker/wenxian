@@ -1,8 +1,7 @@
 ---
-title: "包括斯皮·皮内莱斯"
+title: "斯皮·皮内莱斯"
 name_en: "Cipe Pineles"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L821
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C5185）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8648）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-阿加还培养了一些青年设计师，其中包括斯皮·皮内莱斯（Cipe Pineles, 1908—1991）和威廉·戈尔登（William Golden, 1911—1959），他们后来在平面设计方面非常有名。
+1932 年任阿加助手，1939 年成为纳仕新刊《魅力》美术总监，后来成为著名平面设计师。
 
-**English:** Cipe Pineles
+**English:** Cipe Pineles became Agha's assistant in 1932 and art director of Glamour in 1939.
 
 ## 知识主体
 
-**description**: 阿加还培养了一些青年设计师，其中包括斯皮·皮内莱斯（Cipe Pineles, 1908—1991）和威廉·戈尔登（William Golden, 1911—1959），他们后来在平面设计方面非常有名。 [S1 L821]
+**birth_death**: 斯皮·皮内莱斯（Cipe Pineles, 1908—1991） [S1 L821]
+
+**associated_institutions**: 皮内莱斯1932年开始担任阿加的助手，1939年提升为纳仕的一本新杂志《魅力》（Glamour）的美术总监 [S1 L821]
+
+**contribution_scope**: 他们后来在平面设计方面非常有名 [S1 L821]
 
 ## 来源语境
 

@@ -2,7 +2,6 @@
 title: "吉尔伯特·罗德"
 name_en: "Gilbert Rohde"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L119
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C4951）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8061）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,19 @@ confidence: low
 
 ## 描述
 
-吉尔伯特·罗德（Gilbert Rohde, 1894—1944），是个橱柜制造商的儿子，和戴思凯一样受到巴黎装饰艺术博览会的影响。
+橱柜制造商之子（1894—1944），受巴黎博览会影响的美国现代主义者，使用镀铬、胶木等新材料；1930 年已为私人与零售客户设计家具，为海伍德-韦克菲尔德设计的弯木椅十年内售出 25 万张，1933 年任赫尔曼·米勒设计总监。
 
-**English:** Gilbert Rohde
+**English:** Gilbert Rohde, who brought modern design to Herman Miller.
 
 ## 知识主体
 
-**description**: 吉尔伯特·罗德（Gilbert Rohde, 1894—1944），是个橱柜制造商的儿子，和戴思凯一样受到巴黎装饰艺术博览会的影响。 [S1 L119]
+**birth_death**: 吉尔伯特·罗德（Gilbert Rohde, 1894—1944） [S1 L119]
+
+**occupation**: 到了1930年，他已经在为私人客户和零售商店设计家具 [S1 L119]
+
+**associated_institutions**: 1933年他被这家公司聘为设计总监 [S1 L119]
+
+**representative_works**: 为这家公司设计的一张弯木座椅 [S1 L119]
 
 ## 来源语境
 

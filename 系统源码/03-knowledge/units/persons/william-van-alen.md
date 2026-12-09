@@ -1,8 +1,7 @@
 ---
-title: "术威廉姆·凡·艾伦"
+title: "威廉姆·凡·艾伦"
 name_en: "William Van Alen"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L479
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C5079）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8351）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,15 @@ confidence: low
 
 ## 描述
 
-克莱斯勒大楼的建筑师是最初学习传统美术威廉姆·凡·艾伦（William Van Alen, 1883—1954），但在克莱斯勒大厦他采用了现代主义的语言。
+美国建筑师（1883—1954），学传统美术出身，在克莱斯勒大厦改用现代主义语言。
 
-**English:** William Van Alen
+**English:** William Van Alen, who turned modernist for Chrysler.
 
 ## 知识主体
 
-**description**: 克莱斯勒大楼的建筑师是最初学习传统美术威廉姆·凡·艾伦（William Van Alen, 1883—1954），但在克莱斯勒大厦他采用了现代主义的语言。 [S1 L479]
+**birth_death**: 威廉姆·凡·艾伦（William Van Alen, 1883—1954） [S1 L479]
+
+**contribution_scope**: 但在克莱斯勒大厦他采用了现代主义的语言 [S1 L479]
 
 ## 来源语境
 

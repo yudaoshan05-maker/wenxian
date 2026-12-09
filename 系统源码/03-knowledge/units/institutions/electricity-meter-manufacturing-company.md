@@ -1,8 +1,7 @@
 ---
-title: "冰箱的公司是电力仪表制造公司"
+title: "电力仪表制造公司"
 name_en: "Electricity Meter Manufacturing Company"
 type: institution
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 31 章〈英联邦国家：加拿大、澳大利亚和新西兰〉.
   location: L266
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 31 章；字段全用受控组）（台账 C7454）
+  note: 精读小节提取知识元（1.3.18 第 31 章；字段全用受控组）（台账 C9331）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-澳大利亚唯一一家能生产大量冰箱的公司是电力仪表制造公司（Electricity Meter Manufacturing Company），1928年该公司取得了可观的产量，并在接下来的一年内增长了3倍。
+澳大利亚少数能大批量生产冰箱的公司，1928 年产量可观并于次年增长三倍。
 
-**English:** Electricity Meter Manufacturing Company
+**English:** The company was a major early refrigerator producer.
 
 ## 知识主体
 
-**description**: 澳大利亚唯一一家能生产大量冰箱的公司是电力仪表制造公司（Electricity Meter Manufacturing Company），1928年该公司取得了可观的产量，并在接下来的一年内增长了3倍。 [S1 L266]
+**official_name**: 电力仪表制造公司（Electricity Meter Manufacturing Company） [S1 L266]
+
+**publishing_roles**: 澳大利亚唯一一家能生产大量冰箱的公司 [S1 L266]
+
+**active_period**: 1928年该公司取得了可观的产量，并在接下来的一年内增长了3倍 [S1 L266]
 
 ## 来源语境
 

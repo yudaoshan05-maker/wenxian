@@ -2,7 +2,6 @@
 title: "埃顿·史密斯"
 name_en: "Eden Smith"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 31 章〈英联邦国家：加拿大、澳大利亚和新西兰〉.
   location: L75
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 31 章；字段全用受控组）（台账 C5902）
+  note: 精读小节提取知识元（1.3.18 第 31 章；字段全用受控组）（台账 C9213）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,13 @@ confidence: low
 
 ## 描述
 
-建筑师埃顿·史密斯（Eden Smith, 1858—1949）曾在19世纪80年代从英国移民至加拿大，他在多伦多设计了许多建筑，主要为私人住宅，但也不乏工艺品风格的教堂。
+19 世纪 80 年代从英国移民的建筑师，在多伦多设计许多私人住宅与工艺品风格教堂。
 
-**English:** Eden Smith
+**English:** Eden Smith designed arts-and-crafts buildings in Toronto.
 
 ## 知识主体
 
-**description**: 建筑师埃顿·史密斯（Eden Smith, 1858—1949）曾在19世纪80年代从英国移民至加拿大，他在多伦多设计了许多建筑，主要为私人住宅，但也不乏工艺品风格的教堂。 [S1 L75]
+**contribution_scope**: 建筑师埃顿·史密斯（Eden Smith, 1858—1949）曾在19世纪80年代从英国移民至加拿大，他在多伦多设计了许多建筑，主要为私人住宅，但也不乏工艺品风格的教堂 [S1 L75]
 
 ## 来源语境
 

@@ -1,16 +1,15 @@
 ---
-title: "卢西恩·伯恩哈德"
+title: "卢西安·伯恩哈德"
 name_en: "Lucian Bernhard"
 type: person
-sub_type: artist
 sources:
-- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 I 卷）第 17 章〈欧美现代设计〉.
-  location: L206
+- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
+  location: L770
   doc_id: margolin-world-design-history
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 17 章；字段全用受控组）（台账 C2671）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8618）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,25 +17,21 @@ confidence: low
 
 ## 描述
 
-德国商业艺术家（1883—1972），「适当的海报派」的提出者；早年在慕尼黑艺术学院学习，在慕尼黑应用艺术展上初见法国海报，后受比格斯塔夫兄弟草图决定性影响，把单调色块与少量文字合为新形式；1910 年其名字被用于一款铅字样，1913 年由弗林施铸字公司推出。
+战前德国「商品海报」运动的重要海报艺术家，20 年代到纽约；因作品被美国广告公司视为对客户「太过超前」而难觅平面设计职位，却为 REM 止咳糖浆与阿莫科石油制作了近二十年的月度户外广告牌。
 
-**English:** German commercial artist (1883–1972) and originator of the Sachplakat; trained in Munich, he saw French posters there but was decisively shaped by the Beggarstaff sketches, fusing flat colour and little text into a new form; a type named after him appeared in 1910 and was issued by Flinsch in 1913.
+**English:** Lucian Bernhard, too advanced for American clients.
 
 ## 知识主体
 
-**birth_death**: 卢西恩·伯恩哈德（Lucian Bernhard, 1883—1972年）作为赛奇艺术的顾问，提出了平面海报这一想法 [S1 L206]
+**occupation**: 卢西安·伯恩哈德是战前德国的“商品海报”运动中的重要的海报艺术家 [S1 L770]
 
-**education**: 伯恩哈德早年在慕尼黑的艺术学院学习，而慕尼黑正是曾经的德国新艺术运动的中心 [S1 L206]
-
-**contribution_scope**: 伯恩哈德将比格斯塔夫兄弟的写实图片单调颜色和少量的文字组合成了一种新的艺术形式 [S1 L208]
-
-**representative_works**: 他的获奖设计作品的成功在于通过木质火柴的堆叠来映射出文字“Priester” [S1 L208]
+**contribution_scope**: 他为REM止咳糖浆公司和阿莫科（石油）公司制作每个月的户外广告牌，差不多持续了20年 [S1 L770]
 
 ## 来源语境
 
-**已核范围**：L206 引文逐字比对 ch17/original.md，同一行内片段互不重叠。
+**已核范围**：L770 引文逐字比对 ch28/original.md，同一行内片段互不重叠。
 
-**范围限制**：未给其晚年经历。
+**范围限制**：本章未给更多信息；不据此外推、不补缺字、不跨断行拼接。
 
 ## 关系
 

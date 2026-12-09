@@ -1,8 +1,7 @@
 ---
-title: "福德"
+title: "约瑟夫·卡斯李-福德"
 name_en: "Joseph Casely-Hayford"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 33 章〈非洲〉.
   location: L340
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 33 章；字段全用受控组）（台账 C6587）
+  note: 精读小节提取知识元（1.3.18 第 33 章；字段全用受控组）（台账 C10129）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,13 @@ confidence: low
 
 ## 描述
 
-在黄金海岸，约瑟夫·卡斯李-福德（Joseph Casely-Hayford）联合创办了《黄金海岸领袖》，该报纸在1902年到30年代期间公开发行。
+联合创办《黄金海岸领袖》，该报1902至30年代发行。
 
-**English:** Joseph Casely-Hayford
+**English:** Co-founder of the Gold Coast Leader, issued from 1902 to the 1930s.
 
 ## 知识主体
 
-**description**: 在黄金海岸，约瑟夫·卡斯李-福德（Joseph Casely-Hayford）联合创办了《黄金海岸领袖》，该报纸在1902年到30年代期间公开发行。 [S1 L340]
+**contribution_scope**: 在黄金海岸，约瑟夫·卡斯李-福德（Joseph Casely-Hayford）联合创办了《黄金海岸领袖》，该报纸在1902年到30年代期间公开发行。 [S1 L340]
 
 ## 来源语境
 

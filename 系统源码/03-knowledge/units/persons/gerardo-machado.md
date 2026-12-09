@@ -2,7 +2,6 @@
 title: "格拉多·马查多"
 name_en: "Gerardo Machado"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 29 章〈拉丁美洲：古巴、墨西哥和巴西〉.
   location: L60
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 29 章；字段全用受控组）（台账 C5301）
+  note: 精读小节提取知识元（1.3.18 第 29 章；字段全用受控组）（台账 C8756）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-1925年，格拉多·马查多（Gerardo Machado）当选总统。
+1925 年当选古巴总统，第一任期后拒绝下台非法连任，直到 1933 年军队逼宫。
 
-**English:** Gerardo Machado
+**English:** Gerardo Machado was elected Cuban president in 1925 and stayed in power illegally until 1933.
 
 ## 知识主体
 
-**description**: 1925年，格拉多·马查多（Gerardo Machado）当选总统。 [S1 L60]
+**active_period**: 1925年，格拉多·马查多（Gerardo Machado）当选总统 [S1 L60]
+
+**contribution_scope**: 第一任期结束后，他拒绝下台，并非法继续第二任期 [S1 L60]
+
+**contribution_scope**: 马查多一直大权在握，直到1933年军队逼宫为止 [S1 L60]
 
 ## 来源语境
 

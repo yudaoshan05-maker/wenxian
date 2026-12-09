@@ -1,0 +1,38 @@
+---
+title: "吉亚卡莫·迈特-图科"
+name_en: "Giacomo Matte-Trucco"
+type: person
+sources:
+- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 27 章〈意大利、德国、苏联和葡萄牙〉.
+  location: L255
+  doc_id: margolin-world-design-history
+created: '2026-12-07'
+updated:
+- date: '2026-12-07'
+  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C7733）
+status: active
+evidence_status: unverified
+confidence: low
+---
+
+## 描述
+
+建筑师兼造船工程师（1869—1934），灵格托汽车厂的设计者。
+
+**English:** Giacomo Matte-Trucco, architect-engineer of Lingotto.
+
+## 知识主体
+
+**occupation**: 吉亚卡莫·迈特-图科（Giacomo Matte-Trucco, 1869—1934） [S1 L255]
+
+**representative_works**: 这座工厂是由建筑师和造船工程师 [S1 L255]
+
+## 来源语境
+
+**已核范围**：L255 引文逐字比对 ch27/original.md，同一行内片段互不重叠。
+
+**范围限制**：本章未给更多信息；不据此外推、不补缺字、不跨断行拼接。
+
+## 关系
+
+- （本章无可立边的关系：证据不足者见下，未进边表。）

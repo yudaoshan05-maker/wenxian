@@ -2,7 +2,6 @@
 title: "马里奥·德尔·瑞兹"
 name_en: "Mariodel Renzi"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 27 章〈意大利、德国、苏联和葡萄牙〉.
   location: L58
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C4680）
+  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C7627）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,15 @@ confidence: low
 
 ## 描述
 
-里贝拉和马里奥·德尔·瑞兹（Mariodel Renzi, 1897—1967）一起，还设计了这座展馆的现代主义立面，它以四个巨大的程式化的束棒为特点，还伴着古典立柱以及拼出展览名称的巨大三维立体字母。
+意大利建筑师（1897—1967），与里贝拉合作设计法西斯革命展主立面的巨型束棒构图。
 
-**English:** Mariodel Renzi
+**English:** Mariodel Renzi, co-architect of the exhibition's facade.
 
 ## 知识主体
 
-**description**: 里贝拉和马里奥·德尔·瑞兹（Mariodel Renzi, 1897—1967）一起，还设计了这座展馆的现代主义立面，它以四个巨大的程式化的束棒为特点，还伴着古典立柱以及拼出展览名称的巨大三维立体字母。 [S1 L58]
+**birth_death**: 马里奥·德尔·瑞兹（Mariodel Renzi, 1897—1967） [S1 L58]
+
+**occupation**: 一起，还设计了这座展馆的现代主义立面 [S1 L58]
 
 ## 来源语境
 

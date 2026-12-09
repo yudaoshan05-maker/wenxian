@@ -1,8 +1,7 @@
 ---
-title: "里尼奥·科多格纳托"
+title: "皮里尼奥·科多格纳托"
 name_en: "Plinio Codognato"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 27 章〈意大利、德国、苏联和葡萄牙〉.
   location: L327
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C4809）
+  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C7785）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,15 @@ confidence: low
 
 ## 描述
 
-皮里尼奥·科多格纳托（Plinio Codognato, 1878—1940）在他充满动感的汽车和赛车海报中保留了未来主义的传统。
+意大利海报艺术家（1878—1940），在动感强烈的汽车与赛车海报中保留了未来主义传统。
 
-**English:** Plinio Codognato
+**English:** Plinio Codognato, who kept a futurist dynamism in motor-racing posters.
 
 ## 知识主体
 
-**description**: 皮里尼奥·科多格纳托（Plinio Codognato, 1878—1940）在他充满动感的汽车和赛车海报中保留了未来主义的传统。 [S1 L327]
+**birth_death**: 皮里尼奥·科多格纳托（Plinio Codognato, 1878—1940） [S1 L327]
+
+**contribution_scope**: 在他充满动感的汽车和赛车海报中保留了未来主义的传统 [S1 L327]
 
 ## 来源语境
 

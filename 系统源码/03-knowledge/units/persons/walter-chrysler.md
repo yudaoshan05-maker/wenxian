@@ -1,8 +1,7 @@
 ---
-title: "是沃尔特·克莱斯勒"
+title: "沃尔特·克莱斯勒"
 name_en: "Walter Chrysler"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L471
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C5075）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8343）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-面向大众市场的汽车制造商排名第三的是沃尔特·克莱斯勒（Walter Chrysler, 1875—1950）1925年创办的克莱斯勒公司。
+美国汽车企业家（1875—1950），铁路机械工程师出身，1911 年入别克并使日产量从 40 辆升至 500 辆；1925 年创办克莱斯勒公司，1928 年设艺术与色彩部。
 
-**English:** Walter Chrysler
+**English:** Walter Chrysler, from railway shops to his own motor company.
 
 ## 知识主体
 
-**description**: 面向大众市场的汽车制造商排名第三的是沃尔特·克莱斯勒（Walter Chrysler, 1875—1950）1925年创办的克莱斯勒公司。 [S1 L471]
+**birth_death**: 沃尔特·克莱斯勒（Walter Chrysler, 1875—1950） [S1 L471]
+
+**occupation**: 克莱斯勒最初是一位铁路行业的机械工程师 [S1 L471]
+
+**contribution_scope**: 最终使别克汽车的产量从一天40辆上升到500辆 [S1 L471]
 
 ## 来源语境
 

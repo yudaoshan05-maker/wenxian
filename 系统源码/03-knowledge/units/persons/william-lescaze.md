@@ -1,8 +1,7 @@
 ---
-title: "国的威廉·莱斯凯泽"
+title: "威廉·莱斯凯泽"
 name_en: "William Lescaze"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L319
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C5029）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8223）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,15 @@ confidence: low
 
 ## 描述
 
-1920年从瑞士来到美国的威廉·莱斯凯泽（William Lescaze, 1896—1969），是少数像顾问设计师那样，承建多领域委托项目的建筑师。
+瑞士移民建筑师（1896—1969），1920 年赴美，是少数能像顾问设计师那样承接多领域委托的建筑师：主要设计学校与住宅，也曾设计办公大楼及其室内家具、钟表、书桌。
 
-**English:** William Lescaze
+**English:** William Lescaze, architect who worked like a consultant designer.
 
 ## 知识主体
 
-**description**: 1920年从瑞士来到美国的威廉·莱斯凯泽（William Lescaze, 1896—1969），是少数像顾问设计师那样，承建多领域委托项目的建筑师。 [S1 L319]
+**birth_death**: 威廉·莱斯凯泽（William Lescaze, 1896—1969） [S1 L319]
+
+**contribution_scope**: 是少数像顾问设计师那样，承建多领域委托项目的建筑师 [S1 L319]
 
 ## 来源语境
 

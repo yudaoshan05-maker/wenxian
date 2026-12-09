@@ -1,8 +1,7 @@
 ---
-title: "有弗朗西斯·德姆罕"
+title: "弗朗西斯·德姆罕"
 name_en: "Frances Derham"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 31 章〈英联邦国家：加拿大、澳大利亚和新西兰〉.
   location: L376
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 31 章；字段全用受控组）（台账 C7551）
+  note: 精读小节提取知识元（1.3.18 第 31 章；字段全用受控组）（台账 C9410）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-其他在作品中运用土著图案的艺术家还有弗朗西斯·德姆罕（Frances Derham, 1894—1987），一位开创性的教育家；
+1894—1987 年，开创性教育家，在作品中运用土著图案。
 
-**English:** Frances Derham
+**English:** Frances Derham was a pioneering educator using Indigenous motifs.
 
 ## 知识主体
 
-**description**: 其他在作品中运用土著图案的艺术家还有弗朗西斯·德姆罕（Frances Derham, 1894—1987），一位开创性的教育家； [S1 L376]
+**birth_death**: 弗朗西斯·德姆罕（Frances Derham, 1894—1987） [S1 L376]
+
+**occupation**: 一位开创性的教育家 [S1 L376]
+
+**contribution_scope**: 其他在作品中运用土著图案的艺术家还有 [S1 L376]
 
 ## 来源语境
 

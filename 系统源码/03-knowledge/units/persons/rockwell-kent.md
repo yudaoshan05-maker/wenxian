@@ -1,8 +1,7 @@
 ---
-title: "画家罗克韦尔·肯特"
+title: "罗克韦尔·肯特"
 name_en: "Rockwell Kent"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L856
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C5217）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8679）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,15 @@ confidence: low
 
 ## 描述
 
-除了与诺普出版社合作，艾德勒也为兰登书屋出版社工作，在那里设计了伏尔泰的《老实人》的限量版，书中插图由两次世界大战之间最著名的书籍插画家罗克韦尔·肯特（Rockwell Kent, 1882—1971）绘制。
+两次世界大战之间最著名的书籍插画家，为兰登书屋的《老实人》《白鲸记》绘制插图。
 
-**English:** Rockwell Kent
+**English:** Rockwell Kent was the leading American book illustrator of the interwar years.
 
 ## 知识主体
 
-**description**: 除了与诺普出版社合作，艾德勒也为兰登书屋出版社工作，在那里设计了伏尔泰的《老实人》的限量版，书中插图由两次世界大战之间最著名的书籍插画家罗克韦尔·肯特（Rockwell Kent, 1882—1971）绘制。 [S1 L856]
+**representative_works**: 在那里设计了伏尔泰的《老实人》的限量版，书中插图由两次世界大战之间最著名的书籍插画家罗克韦尔·肯特（Rockwell Kent, 1882—1971）绘制 [S1 L856]
+
+**representative_works**: 肯特为兰登书屋出版社的《白鲸记》绘制了插图，帮助公众重新发掘梅尔维尔的小说 [S1 L856]
 
 ## 来源语境
 

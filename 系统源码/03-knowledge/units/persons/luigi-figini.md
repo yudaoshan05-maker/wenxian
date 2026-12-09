@@ -1,8 +1,7 @@
 ---
-title: "员包括卢吉·菲吉尼"
+title: "卢吉·菲吉尼"
 name_en: "Luigi Figini"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 27 章〈意大利、德国、苏联和葡萄牙〉.
   location: L145
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C4730）
+  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C7683）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-七人组的成员包括卢吉·菲吉尼（Luigi Figini, 1904—1943）、基诺·波里尼（Gino Pollini, 1903—1991）、居赛皮·特拉尼（Giuseppe Terragni, 1904—1943）、阿戴尔博托·里贝拉（Adalberto Libera, 1903—1963）、乔托·弗列特（Guido Frette, 1901—1984）、塞巴斯蒂亚·拉科（Sebastiano Larco，生卒不详）和卡洛·恩里科·拉瓦（Carlo Enrico Rava, 1903—1986）。
+意大利建筑师（1904—1943），七人组成员、理性主义者；与波里尼合作设计电屋，并为奥利维蒂扩建伊夫雷亚工厂。
 
-**English:** Luigi Figini
+**English:** Luigi Figini, Rationalist architect of Gruppo 7.
 
 ## 知识主体
 
-**description**: 七人组的成员包括卢吉·菲吉尼（Luigi Figini, 1904—1943）、基诺·波里尼（Gino Pollini, 1903—1991）、居赛皮·特拉尼（Giuseppe Terragni, 1904—1943）、阿戴尔博托·里贝拉（Adalberto Libera, 1903—1963）、乔托·弗列特（Guido Frette, 1901—1984）、塞巴斯蒂亚·拉科（Sebastiano Larco，生卒不详）和卡洛·恩里科·拉瓦（Carlo Enrico Rava, 1903—1986）。 [S1 L145]
+**birth_death**: 卢吉·菲吉尼（Luigi Figini, 1904—1943） [S1 L145]
+
+**contribution_scope**: 他们逐渐被称为“理性主义者”，因为他们支持欧洲现代主义运动中严格设计的建筑 [S1 L145]
+
+**representative_works**: 第二年，他们赢得了国家留声机公司资助的无线留声机设计比赛 [S1 L173]
 
 ## 来源语境
 

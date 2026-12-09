@@ -2,7 +2,6 @@
 title: "舍希特尔"
 name_en: "Yerachmiel Schechter"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 32 章〈近东及中东地区〉.
   location: L421
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 32 章；字段全用受控组）（台账 C6205）
+  note: 精读小节提取知识元（1.3.18 第 32 章；字段全用受控组）（台账 C9774）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,15 +17,19 @@ confidence: low
 
 ## 描述
 
-学校还设有书法系，由舍希特尔（Yerachmiel Schechter, 1900—1989）担任系主任，他被认为是巴勒斯坦的第一位希伯来书法老师。
+书法系主任，巴勒斯坦第一位希伯来书法老师，创Yerushalmi字体。
 
-**English:** Yerachmiel Schechter
+**English:** Head of calligraphy, first Hebrew calligraphy teacher in Palestine, creator of Yerushalmi.
 
 ## 知识主体
 
-**description**: 学校还设有书法系，由舍希特尔（Yerachmiel Schechter, 1900—1989）担任系主任，他被认为是巴勒斯坦的第一位希伯来书法老师。 [S1 L421]
+**birth_death**: 舍希特尔（Yerachmiel Schechter, 1900—1989） [S1 L421]
 
-**context**: 自学成才的舍希特尔出生于波兰，1934年移居巴勒斯坦。 [S1 L421]
+**occupation**: 他被认为是巴勒斯坦的第一位希伯来书法老师 [S1 L421]
+
+**education**: 自学成才的舍希特尔出生于波兰，1934年移居巴勒斯坦。 [S1 L421]
+
+**associated_institutions**: 在1921年至1927年间，他曾负责犹太主义复国大会（the Zionist Congresses）的所有官方书写。 [S1 L421]
 
 ## 来源语境
 

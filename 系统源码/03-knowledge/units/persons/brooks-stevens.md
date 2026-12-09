@@ -2,7 +2,6 @@
 title: "布鲁克斯·史蒂文斯"
 name_en: "Brooks Stevens"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L351
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C5047）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8262）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-威斯康辛州的密尔沃基，布鲁克斯·史蒂文斯（Brooks Stevens, 1911—1995）1933年创办了一家工业设计事务所，轻而易举地将重点放在产品造型上，他相信产品造型能够取悦“顾客夫人”（“Mrs. Consumer”），他用这个词说明家庭主妇在购买中的权威性。
+美国工业设计师（1911—1995），1933 年在密尔沃基开办事务所，专注产品造型，认为造型能取悦「顾客夫人」；他称颂有计划废止制，将其定义为让顾客比真实需要早一点购买新品。
 
-**English:** Brooks Stevens
+**English:** Brooks Stevens, styling for Mrs. Consumer.
 
 ## 知识主体
 
-**description**: 威斯康辛州的密尔沃基，布鲁克斯·史蒂文斯（Brooks Stevens, 1911—1995）1933年创办了一家工业设计事务所，轻而易举地将重点放在产品造型上，他相信产品造型能够取悦“顾客夫人”（“Mrs. Consumer”），他用这个词说明家庭主妇在购买中的权威性。 [S1 L351]
+**birth_death**: 布鲁克斯·史蒂文斯（Brooks Stevens, 1911—1995） [S1 L351]
+
+**contribution_scope**: 1933年创办了一家工业设计事务所，轻而易举地将重点放在产品造型上 [S1 L351]
+
+**critique**: 他称颂“有计划废止制度”，他将这种制度定义为灌输给客户一种渴望，比真实需要早一点购买新商品 [S1 L351]
 
 ## 来源语境
 

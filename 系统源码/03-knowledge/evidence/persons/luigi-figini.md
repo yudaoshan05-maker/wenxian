@@ -1,4 +1,4 @@
-# 证据表 · 员包括卢吉·菲吉尼
+# 证据表 · 卢吉·菲吉尼
 
 - `ku_id`: `units/persons/luigi-figini`
 - `source_id`: `margolin-world-design-history`
@@ -6,4 +6,6 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-luigi-figini-001 | units/persons/luigi-figini | description | margolin-world-design-history | ch27 L145 | 七人组的成员包括卢吉·菲吉尼（Luigi Figini, 1904—1943）、基诺·波里尼（Gino Pollini, 1903—1991）、居赛皮·特拉尼（Giuseppe Terragni, 1904—1943）、阿戴尔博托·里贝拉（Adalberto Libera, 1903—1963）、乔托·弗列特（Guido Frette, 1901—1984）、塞巴斯蒂亚·拉科（Sebastiano Larco，生卒不详）和卡洛·恩里科·拉瓦（Carlo Enrico Rava, 1903—1986）。 | source_claim | book_margolin-world-design-history | — |
+| evd-luigi-figini-001 | units/persons/luigi-figini | birth_death | margolin-world-design-history | ch27 L145 | 卢吉·菲吉尼（Luigi Figini, 1904—1943） | source_claim | book_margolin-world-design-history | — |
+| evd-luigi-figini-002 | units/persons/luigi-figini | contribution_scope | margolin-world-design-history | ch27 L145 | 他们逐渐被称为“理性主义者”，因为他们支持欧洲现代主义运动中严格设计的建筑 | source_claim | book_margolin-world-design-history | — |
+| evd-luigi-figini-003 | units/persons/luigi-figini | representative_works | margolin-world-design-history | ch27 L173 | 第二年，他们赢得了国家留声机公司资助的无线留声机设计比赛 | source_claim | book_margolin-world-design-history | — |

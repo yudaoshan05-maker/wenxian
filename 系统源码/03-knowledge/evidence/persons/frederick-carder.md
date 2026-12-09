@@ -6,4 +6,7 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-frederick-carder-001 | units/persons/frederick-carder | description | margolin-world-design-history | ch28 L221 | 托马斯·霍克斯（Thomas Hawkes，生卒不详）和弗雷德里克·卡德（Frederick Carder, 1863—1963）1903年创办的史都本玻璃工厂（Steuben Glass Works）试图制造现代风格的玻璃器皿。 | source_claim | book_margolin-world-design-history | — |
+| evd-frederick-carder-001 | units/persons/frederick-carder | birth_death | margolin-world-design-history | ch28 L221 | 弗雷德里克·卡德（Frederick Carder, 1863—1963） | source_claim | book_margolin-world-design-history | — |
+| evd-frederick-carder-002 | units/persons/frederick-carder | contribution_scope | margolin-world-design-history | ch28 L221 | 卡德在玻璃工艺和色彩上造诣深厚，使史都本公司成功地与路易斯·康福特·蒂芙尼（Louis Comfort Tiffany）领导的更著名的玻璃公司形成竞争 | source_claim | book_margolin-world-design-history | — |
+| evd-frederick-carder-003 | units/persons/frederick-carder | representative_works | margolin-world-design-history | ch28 L221 | 他的革新性的作品之一是一套玻璃把手的刀叉和勺子 | source_claim | book_margolin-world-design-history | — |
+| evd-frederick-carder-004 | units/persons/frederick-carder | occupation | margolin-world-design-history | ch28 L221 | 成为整个康宁玻璃公司的设计总监 | source_claim | book_margolin-world-design-history | — |

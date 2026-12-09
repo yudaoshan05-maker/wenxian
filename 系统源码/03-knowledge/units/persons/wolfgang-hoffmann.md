@@ -1,8 +1,7 @@
 ---
-title: "人沃尔夫冈·霍夫曼"
+title: "沃尔夫冈·霍夫曼"
 name_en: "Wolfgang Hoffmann"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L93
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C4936）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8039）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-在那里他得到了另一位维也纳人沃尔夫冈·霍夫曼（Wolfgang Hoffmann, 1900—1969）的帮助，霍夫曼和妻子宝拉1925年移民来到纽约。
+维也纳工作室创始人约瑟夫·霍夫曼之子（1900—1969），1925 年与妻子宝拉移民纽约，随厄本参与芝加哥「世纪进程展」，后任钢管家具制造商豪威尔公司的驻厂设计师。
 
-**English:** Wolfgang Hoffmann
+**English:** Wolfgang Hoffmann, son of Josef Hoffmann, designer for Howell Co.
 
 ## 知识主体
 
-**description**: 在那里他得到了另一位维也纳人沃尔夫冈·霍夫曼（Wolfgang Hoffmann, 1900—1969）的帮助，霍夫曼和妻子宝拉1925年移民来到纽约。 [S1 L93]
+**birth_death**: 沃尔夫冈·霍夫曼（Wolfgang Hoffmann, 1900—1969） [S1 L93]
+
+**contribution_scope**: 他与约瑟夫·厄本一起工作 [S1 L93]
+
+**occupation**: 成为了芝加哥大批量生产的钢管家具制造商豪威尔有限公司（Howell Co.）的驻厂设计师 [S1 L93]
 
 ## 来源语境
 

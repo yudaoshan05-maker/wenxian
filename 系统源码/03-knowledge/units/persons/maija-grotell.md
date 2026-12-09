@@ -1,8 +1,7 @@
 ---
-title: "艺家麦加·格罗泰尔"
+title: "麦加·格罗泰尔"
 name_en: "Maija Grotell"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L627
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C5127）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8478）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-另一位芬兰工艺家麦加·格罗泰尔（Maija Grotell, 1899—1973）教授陶瓷，而瑞典雕塑家卡尔·米勒斯（Carl Milles, 1875—1955）领导了雕塑车间，并为克兰布鲁克校园和当地其他一些地方制作了大量单一人物和群体雕塑。
+芬兰工艺家（1899—1973），在克兰布鲁克教授陶瓷，主持陶瓷车间。
 
-**English:** Maija Grotell
+**English:** Maija Grotell, who taught ceramics at Cranbrook.
 
 ## 知识主体
 
-**description**: 另一位芬兰工艺家麦加·格罗泰尔（Maija Grotell, 1899—1973）教授陶瓷，而瑞典雕塑家卡尔·米勒斯（Carl Milles, 1875—1955）领导了雕塑车间，并为克兰布鲁克校园和当地其他一些地方制作了大量单一人物和群体雕塑。 [S1 L627]
+**birth_death**: 麦加·格罗泰尔（Maija Grotell, 1899—1973） [S1 L627]
+
+**occupation**: 另一位芬兰工艺家 [S1 L627]
+
+**contribution_scope**: 教授陶瓷 [S1 L627]
 
 ## 来源语境
 
@@ -34,4 +37,4 @@ confidence: low
 
 ## 关系
 
-- （本章无可立边的关系：证据不足者见下，未进边表。）
+- 受雇于（employed_by）：[克兰布鲁克艺术学院](../../units/institutions/cranbrook-academy.md)。L627 载其在讲授陶瓷。

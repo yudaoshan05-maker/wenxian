@@ -1,8 +1,7 @@
 ---
-title: "德里克·亨特·瑞德"
+title: "弗雷德里克·亨特·瑞德"
 name_en: "Frederick Hurten Rhead"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L214
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C4986）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8141）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,15 @@ confidence: low
 
 ## 描述
 
-这套餐具由拉夫林的员工、英国陶瓷家弗雷德里克·亨特·瑞德（Frederick Hurten Rhead, 1880—1942）设计。
+英国陶瓷家（1880—1942），拉夫林公司员工，菲斯塔餐具的设计者。
 
-**English:** Frederick Hurten Rhead
+**English:** Frederick Hurten Rhead, designer of Fiesta.
 
 ## 知识主体
 
-**description**: 这套餐具由拉夫林的员工、英国陶瓷家弗雷德里克·亨特·瑞德（Frederick Hurten Rhead, 1880—1942）设计。 [S1 L214]
+**birth_death**: 弗雷德里克·亨特·瑞德（Frederick Hurten Rhead, 1880—1942） [S1 L214]
+
+**occupation**: 拉夫林的员工、英国陶瓷家 [S1 L214]
 
 ## 来源语境
 

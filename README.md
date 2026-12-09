@@ -3,7 +3,7 @@
 **仓库**：https://github.com/yudaoshan05-maker/world-design-history
 **在线站点**：https://yudaoshan05-maker.github.io/world-design-history/
 **交互知识图谱**：https://yudaoshan05-maker.github.io/world-design-history/knowledge-graph.html
-**数据快照 Commit**：`90d3375`　|　**数据日期**：2026-12-08　|　**课程**：研究生《设计史论》· 任务一（40 分）
+**数据快照 Commit**：`90d3375`　|　**数据日期**：2026-12-09　|　**课程**：研究生《设计史论》· 任务一（40 分）
 
 > 范围：马格林《世界设计史》中译本 ch01—ch37 共 37 章的知识元化，全部以逐字证据行落盘。
 
@@ -15,13 +15,13 @@
 
 | 打开 | 内容 |
 |---|---|
-| **[仓库结构说明.md](仓库结构说明.md)** | **目录导览**：一眼看懂的目录树、每层职责、数据怎么流动、门面与源的关系、240 个脚本怎么找 |
-| **[知识图谱.html](知识图谱.html)** | **不规则星图式交互图谱**：384 个有关系节点呈无边界云状散布、按类型着色的彩线；悬停预览、点击看邻居、拖节点松手回弹、拖画布、缩放 |
+| **[仓库结构说明.md](仓库结构说明.md)** | **目录导览**：一眼看懂的目录树、每层职责、数据怎么流动、门面与源的关系、563 个脚本怎么找 |
+| **[知识图谱.html](知识图谱.html)** | **不规则星图式交互图谱**：457 个有关系节点呈无边界云状散布、按类型着色的彩线；悬停预览、点击看邻居、拖节点松手回弹、拖画布、缩放 |
 | [01-章节报告/](01-章节报告/) | ch01—ch37，每章一个文件夹（按原书章名），含精读、复核、字段适配材料与 `README.md` 索引 |
 | [02-质量审计/](02-质量审计/) | 5 类台账：逐字校验与查重 / 类型边界审查 / 证据缺口 / 人工复核表 / 跳过登记 |
-| [知识元/](知识元/) | **7452 条知识元**，按 37 章分组，每章一份 `知识元清单.md`（标题 / 类型 / 证据行 / 关联数 / 在线单元页链接） |
+| [知识元/](知识元/) | **7739 条知识元**，按 37 章分组，每章一份 `知识元清单.md`（标题 / 类型 / 证据行 / 关联数 / 在线单元页链接） |
 | [建设报告/](建设报告/) | 任务一报告 Word 正式稿 + md 备份 + 3 张 300 dpi 插图 + 绘图脚本 |
-| [docs/](docs/) | GitHub Pages 在线站点源文件（交互图谱、统计图表、索引、7452 个单元页、报告在线版） |
+| [docs/](docs/) | GitHub Pages 在线站点源文件（交互图谱、统计图表、索引、7739 个单元页、报告在线版） |
 | [系统源码/](系统源码/) | 知识蒸馏系统原始工程：`01-rules` 规则、`02-sources` 来源、`03-knowledge` 卡片与证据、`04-processing` 台账、`05-scripts` 脚本、`06-ui-preview` |
 | [README.md](README.md) | 本文件 |
 
@@ -29,19 +29,19 @@
 
 ---
 
-## 二、规模（截至 2026-12-08）
+## 二、规模（截至 2026-12-09）
 
 | 指标 | 数值 | 复核位置 |
 |---|---:|---|
-| 知识元 | **7452** 个卡片文件 / 7372 唯一 slug | `系统源码/03-knowledge/units/` |
-| 逐字证据行 | **14511** 条（9 列，含 `chNN L行号`） | `系统源码/03-knowledge/evidence/` |
-| 知识关系 | **262** 条边（supported 3 / pending 259） | `系统源码/03-knowledge/relations.json`、`graph.json` |
-| 图谱结构 | 7452 节点 · 384 个有边节点 · 130 个连通分量 · 最大分量 28 节点 29 边 | `docs/data/graph-data.js` |
+| 知识元 | **7739** 个卡片文件 / 7739 唯一 slug | `系统源码/03-knowledge/units/` |
+| 逐字证据行 | **19629** 条（9 列，含 `chNN L行号`） | `系统源码/03-knowledge/evidence/` |
+| 知识关系 | **313** 条边（supported 3 / pending 310） | `系统源码/03-knowledge/relations.json`、`graph.json` |
+| 图谱结构 | 7739 节点 · 457 个有边节点 · 152 个连通分量 · 最大分量 25 节点 | `docs/data/graph-data.js` |
 | 分类体系 | **15** 类实体 + 受控子类型 + 受控字段组 | `系统源码/01-rules/type-rules.yml` |
 | 关系谓词 | **44** 个正向谓词（+ 反向），分 11 组 | `系统源码/01-rules/predicates.yml` |
-| 已精读章节 | **23** 章（ch01—ch37） | `01-章节报告/` |
-| 在线页面 | 7460 个 HTML（8 个入口页 + 7452 个单元页） | `docs/` |
-| 机器校验基线 | 错误 3 · 警告 5（均为已登记的预期项） | `cd 系统源码 && python 05-scripts/validate.py` |
+| 已落盘章节 | **37** 章（ch01—ch37） | `01-章节报告/` |
+| 在线页面 | 7747 个 HTML（8 个入口页 + 7739 个单元页） | `docs/` |
+| 机器校验基线 | 错误 0 · 警告 6（均为已登记的预期项） | `cd 系统源码 && python 05-scripts/validate.py` |
 
 ---
 
@@ -52,12 +52,12 @@
 | 入口 | 地址 | 内容 |
 |---|---|---|
 | 知识库首页 | https://yudaoshan05-maker.github.io/world-design-history/ | 规模看板、在线入口、3 张统计图 |
-| **知识图谱** | https://yudaoshan05-maker.github.io/world-design-history/knowledge-graph.html | **可交互**：7452 节点 / 262 边银白星云图谱，星球按类型分彩、拖动回弹、自转、双指缩放、章节导航、名称搜索、点击星球看详情与关系、解说朗读 |
+| **知识图谱** | https://yudaoshan05-maker.github.io/world-design-history/knowledge-graph.html | **可交互**：7739 节点 / 313 边银白星云图谱，星球按类型分彩、拖动回弹、自转、双指缩放、章节导航、名称搜索、点击星球看详情与关系、解说朗读 |
 | 统计图表 | https://yudaoshan05-maker.github.io/world-design-history/charts.html | 3 张 300 dpi 图 + 类型分布 / 章节密度 |
-| 知识元索引 | https://yudaoshan05-maker.github.io/world-design-history/knowledge/ | 7452 条，按类型 / 章节 / 子类型筛选 |
-| 概念表 | https://yudaoshan05-maker.github.io/world-design-history/concept-table.html | concept 类 773 条 |
+| 知识元索引 | https://yudaoshan05-maker.github.io/world-design-history/knowledge/ | 7739 条，按类型 / 章节 / 子类型筛选 |
+| 概念表 | https://yudaoshan05-maker.github.io/world-design-history/concept-table.html | concept 类 1617 条 |
 | 层级总览 | https://yudaoshan05-maker.github.io/world-design-history/knowledge/hierarchy/ | 15 类 → 受控子类型 → 数量 |
-| 人物索引 | https://yudaoshan05-maker.github.io/world-design-history/person-index.html | person 类 1157 条 |
+| 人物索引 | https://yudaoshan05-maker.github.io/world-design-history/person-index.html | person 类 2294 条 |
 | 建设报告 | https://yudaoshan05-maker.github.io/world-design-history/report/ | 报告在线版 + Word 下载 |
 
 单元页格式：`units/<类型目录>/<slug>.html`，例如
@@ -67,7 +67,7 @@ https://yudaoshan05-maker.github.io/world-design-history/units/concepts/art-deco
 
 ## 四、知识图谱怎么用
 
-`知识图谱.html` 是**银白清晰的「星云」交互图谱**：深色底、银白色调，7452 个知识元化为环绕自转的「知识星球」，按 15 类着色、大小按关联度，中文名称显示在星球旁；262 条关系按类型着成彩色连线。默认进入「关系星云」（384 个有边节点），可切「全部知识元」（含孤立点）。数据、样式、脚本与整张星云全部内联在一个文件里，零外部依赖，双击即可打开。
+`知识图谱.html` 是**银白清晰的「星云」交互图谱**：深色底、银白色调，7739 个知识元化为环绕自转的「知识星球」，按 15 类着色、大小按关联度，中文名称显示在星球旁；313 条关系按类型着成彩色连线。默认进入「关系星云」（457 个有边节点），可切「全部知识元」（含孤立点）。数据、样式、脚本与整张星云全部内联在一个文件里，零外部依赖，双击即可打开。
 
 - **环绕观察** → 星云默认缓慢自转；拖动空白处环绕观察，滚轮／双指缩放远近
 - **拖动星球** → 移动该星球，松手后弹簧回弹归位
@@ -87,10 +87,10 @@ https://yudaoshan05-maker.github.io/world-design-history/units/concepts/art-deco
 
 ```bash
 cd 系统源码
-find 03-knowledge/units -name "*.md" | wc -l                 # 7452
-grep -rh "^| evd-" 03-knowledge/evidence/ | wc -l            # 14511
+find 03-knowledge/units -name "*.md" | wc -l                 # 7739
+grep -rh "^| evd-" 03-knowledge/evidence/ | wc -l            # 19629
 PYTHONPATH=05-scripts python 05-scripts/graph.py             # 重建 relations.json / graph.json
-PYTHONPATH=05-scripts python 05-scripts/validate.py          # 错误 3 · 警告 5
+PYTHONPATH=05-scripts python 05-scripts/validate.py          # 错误 0 · 警告 6
 python 05-scripts/build_site.py                              # 重建 ../docs/ 与 ../知识图谱.html
 grep -rh "^| evd-" 03-knowledge/evidence/ | grep "装饰艺术" | wc -l   # 87（报告 4.5 实例一）
 ```
@@ -116,5 +116,5 @@ grep -rh "^| evd-" 03-knowledge/evidence/ | grep "装饰艺术" | wc -l   # 87�
 
 - **原书正文未公开**：37 个 `chNN/original.md`（22506 行）依据 `registry.yml` 的 `rights_note`「仅作研究引用与内部知识组织，不重新发布原文」排除，公开仓库只保留目录占位、行数清单与全部逐字**短引**证据行。
 - **配套课程论文未公开**：任务二论文另册提交，为避免提交前被公开索引，未随本仓库发布（本机原件保留）。
-- **已知边界**：`registry.yml` 的 `chapters` 登记到 ch01—ch09；ch18—ch23 因证据不足暂未立关系边；`validate.py` 的 3 个错误来自第 17 章 `beggarstaff-brothers` 历史撞名；主来源书目信息 `incomplete`。详见报告 4.4、4.6。
+- **已知边界**：`registry.yml` 的 `chapters` 登记到 ch01—ch09；关系边覆盖 ch01—ch37；`validate.py` 的 3 个错误来自第 17 章 `beggarstaff-brothers` 历史撞名；主来源书目信息 `incomplete`。详见报告 4.4、4.6。
 - **数据口径**：报告第 4.1 节全部数字以数据快照 `90d3375` 为准；目录重组发生在后续提交，不改变任何数据内容。

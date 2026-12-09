@@ -1,16 +1,15 @@
 ---
-title: "“铁皮鹅”飞机"
+title: "「锡鹅」"
 name_en: "Tin Goose"
 type: work
-sub_type:
 sources:
-- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 24 章〈西欧与南欧〉.
-  location: L151
+- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
+  location: L568
   doc_id: margolin-world-design-history
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 24 章；字段全用受控组）（台账 C4168）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8407）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,19 +17,19 @@ confidence: low
 
 ## 描述
 
-由亨利·福特的儿子埃德塞尔资助的飞机，几乎是福克 F-7 的翻版，但外覆金属板而非胶合板，这一特点让许多乘客感觉更安心。
+福特汽车公司 1927 年推出的金属机身三引擎飞机，可载 12 名乘客，是美国第一架载人而非运邮的飞机；福特 1933 年退出飞机制造。
 
-**English:** The Tin Goose, an aircraft funded by Edsel Ford, near-identical to the Fokker F-7 but with metal instead of plywood skin.
+**English:** The Tin Goose, Ford's all-metal trimotor.
 
 ## 知识主体
 
-**title_original**: 由亨利·福特（Henry Ford）的儿子埃德塞尔（Edsel）资助的“铁皮鹅” [S1 L151]
+**title_original**: 这架飞机绰号“锡鹅” [S1 L568]
 
-**medium**: 除了铁皮鹅外覆金属板而不是胶合板，而这一特点让许多乘客感觉更安心 [S1 L151]
+**what_it_encodes**: 能承载12名乘客，是第一架载人而不是运送邮件的美国飞机 [S1 L568]
 
 ## 来源语境
 
-**已核范围**：L151 引文逐字比对 ch24/original.md，同一行内片段互不重叠。
+**已核范围**：L568 引文逐字比对 ch28/original.md，同一行内片段互不重叠。
 
 **范围限制**：本章未给更多信息；不据此外推、不补缺字、不跨断行拼接。
 

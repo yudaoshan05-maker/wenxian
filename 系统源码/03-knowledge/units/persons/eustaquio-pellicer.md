@@ -1,8 +1,7 @@
 ---
-title: "斯塔基奥·佩利塞尔"
+title: "欧斯塔基奥·佩利塞尔"
 name_en: "Eustaquio Pellicer"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 30 章〈拉丁美洲：智利、阿根廷〉.
   location: L228
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 30 章；字段全用受控组）（台账 C5735）
+  note: 精读小节提取知识元（1.3.18 第 30 章；字段全用受控组）（台账 C9045）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,13 @@ confidence: low
 
 ## 描述
 
-堪称阿根廷插图杂志楷模的是1890年首次于乌拉圭的蒙得维的亚发刊的杂志《面孔与面具》（Caras y Caretas），它由西班牙人欧斯塔基奥·佩利塞尔（Eustaquio Pellicer, 1859—1937）创办。
+西班牙人，《面孔与面具》创办者，1890 年在蒙得维的亚发刊，1898 年与梅奥尔在布宜诺斯艾利斯重启。
 
-**English:** Eustaquio Pellicer
+**English:** Eustaquio Pellicer founded Caras y Caretas.
 
 ## 知识主体
 
-**description**: 堪称阿根廷插图杂志楷模的是1890年首次于乌拉圭的蒙得维的亚发刊的杂志《面孔与面具》（Caras y Caretas），它由西班牙人欧斯塔基奥·佩利塞尔（Eustaquio Pellicer, 1859—1937）创办。 [S1 L228]
+**birth_death**: 欧斯塔基奥·佩利塞尔（Eustaquio Pellicer, 1859—1937） [S1 L228]
 
 ## 来源语境
 

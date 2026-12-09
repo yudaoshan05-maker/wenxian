@@ -1,8 +1,7 @@
 ---
-title: "人物是沃纳·韦斯特"
+title: "沃纳·韦斯特"
 name_en: "Werner West"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 26 章〈斯堪的纳维亚〉.
   location: L213
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 26 章；字段全用受控组）（台账 C4592）
+  note: 精读小节提取知识元（1.3.18 第 26 章；字段全用受控组）（台账 C7567）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-除了设计家具但不在项目中教书的奥托·布鲁诺，另一位在中心学校的重要人物是沃纳·韦斯特（Werner West, 1890—1959），他是芬兰第一批强调设计要为批量化生产服务的设计师之一。
+芬兰家具设计师（1890—1959），最早强调设计服务批量生产的人之一，长期主持斯多克曼百货公司设计室。
 
-**English:** Werner West
+**English:** Werner West, an early advocate of design for mass production in Finland.
 
 ## 知识主体
 
-**description**: 除了设计家具但不在项目中教书的奥托·布鲁诺，另一位在中心学校的重要人物是沃纳·韦斯特（Werner West, 1890—1959），他是芬兰第一批强调设计要为批量化生产服务的设计师之一。 [S1 L213]
+**occupation**: 沃纳·韦斯特（Werner West, 1890—1959） [S1 L213]
+
+**contribution_scope**: 他是芬兰第一批强调设计要为批量化生产服务的设计师之一 [S1 L213]
+
+**representative_works**: 韦斯特于 1924 年开始担任设计室主任 [S1 L213]
 
 ## 来源语境
 

@@ -100,7 +100,7 @@ th,td{border:1px solid #e2e9f0;padding:6px 8px;text-align:left}th{background:#f2
 <body>
 <header>
   <h1>知识图谱与关联可视化 · 设计史论知识库</h1>
-  <p>7452 条知识元 · 262 条知识关系 · 15 类实体 · 130 个连通分量 · 单文件离线可交互版（默认显示关系最密集的核心网络）</p>
+  <p>7739 条知识元 · 313 条知识关系 · 15 类实体 · 7434 个连通分量 · 单文件离线可交互版（默认显示关系最密集的核心网络）</p>
 </header>
 <div class="howto">
   <b>这是可交互页面：</b>鼠标滚轮 = 缩放　·　按住画面拖动 = 平移　·　<b>点击任意节点</b> = 右侧显示该知识元的关联关系　·　点击类型图例 = 显示/隐藏该类　·　搜索框 = 定位知识元。若在预览面板里点不动，请用浏览器直接打开本文件（双击 <code>知识图谱.html</code>），或打开<a href="__SITE__knowledge-graph.html" target="_blank">在线交互版</a>。
@@ -111,10 +111,10 @@ th,td{border:1px solid #e2e9f0;padding:6px 8px;text-align:left}th{background:#f2
       <div class="tools">
         <button data-mode="connected">关系网络（384）</button>
         <button data-mode="largest" class="on">核心关系网络（__LARGEST__）</button>
-        <button data-mode="all">全部节点（7452）</button>
+        <button data-mode="all">全部节点（7739）</button>
         <button id="reset">重置视图</button>
         <button id="labels" class="on">节点标签</button>
-        <button data-tab="table">关系表（262 条）</button>
+        <button data-tab="table">关系表（313 条）</button>
         <input id="q" placeholder="搜索知识元名称 / slug，回车定位">
       </div>
       <div id="legend"></div>
@@ -134,8 +134,8 @@ th,td{border:1px solid #e2e9f0;padding:6px 8px;text-align:left}th{background:#f2
   </aside>
 </div>
 <div id="table-pane" class="panel hidden" style="margin:0 12px 16px;padding:12px">
-  <h3 style="margin:0 0 8px;color:#1f4e79">全部知识关系（262 条）</h3>
-  <div class="tools" style="padding:0 0 8px"><input id="rq" placeholder="筛选谓词 / 知识元名称"><span class="hint">显示 <b id="rcount">262</b> 条</span></div>
+  <h3 style="margin:0 0 8px;color:#1f4e79">全部知识关系（313 条）</h3>
+  <div class="tools" style="padding:0 0 8px"><input id="rq" placeholder="筛选谓词 / 知识元名称"><span class="hint">显示 <b id="rcount">313</b> 条</span></div>
   <table><thead><tr><th>谓词</th><th>谓词 id</th><th>主语</th><th>宾语</th><th>门禁</th></tr></thead><tbody id="rbody"></tbody></table>
 </div>
 <script>window.GRAPH=__DATA__;</script>
@@ -333,7 +333,7 @@ function renderTable(f){
 document.getElementById('rq').addEventListener('input',function(){renderTable(this.value);});
 document.querySelector('[data-tab="table"]').addEventListener('click',function(){
   var p=document.getElementById('table-pane'); p.classList.toggle('hidden');
-  this.textContent=p.classList.contains('hidden')?'关系表（262 条）':'收起关系表';
+  this.textContent=p.classList.contains('hidden')?'关系表（313 条）':'收起关系表';
   if(!p.classList.contains('hidden')) p.scrollIntoView({behavior:'smooth'});
 });
 renderTable('');

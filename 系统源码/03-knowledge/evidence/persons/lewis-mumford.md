@@ -6,6 +6,5 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-lewis-mumford-001 | units/persons/lewis-mumford | occupation | margolin-world-design-history | ch04 L21 | 刘易斯·芒福德认为时钟是中世纪后期的重大发明 | source_claim | book_margolin-world-design-history | — |
-| evd-lewis-mumford-002 | units/persons/lewis-mumford | representative_works | margolin-world-design-history | ch04 L21 | 他在《技术与文明》一书中提到13世纪晚期就有了机械钟表的记录 | source_claim | book_margolin-world-design-history | — |
-| evd-lewis-mumford-003 | units/persons/lewis-mumford | contribution_scope | margolin-world-design-history | ch04 L21 | 芒福德写道，时间的可量化，因此有利于非连续时段内体力劳动的商品化 | source_claim | book_margolin-world-design-history | — |
+| evd-lewis-mumford-001 | units/persons/lewis-mumford | occupation | margolin-world-design-history | ch28 L131 | 批评家刘易斯·芒福德(Lewis Mumford)是其中最极端的 | source_claim | book_margolin-world-design-history | — |
+| evd-lewis-mumford-002 | units/persons/lewis-mumford | critique | margolin-world-design-history | ch28 L131 | 他批评了炫耀性消费，表达对欧洲阶级体系的不满，呼唤一种“不势利和不存在阶级区隔”的新的设计伦理 | source_claim | book_margolin-world-design-history | — |

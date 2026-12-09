@@ -1,4 +1,4 @@
-# 证据表 · 任是玛丽安·加维尔
+# 证据表 · 玛丽安·斯特伦格尔
 
 - `ku_id`: `units/persons/marianne-strengell`
 - `source_id`: `margolin-world-design-history`
@@ -6,4 +6,6 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-marianne-strengell-001 | units/persons/marianne-strengell | description | margolin-world-design-history | ch26 L146 | 他的织造车间主任是玛丽安·加维尔（Marianne Strengell, 1909—1988），他曾于1937年离开美国前往克兰布鲁克艺术学院的织造部门学习。 | source_claim | book_margolin-world-design-history | — |
+| evd-marianne-strengell-001 | units/persons/marianne-strengell | birth_death | margolin-world-design-history | ch28 L627 | 玛丽安·斯特伦格尔（Marianne Strengell, 1909—1998） | source_claim | book_margolin-world-design-history | — |
+| evd-marianne-strengell-002 | units/persons/marianne-strengell | occupation | margolin-world-design-history | ch28 L627 | 另一位芬兰编织工艺家 | source_claim | book_margolin-world-design-history | — |
+| evd-marianne-strengell-003 | units/persons/marianne-strengell | contribution_scope | margolin-world-design-history | ch28 L627 | 1937年从赫尔辛基来到克兰布鲁克担任编织导师 | source_claim | book_margolin-world-design-history | — |

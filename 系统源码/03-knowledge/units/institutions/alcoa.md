@@ -1,8 +1,7 @@
 ---
-title: "还为美国铝业"
+title: "美国铝业"
 name_en: "Alcoa"
 type: institution
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L321
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C5032）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8232）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,15 @@ confidence: low
 
 ## 描述
 
-他也是一名熟练的金属工艺师，为蔡斯黄铜和青铜公司设计了大量配件，还为美国铝业（Alcoa）设计了许多广泛销售的铝质锅、水壶、碗、水罐和花瓶。
+铝业公司，吉尔德为其设计大量铝质锅、水壶、碗、水罐与花瓶，1936 年更以铝材建造纽约展厅本身，把材料宣传推到建筑尺度。
 
-**English:** Alcoa
+**English:** Alcoa, which let Guild build a showroom out of aluminium.
 
 ## 知识主体
 
-**description**: 他也是一名熟练的金属工艺师，为蔡斯黄铜和青铜公司设计了大量配件，还为美国铝业（Alcoa）设计了许多广泛销售的铝质锅、水壶、碗、水罐和花瓶。 [S1 L321]
+**official_name**: 美国铝业（Alcoa） [S1 L321]
+
+**collections**: 在1936年吉尔德为美国铝业设计的纽约展厅中，通过将铝用于展厅本身，制作为灯具、家具和展架等，他拓展了公司对铝的宣传 [S1 L321]
 
 ## 来源语境
 

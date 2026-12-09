@@ -1,0 +1,177 @@
+# -*- coding: utf-8 -*-
+"""ch32 第 19 批：图形语言与阿拉伯印刷文化（L473—L503）。"""
+import _chapter_util as U
+U.CHAPTER = "ch32"
+U.CHAPTER_ZH = "近东及中东地区"
+U.VERSION = "1.4.0"
+from _chapter_util import card
+
+PS = "近东中东·阿拉伯印刷文化"
+
+ITEMS = [
+    card("C9798", "palestine-graphic-language", "concept", "巴勒斯坦图形语言复杂", "Complex graphic languages in Palestine", "L473",
+         "奥斯曼与托管时期无固定通用语言，土耳其语、阿拉伯语、希伯来语并用。",
+         "No single shared language; Turkish, Arabic and Hebrew coexisted.",
+         [("thesis", "L473", "奥斯曼时期与托管时期，巴勒斯坦有关图形设计的讨论都是复杂的，因为没有一种能被所有人理解的固定的语言。"),
+          ("context", "L473", "一战后奥斯曼帝国瓦解，阿拉伯语成为巴勒斯坦地区阿拉伯人的使用语言。"),
+          ("context", "L473", "1990年，印刷文明缓缓出现，主要是报纸和期刊的出版、公告的印刷。")],
+         section=PS),
+
+    card("C9799", "hebrew-revival-yiddish", "concept", "希伯来语改造与意第绪语", "Hebrew revival and Yiddish", "L475",
+         "希伯来语需改造为日常用语，意第绪语为东欧犹太人通用语。",
+         "Hebrew had to be modernized for daily use while Yiddish remained common.",
+         [("thesis", "L475", "希伯来语并不是来自东欧的首批犹太移民者的母语。实际上，它是一种宗教语言，必须经过彻底改造才能用于日常用语。"),
+          ("context", "L475", "意第绪语（Yiddish）是东欧犹太人的通用语言，第一批从这里到达巴勒斯坦的移民群体中，很多人可能还在继续使用这种语言。"),
+          ("result", "L475", "希伯来语渐渐成为移民者的“官方”语言，街头标语和广告等大众传媒都在使用，特拉维夫市尤其如此。")],
+         section=PS),
+
+    card("C9800", "ami-ayalon", "person", "艾米·阿亚隆", "Ami Ayalon", "L479",
+         "文艺学者，指出巴勒斯坦印刷文明发展迅速而集中。",
+         "A literary scholar noting Palestine's rapid, concentrated print culture.",
+         [("contribution_scope", "L479", "文艺学者艾米·阿亚隆（Ami Ayalon）曾经指出，巴勒斯坦印刷文明的发展迅速而集中，在阿拉伯世界其他地区则相对缓慢。")],
+         section=PS),
+
+    card("C9801", "egypt-lebanon-print-centers", "concept", "埃及与黎巴嫩印刷中心", "Egypt and Lebanon as print centers", "L479",
+         "埃及为地区印刷中心，黎巴嫩凭宗教团体出版社繁荣，出版物销往巴勒斯坦。",
+         "Egypt led printing; Lebanon's religious presses thrived; both circulated to Palestine.",
+         [("thesis", "L479", "埃及拥有生气勃勃、广泛流传的文学传统，其历史可追溯至19世纪中期，埃及是该地区的印刷中心。"),
+          ("context", "L479", "黎巴嫩的印刷文明也在蓬勃发展，主要得益于那里多年来一直存在的不同宗教团体的出版社。"),
+          ("result", "L479", "埃及和黎巴嫩的出版物也在其他地区发行，并为巴勒斯坦的文学精英们所熟知。")],
+         section=PS),
+
+    card("C9802", "young-turk-revolution-press", "event", "1908年土耳其革命与出版自由", "1908 revolution and press freedom", "L481",
+         "革命大幅增加出版自由，巴勒斯坦与奥斯曼报纸发行量快速增长。",
+         "The revolution expanded press freedom and circulation.",
+         [("date", "L481", "1908年的土耳其革命大大增加了出版发行的自由，使巴勒斯坦和奥斯曼其他地区的报纸发行量快速增长。")],
+         section=PS),
+
+    card("C9803", "jurji-habib-hananya", "person", "哈比卜·哈纳尼亚", "Jurji Habib Hananya", "L481",
+         "耶路撒冷希腊东正教徒，革命后发行半周刊阿拉伯报纸《耶路撒冷报》。",
+         "A Jerusalem Greek Orthodox who launched the semiweekly al-Quds.",
+         [("contribution_scope", "L481", "阿亚隆（Ayalon）描写了一位耶路撒冷的希腊东正教徒哈比卜·哈纳尼亚（Jurji Habib Hananya, 1857—1920）在土耳其革命以后，开始发行一种半周刊的阿拉伯报纸——《耶路撒冷报》（al-Quds）。")],
+         section=PS),
+
+    card("C9804", "al-quds", "publication", "《耶路撒冷报》", "al-Quds", "L481",
+         "1908年底前创办的15种阿拉伯报刊之一。",
+         "One of 15 Arabic papers founded before the end of 1908.",
+         [("title_original", "L481", "《耶路撒冷报》（al-Quds）"),
+          ("publication_year", "L481", "1908年年底之前创办的使用阿拉伯语言的15种报纸杂志中就有《耶路撒冷报》。")],
+         section=PS),
+
+    card("C9805", "palestine-arabic-newspapers", "publication", "巴勒斯坦阿拉伯报纸群", "Palestinian Arabic newspapers", "L481",
+         "耶路撒冷、雅法、海法相继发行《公平》《成功》《号角》《新闻》《卡梅尔》等。",
+         "Papers sprang up in Jerusalem, Jaffa and Haifa after 1908.",
+         [("title_original", "L481", "《公平》（al-Insaf）、《成功》（al-Najah）和《号角》（al-Nafir）"),
+          ("title_original", "L481", "在雅法（Jaffa）发行了《新闻》（al-Akhbar）和《巴勒斯坦》（Filastin），在海法发行了《卡梅尔》（al-Karmil）。"),
+          ("bibliographic_boundary", "L481", "总的来说，报纸的视觉质量不高，与开罗或贝鲁特发行的带有图画的精致标准报纸相比尤为突出。")],
+         section=PS),
+
+    card("C9806", "filastin", "publication", "《巴勒斯坦》报", "Filastin", "L481",
+         "最流行的地方报纸，20世纪30年代作为日报发行，配照片与醒目图像排版。",
+         "The most popular local paper, a daily in the 1930s with photos and bold layout.",
+         [("contents", "L481", "《巴勒斯坦》（Filastin）是最流行的地方报纸，在20世纪30年代它作为日报发行时，配有照片和引人注目的图像排版。")],
+         section=PS),
+
+    card("C9807", "arabic-press-small-business", "concept", "阿拉伯报社小本经营", "Arabic presses as small businesses", "L483",
+         "报社兼营信纸信封名片请柬，老板常兼编辑，印刷者兼设计。",
+         "Presses doubled as stationers; owners edited and printers designed.",
+         [("thesis", "L483", "巴勒斯坦的阿拉伯报纸出版社大部分属于小本经营，还兼顾诸如印刷带有信头的信纸和信封、个人卡片和婚礼邀请函等，来扩充出版业务，他们的老板通常兼任报纸的编辑。"),
+          ("context", "L483", "这些出版物更有可能是由印刷者兼任设计工作的。")],
+         section=PS),
+
+    card("C9808", "islamic-orphanage-press", "institution", "伊斯兰教孤儿院出版社", "Islamic Orphanage press", "L483",
+         "穆斯林最高委员会下属，巴勒斯坦生意最兴隆，承担托管区印刷业务。",
+         "The most prosperous press, handling all Mandate-area printing.",
+         [("official_name", "L483", "穆斯林最高委员会的伊斯兰教孤儿院下属的一家出版社"),
+          ("institution_type", "L483", "是巴勒斯坦出版业中生意最为兴隆的。"),
+          ("collections", "L483", "这家出版社负责制作该委员会名下的所有出版物以及al-Jami'ah al-'Arabiyyah报纸，这份报纸于1927年创刊，获得了大范围的发行。"),
+          ("contribution_scope", "L483", "另外，这家出版社还承担着整个托管区的印刷业务。")],
+         section=PS),
+
+    card("C9809", "palestine-book-publishing", "concept", "巴勒斯坦书籍出版稀少", "Scarce book publishing in Palestine", "L485",
+         "20世纪30年代一年出版不超20本，课本最多，多为便宜印刷供学校使用。",
+         "Fewer than 20 books a year in the 1930s, mostly cheap textbooks.",
+         [("thesis", "L485", "由于作者群体和读者群体人数有限，书籍的发行不多，尤其与埃及这样的国家相比更是如此。"),
+          ("context", "L485", "20世纪30年代，巴勒斯坦一年出版了不超过20本书籍。"),
+          ("result", "L485", "数量最多的书籍类出版物是课本，涉及了历史、阿拉伯语言和科学等学科。这些课本由巴勒斯坦教育家用阿拉伯语书写，采用便宜的印刷出版供学校使用。")],
+         section=PS),
+
+    card("C9810", "public-reading-culture", "concept", "公共阅读活动", "Public reading culture", "L485",
+         "读写不普及，受教育者在咖啡馆或广场为不识字者朗读。",
+         "Educated readers read aloud in cafes and squares to the illiterate.",
+         [("thesis", "L485", "虽然在托管期间人民的文化水平快速提高，但是在读写能力并不普及的地区，也有非常多的报纸杂志、标语和公告；因此，公共阅读活动得以延续，受过教育的人在咖啡馆或公共广场为不识字的听众进行阅读。")],
+         section=PS),
+
+    card("C9811", "textualizing-public-space", "concept", "公共区域文本化", "Textualizing public space", "L487",
+         "英国人推广三语街道标识与道路标记，阿亚隆称公共区域文本化。",
+         "Britain introduced trilingual signage, a process Ayalon called textualizing.",
+         [("thesis", "L487", "英国占领并开始行使托管权以后，英国人在全国推广文字标识，为街道命名、辨别公共建筑、标识高速道路，以及使用阿拉伯语、英语、希伯来语标识来表明犹太人或阿拉伯人的定居点。"),
+          ("term_original", "L487", "阿亚隆（Ayalon）将这一过程称为公共区域的“文本化”（textualizing）。"),
+          ("context", "L487", "在英国的带领下，犹太人的组织和公司也开始将阿拉伯语加入到自己的公共标语中，巴勒斯坦阿拉伯人很快也开始增加阿拉伯语标语。")],
+         section=PS),
+
+    card("C9812", "british-martial-law-poster", "event", "英军戒严法海报", "British martial-law poster", "L489",
+         "1917年12月英军进耶路撒冷，用7种语言海报宣传戒严法。",
+         "In December 1917 Britain posted martial law in seven languages.",
+         [("date", "L489", "1917年12月，英国人进入耶路撒冷，用7种语言印刷的海报向人们宣传戒严法。"),
+          ("cause", "L489", "具有讽刺意味的是，正是英国人自己创造了一个使用海报、广告单和传单向人们传递政治思想的活跃的公共氛围。")],
+         section=PS),
+
+    card("C9813", "palestinian-political-notices", "concept", "巴勒斯坦政治告示", "Palestinian political notices", "L491",
+         "政治集团用手写或印刷告示表达反移民担忧，30年代成公共生活固定标志。",
+         "Groups posted handwritten and printed notices opposing immigration.",
+         [("thesis", "L491", "巴勒斯坦的政治集团开始采用相同的办法。他们的告示有时手写有时大量印刷。"),
+          ("context", "L491", "大部分告示是在传达阿拉伯人对于不断涌入的犹太族移民的担忧，并下令要求公众采取行动。"),
+          ("result", "L491", "阿亚隆（Ayalon）写到，到了20世纪30年代，这种告示已经成为了公共生活的一种固定标志。")],
+         section=PS),
+
+    card("C9814", "black-hand-boycott-poster", "work", "黑手党抵制海报", "Black Hand boycott poster", "L491",
+         "1929年秘密组织黑手党发行，印黑色手印呼吁抵制犹太复国主义。",
+         "A 1929 notice with a black handprint urging a Zionist boycott.",
+         [("date", "L491", "1929年由秘密的阿拉伯组织——黑手党——发行的一张告示就是个例子，告示里呼吁大家共同抵制犹太复国主义。"),
+          ("visual_features", "L491", "海报上印着一只五指分开的黑色手印，这种图像在政治告示中比较少见。")],
+         section=PS),
+
+    card("C9815", "arab-palestine-labels-1938", "work", "阿拉伯人的巴勒斯坦标签", "Arab Palestine labels 1938", "L491",
+         "1938年系列标签描绘圆顶清真寺、圣墓教堂于巴勒斯坦地图，双语书写。",
+         "1938 labels showing holy sites on a Palestine map in Arabic and English.",
+         [("date", "L491", "1938年，一系列描绘圆顶清真寺、圣墓教堂的标签被印在了巴勒斯坦地图上，并用英语和阿拉伯文字写着“阿拉伯人的巴勒斯坦”（图32.26）。"),
+          ("date", "L491", "1934年，宣传耶路撒冷阿拉伯展会的标签被发行")],
+         section=PS),
+
+    card("C9816", "arabic-type-sources", "concept", "阿拉伯印刷字体来源", "Sources of Arabic printing type", "L497",
+         "字体引自埃及黎巴嫩、欧洲铸字厂及宗教书籍，期间几无新增字体。",
+         "Types came from Egypt, Lebanon, European foundries and religious books.",
+         [("thesis", "L497", "所有印刷物中的阿拉伯印刷体的来源都不同。"),
+          ("context", "L497", "有些引进至埃及或黎巴嫩等使用阿拉伯语的国家，还有一些来自散布着阿拉伯字体的欧洲铸造厂，另有一小部分是之前从宗教团体印刷发行的阿拉伯语书籍。"),
+          ("critique", "L497", "除了20世纪30年代埃及创造的试验字体以及少量为黎巴嫩的宗教团体出版社设计的字体外，两次世界大战期间该地区几乎没有新增阿拉伯字体，更不用说能有与整行铸造排印机以及自动打印机匹配的字体。")],
+         section=PS),
+
+    card("C9817", "arthur-wauchope", "person", "亚瑟·沃科普爵士", "Sir Arthur Wauchope", "L499",
+         "1931年任英国驻巴勒斯坦高级官员，委托希尔为政府印刷局设计阿拉伯字体。",
+         "High Commissioner from 1931 who commissioned Gill to design Arabic type.",
+         [("contribution_scope", "L499", "亚瑟·沃科普（Sir Arthur Wauchope）爵士委托埃里克·希尔（Eric Gill）设计出来的，亚瑟·沃科普爵士在1931年成为英国在巴勒斯坦的高级官员。")],
+         section=PS),
+
+    card("C9818", "eric-gill-arabic-type", "person", "埃里克·希尔", "Eric Gill", "L499",
+         "为蒙纳公司设计多种字体，1934年初访耶路撒冷，1937年为政府印刷局设计阿拉伯字体。",
+         "Monotype designer who began Arabic type for the Government Printing Office in 1937.",
+         [("contribution_scope", "L499", "为蒙纳公司设计过许多成功字体的希尔（Eric Gill）在1934年第一次来到耶路撒冷，为洛克菲勒博物馆雕刻雕像。"),
+          ("contribution_scope", "L499", "1937年他重回耶路撒冷，与亚瑟·沃科普爵士会谈之后，开始为GPO（政府印刷局）的整行铸造排印机以及自动打印机设计阿拉伯字体。")],
+         section=PS),
+
+    card("C9819", "arabic-type-challenge", "concept", "阿拉伯字体排版挑战", "Arabic typography challenge", "L501",
+         "28字母各有4种形式，希尔反击书法家偏见，灵感来自圆顶清真寺碑文。",
+         "Gill tackled 28 letters in four forms, inspired by Dome of the Rock inscriptions.",
+         [("thesis", "L501", "其他设计师面临这样一种挑战，即面对数字庞大的阿拉伯字符，阿拉伯语的28个字母中的每一个，根据在句子中的位置都有4种不同的形式。"),
+          ("context", "L501", "希尔（Eric Gill）也一直寻找机会反击阿拉伯书法家的偏见，他们认为阿拉伯印刷字体并不适合书法书写。"),
+          ("influence", "L501", "他指出，他的灵感来自圆顶清真寺内部圆周上刻着的碑文。")],
+         section=PS),
+
+    card("C9820", "gill-type-unrealized", "concept", "希尔阿拉伯字体未竟", "Gill's unrealized Arabic type", "L503",
+         "因沃科普调离与二战爆发未雕刻，多数阿拉伯书法家不喜欢但解决了排版问题。",
+         "Never cut due to war; disliked by calligraphers yet solved composition problems.",
+         [("cause", "L503", "由于亚瑟·沃科普调离耶路撒冷，以及一连串导致第二次世界大战爆发的事件的发生，希尔（Eric Gill）的阿拉伯字体没有雕刻出来。"),
+          ("critique", "L503", "大部分见过希尔草图作品的阿拉伯书法家和文字专家都不喜欢他的字体，不过在那个时候，他的尝试的确比较成功地解决了阿拉伯字母的排版问题。")],
+         section=PS),
+]

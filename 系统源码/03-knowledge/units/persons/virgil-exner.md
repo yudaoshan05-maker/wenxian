@@ -1,8 +1,7 @@
 ---
-title: "尔基尔·爱克斯内尔"
+title: "维尔基尔·爱克斯内尔"
 name_en: "Virgil Exner"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L457
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C5070）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8332）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,15 @@ confidence: low
 
 ## 描述
 
-他领导维尔基尔·爱克斯内尔（Virgil Exner, 1909—1973）创立的“庞蒂亚克”工作室非常成功，而爱克斯内尔后来分别为斯图特贝克和克莱斯勒工作。
+美国汽车造型师（1909—1973），创立庞蒂亚克工作室，后为斯图特贝克与克莱斯勒工作。
 
-**English:** Virgil Exner
+**English:** Virgil Exner, later of Studebaker and Chrysler.
 
 ## 知识主体
 
-**description**: 他领导维尔基尔·爱克斯内尔（Virgil Exner, 1909—1973）创立的“庞蒂亚克”工作室非常成功，而爱克斯内尔后来分别为斯图特贝克和克莱斯勒工作。 [S1 L457]
+**birth_death**: 维尔基尔·爱克斯内尔（Virgil Exner, 1909—1973） [S1 L457]
+
+**contribution_scope**: 创立的“庞蒂亚克”工作室非常成功 [S1 L457]
 
 ## 来源语境
 

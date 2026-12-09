@@ -1,8 +1,7 @@
 ---
-title: "画师理查德·弗洛斯"
+title: "理查德·弗洛斯"
 name_en: "Richard Floethe"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L976
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C5283）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8730）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-曾在魏玛包豪斯学习的德国印刷工艺师和插画师理查德·弗洛斯（Richard Floethe, 1901—1988）领导了纽约工作室，这个工作室比其他工作室创作了更多海报。
+曾在魏玛包豪斯学习的德国印刷工艺师和插画师，领导 FAP 纽约工作室，该工作室比其他工作室创作更多海报。
 
-**English:** Richard Floethe
+**English:** Richard Floethe, a Bauhaus-trained German printmaker, led the FAP's New York poster workshop.
 
 ## 知识主体
 
-**description**: 曾在魏玛包豪斯学习的德国印刷工艺师和插画师理查德·弗洛斯（Richard Floethe, 1901—1988）领导了纽约工作室，这个工作室比其他工作室创作了更多海报。 [S1 L976]
+**birth_death**: 理查德·弗洛斯（Richard Floethe, 1901—1988） [S1 L976]
+
+**education**: 曾在魏玛包豪斯学习的德国印刷工艺师和插画师 [S1 L976]
+
+**associated_institutions**: 领导了纽约工作室，这个工作室比其他工作室创作了更多海报 [S1 L976]
 
 ## 来源语境
 

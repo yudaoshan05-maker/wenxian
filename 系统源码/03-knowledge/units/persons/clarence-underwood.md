@@ -2,7 +2,6 @@
 title: "克拉伦斯·安德伍德"
 name_en: "Clarence Underwood"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L735
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C5151）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8584）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,15 @@ confidence: low
 
 ## 描述
 
-克拉伦斯·安德伍德（Clarence Underwood, 1871—1929）选用的娴静的模特不那么大胆，但仍有足够的吸引力以销售伍德伯里和棕榄香皂。
+插画家（1871—1929），模特娴静而不张扬，但足以推销伍德伯里与棕榄香皂。
 
-**English:** Clarence Underwood
+**English:** Clarence Underwood, illustrator for soaps.
 
 ## 知识主体
 
-**description**: 克拉伦斯·安德伍德（Clarence Underwood, 1871—1929）选用的娴静的模特不那么大胆，但仍有足够的吸引力以销售伍德伯里和棕榄香皂。 [S1 L735]
+**birth_death**: 克拉伦斯·安德伍德（Clarence Underwood, 1871—1929） [S1 L735]
+
+**contribution_scope**: 选用的娴静的模特不那么大胆，但仍有足够的吸引力以销售伍德伯里和棕榄香皂 [S1 L735]
 
 ## 来源语境
 

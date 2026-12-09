@@ -1,8 +1,7 @@
 ---
-title: "钢管家具制造商豪威尔有限公司"
+title: "豪威尔有限公司"
 name_en: "Howell Co."
 type: institution
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L93
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C4937）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8041）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,15 @@ confidence: low
 
 ## 描述
 
-芝加哥展会后，霍夫曼成为了芝加哥大批量生产的钢管家具制造商豪威尔有限公司（Howell Co.）的驻厂设计师。
+芝加哥的钢管家具批量制造商，聘霍夫曼为驻厂设计师，是移民设计师进入大生产的通道之一。
 
-**English:** Howell Co.
+**English:** Howell Co., Chicago maker of tubular steel furniture.
 
 ## 知识主体
 
-**description**: 芝加哥展会后，霍夫曼成为了芝加哥大批量生产的钢管家具制造商豪威尔有限公司（Howell Co.）的驻厂设计师。 [S1 L93]
+**official_name**: 豪威尔有限公司（Howell Co.） [S1 L93]
+
+**institution_type**: 芝加哥大批量生产的钢管家具制造商 [S1 L93]
 
 ## 来源语境
 

@@ -1,8 +1,7 @@
 ---
-title: "菲斯克"
+title: "佩德·A. 菲斯克"
 name_en: "Peder A. Fisker"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 26 章〈斯堪的纳维亚〉.
   location: L128
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 26 章；字段全用受控组）（台账 C4548）
+  note: 精读小节提取知识元（1.3.18 第 26 章；字段全用受控组）（台账 C7510）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-阿克塞尔·温纳·格伦于1910年在瑞典引入他设计的真空罐，同年两位丹麦企业家佩德·A.菲斯克（Peder A. Fisker, 1875—1975）和H.M.尼尔森（H.M. Nielsen, 1870—1954）为其产品真空吸尘器申请了专利，二人于四年前创建公司来生产小型电动马达。
+丹麦企业家（1875—1975），与尼尔森共同创办电机公司并为真空吸尘器申请专利，又设计了尼巴斯摩托车。
 
-**English:** Peder A. Fisker
+**English:** Peder A. Fisker, Danish entrepreneur and designer of the Nimbus motorcycle.
 
 ## 知识主体
 
-**description**: 阿克塞尔·温纳·格伦于1910年在瑞典引入他设计的真空罐，同年两位丹麦企业家佩德·A.菲斯克（Peder A. Fisker, 1875—1975）和H.M.尼尔森（H.M. Nielsen, 1870—1954）为其产品真空吸尘器申请了专利，二人于四年前创建公司来生产小型电动马达。 [S1 L128]
+**occupation**: 两位丹麦企业家佩德·A.菲斯克（Peder A. Fisker, 1875—1975） [S1 L128]
+
+**contribution_scope**: 为其产品真空吸尘器申请了专利 [S1 L128]
+
+**representative_works**: 由佩德·A. 菲斯克设计的尼巴斯（Nimbus） [S1 L136]
 
 ## 来源语境
 

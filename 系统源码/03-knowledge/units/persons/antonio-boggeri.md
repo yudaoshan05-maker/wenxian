@@ -2,7 +2,6 @@
 title: "安东尼奥·博格瑞"
 name_en: "Antonio Boggeri"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 27 章〈意大利、德国、苏联和葡萄牙〉.
   location: L374
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C4839）
+  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C7806）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-安东尼奥·博格瑞（Antonio Boggeri, 1900—1989）最初是一名小提琴手，后来在看到莫霍利·纳吉重要的著作《绘画、摄影和电影》后，对抽象摄影产生了极大热情。
+小提琴手出身（1900—1989），受莫霍利-纳吉《绘画、摄影和电影》启发转向抽象摄影，1933 年创办博格瑞工作室，主张摄影是现代广告的重要成分。
 
-**English:** Antonio Boggeri
+**English:** Antonio Boggeri, violinist turned design-studio founder.
 
 ## 知识主体
 
-**description**: 安东尼奥·博格瑞（Antonio Boggeri, 1900—1989）最初是一名小提琴手，后来在看到莫霍利·纳吉重要的著作《绘画、摄影和电影》后，对抽象摄影产生了极大热情。 [S1 L374]
+**birth_death**: 安东尼奥·博格瑞（Antonio Boggeri, 1900—1989） [S1 L374]
+
+**contribution_scope**: 后来在看到莫霍利·纳吉重要的著作《绘画、摄影和电影》后，对抽象摄影产生了极大热情 [S1 L374]
+
+**representative_works**: 他相信摄影也可以是现代广告的重要组成部分 [S1 L374]
 
 ## 来源语境
 

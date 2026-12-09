@@ -2,7 +2,6 @@
 title: "塞韦罗·波查提"
 name_en: "Severo Pozzati"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 27 章〈意大利、德国、苏联和葡萄牙〉.
   location: L320
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C4803）
+  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C7772）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-塞韦罗·波查提（Severo Pozzati, 1895—1983），笔名为“塞波”，擅长根据目的塑造单一物品或人物形象。
+笔名「塞波」的海报艺术家（1895—1983），1920 年迁巴黎，融合立体主义与纯粹主义的简化构成；1932 年自创 IDEA 工作室，为诺文泰斯特做系列衬衫海报。
 
-**English:** Severo Pozzati
+**English:** Severo Pozzati ('Sepo'), who fused Cubist and Purist devices into poster series.
 
 ## 知识主体
 
-**description**: 塞韦罗·波查提（Severo Pozzati, 1895—1983），笔名为“塞波”，擅长根据目的塑造单一物品或人物形象。 [S1 L320]
+**birth_death**: 塞韦罗·波查提（Severo Pozzati, 1895—1983），笔名为“塞波” [S1 L320]
+
+**contribution_scope**: 1920年他搬迁到巴黎 [S1 L320]
+
+**representative_works**: 一方面吸收了立体主义的形式法则，另一方面学习了纯粹主义者的减少的形式构成技巧 [S1 L320]
 
 ## 来源语境
 

@@ -1,8 +1,7 @@
 ---
-title: "铁路在内的大财团洲际空运公司"
-name_en: "TAT"
+title: "洲际空运公司"
+name_en: "Transcontinental Air Transport"
 type: institution
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L580
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C5110）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8421）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,15 +17,15 @@ confidence: low
 
 ## 描述
 
-包含宾夕法尼亚铁路在内的大财团洲际空运公司（TAT），组织了第一条美国东西海岸航线。
+含宾夕法尼亚铁路在内的大财团所组航空公司，开办第一条美国东西海岸航线；1929 年推出空铁联运路线（乘客数次在火车与飞机间转换），未成功，财团不到一年解散。
 
-**English:** TAT
+**English:** TAT, which tried a rail-and-air coast-to-coast route.
 
 ## 知识主体
 
-**description**: 包含宾夕法尼亚铁路在内的大财团洲际空运公司（TAT），组织了第一条美国东西海岸航线。 [S1 L580]
+**official_name**: 包含宾夕法尼亚铁路在内的大财团洲际空运公司（TAT） [S1 L580]
 
-**context**: 1929年，TAT推出了一条航空和铁路联合路线，让乘客从火车到飞机转换几次，但这条线路被证明并不成功，并且这个财团不到一年后解散。 [S1 L580]
+**collections**: 组织了第一条美国东西海岸航线 [S1 L580]
 
 ## 来源语境
 

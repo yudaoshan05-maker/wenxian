@@ -1,8 +1,7 @@
 ---
-title: "吉诺里"
+title: "理查德-吉诺里陶瓷公司"
 name_en: "Richard-Ginori"
 type: institution
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 27 章〈意大利、德国、苏联和葡萄牙〉.
   location: L125
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C4909）
+  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C7679）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,15 +17,17 @@ confidence: low
 
 ## 描述
 
-庞蒂最初在米兰理工攻读建筑专业，吸收了新古典主义的精华，1923年进入托斯卡纳陶瓷制造商理查德-吉诺里（Richard-Ginori）公司担任艺术总监。
+托斯卡纳陶瓷制造商，雇员逾千人，是意大利顶级陶瓷厂；庞蒂任艺术总监期间实现国内设计师与大工厂的首次密切合作。
 
-**English:** Richard-Ginori
+**English:** Richard-Ginori, the Tuscan porcelain manufacturer with over a thousand employees.
 
 ## 知识主体
 
-**description**: 庞蒂最初在米兰理工攻读建筑专业，吸收了新古典主义的精华，1923年进入托斯卡纳陶瓷制造商理查德-吉诺里（Richard-Ginori）公司担任艺术总监。 [S1 L125]
+**official_name**: 托斯卡纳陶瓷制造商理查德-吉诺里（Richard-Ginori）公司 [S1 L125]
 
-**context**: 理查德-吉诺里公司是一家雇员人数超过1000人的意大利顶级陶瓷制造商。 [S1 L125]
+**institution_type**: 是一家雇员人数超过1000人的意大利顶级陶瓷制造商 [S1 L125]
+
+**collections**: 他适应模具生产的设计参考了约书亚·魏德伍德18世纪的经典形式 [S1 L125]
 
 ## 来源语境
 

@@ -1,8 +1,7 @@
 ---
-title: "离校园并改名为卡克斯顿出版社"
+title: "卡克斯顿出版社"
 name_en: "Caxton Press"
 type: institution
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 31 章〈英联邦国家：加拿大、澳大利亚和新西兰〉.
   location: L621
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 31 章；字段全用受控组）（台账 C7716）
+  note: 精读小节提取知识元（1.3.18 第 31 章；字段全用受控组）（台账 C9552）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,21 @@ confidence: low
 
 ## 描述
 
-后来由于和校方产生矛盾，出版社搬离校园并改名为卡克斯顿出版社（Caxton Press）。
+由格洛弗从校园印刷俱乐部发展而来，出版新西兰新旧作家著作。
 
-**English:** Caxton Press
+**English:** Caxton Press grew out of a university printing club.
 
 ## 知识主体
 
-**description**: 后来由于和校方产生矛盾，出版社搬离校园并改名为卡克斯顿出版社（Caxton Press）。 [S1 L621]
+**official_name**: 卡克斯顿出版社（Caxton Press） [S1 L621]
+
+**active_period**: 20世纪30年代格洛弗在坎特伯雷大学上学时组织了一个印刷俱乐部 [S1 L621]
+
+**context**: 后来由于和校方产生矛盾，出版社搬离校园并改名为卡克斯顿出版社 [S1 L621]
+
+**publishing_roles**: 格洛弗负责做一些零散的印刷工作，与此同时也出版一些新西兰作家著作 [S1 L621]
+
+**publishing_roles**: 既包括一些刚刚崭露头角的新人，也有一些业已成名的作家 [S1 L621]
 
 ## 来源语境
 

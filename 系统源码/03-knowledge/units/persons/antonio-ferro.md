@@ -1,8 +1,7 @@
 ---
-title: "评家安东尼奥·费罗"
-name_en: "Antonio Ferro"
+title: "安东尼奥·费罗"
+name_en: "António Ferro"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 27 章〈意大利、德国、苏联和葡萄牙〉.
   location: L625
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C4897）
+  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C7915）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-为了进一步实现这个目标，1933年他建立了“国家宣传秘书处”，任命文化批评家安东尼奥·费罗（Antonio Ferro, 1895—1956）担任主管。
+文化批评家（1895—1956），1933 年起主管国家宣传秘书处；文化现代主义者兼坚定国家主义者，崇拜墨索里尼，把大型展览与海报当作宣传国家意志的工具。
 
-**English:** Antonio Ferro
+**English:** António Ferro, the modernist critic who ran Salazar's propaganda.
 
 ## 知识主体
 
-**description**: 为了进一步实现这个目标，1933年他建立了“国家宣传秘书处”，任命文化批评家安东尼奥·费罗（Antonio Ferro, 1895—1956）担任主管。 [S1 L625]
+**birth_death**: 虽然费罗开始是一位文化现代主义者，但是他也是一名坚定的国家主义者 [S1 L627]
+
+**contribution_scope**: 费罗成为了葡萄牙现代设计的主要提倡者 [S1 L629]
+
+**representative_works**: 费罗崇拜墨索里尼，向意大利法西斯学习，将大型展览作为向公众宣传国家意志的一种工具 [S1 L627]
 
 ## 来源语境
 

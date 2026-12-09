@@ -5,7 +5,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(r"C:\Users\xue\Desktop\知识库\my-agent")
-OUT = Path(r"C:\Users\xue\WorkBuddy\2026-12-07-20-11-36\报告图表")
+OUT = Path(r"C:\Users\xue\WorkBuddy\2026-12-07-20-11-36\wenxian\建设报告\figures")
 OUT.mkdir(parents=True, exist_ok=True)
 
 REG = "C:/Windows/Fonts/msyh.ttc"
@@ -74,7 +74,7 @@ W, H = 2400, 1760
 im, d = new(W, H)
 header(d, W, "图 1  知识元分类体系与实际分布（15 类）",
        "统计口径：03-knowledge/units/ 下全部有效卡片文件，共 %d 张；按 type 目录归类" % len(units),
-       "横轴为卡片数；括号内为占全库比例。数据源：2026-12-08 全库快照。")
+       "横轴为卡片数；括号内为占全库比例。数据源：2026-12-09 全库快照。")
 items = bytype.most_common()
 x0, y0, bar_h, gap = 560, 240, 68, 20
 maxv = max(v for _, v in items)
@@ -98,7 +98,7 @@ save(im, "图1_知识元类型分布.png")
 W, H = 2600, 1420
 im, d = new(W, H)
 header(d, W, "图 2  章节知识元与逐字证据行密度（ch01—ch37）",
-       "蓝柱＝该章知识元卡片数；橙线＝该章逐字引文证据行数。ch24—ch37 原文已入库、尚未精读，不计入。",
+       "蓝柱＝该章知识元卡片数；橙线＝该章逐字引文证据行数。ch01—ch37 均已落盘。",
        "证据行口径：03-knowledge/evidence/ 下以 | evd- 开头、含 chNN L 行号的 9 列表行。")
 L, R, T, B = 150, W - 90, 290, H - 210
 maxv = max(max(bych[c] for c in chs), max(evch[c] for c in chs))
@@ -225,7 +225,7 @@ for i, n in enumerate(cnodes):
     d.text((cx + 26, cy + 12), "%02d  %s" % (i + 1, title), font=F(21), fill=INK, anchor="lm")
 d.text((LX, H - 178), "该子图可读出：拉斯金→莫里斯的师承／影响链、", font=F(22), fill=NAVY)
 d.text((LX, H - 142), "红屋与世纪行会的组织关系、凯尔姆斯哥特印刷厂的著录链。", font=F(22), fill=NAVY)
-footer(d, W, H, "局部截图用途：报告正文仅插入本图；全量交互图谱见仓库 03-knowledge/graph.html（7452 节点 / 262 边）。")
+footer(d, W, H, "局部截图用途：报告正文仅插入本图；全量交互图谱见仓库 知识图谱.html（7739 节点 / 313 边）。")
 save(im, "图3_核心关联子图.png")
 
 # ---------- 输出统计摘要 ----------

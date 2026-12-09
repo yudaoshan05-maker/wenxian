@@ -2,7 +2,6 @@
 title: "弗兰克·赫尔希"
 name_en: "Frank Hershey"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L457
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C5069）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8331）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-弗兰克·赫尔希（Frank Hershey, 1907—1997），曾经在加利福尼亚从事过车身定制，1933年为“庞蒂亚克”车增加了一条银色的镀铬条纹，成为这款汽车保留多年的特征。
+美国汽车造型师（1907—1997），曾在加州定制车身，1933 年为庞蒂亚克加上一条保留多年的银色镀铬条纹；二战后设计福特「雷鸟」，并领导爱克斯内尔创立的庞蒂亚克工作室。
 
-**English:** Frank Hershey
+**English:** Frank Hershey, of the Pontiac stripe and the Thunderbird.
 
 ## 知识主体
 
-**description**: 弗兰克·赫尔希（Frank Hershey, 1907—1997），曾经在加利福尼亚从事过车身定制，1933年为“庞蒂亚克”车增加了一条银色的镀铬条纹，成为这款汽车保留多年的特征。 [S1 L457]
+**birth_death**: 弗兰克·赫尔希（Frank Hershey, 1907—1997） [S1 L457]
+
+**contribution_scope**: 1933年为“庞蒂亚克”车增加了一条银色的镀铬条纹，成为这款汽车保留多年的特征 [S1 L457]
+
+**representative_works**: 二战后，赫尔希继续设计了福特“雷鸟” [S1 L457]
 
 ## 来源语境
 

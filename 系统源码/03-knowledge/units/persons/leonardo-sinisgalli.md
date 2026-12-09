@@ -1,8 +1,7 @@
 ---
-title: "奥纳多·斯尼斯戈利"
+title: "列奥纳多·斯尼斯戈利"
 name_en: "Leonardo Sinisgalli"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 27 章〈意大利、德国、苏联和葡萄牙〉.
   location: L249
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C4769）
+  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C7729）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-1936年沙文斯基离开美国，接着诗人、数学家、艺术家列奥纳多·斯尼斯戈利（Leonardo Sinisgalli, 1908—1981）和乔凡尼·平托里（Giovanni Pintori）成为了广告部的领导。
+诗人、数学家与艺术家（1908—1981），沙文斯基离开后与平托里共同领导奥利维蒂广告部，为战后广告的声誉奠基。
 
-**English:** Leonardo Sinisgalli
+**English:** Leonardo Sinisgalli, poet-mathematician who led Olivetti's advertising.
 
 ## 知识主体
 
-**description**: 1936年沙文斯基离开美国，接着诗人、数学家、艺术家列奥纳多·斯尼斯戈利（Leonardo Sinisgalli, 1908—1981）和乔凡尼·平托里（Giovanni Pintori）成为了广告部的领导。 [S1 L249]
+**birth_death**: 列奥纳多·斯尼斯戈利（Leonardo Sinisgalli, 1908—1981） [S1 L249]
+
+**contribution_scope**: 成为了广告部的领导 [S1 L249]
+
+**representative_works**: 战后奥利维蒂广告世界闻名，其中斯尼斯戈利和平托里起到了重要作用 [S1 L249]
 
 ## 来源语境
 

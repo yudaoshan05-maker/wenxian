@@ -2,7 +2,6 @@
 title: "尤金·舍恩"
 name_en: "Eugene Schoen"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L121
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C4954）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8065）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,19 @@ confidence: low
 
 ## 描述
 
-与罗德相比，尤金·舍恩（Eugene Schoen, 1880—1957）更多致力于受奥地利、德国和法国风格的影响的高品位家具。
+奥地利、德国与法国风格取向的美国设计师（1880—1957），学建筑出身，擅为私宅、银行、剧院与百货公司做室内；为「利维坦」号设计夜总会，并为芝加哥「世纪进程展」纽约州展厅提供咨询，品味近法国装饰家。
 
-**English:** Eugene Schoen
+**English:** Eugene Schoen, the most French-minded of the New York designers.
 
 ## 知识主体
 
-**description**: 与罗德相比，尤金·舍恩（Eugene Schoen, 1880—1957）更多致力于受奥地利、德国和法国风格的影响的高品位家具。 [S1 L121]
+**birth_death**: 尤金·舍恩（Eugene Schoen, 1880—1957） [S1 L121]
+
+**occupation**: 舍恩早期学习建筑，擅长为私人住宅、银行、剧院和百货公司做室内设计 [S1 L121]
+
+**representative_works**: 他也为远洋轮船“利维坦”号（Leviathan）设计了夜总会 [S1 L121]
+
+**contribution_scope**: 为芝加哥“世纪进程展”的纽约州展厅提供设计咨询 [S1 L121]
 
 ## 来源语境
 

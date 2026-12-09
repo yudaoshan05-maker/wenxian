@@ -1,8 +1,7 @@
 ---
-title: "随着米德哈特·帕沙"
+title: "米德哈特·帕沙"
 name_en: "Midhat Pasha"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 32 章〈近东及中东地区〉.
   location: L268
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 32 章；字段全用受控组）（台账 C6118）
+  note: 精读小节提取知识元（1.3.18 第 32 章；字段全用受控组）（台账 C9709）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,13 @@ confidence: low
 
 ## 描述
 
-1869年，随着米德哈特·帕沙（Midhat Pasha, 1822—1883）就任巴格达首领，现代化进程得到了一次重要推进。
+1822—1883 年，1869 年就任巴格达首领，推动伊拉克现代化。
 
-**English:** Midhat Pasha
+**English:** Midhat Pasha governed Baghdad and promoted modernization.
 
 ## 知识主体
 
-**description**: 1869年，随着米德哈特·帕沙（Midhat Pasha, 1822—1883）就任巴格达首领，现代化进程得到了一次重要推进。 [S1 L268]
+**birth_death**: 米德哈特·帕沙（Midhat Pasha, 1822—1883） [S1 L268]
 
 ## 来源语境
 

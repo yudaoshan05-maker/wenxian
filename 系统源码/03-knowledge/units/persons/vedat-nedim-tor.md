@@ -1,8 +1,7 @@
 ---
-title: "分子韦达特·奈迪姆"
+title: "韦达特·奈迪姆"
 name_en: "Vedat Nedim Tor"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 32 章〈近东及中东地区〉.
   location: L133
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 32 章；字段全用受控组）（台账 C6071）
+  note: 精读小节提取知识元（1.3.18 第 32 章；字段全用受控组）（台账 C9636）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-《基马尔主义的土耳其》（La Turquie Kamaliste）由艺术家、知识分子韦达特·奈迪姆（Vedat Nedim Tor, 1897—1985）编辑，也可能由他负责设计。
+1897—1985 年，艺术家、知识分子，参与编辑并可能负责《基马尔主义的土耳其》设计。
 
-**English:** Vedat Nedim Tor
+**English:** Vedat Nedim Tor edited and perhaps designed La Turquie Kamaliste.
 
 ## 知识主体
 
-**description**: 《基马尔主义的土耳其》（La Turquie Kamaliste）由艺术家、知识分子韦达特·奈迪姆（Vedat Nedim Tor, 1897—1985）编辑，也可能由他负责设计。 [S1 L133]
+**birth_death**: 韦达特·奈迪姆（Vedat Nedim Tor, 1897—1985） [S1 L133]
+
+**occupation**: 艺术家、知识分子 [S1 L133]
+
+**contribution_scope**: 也可能由他负责设计 [S1 L133]
 
 ## 来源语境
 

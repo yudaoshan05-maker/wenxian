@@ -1,8 +1,7 @@
 ---
-title: "弗拉西尼公司"
+title: "伊索塔-弗拉西尼"
 name_en: "Isotta-Fraschini"
 type: institution
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 27 章〈意大利、德国、苏联和葡萄牙〉.
   location: L275
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C4780）
+  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C7747）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-伊索塔-弗拉西尼公司（Isotta-Fraschini）创建于1905年，开始主营进口、修理和销售汽车。
+1905 年创建，起初经营进口、修理与销售汽车，后专为美国上流社会生产豪华轿车，战后停产。
 
-**English:** Isotta-Fraschini
+**English:** Isotta-Fraschini, maker of luxury cars for the American elite.
 
 ## 知识主体
 
-**description**: 伊索塔-弗拉西尼公司（Isotta-Fraschini）创建于1905年，开始主营进口、修理和销售汽车。 [S1 L275]
+**official_name**: 伊索塔-弗拉西尼公司（Isotta-Fraschini）创建于1905年 [S1 L275]
+
+**institution_type**: 开始主营进口、修理和销售汽车 [S1 L275]
+
+**collections**: 它后来擅长为美国上流社会生产豪华轿车 [S1 L275]
 
 ## 来源语境
 

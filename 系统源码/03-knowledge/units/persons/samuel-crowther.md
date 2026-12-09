@@ -1,8 +1,7 @@
 ---
-title: "奴隶塞缪尔·克罗塞"
+title: "塞缪尔·克罗塞"
 name_en: "Samuel Crowther"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 33 章〈非洲〉.
   location: L304
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 33 章；字段全用受控组）（台账 C6559）
+  note: 精读小节提取知识元（1.3.18 第 33 章；字段全用受控组）（台账 C10103）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,13 @@ confidence: low
 
 ## 描述
 
-在这本杂志发行的几年前，一名被释放的奴隶塞缪尔·克罗塞（Samuel Crowther, 1809—1891）在翻译圣经时，使用罗马字母来书写约鲁巴语，使得约鲁巴语获得了书写的形式。
+获释奴隶，译圣经时用罗马字母书写约鲁巴语使其获书写形式。
 
-**English:** Samuel Crowther
+**English:** A freed slave who wrote Yoruba in Roman script for Bible translation.
 
 ## 知识主体
 
-**description**: 在这本杂志发行的几年前，一名被释放的奴隶塞缪尔·克罗塞（Samuel Crowther, 1809—1891）在翻译圣经时，使用罗马字母来书写约鲁巴语，使得约鲁巴语获得了书写的形式。 [S1 L304]
+**contribution_scope**: 在这本杂志发行的几年前，一名被释放的奴隶塞缪尔·克罗塞（Samuel Crowther, 1809—1891）在翻译圣经时，使用罗马字母来书写约鲁巴语，使得约鲁巴语获得了书写的形式。 [S1 L304]
 
 ## 来源语境
 

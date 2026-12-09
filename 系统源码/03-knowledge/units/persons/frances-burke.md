@@ -1,8 +1,7 @@
 ---
-title: "以及弗朗西斯·伯克"
+title: "弗朗西斯·伯克"
 name_en: "Frances Burke"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 31 章〈英联邦国家：加拿大、澳大利亚和新西兰〉.
   location: L376
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 31 章；字段全用受控组）（台账 C7552）
+  note: 精读小节提取知识元（1.3.18 第 31 章；字段全用受控组）（台账 C9411）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-以及弗朗西斯·伯克（Frances Burke, 1907—1994），她是一位纺织艺术家，她曾于1937年创作了自己的首批织物，并在次年创办了自己的纺织工作室（图31.07）。
+1907—1994 年，纺织艺术家，1937 年创作首批织物，次年创办个人纺织工作室。
 
-**English:** Frances Burke
+**English:** Frances Burke founded her own textile studio in 1938.
 
 ## 知识主体
 
-**description**: 以及弗朗西斯·伯克（Frances Burke, 1907—1994），她是一位纺织艺术家，她曾于1937年创作了自己的首批织物，并在次年创办了自己的纺织工作室（图31.07）。 [S1 L376]
+**birth_death**: 弗朗西斯·伯克（Frances Burke, 1907—1994） [S1 L376]
+
+**occupation**: 她是一位纺织艺术家 [S1 L376]
+
+**contribution_scope**: 她曾于1937年创作了自己的首批织物，并在次年创办了自己的纺织工作室 [S1 L376]
 
 ## 来源语境
 

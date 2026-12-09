@@ -10,7 +10,7 @@ ITEMS = [
          "受贝尔拉格理性主义巨大影响的一群荷兰建筑师与家具设计师，反对老一辈建筑师的古板；沃达是其中代表。",
          "The Nieuwe Haagse School, Dutch architects and furniture designers influenced by Berlage's rationalism.",
          [("thesis", "L59", "但他却对一群被阿姆斯特丹派建筑师称为“新海牙学派”（de Nieuwe Haagse School）的建筑师和家具设计师产生了巨大的影响")],
-         section=HAGUE, sub="movement"),
+         section=HAGUE, sub=""),
 
     card("C4129", "henk-wouda", "person", "亨克·沃达", "Henk Wouda", "L59",
          "（1885—1946）荷兰设计师，接受贝尔拉格训练后赴慕尼黑博森巴切尔工作室，1917 年加入潘德尔公司并成为现代室内设计部负责人；风格基于赖特的简朴家具，但用异域木材和强烈色彩。",
@@ -19,7 +19,7 @@ ITEMS = [
           ("education", "L59", "尽管反对老一辈建筑师的古板，却接受了贝尔拉格的训练"),
           ("contribution_scope", "L61", "并且在加入公司不久后就成为现代室内设计部的负责人"),
           ("context", "L61", "沃达最初采用的风格主要是基于弗兰克·劳埃德·赖特的简单朴实、未经装饰的家具设计")],
-         section=HAGUE, sub="designer"),
+         section=HAGUE, sub=""),
 
     card("C4130", "pander-company", "institution", "潘德尔公司", "Pander", "L59",
          "荷兰最大的室内设计公司之一，1911 年起成为荷兰第一家聘请现代风格设计师的家具公司，专注造价昂贵的工程并提供全套服务；1917 年沃达加入。",
@@ -35,7 +35,7 @@ ITEMS = [
          [("birth_death", "L63", "科尔·艾伦斯(Cor Alons, 1892—1967)"),
           ("contribution_scope", "L63", "1921年艾伦斯离开了潘德尔公司，开始自己的事业，并于1923年与弗里茨·史班嘉德（Frits Spanjaard, 1889—1978）共同创立了一家室内设计公司"),
           ("representative_works", "L63", "除了家具，艾伦斯也设计彩色玻璃、陶瓷和搪瓷厨具")],
-         section=HAGUE, sub="designer"),
+         section=HAGUE, sub=""),
 
     card("C4132", "lov-furniture", "institution", "LOV 家具厂", "LOV furniture factory", "L65",
          "海牙附近富有理想主义的家具厂，1910 年由杰瑞特·佩尔特创立，目标是不用革命方式改革社会；为工人生产家具并建立住房系统，是荷兰第一家引入八小时工作制和带薪休假的家具厂，1935 年倒闭。",
@@ -44,7 +44,7 @@ ITEMS = [
           ("active_period", "L65", "这个家具厂是1910年由杰瑞特·佩尔特（Gerrit Pelt, 1864—1956）创立的"),
           ("result", "L65", "LOV是荷兰第一家引入八小时工作制的家具厂，也是第一家为工人提供带薪休假的家具厂"),
           ("end", "L65", "1935年，因无法在大萧条时期的残酷经济环境下生存，该公司倒闭")],
-         section=HAGUE, sub="factory"),
+         section=HAGUE, sub=""),
 
     card("C4133", "gerrit-pelt", "person", "杰瑞特·佩尔特", "Gerrit Pelt", "L65",
          "（1864—1956）LOV 家具厂创立者，希望通过提高工人阶级生活水平、为工人生产家具和建立住房系统来和平改革社会；在工作条件上做出重大创新。",
@@ -60,7 +60,7 @@ ITEMS = [
          [("thesis", "L73", "风格派（De Stijl）是由荷兰人特奥·凡·杜斯伯格（Theo van Doesburg, 1888—1931）于1917年创立的先锋运动"),
           ("context", "L73", "他们相信一种全球通用的形式语言可以克服战争所带来的破坏，这预示着一种新的精神意识的到来"),
           ("influence", "L73", "风格派运动的理念对家具设计、室内设计、印刷品和建筑设计都产生了极大的影响")],
-         section=STIJL, sub="movement"),
+         section=STIJL, sub=""),
 
     card("C4135", "theo-van-doesburg", "person", "特奥·凡·杜斯伯格", "Theo van Doesburg", "L73",
          "（1888—1931）风格派创立者，多才多艺的艺术家、诗人、散文家、室内设计师和建筑师；创办《风格》期刊传达理念，1931 年去世。",
@@ -75,14 +75,14 @@ ITEMS = [
          [("birth_death", "L73", "皮特·蒙德里安（Piet Mondrian, 1872—1944）"),
           ("contribution_scope", "L75", "蒙德里安为风格派提供了许多视觉和哲学上的灵感"),
           ("context", "L75", "他的哲学理念鼓励蒙德里安与自然世界完全决裂，创造基于形状和色彩的形式体系绘画")],
-         section=STIJL, sub="painter"),
+         section=STIJL, sub=""),
 
     card("C4137", "de-stijl-manifesto-1918", "event", "风格派第一宣言", "First De Stijl manifesto", "L73",
          "1918 年由凡·杜斯伯格、蒙德里安、哈查尔、范特霍夫和维尔斯等签署，宣言体现共同信仰：以通用形式语言克服战争破坏、预示新精神意识。",
          "The first De Stijl manifesto of 1918, signed by van Doesburg, Mondrian, Huszár, van t'Hoff and Wils.",
          [("date", "L73", "1918年签署第一个风格派宣言的画家、雕刻家、建筑家和诗人"),
           ("participants", "L73", "除了凡·杜斯伯格，还包括艺术家皮特·蒙德里安（Piet Mondrian, 1872—1944）、维尔莫什·哈查尔(Vilmos Huszár, 1884—1960)、建筑师罗伯特·范特霍夫（Robert van t'Hoff, 1887—1979）和扬·维尔斯（Jan Wils, 1891—1972）")],
-         section=STIJL, sub="manifesto"),
+         section=STIJL, sub=""),
 
     card("C4138", "de-stijl-journal", "publication", "《风格》杂志", "De Stijl (journal)", "L73",
          "凡·杜斯伯格 1917 年创办、坚持出版到 1931 年他去世的期刊，传达风格派理念；创刊号登载蒙德里安关于“新造型主义”的长篇理论文章。",
@@ -98,7 +98,7 @@ ITEMS = [
          [("birth_death", "L75", "巴特·范·德·列克（Bart van der Leck,1876—1958）"),
           ("contribution_scope", "L75", "他很可能是第一位调色板上仅有原色的风格派画家"),
           ("context", "L123", "范·德·列克为梅茨的宣传材料所设计的字体也显示了风格派对他的影响")],
-         section=STIJL, sub="painter"),
+         section=STIJL, sub=""),
 
     card("C4140", "gerrit-rietveld", "person", "格里特·里特维德", "Gerrit Rietveld", "L81",
          "（1888—1964）荷兰设计师，1917 年在乌德勒支开家具厂，1918 年设计红蓝椅；后将风格派的形式和色彩原则发展至施罗德住宅，设计了价格适中、线条平面简洁的现代家具。",
@@ -106,7 +106,7 @@ ITEMS = [
          [("birth_death", "L81", "里特维德（Gerrit Rietveld, 1888—1964）"),
           ("active_period", "L83", "1917年里特维德在乌德勒支开了自己的家具厂"),
           ("context", "L92", "使他打造出了价格适中的中产阶级消费者负担得起的现代家具")],
-         section=STIJL, sub="designer"),
+         section=STIJL, sub=""),
 
     card("C4141", "red-blue-chair", "work", "红蓝椅", "Red and Blue Chair", "L83",
          "里特维德 1918 年设计的扶手椅，由木板椅背、座位、侧部与直木支撑构成，具雕塑性；最初颜色是染上的，1923 年里特维德创造原色和黑色版本。",
@@ -115,7 +115,7 @@ ITEMS = [
           ("creator", "L83", "里特维德"),
           ("visual_features", "L83", "这是一件雕塑性质的作品，由用木板制作的椅背、座位和侧部构成，并用一"),
           ("year", "L90", "直到1923年里特维德才创造了原色和黑色的版本")],
-         section=STIJL, sub="chair",
+         section=STIJL, sub="",
          limits="L83 行末“并用一”跨行断句，与 L90 开头“系列直木支撑”不拼接。"),
 
     card("C4142", "schroder-house", "building", "施罗德住宅", "Rietveld Schröder House", "L94",
@@ -134,7 +134,7 @@ ITEMS = [
          [("official_name", "L102", "1920年建筑俱乐部“基建”（De Opbouw）的建立"),
           ("institution_type", "L102", "作为对早期运动的回应，荷兰功能主义派反对阿姆斯特丹学派的个人表现和反机械化"),
           ("members", "L102", "成员包括J. J. P. 奥德（J. J. P. Oud）、L. C. 凡·德·瓦特（L. C. van der Vlugt, 1894—1936）、W. H. 吉斯本（W. H. Gispen, 1890—1981）和马特·斯坦（Mart Stam, 1899—1986）")],
-         section=FUNC, sub="club"),
+         section=FUNC, sub=""),
 
     card("C4144", "mart-stam", "person", "马特·斯坦", "Mart Stam", "L113",
          "（1899—1986）荷兰功能主义主要人物，先后在德国瑞士苏联工作；1926 年与范德罗合作时创造第一把金属悬臂椅原型，ABC 杂志联合创始人、包豪斯讲师。",
@@ -151,7 +151,7 @@ ITEMS = [
          [("title_original", "L115", "他设计了一个带燃气管和肘关节的椅子"),
           ("year", "L115", "1926年，与范德罗合作进行威森霍夫展览计划时"),
           ("medium", "L115", "之后用铬合金钢管制做出升级版，并成为其他人制造类似椅子的原型")],
-         section=FUNC, sub="chair"),
+         section=FUNC, sub=""),
 
     card("C4146", "wh-gispen", "person", "W. H. 吉斯本", "W. H. Gispen", "L102",
          "（1890—1981）荷兰设计师，1916 年创立吉斯本公司，1919 年批量生产铜铸灯，1926 年起生产 Giso 吊灯，1927 年开始试验金属家具。",
@@ -159,7 +159,7 @@ ITEMS = [
          [("birth_death", "L102", "W. H. 吉斯本（W. H. Gispen, 1890—1981）"),
           ("contribution_scope", "L104", "1926年，吉斯本开始生产一系列现代化的吊灯"),
           ("contribution_scope", "L104", "1927年，吉斯本开始试验金属家具")],
-         section=FUNC, sub="designer"),
+         section=FUNC, sub=""),
 
     card("C4147", "giso-lamp", "work", "Giso 灯", "Giso lamp", "L104",
          "吉斯本 1926 年起生产的现代吊灯，覆有平面玻璃外壳并由金属盘与接线分开；通过部件标准化大量生产不同类型，以 Giso 为商品名出售。",
@@ -168,7 +168,7 @@ ITEMS = [
           ("creator", "L104", "吉斯本开始生产一系列现代化的吊灯"),
           ("visual_features", "L104", "这种吊灯覆有一层平面玻璃外壳，并由金属盘将其与接线分开"),
           ("context", "L104", "通过部件标准化，这家公司能够生产大量不同类型的Giso灯")],
-         section=FUNC, sub="lamp"),
+         section=FUNC, sub=""),
 
     card("C4148", "van-nelle-factory", "building", "范内尔工厂", "Van Nelle factory", "L104",
          "烟草、咖啡和茶公司的新工厂，由功能主义建筑师布林克曼和凡·德·瓦特设计，与“新建筑”运动相关；吉斯本为其提供照明和钢管家具委托。",
@@ -176,7 +176,7 @@ ITEMS = [
          [("official_name", "L104", "范内尔（Van Nelle）烟草、咖啡和茶公司为其新工厂提供照明和钢管家具的委托"),
           ("creator", "L111", "建筑师乔纳斯·布林克曼（Johannes Brinkman, 1902—1949）和 L. C. 凡·德·瓦特（L. C. van der Vlugt, 1894—1936）设计的"),
           ("context", "L111", "他们与“新建筑”（Nieuwe Bouwen）运动有所关联")],
-         section=FUNC, sub="factory"),
+         section=FUNC, sub=""),
 
     card("C4149", "leerdam-glass", "institution", "莱尔丹玻璃公司", "Leerdam glassworks", "L117",
          "1875 年成立的荷兰玻璃公司，1919 年起受总经理库赤斯思想启发聘请艺术家设计玻璃器皿，推出德·巴泽尔、德·罗姆、科皮尔等人的标准设计，体现功能主义。",
@@ -185,7 +185,7 @@ ITEMS = [
           ("active_period", "L117", "莱尔丹成立于1875年，1919年，受到总经理P.M.库赤斯(P.M.Cochius)思想的启发"),
           ("institution_type", "L117", "公司聘请了一些卓有成就的艺术家"),
           ("context", "L117", "这些器皿朴实无华却优雅大方")],
-         section=FUNC, sub="factory"),
+         section=FUNC, sub=""),
 
     card("C4150", "andries-copier", "person", "安德里斯·德克·科皮尔", "Andries Dirk Copier", "L119",
          "（1901—1991）原为印刷工人，1914 年加入莱尔丹公司并监督其 20 世纪二三十年代大部分产品；1930 年左右推出 Glide 玻璃器皿，1929 年设计受风格派影响的三原色仙人掌盆。",
@@ -194,7 +194,7 @@ ITEMS = [
           ("occupation", "L119", "尽管一开始科皮尔是作为一个印刷工人被培训的"),
           ("contribution_scope", "L119", "1914年他作为一名设计师加入了莱尔丹公司，负责监督莱尔丹在20世纪二三十年代生产的大部分产品"),
           ("context", "L119", "科皮尔在1929年设计的三原色不透明玻璃仙人掌盆显示其受到风格派的影响")],
-         section=FUNC, sub="designer"),
+         section=FUNC, sub=""),
 
     card("C4151", "metz-company", "institution", "梅茨公司", "Metz & Co.", "L121",
          "19 世纪以纺织商起家的荷兰公司，1900 年约瑟夫·德·里乌夫成为店主后增加维也纳、法国和荷兰工业艺术家设计的商品；1925 年后生产功能主义家具并委托里特维德等现代建筑师设计。",
@@ -218,7 +218,7 @@ ITEMS = [
          [("title_original", "L123", "1934年里特维德还设计了名为Krat的一系列造价较低的家具"),
           ("medium", "L123", "这些部件由价格低廉的木板制造，可以拆卸运输，再由客户轻松组装"),
           ("format", "L123", "这个系列包括几把不同的椅子和桌子，以及一个书架")],
-         section=FUNC, sub="furniture_series"),
+         section=FUNC, sub=""),
 
     card("C4154", "holland-kitchen", "work", "荷兰式厨房", "Holland kitchen", "L129",
          "1929 年荷兰家庭主妇协会委托、建筑师 J. W. 扬森设计的厨房，彰显美国和德国时间与运动研究成果，成为此后一系列“科学”厨房的先例。",
@@ -227,7 +227,7 @@ ITEMS = [
           ("creator", "L129", "它由建筑师J.W.扬森（J.W.Janzen，生卒不详）设计"),
           ("year", "L129", "1929年"),
           ("what_it_encodes", "L129", "也成为此后一系列“科学”（scientific）厨房的先例")],
-         section=FUNC, sub="kitchen"),
+         section=FUNC, sub=""),
 
     card("C4155", "bruynzeel-kitchen", "work", "Bruynzeel 厨房", "Bruynzeel kitchen", "L131",
          "皮特·兹瓦特 1936—1938 年为 Bruynzeel 公司设计的厨房，由可按个人偏好拼合的标准化组件组成；1938 年第一代进入市场，二战后版本为现代功能厨房设定标准。",
@@ -236,7 +236,7 @@ ITEMS = [
           ("creator", "L131", "以图形设计师为人所知的皮特·兹瓦特（Piet Zwart, 1885—1997）"),
           ("medium", "L131", "兹瓦特的厨房由标准化的组件组成，这些组件可以依据个人偏好拼合成可用空间"),
           ("year", "L131", "1938年，第一代厨房进入市场")],
-         section=FUNC, sub="kitchen"),
+         section=FUNC, sub=""),
 
     card("C4156", "erres-vacuum", "work", "Erres SZ3 真空吸尘器", "Erres SZ3 vacuum cleaner", "L133",
          "奥托·凡·图森布鲁克为凡·德·赫姆公司设计的流线型吸尘器，以 Erres 名称销售，形状犹如齐柏林飞艇，使荷兰家庭主妇家务更有效率。",
@@ -244,7 +244,7 @@ ITEMS = [
          [("title_original", "L133", "凡·图森布鲁克为该公司设计的SZ3真空吸尘器"),
           ("creator", "L133", "艺术家奥托·凡·图森布鲁克（Otto van Tussenbroek, 1882—1957）"),
           ("visual_features", "L133", "形状犹如齐柏林飞艇，是一种标准的流线型")],
-         section=FUNC, sub="appliance"),
+         section=FUNC, sub=""),
 
     card("C4157", "inventum-heater", "work", "Inventum 电加热器", "Inventum electric heater", "L133",
          "阿里·费尔贝克为“发现”公司设计的镀铬钢管电加热器，基于与斯坦悬臂椅相同的悬臂原则，可容纳一到三个可拆卸加热线圈；因符合现代效率观念而像技术设备而非传统家具。",
@@ -252,5 +252,5 @@ ITEMS = [
          [("title_original", "L133", "它是阿里·费尔贝克（Ari Verbeek, 1893—1970）为“发现”（Inventum）公司设计的矿物燃料的现代替代品"),
           ("medium", "L133", "它的整个结构取决于用户的偏好，可容纳一到三个可拆卸的加热线圈"),
           ("what_it_encodes", "L133", "因为符合现代的效率观念，它看起来像一个技术设备而不是传统的家具")],
-         section=FUNC, sub="appliance"),
+         section=FUNC, sub=""),
 ]

@@ -29,9 +29,10 @@ def chapter_title(n):
         return ''
     t = m.group(1).strip()
     t = re.split(r'[（(]|\s{2,}|##', t)[0].strip(' 　:：-')
+    t = re.sub(r'[\\/:*?"<>|]', '-', t)
     return t[:28]
 
-TITLES = {n: chapter_title(n) for n in range(1, 24)}
+TITLES = {n: chapter_title(n) for n in range(1, 38)}
 print('titles:', {k: v for k, v in TITLES.items() if v})
 
 # ---------- 2. 图谱数据（只读） ----------
@@ -52,7 +53,7 @@ for n in NODES:
         by_ch[c].append(n)
 
 ku_rows = []
-for n in range(1, 24):
+for n in range(1, 38):
     key = 'ch%02d' % n
     label = '第%02d章' % n + (('·' + TITLES[n]) if TITLES.get(n) else '')
     d = ku / label
@@ -73,7 +74,7 @@ for n in range(1, 24):
     ku_rows.append((label, len(items)))
 
 misc = by_ch.get('未标章节', [])
-ku_index = ['# 知识元 · 7452 条', '',
+ku_index = ['# 知识元 · 7739 条', '',
             '按 **章 → 知识元** 组织，与 `01-章节报告/` 一一对应。'
             '原始卡片、证据表、关系数据保留在 `系统源码/03-knowledge/`，此处为可浏览的索引层。', '',
             '## 按章节', '', '| 章节 | 知识元数 | 清单 |', '|---|---:|---|']
@@ -95,7 +96,7 @@ for p in all_rep:
     m = re.match(r'(?:ch|ch\d\d-re-)?(\d{2})', p.name)
     if not m:
         m = re.match(r'ch(\d{2})', p.name)
-    if m and 1 <= int(m.group(1)) <= 23:
+    if m and 1 <= int(m.group(1)) <= 37:
         chapter_files[int(m.group(1))].append(p)
 # 兜底：文件名形如 chNN-*.md
 for p in all_rep:
@@ -104,7 +105,7 @@ for p in all_rep:
         chapter_files[int(m.group(1))].append(p)
 
 cr_rows = []
-for n in range(1, 24):
+for n in range(1, 38):
     label = '第%02d章' % n + (('·' + TITLES[n]) if TITLES.get(n) else '')
     d = cr / label
     d.mkdir(exist_ok=True)
@@ -116,7 +117,7 @@ for n in range(1, 24):
             '- 章号：`ch%02d`' % n,
             '- 知识元：**%d** 条（清单见 [../../知识元/%s/知识元清单.md](../../知识元/%s/知识元清单.md)）' % (cnt, label, label),
             '- 精读与复核材料：**%d** 份（本目录）' % len(files),
-            '- 状态：%s' % ('已完成四步精读并落盘' if n <= 23 else '未精读'), '',
+            '- 状态：**已落盘**（逐字证据行可复核）', '',
             '## 本目录文件', '']
     body += ['| 文件 | 内容 |', '|---|---|'] if files else []
     kind = lambda name: ('精读报告' if 'close-reading' in name else
@@ -135,7 +136,7 @@ cr_index = ['# 01 · 章节报告（ch01—ch37）', '',
             '| 章节 | 知识元 | 报告份数 |', '|---|---:|---:|']
 for label, cnt, nf in cr_rows:
     cr_index.append('| [%s](%s/README.md) | %d | %d |' % (label, label, cnt, nf))
-cr_index += ['', '未精读章节：ch24—ch37（语料已入库，见 `系统源码/02-sources/SOURCE-MANIFEST.md`）。']
+cr_index += ['', '章节覆盖：ch01—ch37 均已落盘。']
 (cr / 'README.md').write_text('\n'.join(cr_index) + '\n', encoding='utf-8')
 
 # ---------- 5. 02-质量审计/ ----------
@@ -169,8 +170,8 @@ desc = {
 for g, c in qa_rows:
     qa_index.append('| [%s](%s/) | %d | %s |' % (g, g, c, desc[g]))
 qa_index += ['', '## 机器校验基线', '',
-             '`cd 系统源码 && PYTHONPATH=05-scripts python 05-scripts/validate.py` → 错误 3 · 警告 5，',
-             '均为已登记欠账（`beggarstaff-brothers` 历史撞名 + 书目级空证据表），详见建设报告 4.4、4.6。']
+             '`cd 系统源码 && PYTHONPATH=05-scripts python 05-scripts/validate.py` → 错误 0 · 警告 6，',
+             '警告均为书目级空证据表等预期项，详见建设报告 4.4、4.6。']
 (qa / 'README.md').write_text('\n'.join(qa_index) + '\n', encoding='utf-8')
 
 # ---------- 6. 系统源码/ 说明（目录移动由 git mv 在 shell 完成） ----------
@@ -186,7 +187,7 @@ sysd.mkdir(exist_ok=True)
 |---|---|---|
 | `01-rules/` | 15 类实体判定树、受控子类型/字段表、44 个谓词、边界与流程 | `README.md` |
 | `02-sources/` | 来源登记 `registry.yml`；37 章语料目录占位与行数清单（正文不公开） | `README.md` |
-| `03-knowledge/` | 7452 张卡片 `units/`、7453 份证据表（7447 含 14511 条证据行）、`relations.json`、`graph.json`、262 行关系表 `graph.html` | `README.md` |
+| `03-knowledge/` | 7739 张卡片 `units/`、7453 份证据表（7447 含 19629 条证据行）、`relations.json`、`graph.json`、313 行关系表 `graph.html` | `README.md` |
 | `04-processing/` | 分类账 `catalog/`、池 `pools/`、精读与核验报告 `reports/` + 历史留痕目录 | `README.md` |
 | `05-scripts/` | 240 个脚本：38 核心工具 + 194 章级批次/返工脚本（后者仅历史留痕） | `README.md` |
 | `06-ui-preview/` | 静态原型 | `README.md` |
@@ -196,8 +197,8 @@ sysd.mkdir(exist_ok=True)
 
 ```bash
 cd 系统源码
-find 03-knowledge/units -name "*.md" | wc -l                 # 7452
-grep -rh "^| evd-" 03-knowledge/evidence/ | wc -l            # 14511
+find 03-knowledge/units -name "*.md" | wc -l                 # 7739
+grep -rh "^| evd-" 03-knowledge/evidence/ | wc -l            # 19629
 PYTHONPATH=05-scripts python 05-scripts/graph.py             # 重建关系与图数据
 PYTHONPATH=05-scripts python 05-scripts/validate.py          # 全库校验
 python 05-scripts/build_site.py                              # 重建 ../docs/ 在线站点

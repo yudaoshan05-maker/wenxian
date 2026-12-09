@@ -1,8 +1,7 @@
 ---
-title: "声望的劳埃德·里斯"
+title: "劳埃德·里斯"
 name_en: "Lloyd Rees"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 31 章〈英联邦国家：加拿大、澳大利亚和新西兰〉.
   location: L400
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 31 章；字段全用受控组）（台账 C7562）
+  note: 精读小节提取知识元（1.3.18 第 31 章；字段全用受控组）（台账 C9424）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-在史密斯和朱利叶斯工作室的职员中，主要的艺术家包括在风景画方面颇具声望的劳埃德·里斯（Lloyd Rees, 1895—1988）、悉尼现代艺术运动发起人之一罗兰·瓦克林（Roland Wakelin, 1887—1971）和一位技艺娴熟的绘图师珀西·莱森（Percy Leason, 1889—1959），莱森在成为史密斯和朱利叶斯工作室的首席设计师之前曾是一名海报设计师和书籍插画师。
+1895—1988 年，风景画名家，是史密斯与朱利叶斯工作室主要艺术家之一。
 
-**English:** Lloyd Rees
+**English:** Lloyd Rees was a noted landscape painter at the studio.
 
 ## 知识主体
 
-**description**: 在史密斯和朱利叶斯工作室的职员中，主要的艺术家包括在风景画方面颇具声望的劳埃德·里斯（Lloyd Rees, 1895—1988）、悉尼现代艺术运动发起人之一罗兰·瓦克林（Roland Wakelin, 1887—1971）和一位技艺娴熟的绘图师珀西·莱森（Percy Leason, 1889—1959），莱森在成为史密斯和朱利叶斯工作室的首席设计师之前曾是一名海报设计师和书籍插画师。 [S1 L400]
+**birth_death**: 劳埃德·里斯（Lloyd Rees, 1895—1988） [S1 L400]
+
+**occupation**: 在风景画方面颇具声望 [S1 L400]
+
+**associated_institutions**: 在史密斯和朱利叶斯工作室的职员中，主要的艺术家包括 [S1 L400]
 
 ## 来源语境
 

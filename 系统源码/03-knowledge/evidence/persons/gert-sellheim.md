@@ -6,4 +6,7 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-gert-sellheim-001 | units/persons/gert-sellheim | description | margolin-world-design-history | ch31 L437 | 海报制作委托了一些著名的商业艺术家：詹姆斯·诺斯菲尔德（James Northfield）、格特·赛尔海姆（Gert Sellheim, 1901—1970）和珀西·特洛姆普（Percy Trompf, 1902—1964）。 | source_claim | book_margolin-world-design-history | — |
+| evd-gert-sellheim-001 | units/persons/gert-sellheim | birth_death | margolin-world-design-history | ch31 L437 | 格特·赛尔海姆（Gert Sellheim, 1901—1970） | source_claim | book_margolin-world-design-history | — |
+| evd-gert-sellheim-002 | units/persons/gert-sellheim | nationality | margolin-world-design-history | ch31 L437 | 赛尔海姆是一位在爱沙尼亚出生的德国人，1926年移居澳大利亚 | source_claim | book_margolin-world-design-history | — |
+| evd-gert-sellheim-003 | units/persons/gert-sellheim | contribution_scope | margolin-world-design-history | ch31 L437 | 1930年他在墨尔本创办了一家建筑与设计实践中心，并于次年开始设计海报 | source_claim | book_margolin-world-design-history | — |
+| evd-gert-sellheim-004 | units/persons/gert-sellheim | active_period | margolin-world-design-history | ch31 L437 | 在第二次世界大战期间，他被暂时拘禁，后来在悉尼定居 | source_claim | book_margolin-world-design-history | — |

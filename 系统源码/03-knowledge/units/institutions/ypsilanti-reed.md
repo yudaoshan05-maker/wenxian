@@ -1,8 +1,7 @@
 ---
-title: "年左右他为伊普西兰蒂·里德"
+title: "伊普西兰蒂·里德家具公司"
 name_en: "Ypsilanti Reed"
 type: institution
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L178
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C4975）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8113）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-他最初为自己的公司戴斯凯-沃尔默设计钢管餐桌和座椅，并且制造了有限的批次，但1928年左右他为伊普西兰蒂·里德（Ypsilanti Reed）家具公司设计了一套客厅家具，包括钢管沙发、安乐椅和餐桌，这是一家位于大急流城耐克塞斯专门生产大批量制造家具的公司。
+位于大急流城耐克塞斯、专营大批量制造家具的企业，1928 年前后请戴斯凯设计钢管客厅家具与藤沙发、桥牌桌椅等系列。
 
-**English:** Ypsilanti Reed
+**English:** Ypsilanti Reed, the Grand Rapids firm that commissioned Deskey.
 
 ## 知识主体
 
-**description**: 他最初为自己的公司戴斯凯-沃尔默设计钢管餐桌和座椅，并且制造了有限的批次，但1928年左右他为伊普西兰蒂·里德（Ypsilanti Reed）家具公司设计了一套客厅家具，包括钢管沙发、安乐椅和餐桌，这是一家位于大急流城耐克塞斯专门生产大批量制造家具的公司。 [S1 L178]
+**official_name**: 伊普西兰蒂·里德（Ypsilanti Reed）家具公司 [S1 L178]
+
+**location**: 大急流城耐克塞斯 [S1 L178]
+
+**collections**: 设计了一套客厅家具，包括钢管沙发、安乐椅和餐桌 [S1 L178]
 
 ## 来源语境
 

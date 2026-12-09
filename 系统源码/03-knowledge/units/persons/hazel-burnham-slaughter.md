@@ -1,8 +1,7 @@
 ---
-title: "尔·伯纳姆·斯劳特"
+title: "黑泽尔·伯纳姆·斯劳特"
 name_en: "Hazel Burnham Slaughter"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L241
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C5004）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8166）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,13 @@ confidence: low
 
 ## 描述
 
-黑泽尔·伯纳姆·斯劳特（Hazel Burnham Slaughter, 1888—1979）；
+美国现代纺织品与地毯设计师（1888—1979），与赖斯、左拉奇、德莱顿同属 1930 年代女性设计群体。
 
-**English:** Hazel Burnham Slaughter
+**English:** Hazel Burnham Slaughter, textile and carpet designer.
 
 ## 知识主体
 
-**description**: 黑泽尔·伯纳姆·斯劳特（Hazel Burnham Slaughter, 1888—1979）； [S1 L241]
+**birth_death**: 黑泽尔·伯纳姆·斯劳特（Hazel Burnham Slaughter, 1888—1979） [S1 L241]
 
 ## 来源语境
 

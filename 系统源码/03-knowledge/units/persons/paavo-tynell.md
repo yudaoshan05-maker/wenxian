@@ -1,8 +1,7 @@
 ---
-title: "金属匠帕沃·泰内尔"
+title: "帕沃·泰内尔"
 name_en: "Paavo Tynell"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 26 章〈斯堪的纳维亚〉.
   location: L211
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 26 章；字段全用受控组）（台账 C4588）
+  note: 精读小节提取知识元（1.3.18 第 26 章；字段全用受控组）（台账 C7565）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-它的总设计师和灵魂人物，艺术家和金属匠帕沃·泰内尔（Paavo Tynell, 1890—1973）曾在工业艺术中心学校教授金属艺术，在那里他为塔伊托·奥伊招募了设计师。
+芬兰艺术家与金属匠（1890—1973），塔伊托·奥伊的总设计与灵魂人物，在中心学校教金属艺术并为公司招揽设计师。
 
-**English:** Paavo Tynell
+**English:** Paavo Tynell, artistic director of Taito Oy.
 
 ## 知识主体
 
-**description**: 它的总设计师和灵魂人物，艺术家和金属匠帕沃·泰内尔（Paavo Tynell, 1890—1973）曾在工业艺术中心学校教授金属艺术，在那里他为塔伊托·奥伊招募了设计师。 [S1 L211]
+**occupation**: 艺术家和金属匠帕沃·泰内尔（Paavo Tynell, 1890—1973） [S1 L211]
+
+**contribution_scope**: 曾在工业艺术中心学校教授金属艺术，在那里他为塔伊托·奥伊招募了设计师 [S1 L211]
+
+**representative_works**: 泰内尔参与了很多设计工作 [S1 L211]
 
 ## 来源语境
 

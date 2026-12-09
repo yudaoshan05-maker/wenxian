@@ -1,8 +1,7 @@
 ---
-title: "部设立在美国华盛顿的泛美联盟"
+title: "泛美联盟"
 name_en: "Pan American Union"
 type: institution
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 29 章〈拉丁美洲：古巴、墨西哥和巴西〉.
   location: L20
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 29 章；字段全用受控组）（台账 C5286）
+  note: 精读小节提取知识元（1.3.18 第 29 章；字段全用受控组）（台账 C8743）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,19 @@ confidence: low
 
 ## 描述
 
-在随后定期举行的各次会议上，通过各类美洲组织和委员会的努力，这一议案得以深化，并促成了总部设立在美国华盛顿的泛美联盟（Pan American Union）的成立。
+1889 年第一届美洲国家国际会议启动促进美国与拉美双边贸易议案，后经美洲组织与委员会深化而成立的机构，总部在华盛顿。
 
-**English:** Pan American Union
+**English:** The Pan American Union grew from the 1889 International Conference of American States.
 
 ## 知识主体
 
-**description**: 在随后定期举行的各次会议上，通过各类美洲组织和委员会的努力，这一议案得以深化，并促成了总部设立在美国华盛顿的泛美联盟（Pan American Union）的成立。 [S1 L20]
+**official_name**: 泛美联盟（Pan American Union） [S1 L20]
+
+**active_period**: 1889年，在华盛顿特区举行的第一届美洲国家国际会议上 [S1 L20]
+
+**location**: 总部设立在美国华盛顿 [S1 L20]
+
+**publishing_roles**: 旨在促进美国与拉丁美洲双边贸易的议案首次启动 [S1 L20]
 
 ## 来源语境
 

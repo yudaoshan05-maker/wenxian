@@ -36,4 +36,3 @@ confidence: low
 
 ## 关系
 
-- 由…创作（created_by）：[凯尔姆斯哥特印刷厂](../institutions/kelmscott-press.md)。L272 同段所述凯尔姆斯哥特印本；正向镜像见印刷厂卡。

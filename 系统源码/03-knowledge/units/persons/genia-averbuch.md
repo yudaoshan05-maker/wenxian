@@ -2,7 +2,6 @@
 title: "吉尼亚·埃弗巴克"
 name_en: "Genia Averbuch"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 32 章〈近东及中东地区〉.
   location: L445
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 32 章；字段全用受控组）（台账 C6227）
+  note: 精读小节提取知识元（1.3.18 第 32 章；字段全用受控组）（台账 C9786）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,13 @@ confidence: low
 
 ## 描述
 
-吉尼亚·埃弗巴克（Genia Averbuch, 1909—1977），一位年轻的设计师，是这次展会圆形Café Galina的设计者之一。
+年轻设计师，展会圆形Café Galina的设计者之一。
 
-**English:** Genia Averbuch
+**English:** A young designer and co-designer of the round Café Galina.
 
 ## 知识主体
 
-**description**: 吉尼亚·埃弗巴克（Genia Averbuch, 1909—1977），一位年轻的设计师，是这次展会圆形Café Galina的设计者之一。 [S1 L445]
+**contribution_scope**: 一位年轻的设计师，是这次展会圆形Café Galina的设计者之一。 [S1 L445]
 
 ## 来源语境
 

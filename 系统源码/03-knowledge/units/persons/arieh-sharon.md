@@ -2,7 +2,6 @@
 title: "亚利耶·沙隆"
 name_en: "Arieh Sharon"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 32 章〈近东及中东地区〉.
   location: L445
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 32 章；字段全用受控组）（台账 C6226）
+  note: 精读小节提取知识元（1.3.18 第 32 章；字段全用受控组）（台账 C9785）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,15 @@ confidence: low
 
 ## 描述
 
-亚利耶·沙隆（Arieh Sharon, 1900—1984），出生于加利西亚，之前是包豪斯的学生，曾为特拉维夫市设计了多座现代风格建筑；
+出生于加利西亚的包豪斯学生，为特拉维夫设计多座现代风格建筑。
 
-**English:** Arieh Sharon
+**English:** A Bauhaus student from Galicia who designed modern buildings in Tel Aviv.
 
 ## 知识主体
 
-**description**: 亚利耶·沙隆（Arieh Sharon, 1900—1984），出生于加利西亚，之前是包豪斯的学生，曾为特拉维夫市设计了多座现代风格建筑； [S1 L445]
+**education**: 出生于加利西亚，之前是包豪斯的学生 [S1 L445]
+
+**contribution_scope**: 曾为特拉维夫市设计了多座现代风格建筑 [S1 L445]
 
 ## 来源语境
 

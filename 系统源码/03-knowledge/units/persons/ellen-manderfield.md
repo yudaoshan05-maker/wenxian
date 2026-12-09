@@ -1,8 +1,7 @@
 ---
-title: "导艾伦·曼德菲尔德"
+title: "艾伦·曼德菲尔德"
 name_en: "Ellen Manderfield"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L337
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C5040）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8247）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,15 @@ confidence: low
 
 ## 描述
 
-以及前殖民地广播公司（后称“喜万年”公司）的造型指导艾伦·曼德菲尔德（Ellen Manderfield, 1916—1999），1947年到1951年间为蒙哥马利·沃德公司设计了上百件产品。
+美国设计师（1916—1999），原殖民地广播公司（后称喜万年）造型指导，1947—1951 年间为蒙哥马利·沃德设计上百件产品。
 
-**English:** Ellen Manderfield
+**English:** Ellen Manderfield, who designed over a hundred products for Ward's.
 
 ## 知识主体
 
-**description**: 以及前殖民地广播公司（后称“喜万年”公司）的造型指导艾伦·曼德菲尔德（Ellen Manderfield, 1916—1999），1947年到1951年间为蒙哥马利·沃德公司设计了上百件产品。 [S1 L337]
+**birth_death**: 艾伦·曼德菲尔德（Ellen Manderfield, 1916—1999） [S1 L337]
+
+**contribution_scope**: 1947年到1951年间为蒙哥马利·沃德公司设计了上百件产品 [S1 L337]
 
 ## 来源语境
 

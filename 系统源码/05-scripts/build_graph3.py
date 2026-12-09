@@ -149,7 +149,7 @@ aside h3{margin:0 0 8px;font-size:16px;color:#16456e}
 <body>
 <header>
   <h1>知识图谱与关联可视化 · 世界设计史</h1>
-  <p>__NODES__ 条知识元 · __EDGES__ 条知识关系 · __TYPES__ 类实体 · __CHAPTERS__ 章（已精读）</p>
+  <p>__NODES__ 条知识元 · __EDGES__ 条知识关系 · __TYPES__ 类实体 · __CHAPTERS__ 章（已落盘）</p>
 </header>
 <div class="bar">
   <span class="crumb" id="crumb"></span>

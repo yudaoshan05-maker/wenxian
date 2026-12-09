@@ -1,8 +1,7 @@
 ---
-title: "师艾里特·门德尔松"
+title: "艾里特·门德尔松"
 name_en: "Erich Mendelsohn"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 32 章〈近东及中东地区〉.
   location: L419
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 32 章；字段全用受控组）（台账 C6200）
+  note: 精读小节提取知识元（1.3.18 第 32 章；字段全用受控组）（台账 C9771）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-新贝扎雷的执行委员会成员包括建筑师艾里特·门德尔松（Erich Mendelsohn, 1887—1953），他在德国时曾经名声大噪，代表作是为工业建筑所画的表现主义草图，以及已完成的波茨坦的爱因斯坦塔、柏林的 Schocken 百货大楼和 Universum 电影院。
+建筑师，新贝扎雷执行委员，将现代主义建筑引入巴勒斯坦。
 
-**English:** Erich Mendelsohn
+**English:** Architect and New Bezalel executive who brought modernist architecture to Palestine.
 
 ## 知识主体
 
-**description**: 新贝扎雷的执行委员会成员包括建筑师艾里特·门德尔松（Erich Mendelsohn, 1887—1953），他在德国时曾经名声大噪，代表作是为工业建筑所画的表现主义草图，以及已完成的波茨坦的爱因斯坦塔、柏林的 Schocken 百货大楼和 Universum 电影院。 [S1 L419]
+**birth_death**: 艾里特·门德尔松（Erich Mendelsohn, 1887—1953） [S1 L419]
+
+**representative_works**: 他在德国时曾经名声大噪，代表作是为工业建筑所画的表现主义草图，以及已完成的波茨坦的爱因斯坦塔、柏林的 Schocken 百货大楼和 Universum 电影院。 [S1 L419]
+
+**contribution_scope**: 在巴勒斯坦期间（1935—1941），门德尔松作为一名现代风格的建筑师将现代风格引入这里，与之前的地方长官罗纳德·斯托尔斯爵士（Sir Roland Storrs）的浪漫的传统主义背道而驰。 [S1 L419]
 
 ## 来源语境
 

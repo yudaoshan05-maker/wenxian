@@ -1,8 +1,7 @@
 ---
-title: "计师爱德华·沃姆利"
+title: "爱德华·沃姆利"
 name_en: "Edward Wormley"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L176
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C4974）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8110）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-在印第安纳，邓巴公司（Dunbar Company）雇佣了曾为芝加哥的马歇尔·菲尔德百货公司设计传统家具的设计师爱德华·沃姆利（Edward Wormley, 1907—1995），从1931年开始同时销售传统和现代风格的两种家具。
+美国家具设计师（1907—1995），原为芝加哥马歇尔·菲尔德百货公司设计传统家具，1931 年起为邓巴公司设计，很快以新款家具替换古董样式，推动该公司转向现代生产。
 
-**English:** Edward Wormley
+**English:** Edward Wormley, who moved Dunbar from antiques to modern.
 
 ## 知识主体
 
-**description**: 在印第安纳，邓巴公司（Dunbar Company）雇佣了曾为芝加哥的马歇尔·菲尔德百货公司设计传统家具的设计师爱德华·沃姆利（Edward Wormley, 1907—1995），从1931年开始同时销售传统和现代风格的两种家具。 [S1 L176]
+**birth_death**: 设计师爱德华·沃姆利（Edward Wormley, 1907—1995） [S1 L176]
+
+**associated_institutions**: 曾为芝加哥的马歇尔·菲尔德百货公司设计传统家具的设计师 [S1 L176]
+
+**contribution_scope**: 虽然沃姆利开始设计古董家具，但他很快就用新款家具填满了每个房间 [S1 L176]
 
 ## 来源语境
 

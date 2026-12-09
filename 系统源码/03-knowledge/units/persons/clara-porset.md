@@ -1,8 +1,7 @@
 ---
-title: "名叫克拉拉·波塞特"
+title: "克拉拉·波塞特"
 name_en: "Clara Porset"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 29 章〈拉丁美洲：古巴、墨西哥和巴西〉.
   location: L78
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 29 章；字段全用受控组）（台账 C5314）
+  note: 精读小节提取知识元（1.3.18 第 29 章；字段全用受控组）（台账 C8763）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,21 @@ confidence: low
 
 ## 描述
 
-当时，有一位在家具和室内设计中大力推崇现代主义的设计师，名叫克拉拉·波塞特（Clara Porset, 1895—1981），作为一名古巴女性，她的教育经历是非典型的。
+古巴女性设计师，学时先在美国后赴巴黎与拉宾合作，1933 年赴黑山追随阿尔伯斯学习功能主义，回国后关注女性设计教育。
 
-**English:** Clara Porset
+**English:** Clara Porset promoted modernism in Cuban furniture and interior design.
 
 ## 知识主体
 
-**description**: 当时，有一位在家具和室内设计中大力推崇现代主义的设计师，名叫克拉拉·波塞特（Clara Porset, 1895—1981），作为一名古巴女性，她的教育经历是非典型的。 [S1 L78]
+**birth_death**: 克拉拉·波塞特（Clara Porset, 1895—1981） [S1 L78]
+
+**education**: 波塞特曾在一所纽约的私立中学里学习，随后进入哥伦比亚大学深造 [S1 L78]
+
+**associated_institutions**: 在那里与家具设计师和装饰家亨利·拉宾（Henri Rapin, 1873—1939）合作了不少项目 [S1 L78]
+
+**active_period**: 并于1933年，前往美国追随约瑟夫·阿尔伯斯（Joseph Albers） [S1 L80]
+
+**contribution_scope**: 不仅依旧继续着自己的设计实践，而且开始关注年轻女性的设计教育 [S1 L80]
 
 ## 来源语境
 

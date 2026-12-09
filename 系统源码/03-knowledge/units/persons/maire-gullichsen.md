@@ -1,8 +1,7 @@
 ---
-title: "族的梅尔·古利齐森"
+title: "梅尔·古利齐森"
 name_en: "Maire Gullichsen"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 26 章〈斯堪的纳维亚〉.
   location: L255
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 26 章；字段全用受控组）（台账 C4611）
+  note: 精读小节提取知识元（1.3.18 第 26 章；字段全用受控组）（台账 C7585）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,15 @@ confidence: low
 
 ## 描述
 
-为了促进这一进程，奥托夫妇与享有大量木料收益的奥尔斯特罗姆（Ahlström）家族的梅尔·古利齐森（Maire Gullichsen, 1907—1990）、卡尔胡拉-伊塔拉玻璃厂以及艺术史学家尼尔斯-古斯塔夫·哈赫勒（Nils-Gustav Hahl, 1904—1941）一起成立阿尔泰克公司，其目的是销售奥托家具，玻璃和纺织品。
+奥尔斯特罗姆家族成员（1907—1990），以木料收益支持阿尔托，为阿尔泰克公司创始股东之一。
 
-**English:** Maire Gullichsen
+**English:** Maire Gullichsen of the Ahlström family, co-founder of Artek.
 
 ## 知识主体
 
-**description**: 为了促进这一进程，奥托夫妇与享有大量木料收益的奥尔斯特罗姆（Ahlström）家族的梅尔·古利齐森（Maire Gullichsen, 1907—1990）、卡尔胡拉-伊塔拉玻璃厂以及艺术史学家尼尔斯-古斯塔夫·哈赫勒（Nils-Gustav Hahl, 1904—1941）一起成立阿尔泰克公司，其目的是销售奥托家具，玻璃和纺织品。 [S1 L255]
+**occupation**: 梅尔·古利齐森（Maire Gullichsen, 1907—1990） [S1 L255]
+
+**contribution_scope**: 一起成立阿尔泰克公司 [S1 L255]
 
 ## 来源语境
 

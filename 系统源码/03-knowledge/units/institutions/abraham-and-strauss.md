@@ -1,8 +1,7 @@
 ---
-title: "约百货公司亚伯拉罕和斯特劳斯"
+title: "亚伯拉罕和斯特劳斯"
 name_en: "Abraham and Strauss"
 type: institution
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L119
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C4952）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8063）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,15 @@ confidence: low
 
 ## 描述
 
-参观这次展会后，罗德开始设计家具，并通过纽约百货公司亚伯拉罕和斯特劳斯（Abraham and Strauss）销售他早期的作品。
+纽约百货公司，销售罗德早期家具作品，是百货渠道把现代家具带入市场的环节。
 
-**English:** Abraham and Strauss
+**English:** Abraham and Strauss, the Brooklyn store that sold Rohde's early furniture.
 
 ## 知识主体
 
-**description**: 参观这次展会后，罗德开始设计家具，并通过纽约百货公司亚伯拉罕和斯特劳斯（Abraham and Strauss）销售他早期的作品。 [S1 L119]
+**official_name**: 亚伯拉罕和斯特劳斯（Abraham and Strauss） [S1 L119]
+
+**collections**: 销售他早期的作品 [S1 L119]
 
 ## 来源语境
 

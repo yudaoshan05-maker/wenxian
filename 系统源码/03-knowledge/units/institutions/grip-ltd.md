@@ -1,8 +1,7 @@
 ---
-title: "些艺术家都是为格瑞普有限公司"
+title: "格瑞普有限公司"
 name_en: "Grip Ltd"
 type: institution
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 31 章〈英联邦国家：加拿大、澳大利亚和新西兰〉.
   location: L188
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 31 章；字段全用受控组）（台账 C5975）
+  note: 精读小节提取知识元（1.3.18 第 31 章；字段全用受控组）（台账 C9271）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,19 @@ confidence: low
 
 ## 描述
 
-一开始，这些艺术家都是为格瑞普有限公司（Grip Ltd）工作的商业艺术家，这是一家位于多伦多的公司，也是一个商业艺术工作室（见第14章）。
+多伦多商业艺术工作室，七人画派多名成员供职，艺术总监罗伯森认为艺术家能胜任商业工作。
 
-**English:** Grip Ltd
+**English:** Grip Ltd was a Toronto commercial art studio.
 
 ## 知识主体
 
-**description**: 一开始，这些艺术家都是为格瑞普有限公司（Grip Ltd）工作的商业艺术家，这是一家位于多伦多的公司，也是一个商业艺术工作室（见第14章）。 [S1 L188]
+**official_name**: 格瑞普有限公司（Grip Ltd） [S1 L188]
+
+**location**: 这是一家位于多伦多的公司，也是一个商业艺术工作室 [S1 L188]
+
+**publishing_roles**: 公司里的工作人员许多都是画家，这是由于艺术总监A.H.罗伯森（A.H.Robson，生卒不详）认为艺术家能胜任商业工作 [S1 L188]
+
+**context**: 当时大部分的工作都涉及绘画，无论是插画、字体设计还是雕刻工艺 [S1 L188]
 
 ## 来源语境
 

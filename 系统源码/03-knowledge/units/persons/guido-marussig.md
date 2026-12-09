@@ -1,8 +1,7 @@
 ---
-title: "画家吉度·玛乌斯基"
+title: "吉度·玛乌斯基"
 name_en: "Guido Marussig"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 27 章〈意大利、德国、苏联和葡萄牙〉.
   location: L370
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C4835）
+  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C7810）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,15 @@ confidence: low
 
 ## 描述
 
-他们两位曾在“书籍学院”跟随艺术家和插画家吉度·玛乌斯基（Guido Marussig, 1885—1971）学习，他将他的课程从传统的书籍装饰改为一种结构式的书籍设计方法。
+艺术家与插画家（1885—1971），在书籍学院任教，把课程从传统书籍装饰改为结构式的书籍设计方法。
 
-**English:** Guido Marussig
+**English:** Guido Marussig, who taught structural book design at the School of the Book.
 
 ## 知识主体
 
-**description**: 他们两位曾在“书籍学院”跟随艺术家和插画家吉度·玛乌斯基（Guido Marussig, 1885—1971）学习，他将他的课程从传统的书籍装饰改为一种结构式的书籍设计方法。 [S1 L370]
+**birth_death**: 吉度·玛乌斯基（Guido Marussig, 1885—1971） [S1 L370]
+
+**contribution_scope**: 他将他的课程从传统的书籍装饰改为一种结构式的书籍设计方法 [S1 L370]
 
 ## 来源语境
 

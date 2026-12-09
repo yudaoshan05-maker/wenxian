@@ -1,8 +1,7 @@
 ---
-title: "特·玛丽亚·科斯汀"
+title: "沃尔特·玛丽亚·科斯汀"
 name_en: "Walter Maria Kersting"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 27 章〈意大利、德国、苏联和葡萄牙〉.
   location: L485
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C4868）
+  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C7852）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,15 @@ confidence: low
 
 ## 描述
 
-费迪南·保时捷在接受希特勒邀请，制造国民车之前，就开始开发设计小型交通工具，德意志联盟的活跃分子沃尔特·玛丽亚·科斯汀（Walter Maria Kersting, 1889—1970）也是如此，1928年就开始设计便宜的大众收音机的原型。
+德意志制造联盟活跃分子（1889—1970），1928 年起设计廉价大众收音机原型，成为国民收音机的前身。
 
-**English:** Walter Maria Kersting
+**English:** Walter Maria Kersting, designer of the cheap radio prototype.
 
 ## 知识主体
 
-**description**: 费迪南·保时捷在接受希特勒邀请，制造国民车之前，就开始开发设计小型交通工具，德意志联盟的活跃分子沃尔特·玛丽亚·科斯汀（Walter Maria Kersting, 1889—1970）也是如此，1928年就开始设计便宜的大众收音机的原型。 [S1 L485]
+**birth_death**: 沃尔特·玛丽亚·科斯汀（Walter Maria Kersting, 1889—1970） [S1 L485]
+
+**contribution_scope**: 1928年就开始设计便宜的大众收音机的原型 [S1 L485]
 
 ## 来源语境
 

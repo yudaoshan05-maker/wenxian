@@ -55,4 +55,3 @@ confidence: medium
 - 创作（creator_of）：[印花棉布「埃文洛德」](../works/morris-evenlode.md)。L82「他所设计出来的最丰富的图案之一是设计于1883年的埃文洛德（Evenlode）印花棉布」。
 - 设计（designer_of）：[亚瑟王与圣杯挂毯组](../works/holy-grail-tapestry.md)。L84「他设计过一套六件的挂毯」。
 - 著述（author_of）：[《乌有乡消息》](../publications/news-from-nowhere.md)。L108「在他出版于1893年的乌托邦小说《乌有乡消息》（News from Nowhere）中」。
-- 创立（founder_of）：[凯尔姆斯哥特印刷厂](../institutions/kelmscott-press.md)。L260「使莫里斯决心成立自己的印刷企业凯尔姆斯哥特印刷厂」。

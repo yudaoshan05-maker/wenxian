@@ -1,16 +1,15 @@
 ---
-title: "马尔切洛·达多维奇"
+title: "马塞洛·杜多维奇"
 name_en: "Marcello Dudovich"
 type: person
-sub_type: artist
 sources:
-- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 I 卷）第 17 章〈欧美现代设计〉.
-  location: L426
+- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 27 章〈意大利、德国、苏联和葡萄牙〉.
+  location: L262
   doc_id: margolin-world-design-history
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 17 章；字段全用受控组）（台账 C2810）
+  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C7737）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,21 +17,23 @@ confidence: low
 
 ## 描述
 
-意大利海报艺术家，1890 年代为里科尔迪公司作画，其后数年间最为突出；受导师霍申斯坦及彭菲尔德、穆夏与学院派资产阶级现实主义画家影响，主要观众是新兴中产阶层，他们从海报意象学习穿着与举止；为 Mele 百货的官方设计师。
+意大利海报艺术家，1932 年为菲亚特 508 设计的海报把汽车与时髦女郎并置，称其造型具有「女性的优雅」。
 
-**English:** Italian poster artist, the most prominent of Ricordi's men after the 1890s, shaped by Hohenstein, Penfield, Mucha and academic realism; his audience was the new middle class learning dress and manners from his images, and he was Mele's official designer.
+**English:** Marcello Dudovich, poster artist of the Fiat 508 campaign.
 
 ## 知识主体
 
-**contribution_scope**: 为Riccordi公司工作的艺术家之中，马尔切洛·达多维奇（Marcello Dudovich）在之后几年中是最突出的 [S1 L426]
+**occupation**: 马塞洛·杜多维奇（Marcello Dudovich）1932年设计的海报突出了这款汽车的优雅 [S1 L262]
 
-**representative_works**: 达多维奇海报的主要观众是新兴的意大利中产阶级。他们从海报的意象中了解如何穿着和行动 [S1 L433]
+**contribution_scope**: 他将这款车与衣着时髦的女郎摆在一起 [S1 L262]
+
+**representative_works**: 将它的造型描绘为具有“女性的优雅” [S1 L262]
 
 ## 来源语境
 
-**已核范围**：L426 引文逐字比对 ch17/original.md，同一行内片段互不重叠。
+**已核范围**：L262 引文逐字比对 ch27/original.md，同一行内片段互不重叠。
 
-**范围限制**：未给生卒年。
+**范围限制**：本章未给更多信息；不据此外推、不补缺字、不跨断行拼接。
 
 ## 关系
 

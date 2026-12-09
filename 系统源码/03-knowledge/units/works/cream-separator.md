@@ -1,16 +1,16 @@
 ---
-title: "奶油分离机"
-name_en: "Cream separator"
+title: "奶油分离器"
+name_en: "cream separator"
 type: work
 sub_type: machine
 sources:
-- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 I 卷）第 14 章〈加拿大、澳大利亚和新西兰〉.
-  location: L281
+- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
+  location: L305
   doc_id: margolin-world-design-history
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 14 章；字段全用受控组）（台账 C2186）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8215）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,21 +18,23 @@ confidence: low
 
 ## 描述
 
-机械化奶制品工厂的主要设备，用以把牛奶与奶油分离；奶业技术多在海外发明后传入新西兰，最著名者为瑞典工程师德·拉瓦尔在 90 年代早期创造的离心式分离机，至一战后才广泛上市。
+罗维为万国收割机公司再设计的分离器，原设计暴露部件众多、既危险又不卫生，改以机架上的外壳整体包覆。
 
-**English:** The key machine of the mechanised dairy factory, separating cream from milk; the technology came from abroad, most famously de Laval's centrifugal separator of the early 1890s, widely marketed only after the First World War.
+**English:** Loewy's cream separator, cased for safety and hygiene.
 
 ## 知识主体
 
-**title_original**: 工厂的一个主要功能是用奶油分离机将牛奶和奶油分离开来 [S1 L285]
+**title_original**: 重新设计的万国收割机公司的奶油分离器 [S1 L305]
 
-**context**: 奶油分离机中最为著名的一种是由瑞典发明家和工程师古斯塔夫·德·拉瓦尔（Gustaf de Laval, 1845—1913年）发明的 [S1 L285]
+**visual_features**: 他在机架上设计了一个漂亮的外壳 [S1 L305]
+
+**what_it_encodes**: 最初包含很多暴露部件，既危险又不卫生 [S1 L305]
 
 ## 来源语境
 
-**已核范围**：L281 引文逐字比对 ch14/original.md，同一行内片段互不重叠。
+**已核范围**：L305 引文逐字比对 ch28/original.md，同一行内片段互不重叠。
 
-**范围限制**：未给机型与处理量。
+**范围限制**：本章未给更多信息；不据此外推、不补缺字、不跨断行拼接。
 
 ## 关系
 

@@ -39,4 +39,4 @@ confidence: medium
 ## 关系
 
 - 著述（author_of）：[《莎乐美》](../publications/salome-wilde.md)。L170「奥斯卡·王尔德（Oscar Wilde）的剧作《莎乐美》（Salome）」。
-- 著述（author_of）：[《雷丁监狱之歌》](../publications/ballad-of-reading-gaol.md)。L166「他写了一首很有影响力的诗《雷丁监狱之歌》（The Ballad of Reading Gaol）」。
+- 著述（author_of）：[《雷丁监狱之歌》](../publications/ballad-of-reading-gaol-ch18.md)。L166「他写了一首很有影响力的诗《雷丁监狱之歌》（The Ballad of Reading Gaol）」。

@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-08T10:31:45",
-  "total": 262,
+  "generated": "2026-12-09T20:15:55",
+  "total": 313,
   "supported": 3,
-  "pending": 259,
-  "missing_mirror": 11,
+  "pending": 310,
+  "missing_mirror": 69,
   "dangling": 0,
   "edges": [
     {
@@ -44,6 +44,18 @@
       ],
       "note": "王座扶手眼镜蛇神两翼尾端有椭圆框，内刻象形文字，本章给出其含义\"上下埃及之王\"——本卡是埃及侧原理，此件是它在器物上的一个实例。",
       "status": "supported"
+    },
+    {
+      "subject": "units/buildings/cranbrook-campus",
+      "predicate": "designed_by",
+      "label": "由…设计",
+      "object": "units/persons/eliel-saarinen",
+      "mirrors": 0,
+      "written": [
+        "designed_by"
+      ],
+      "note": "L627 载该组建筑由沙里宁设计。",
+      "status": "pending"
     },
     {
       "subject": "units/buildings/crystal-palace",
@@ -139,7 +151,7 @@
       "subject": "units/buildings/red-house",
       "predicate": "commissioned_by",
       "label": "由…委托",
-      "object": "units/persons/william-morris",
+      "object": "units/persons/william-morris-ch10",
       "mirrors": 1,
       "written": [
         "commissioned_by",
@@ -178,7 +190,7 @@
       "subject": "units/buildings/white-house",
       "predicate": "designed_by",
       "label": "由…设计",
-      "object": "units/persons/e-w-godwin",
+      "object": "units/persons/e-w-godwin-ch10",
       "mirrors": 1,
       "written": [
         "designed_by",
@@ -594,7 +606,7 @@
       "subject": "units/institutions/arts-and-crafts-exhibition-society",
       "predicate": "led_by",
       "label": "由…领导",
-      "object": "units/persons/walter-crane",
+      "object": "units/persons/walter-crane-ch10",
       "mirrors": 0,
       "written": [
         "leader_of"
@@ -629,6 +641,30 @@
       "status": "pending"
     },
     {
+      "subject": "units/institutions/chicago-school-of-design",
+      "predicate": "led_by",
+      "label": "由…领导",
+      "object": "units/persons/laszlo-moholy-nagy",
+      "mirrors": 0,
+      "written": [
+        "led_by"
+      ],
+      "note": "L633 载该校由莫霍利-纳吉负责。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/institutions/chicago-workshop",
+      "predicate": "founded_by",
+      "label": "由…创立",
+      "object": "units/persons/marianne-willisch",
+      "mirrors": 0,
+      "written": [
+        "founder_of"
+      ],
+      "note": "L635 载其参与组建该工作坊。",
+      "status": "pending"
+    },
+    {
       "subject": "units/institutions/cranach-workshop",
       "predicate": "founded_by",
       "label": "由…创立",
@@ -639,6 +675,30 @@
         "founder_of"
       ],
       "note": "L210「克拉纳赫在维滕堡成立了一家工坊，两个儿子和十多个助手一起帮助他完成各式各样的委托任务」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/institutions/cranbrook-academy",
+      "predicate": "founded_by",
+      "label": "由…创立",
+      "object": "units/persons/george-booth",
+      "mirrors": 0,
+      "written": [
+        "founder_of"
+      ],
+      "note": "L625 载其出资供地促成该校。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/institutions/design-laboratory",
+      "predicate": "led_by",
+      "label": "由…领导",
+      "object": "units/persons/gilbert-rohde",
+      "mirrors": 0,
+      "written": [
+        "led_by"
+      ],
+      "note": "L649 载该校校长为罗德。",
       "status": "pending"
     },
     {
@@ -745,16 +805,15 @@
       "status": "pending"
     },
     {
-      "subject": "units/institutions/kelmscott-press",
-      "predicate": "founded_by",
-      "label": "由…创立",
-      "object": "units/persons/william-morris",
-      "mirrors": 1,
+      "subject": "units/institutions/kiesler-columbia-lab",
+      "predicate": "led_by",
+      "label": "由…领导",
+      "object": "units/persons/frederick-kiesler",
+      "mirrors": 0,
       "written": [
-        "founded_by",
-        "founder_of"
+        "led_by"
       ],
-      "note": "L260「使莫里斯决心成立自己的印刷企业」；正向镜像见莫里斯卡。",
+      "note": "L617 载该实验室由基斯勒领导。",
       "status": "pending"
     },
     {
@@ -762,12 +821,11 @@
       "predicate": "led_by",
       "label": "由…领导",
       "object": "units/persons/alfred-krupp",
-      "mirrors": 1,
+      "mirrors": 0,
       "written": [
-        "led_by",
         "leader_of"
       ],
-      "note": "L123「他的儿子阿尔弗雷德继续着公司的钢铁生意」。",
+      "note": "L123「1843年在维也纳附近开设了一家工厂以生产桌上使用的钢制餐具」；正向镜像见克虏伯公司卡。",
       "status": "pending"
     },
     {
@@ -800,7 +858,7 @@
       "subject": "units/institutions/morris-co",
       "predicate": "founded_by",
       "label": "由…创立",
-      "object": "units/persons/william-morris",
+      "object": "units/persons/william-morris-ch10",
       "mirrors": 1,
       "written": [
         "founded_by",
@@ -813,7 +871,7 @@
       "subject": "units/institutions/morris-marshall-faulkner",
       "predicate": "founded_by",
       "label": "由…创立",
-      "object": "units/persons/william-morris",
+      "object": "units/persons/william-morris-ch10",
       "mirrors": 1,
       "written": [
         "founded_by",
@@ -878,7 +936,7 @@
       "subject": "units/institutions/royal-college-of-art",
       "predicate": "led_by",
       "label": "由…领导",
-      "object": "units/persons/walter-crane",
+      "object": "units/persons/walter-crane-ch10",
       "mirrors": 1,
       "written": [
         "led_by",
@@ -957,12 +1015,23 @@
       "predicate": "founded_by",
       "label": "由…创立",
       "object": "units/persons/emil-skoda",
-      "mirrors": 1,
+      "mirrors": 0,
       "written": [
-        "founded_by",
         "founder_of"
       ],
-      "note": "L197「到1899年，他已经积累起一系列机器厂、锻造厂和模具店，并将它们合并为斯柯达厂（Škoda Works）」。",
+      "note": "L197「他将一个自己工作了三年的小机器厂转变为一个主要的军备生产企业」；正向镜像见厂卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/institutions/south-side-community-art-center",
+      "predicate": "founded_by",
+      "label": "由…创立",
+      "object": "units/persons/margaret-burroughs",
+      "mirrors": 0,
+      "written": [
+        "founder_of"
+      ],
+      "note": "L651 载其为该中心主要创立者。",
       "status": "pending"
     },
     {
@@ -1005,6 +1074,18 @@
       "status": "pending"
     },
     {
+      "subject": "units/persons/alexander-kostellow",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/pratt-institute",
+      "mirrors": 0,
+      "written": [
+        "employed_by"
+      ],
+      "note": "L615 载其与妻子随多纳转入普拉特任教。",
+      "status": "pending"
+    },
+    {
       "subject": "units/persons/ambrose-heal",
       "predicate": "employed_by",
       "label": "受雇于",
@@ -1014,6 +1095,18 @@
         "employer_of"
       ],
       "note": "L218「他进入了……家具商行」；正向镜像见希尔卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/anni-albers",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/black-mountain-college",
+      "mirrors": 0,
+      "written": [
+        "employed_by"
+      ],
+      "note": "L645 载其在该校主持编织车间。",
       "status": "pending"
     },
     {
@@ -1027,6 +1120,42 @@
         "influenced"
       ],
       "note": "L114「拉斯金比莫里斯对马克穆多有着更大的影响」；正向镜像见拉斯金卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/augusta-savage",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/harlem-community-art-center",
+      "mirrors": 0,
+      "written": [
+        "employed_by"
+      ],
+      "note": "L651 载其为中心主管。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/carl-milles",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/cranbrook-academy",
+      "mirrors": 0,
+      "written": [
+        "employed_by"
+      ],
+      "note": "L627 载其领导该校雕塑车间。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/charles-t-coiner",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/ayer-and-son",
+      "mirrors": 0,
+      "written": [
+        "employed_by"
+      ],
+      "note": "L743 载其在艾耶父子由版式设计师升至副总裁。",
       "status": "pending"
     },
     {
@@ -1082,7 +1211,7 @@
       "status": "pending"
     },
     {
-      "subject": "units/persons/edward-johnston",
+      "subject": "units/persons/edward-johnston-ch17",
       "predicate": "employed_by",
       "label": "受雇于",
       "object": "units/institutions/central-school-of-arts-and-crafts",
@@ -1091,6 +1220,30 @@
         "employer_of"
       ],
       "note": "L319「他后来负责……字母班」；正向镜像见约翰斯顿卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/egbert-jacobson",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/container-corporation",
+      "mirrors": 0,
+      "written": [
+        "employed_by"
+      ],
+      "note": "L745 载其任该公司设计总监。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/eliel-saarinen",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/cranbrook-academy",
+      "mirrors": 0,
+      "written": [
+        "employed_by"
+      ],
+      "note": "L625 载其出任该校首任院长。",
       "status": "pending"
     },
     {
@@ -1133,6 +1286,54 @@
       "status": "pending"
     },
     {
+      "subject": "units/persons/george-fred-keck",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/chicago-school-of-design",
+      "mirrors": 0,
+      "written": [
+        "employed_by"
+      ],
+      "note": "L635 载其为该校美国教师并主持建筑系。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/george-sharp",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/panama-line",
+      "mirrors": 0,
+      "written": [
+        "employed_by"
+      ],
+      "note": "L607 载其为巴拿马航线三艘新船的设计者。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/gwen-bennett",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/harlem-community-art-center",
+      "mirrors": 0,
+      "written": [
+        "employed_by"
+      ],
+      "note": "L651 载其接任中心主管。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/gyorgy-kepes",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/chicago-school-of-design",
+      "mirrors": 0,
+      "written": [
+        "employed_by"
+      ],
+      "note": "L635 载其在该校任教并主持车间。",
+      "status": "pending"
+    },
+    {
       "subject": "units/persons/hans-holbein",
       "predicate": "employed_by",
       "label": "受雇于",
@@ -1150,12 +1351,35 @@
       "predicate": "employed_by",
       "label": "受雇于",
       "object": "units/institutions/nesseldorfer-wagenbau",
-      "mirrors": 1,
+      "mirrors": 0,
       "written": [
-        "employer_of",
-        "employed_by"
+        "employer_of"
       ],
       "note": "L205「曾为“总裁”工作的几位设计师」；正向镜像见路德维卡卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/hilda-reiss",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/design-laboratory",
+      "mirrors": 0,
+      "written": [
+        "employed_by"
+      ],
+      "note": "L649 载其在该校任教。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/jc-leyendecker",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/calkins-holden",
+      "mirrors": 0,
+      "written": [
+        "employed_by"
+      ],
+      "note": "L731 载其为该公司聘请的插画师。",
       "status": "pending"
     },
     {
@@ -1211,6 +1435,42 @@
       "status": "pending"
     },
     {
+      "subject": "units/persons/leila-ulrich",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/design-laboratory",
+      "mirrors": 0,
+      "written": [
+        "employed_by"
+      ],
+      "note": "L649 载其在该校任教。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/loja-saarinen",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/cranbrook-academy",
+      "mirrors": 0,
+      "written": [
+        "employed_by"
+      ],
+      "note": "L627 载其领导该校编织车间。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/louise-e-jefferson",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/harlem-community-art-center",
+      "mirrors": 0,
+      "written": [
+        "employed_by"
+      ],
+      "note": "L651 载其在该中心授课。",
+      "status": "pending"
+    },
+    {
       "subject": "units/persons/ludwig-lobmeyr",
       "predicate": "employed_by",
       "label": "受雇于",
@@ -1221,6 +1481,42 @@
         "employed_by"
       ],
       "note": "L174「继续为公司设计玻璃器」；正向镜像见路德维格卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/maija-grotell",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/cranbrook-academy",
+      "mirrors": 0,
+      "written": [
+        "employed_by"
+      ],
+      "note": "L627 载其在讲授陶瓷。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/marianne-strengell",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/cranbrook-academy",
+      "mirrors": 0,
+      "written": [
+        "employed_by"
+      ],
+      "note": "L627 载其在该校任编织导师。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/marli-ehrmann",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/chicago-school-of-design",
+      "mirrors": 0,
+      "written": [
+        "employed_by"
+      ],
+      "note": "L633 载其在该校负责纺织品专业。",
       "status": "pending"
     },
     {
@@ -1250,6 +1546,30 @@
       "status": "pending"
     },
     {
+      "subject": "units/persons/octavia-clark",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/harlem-community-art-center",
+      "mirrors": 0,
+      "written": [
+        "employed_by"
+      ],
+      "note": "L651 载其在该中心授课。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/otis-shepard",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/foster-and-kleiser",
+      "mirrors": 0,
+      "written": [
+        "employed_by"
+      ],
+      "note": "L766 载其在该公司任美术总监。",
+      "status": "pending"
+    },
+    {
       "subject": "units/persons/philip-webb",
       "predicate": "member_of",
       "label": "成员属于",
@@ -1260,6 +1580,18 @@
         "member_of"
       ],
       "note": "L47「“莫里斯－马歇尔－福克纳公司”的其他成员……还包括爱德华·伯恩－琼斯和菲利普·韦伯」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/rene-clarke",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/calkins-holden",
+      "mirrors": 0,
+      "written": [
+        "employed_by"
+      ],
+      "note": "L733 载其在该公司由插画师升任设计总监。",
       "status": "pending"
     },
     {
@@ -1276,6 +1608,18 @@
       "status": "pending"
     },
     {
+      "subject": "units/persons/rowena-reed",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/pratt-institute",
+      "mirrors": 0,
+      "written": [
+        "employed_by"
+      ],
+      "note": "L615 载其在普拉特任教多年。",
+      "status": "pending"
+    },
+    {
       "subject": "units/persons/rudolf-eitelberger",
       "predicate": "employed_by",
       "label": "受雇于",
@@ -1286,6 +1630,30 @@
         "employed_by"
       ],
       "note": "L170「他成为博物馆的最初负责人」；正向镜像见埃特尔伯格卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/sakhnoffsky",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/white-motor",
+      "mirrors": 0,
+      "written": [
+        "employed_by"
+      ],
+      "note": "L605 载怀特汽车公司 1937 年左右雇其绘制流线型卡车效果图。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/sarah-west",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/harlem-community-art-center",
+      "mirrors": 0,
+      "written": [
+        "employed_by"
+      ],
+      "note": "L651 载其在该中心授课。",
       "status": "pending"
     },
     {
@@ -1315,7 +1683,7 @@
       "status": "pending"
     },
     {
-      "subject": "units/persons/toulouse-lautrec",
+      "subject": "units/persons/toulouse-lautrec-ch11",
       "predicate": "influenced_by",
       "label": "受…影响",
       "object": "units/persons/jules-cheret",
@@ -1325,6 +1693,30 @@
         "influenced_by"
       ],
       "note": "L86「谢雷特在其职业生涯中大约画出了接近1,000幅海报」；正向镜像见劳特累克卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/walter-baermann",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/design-research-school",
+      "mirrors": 0,
+      "written": [
+        "employed_by"
+      ],
+      "note": "L619 载其后来成为该学院院长。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/walter-paepcke",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/container-corporation",
+      "mirrors": 0,
+      "written": [
+        "employed_by"
+      ],
+      "note": "L745 载其为该公司创始人与主要负责人。",
       "status": "pending"
     },
     {
@@ -1341,7 +1733,19 @@
       "status": "pending"
     },
     {
-      "subject": "units/persons/william-morris",
+      "subject": "units/persons/william-mcbride",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/south-side-community-art-center",
+      "mirrors": 0,
+      "written": [
+        "employed_by"
+      ],
+      "note": "L651 载其在该中心任教。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/william-morris-ch10",
       "predicate": "influenced_by",
       "label": "受…影响",
       "object": "units/persons/john-ruskin",
@@ -1351,6 +1755,18 @@
         "influenced_by"
       ],
       "note": "L41「两人都受拉斐尔前派画家以及卡莱尔（Carlyle）和拉斯金二人著作的影响」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/persons/william-priestley",
+      "predicate": "employed_by",
+      "label": "受雇于",
+      "object": "units/institutions/design-laboratory",
+      "mirrors": 0,
+      "written": [
+        "employed_by"
+      ],
+      "note": "L649 载其在校短期任教。",
       "status": "pending"
     },
     {
@@ -1601,14 +2017,13 @@
       "status": "pending"
     },
     {
-      "subject": "units/publications/ballad-of-reading-gaol",
+      "subject": "units/publications/ballad-of-reading-gaol-ch18",
       "predicate": "authored_by",
       "label": "由…著述",
       "object": "units/persons/oscar-wilde",
-      "mirrors": 1,
+      "mirrors": 0,
       "written": [
-        "author_of",
-        "authored_by"
+        "author_of"
       ],
       "note": "L166「他写了一首很有影响力的诗《雷丁监狱之歌》（The Ballad of Reading Gaol）」。",
       "status": "pending"
@@ -1676,6 +2091,18 @@
         "authored_by"
       ],
       "note": "L476「他在1786年出版的里程碑式作品《商业与政治图解》」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/contemporary-art-in-shop-display",
+      "predicate": "authored_by",
+      "label": "由…著述",
+      "object": "units/persons/frederick-kiesler",
+      "mirrors": 0,
+      "written": [
+        "authored_by"
+      ],
+      "note": "L617 载该书为基斯勒所出。",
       "status": "pending"
     },
     {
@@ -1928,7 +2355,7 @@
       "subject": "units/publications/news-from-nowhere",
       "predicate": "authored_by",
       "label": "由…著述",
-      "object": "units/persons/william-morris",
+      "object": "units/persons/william-morris-ch10",
       "mirrors": 1,
       "written": [
         "author_of",
@@ -2123,7 +2550,7 @@
       "subject": "units/publications/technology-and-civilization",
       "predicate": "authored_by",
       "label": "由…著述",
-      "object": "units/persons/lewis-mumford",
+      "object": "units/persons/lewis-mumford-ch04",
       "mirrors": 1,
       "written": [
         "author_of",
@@ -2182,6 +2609,18 @@
         "authored_by"
       ],
       "note": "L98「一个例子是13世纪艺术家维拉尔·德·奥内库尔（Villard de Honnecourt）的绘画集」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/publications/visual-language",
+      "predicate": "authored_by",
+      "label": "由…著述",
+      "object": "units/persons/gyorgy-kepes",
+      "mirrors": 0,
+      "written": [
+        "authored_by"
+      ],
+      "note": "L641 载该书出自凯普斯的教学法。",
       "status": "pending"
     },
     {
@@ -2292,7 +2731,7 @@
       "subject": "units/terms/italic-type-griffo",
       "predicate": "introduced_by",
       "label": "由…引入",
-      "object": "units/persons/francesco-griffo",
+      "object": "units/persons/francesco-griffo-ch06",
       "mirrors": 1,
       "written": [
         "introducer_of",
@@ -2458,6 +2897,30 @@
       "status": "pending"
     },
     {
+      "subject": "units/works/aerocycle",
+      "predicate": "manufactured_by",
+      "label": "由…制造",
+      "object": "units/institutions/schwinn",
+      "mirrors": 0,
+      "written": [
+        "manufactured_by"
+      ],
+      "note": "L603 载 1934 年施温推出「飞行自行车」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/betty-crocker",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/neysa-mcmein",
+      "mirrors": 0,
+      "written": [
+        "created_by"
+      ],
+      "note": "L737 载该形象由麦克梅恩创作。",
+      "status": "pending"
+    },
+    {
       "subject": "units/works/bireme",
       "predicate": "instantiates",
       "label": "实例化",
@@ -2507,19 +2970,6 @@
         "source_of"
       ],
       "note": "本章说轮车“后来发展为用于军事的二轮战车”。",
-      "status": "pending"
-    },
-    {
-      "subject": "units/works/chaucer-works-kelmscott",
-      "predicate": "created_by",
-      "label": "由…创作",
-      "object": "units/institutions/kelmscott-press",
-      "mirrors": 1,
-      "written": [
-        "creator_of",
-        "created_by"
-      ],
-      "note": "L276「凯尔姆斯哥特印刷厂的至高无上荣耀是莫里斯版的《杰弗雷·乔叟作品集》」。",
       "status": "pending"
     },
     {
@@ -2609,6 +3059,18 @@
         "invented_by"
       ],
       "note": "L625「惠特尼轧棉机发明于1793年」；本章明记发明人为惠特尼。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/crystal-house",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/george-fred-keck",
+      "mirrors": 0,
+      "written": [
+        "created_by"
+      ],
+      "note": "L635 载该住宅为凯克所设计。",
       "status": "pending"
     },
     {
@@ -2729,6 +3191,30 @@
       "status": "pending"
     },
     {
+      "subject": "units/works/elise-the-cow",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/albert-staehle",
+      "mirrors": 0,
+      "written": [
+        "created_by"
+      ],
+      "note": "L735 载该形象出自施特勒之笔。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/endless-house",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/frederick-kiesler",
+      "mirrors": 0,
+      "written": [
+        "created_by"
+      ],
+      "note": "L617 载该项目为基斯勒所作。",
+      "status": "pending"
+    },
+    {
       "subject": "units/works/fairy-ship",
       "predicate": "created_by",
       "label": "由…创作",
@@ -2796,7 +3282,7 @@
       "subject": "units/works/godwin-sideboard",
       "predicate": "designed_by",
       "label": "由…设计",
-      "object": "units/persons/e-w-godwin",
+      "object": "units/persons/e-w-godwin-ch10",
       "mirrors": 1,
       "written": [
         "designer_of",
@@ -2900,13 +3386,37 @@
       "subject": "units/works/holy-grail-tapestry",
       "predicate": "designed_by",
       "label": "由…设计",
-      "object": "units/persons/william-morris",
+      "object": "units/persons/william-morris-ch10",
       "mirrors": 1,
       "written": [
         "designer_of",
         "designed_by"
       ],
       "note": "L84「他设计过一套六件的挂毯」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/house-of-tomorrow",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/george-fred-keck",
+      "mirrors": 0,
+      "written": [
+        "created_by"
+      ],
+      "note": "L672 载该住宅为凯克所建。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/ide-collar-ad",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/paul-outerbridge",
+      "mirrors": 0,
+      "written": [
+        "created_by"
+      ],
+      "note": "L760 载该广告为奥特布里奇所作。",
       "status": "pending"
     },
     {
@@ -2920,6 +3430,18 @@
         "instantiates"
       ],
       "note": "L53 同一句所指的 Paccha 器物；正向镜像见 Paccha 卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/indian-chief",
+      "predicate": "manufactured_by",
+      "label": "由…制造",
+      "object": "units/institutions/indian-motorcycle",
+      "mirrors": 0,
+      "written": [
+        "manufactured_by"
+      ],
+      "note": "L603 载印第安公司为「印第安首席」设计流线型造型。",
       "status": "pending"
     },
     {
@@ -2975,6 +3497,18 @@
       "status": "pending"
     },
     {
+      "subject": "units/works/kewpie-doll",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/rose-oneill",
+      "mirrors": 0,
+      "written": [
+        "created_by"
+      ],
+      "note": "L737 载该形象出自奥尼尔。",
+      "status": "pending"
+    },
+    {
       "subject": "units/works/krupp-cannon",
       "predicate": "created_by",
       "label": "由…创作",
@@ -2998,6 +3532,18 @@
         "created_by"
       ],
       "note": "L125「该产品使他进入了欧洲工业家前列」；正向镜像见车轮卡。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/labatt-trailer",
+      "predicate": "designed_by",
+      "label": "由…设计",
+      "object": "units/persons/sakhnoffsky",
+      "mirrors": 0,
+      "written": [
+        "designed_by"
+      ],
+      "note": "L605 载该拖车出自德·斯堪诺夫斯基之手。",
       "status": "pending"
     },
     {
@@ -3055,7 +3601,7 @@
       "subject": "units/works/morris-acanthus",
       "predicate": "created_by",
       "label": "由…创作",
-      "object": "units/persons/william-morris",
+      "object": "units/persons/william-morris-ch10",
       "mirrors": 1,
       "written": [
         "creator_of",
@@ -3081,7 +3627,7 @@
       "subject": "units/works/morris-evenlode",
       "predicate": "created_by",
       "label": "由…创作",
-      "object": "units/persons/william-morris",
+      "object": "units/persons/william-morris-ch10",
       "mirrors": 1,
       "written": [
         "creator_of",
@@ -3094,7 +3640,7 @@
       "subject": "units/works/morris-trellis",
       "predicate": "created_by",
       "label": "由…创作",
-      "object": "units/persons/william-morris",
+      "object": "units/persons/william-morris-ch10",
       "mirrors": 1,
       "written": [
         "creator_of",
@@ -3107,7 +3653,7 @@
       "subject": "units/works/moulin-rouge-poster-1891",
       "predicate": "created_by",
       "label": "由…创作",
-      "object": "units/persons/toulouse-lautrec",
+      "object": "units/persons/toulouse-lautrec-ch11",
       "mirrors": 1,
       "written": [
         "creator_of",
@@ -3140,6 +3686,30 @@
         "visualizes"
       ],
       "note": "该事件的月度死亡构成被绘入南丁格尔 1858 年报告的两幅极区图。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/panama-line-ship-interiors",
+      "predicate": "commissioned_by",
+      "label": "由…委托",
+      "object": "units/institutions/panama-line",
+      "mirrors": 0,
+      "written": [
+        "commissioned_by"
+      ],
+      "note": "L607 载该内饰为巴拿马航线三艘轮船所作。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/panama-line-ship-interiors",
+      "predicate": "designed_by",
+      "label": "由…设计",
+      "object": "units/persons/raymond-loewy",
+      "mirrors": 0,
+      "written": [
+        "designed_by"
+      ],
+      "note": "L607 载罗维事务所与夏普配合设计船内装饰。",
       "status": "pending"
     },
     {
@@ -3220,6 +3790,18 @@
       "status": "pending"
     },
     {
+      "subject": "units/works/saarinen-house-furniture",
+      "predicate": "designed_by",
+      "label": "由…设计",
+      "object": "units/persons/eliel-saarinen",
+      "mirrors": 0,
+      "written": [
+        "designed_by"
+      ],
+      "note": "L627 载该家具出自沙里宁。",
+      "status": "pending"
+    },
+    {
       "subject": "units/works/screw-press",
       "predicate": "created_by",
       "label": "由…创作",
@@ -3259,6 +3841,18 @@
       "status": "pending"
     },
     {
+      "subject": "units/works/smokey-bear",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/albert-staehle",
+      "mirrors": 0,
+      "written": [
+        "created_by"
+      ],
+      "note": "L735 载该海报出自施特勒。",
+      "status": "pending"
+    },
+    {
       "subject": "units/works/spindle-back-chair",
       "predicate": "manufactured_by",
       "label": "由…制造",
@@ -3285,16 +3879,15 @@
       "status": "pending"
     },
     {
-      "subject": "units/works/story-of-glittering-plain",
+      "subject": "units/works/strengell-textiles",
       "predicate": "created_by",
       "label": "由…创作",
-      "object": "units/institutions/kelmscott-press",
-      "mirrors": 1,
+      "object": "units/persons/marianne-strengell",
+      "mirrors": 0,
       "written": [
-        "creator_of",
         "created_by"
       ],
-      "note": "L272「这是一部名为《闪亮平原的故事》……的神话小说」，印者为凯尔姆斯哥特，见同段。",
+      "note": "L627 载该批纺织品出自斯特伦格尔。",
       "status": "pending"
     },
     {
@@ -3386,6 +3979,18 @@
         "commissioned_by"
       ],
       "note": "L53「梅蒂奇家族是佛罗伦萨的主要艺术赞助人，他们还有一件更为重要的委托任务，即1468年为领主宫的一个小教堂制造铜质灯台」。",
+      "status": "pending"
+    },
+    {
+      "subject": "units/works/wesson-oil-ad",
+      "predicate": "created_by",
+      "label": "由…创作",
+      "object": "units/persons/rene-clarke",
+      "mirrors": 0,
+      "written": [
+        "created_by"
+      ],
+      "note": "L733 载该广告出自克拉克。",
       "status": "pending"
     },
     {

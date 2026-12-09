@@ -60,8 +60,23 @@ def evidence_stats(slug: str, dirname: str) -> tuple[int, list[str]]:
 
 
 def load_old() -> dict:
+    """保留旧版类型配色与中文谓词名；边与状态改从最新 graph.json 读取。"""
     raw = OLDJS.read_text(encoding='utf-8')
-    return json.loads(raw[len('window.GRAPH='):].rstrip().rstrip(';'))
+    old = json.loads(raw[len('window.GRAPH='):].rstrip().rstrip(';'))
+    graph = json.loads((SYS / '03-knowledge' / 'graph.json').read_text(encoding='utf-8'))
+    label_by_key = {
+        (e.get('s'), e.get('t'), e.get('p')): e.get('l', e.get('p'))
+        for e in old.get('edges', [])
+    }
+    edges = []
+    for e in graph.get('edges', []):
+        s, t, p = e.get('source'), e.get('target'), e.get('label')
+        edges.append({
+            's': s, 't': t, 'p': p,
+            'l': label_by_key.get((s, t, p), p),
+            'st': e.get('status', 'pending'),
+        })
+    return {'edges': edges, 'types': old.get('types', {})}
 
 
 def main() -> None:
@@ -91,6 +106,25 @@ def main() -> None:
         })
     by_type = Counter(n['ty'] for n in nodes)
     connected = len(deg)
+    adj = defaultdict(set)
+    for e in edges:
+        adj[e['s']].add(e['t'])
+        adj[e['t']].add(e['s'])
+    seen, comps = set(), []
+    for nid in sorted(adj):
+        if nid in seen:
+            continue
+        stack, comp = [nid], []
+        seen.add(nid)
+        while stack:
+            cur = stack.pop()
+            comp.append(cur)
+            for nxt in adj.get(cur, ()):
+                if nxt not in seen:
+                    seen.add(nxt)
+                    stack.append(nxt)
+        comps.append(comp)
+    largest = max((len(c) for c in comps), default=0)
     data = {
         'nodes': nodes,
         'edges': edges,
@@ -98,7 +132,7 @@ def main() -> None:
         'types': old['types'],
         'meta': {
             'nodes': len(nodes), 'edges': len(edges), 'connected': connected,
-            'components': 0, 'largest': 0, 'largest_comp': 0,
+            'components': len(comps), 'largest': largest, 'largest_comp': 0,
             'isolated': len(nodes) - connected,
             'generated': datetime.now().isoformat(timespec='seconds'),
         },
@@ -110,6 +144,14 @@ def main() -> None:
                                                                 separators=(',', ':')) + ';</script>',
                           html, count=1, flags=re.S)
     assert n == 1, 'DATA block not found'
+    for old_text, new_text in [
+        ('7452 条知识元', '%d 条知识元' % len(nodes)),
+        ('<b>7452</b><small>知识元</small>', '<b>%d</b><small>知识元</small>' % len(nodes)),
+        ('<b>262</b><small>知识关系</small>', '<b>%d</b><small>知识关系</small>' % len(edges)),
+        ('全部 7452 条知识元', '全部 %d 条知识元' % len(nodes)),
+        ('<b id="visible-count">384</b>', '<b id="visible-count">%d</b>' % connected),
+    ]:
+        new_html = new_html.replace(old_text, new_text)
     TEMPLATE.write_text(new_html, encoding='utf-8')
     for target in (ROOT / '知识图谱.html', ROOT / 'docs' / 'knowledge-graph.html'):
         target.parent.mkdir(parents=True, exist_ok=True)

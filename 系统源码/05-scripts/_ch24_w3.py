@@ -20,21 +20,21 @@ ITEMS = [
          [("contribution_scope", "L141", "1922年，安东·飞利浦（Anton Philips）接替了他的哥哥杰拉德（Gerard）成为飞利浦公司的董事长"),
           ("contribution_scope", "L141", "在1918年研发出无线阀门，在1926年开发出扩音器，最后在1927年生产出无线电接收器"),
           ("contribution_scope", "L143", "碟形）是安东·飞利浦倡导的")],
-         section=PHI, sub="industrialist"),
+         section=PHI, sub=""),
 
     card("C4160", "philite", "concept", "Philite 塑料", "Philite", "L143",
          "飞利浦自行生产销售的酚醛树脂材料名称；酚醛树脂由美国列奥·贝克兰博士于 1907 至 1909 年研发，是最早用合成材料制成的塑料制品。",
          "Philite, Philips' name for the phenol-formaldehyde plastic first developed by Leo Baekeland in 1907–09.",
          [("thesis", "L143", "很快飞利浦开始自己生产销售这种材料，并将其命名为“Philite”"),
           ("context", "L143", "酚醛树脂是由美国的列奥·贝克兰（Leo Baekeland）博士于1907年至1909年研发出来的")],
-         section=PHI, sub="material"),
+         section=PHI, sub=""),
 
     card("C4161", "master-singer-radio", "work", "“歌唱大师”收音机", "Master Singer radio", "L143",
          "飞利浦七面型收音机，可带或不带支架；1931 年飞利浦将扬声器与接收器合并为单一单元，方形收音机成为主导形式。",
          "The Master Singer, a seven-sided Philips radio, with speaker and receiver combined into one unit by 1931.",
          [("title_original", "L143", "公司又生产出了七面型的被称作“歌唱大师”（Master Singer）的收音机"),
           ("year", "L143", "到1931年，飞利浦公司将扬声器和接收器合并为一个单元")],
-         section=PHI, sub="radio"),
+         section=PHI, sub=""),
 
     card("C4162", "philishave", "work", "飞利浦剃须刀", "Philishave", "L145",
          "飞利浦 1939 年生产的第一款电动剃须刀，由工程师亚历山大·霍洛维茨设计；此时公司员工已增至 45000 人。",
@@ -42,7 +42,7 @@ ITEMS = [
          [("title_original", "L145", "并将其定名为“飞利浦剃须刀”（Philishave）投放市场"),
           ("creator", "L145", "由工程师亚历山大·霍洛维茨（Alexandre Horowitz, 1904—1982）设计"),
           ("year", "L145", "1939年，该公司生产出了第一款电动剃须刀")],
-         section=PHI, sub="appliance"),
+         section=PHI, sub=""),
 
     card("C4163", "louis-kalff", "person", "路易斯·卡尔夫", "Louis Kalff", "L147",
          "（1897—1976）建筑师，曾在代尔夫特科技大学受训，1925 年加入飞利浦，负责管理公司广告、产品和建筑的艺术方面；为无线阀门设计的星星波浪状包装后演变为公司标志。",
@@ -59,7 +59,7 @@ ITEMS = [
          [("official_name", "L147", "飞利浦公司就有了自己的设计院"),
           ("active_period", "L147", "1929年左右"),
           ("institution_type", "L147", "该院聘请的主要是技术绘图人员和建筑专家")],
-         section=PHI, sub="department"),
+         section=PHI, sub=""),
 
     card("C4165", "philips-publicity-centre", "institution", "飞利浦宣传中心", "Philips publicity centre", "L149",
          "飞利浦 1929 年底创建的机构，协调所有与广告有关的服务；卡尔夫领导艺术宣传部门，负责海报、展牌、广告等，并参与 1935 年布鲁塞尔世博会和 1937 年巴黎博览会飞利浦展馆。",
@@ -67,7 +67,7 @@ ITEMS = [
          [("official_name", "L149", "飞利浦公司创建了一个宣传中心，协调所有与广告有关的服务"),
           ("active_period", "L149", "1929年年底"),
           ("active_period", "L149", "例如1935年的布鲁塞尔世博会（Brussels World's Fair）和1937年的巴黎博览会（Paris Exposition）都有飞利浦公司的华丽展馆")],
-         section=PHI, sub="department"),
+         section=PHI, sub=""),
 
     card("C4166", "anthony-fokker", "person", "安东尼·福克", "Anthony Fokker", "L151",
          "（1890—1939）荷兰航空先驱，1910 年建造第一架飞机，两年后在柏林创立福克飞机公司并研发一战中德国“红色男爵”三翼飞机；1919 年回荷兰创办第一家飞机制造厂。",
@@ -84,14 +84,14 @@ ITEMS = [
          [("title_original", "L151", "在美国首次推出F-7型号，这款飞机带有三台发动机，被称为三引擎飞机"),
           ("medium", "L151", "他还设计了能载客10人的飞机，该机拥有宽敞的内部空间、弹簧垫座椅和布料机壁"),
           ("context", "L151", "尽管福克至少向美国航空出售了100架飞机，但仍然被他的竞争对手“铁皮鹅”（Tin Goose）抢占了大量市场份额")],
-         section=PHI, sub="aircraft"),
+         section=PHI, sub=""),
 
     card("C4168", "tin-goose", "work", "“铁皮鹅”飞机", "Tin Goose", "L151",
          "由亨利·福特的儿子埃德塞尔资助的飞机，几乎是福克 F-7 的翻版，但外覆金属板而非胶合板，这一特点让许多乘客感觉更安心。",
          "The Tin Goose, an aircraft funded by Edsel Ford, near-identical to the Fokker F-7 but with metal instead of plywood skin.",
          [("title_original", "L151", "由亨利·福特（Henry Ford）的儿子埃德塞尔（Edsel）资助的“铁皮鹅”"),
           ("medium", "L151", "除了铁皮鹅外覆金属板而不是胶合板，而这一特点让许多乘客感觉更安心")],
-         section=PHI, sub="aircraft"),
+         section=PHI, sub=""),
 
     card("C4169", "klm", "institution", "荷兰皇家航空公司", "KLM", "L153",
          "1919 年成立的荷兰航空公司，购买大量福克飞机，其中 Fokker-7B 是第一架从荷兰飞到荷属东印度首府巴达维亚的洲际航线飞机。",
@@ -108,7 +108,7 @@ ITEMS = [
           ("contribution_scope", "L159", "他被认为是荷兰20世纪最重要的书籍和印刷设计师"),
           ("context", "L159", "他反对T.H.韦德维尔德装饰性的Wendingen风格，他也反对来源于德国“新印刷派”（New Typography）的皮特·兹瓦特“建筑式”布局"),
           ("active_period", "L178", "1907年，德·鲁斯作为第一批设计师加入了阿姆斯特丹字体铸造公司（Type Foundry Amsterdam，简称TFA），并一直工作到1942年")],
-         section=GRAPH, sub="typographer"),
+         section=GRAPH, sub=""),
 
     card("C4171", "jan-van-krimpen", "person", "扬·凡·科里本", "Jan van Krimpen", "L159",
          "（1892—1958）荷兰字体和书籍设计师，德·鲁斯最强的竞争对手；未受新艺术影响，批评德·鲁斯字体过度装饰；1931 年与恩斯赫德公司合作，设计卢泰西亚体、罗穆卢斯体等。",
@@ -117,7 +117,7 @@ ITEMS = [
           ("contribution_scope", "L215", "作为字体和书籍设计师，德·鲁斯最强大的竞争对手是扬·凡·科里本（Jan van Krimpen, 1892—1958）"),
           ("context", "L215", "他最后还批评德·鲁斯的字体和书籍过度装饰"),
           ("active_period", "L217", "1931年，凡·科里本与哈勒姆（Haarlem）的一家铸字厂荷兰恩斯赫德公司（Joh. Enschedé en Zonen）开始合作")],
-         section=GRAPH, sub="typographer"),
+         section=GRAPH, sub=""),
 
     card("C4172", "de-stijl-graphic-design", "concept", "风格派平面设计", "De Stijl graphic design", "L163",
          "风格派成员更多从事绘画、室内和建筑，出版物与海报较少；凡·杜斯伯格 1917 年创办《风格》杂志并设计直线字母表，用于《古典主义、巴洛克风格、现代主义》封面和 1920 年「黄金分割」展览海报。",
@@ -132,7 +132,7 @@ ITEMS = [
          "Huszár's first cover for De Stijl, with modular abstract forms suggesting the title.",
          [("title_original", "L163", "哈查尔为《风格》杂志设计了最初的封面"),
           ("visual_features", "L163", "虽然在标题处的木板形状似乎拼出了“De Stijl”字样，但它们还是用模块组成的抽象形式")],
-         section=GRAPH, sub="book_cover"),
+         section=GRAPH, sub=""),
 
     card("C4174", "lek-calve-poster", "work", "列克 Calvé 植物油海报", "van der Leck's Calvé poster", "L172",
          "1920 年左右巴特·范·德·列克为 Calvé 公司植物油产品设计的海报，采用抽象视觉语言和绘画原色描绘柜台后的杂货店，字体带几何元素；因图像难辨而未印刷。",
@@ -140,7 +140,7 @@ ITEMS = [
          [("title_original", "L172", "Calvé公司聘请列克为他们公司的一种植物油产品设计海报"),
           ("visual_features", "L172", "列克采用了抽象的视觉语言和绘画中的原色描绘柜台后的杂货店"),
           ("context", "L172", "但图像很难辨认，故海报也从未被印刷出来")],
-         section=GRAPH, sub="poster"),
+         section=GRAPH, sub=""),
 
     card("C4175", "huszar-bruynzeel-ads", "work", "哈查尔 Bruynzeel 广告", "Huszár's Bruynzeel advertising", "L174",
          "哈查尔为木工公司 Bruynzeel 的广告设计：1917 年将公司标志风格化，1927 年起生产月历；1926 年为维多利亚埃及香烟公司「布兰奇女士」设计系列广告，从风格派美学转向更传统的广告技术。",
@@ -148,7 +148,7 @@ ITEMS = [
          [("contribution_scope", "L174", "他的第一个大客户是木工公司 Bruynzeel，它是20世纪20年代初期欧洲机械化程度最高的木工公司"),
           ("year", "L174", "1917年哈查尔将该公司的标志风格化，1927年他开始生产用于广告目的的月历"),
           ("context", "L174", "他最初的一则广告很大程度上来源于风格派美学")],
-         section=GRAPH, sub="advertising"),
+         section=GRAPH, sub=""),
 
     card("C4176", "hollandsche-mediaeval", "work", "中世纪荷兰体", "Hollandsche Mediaeval", "L178",
          "德·鲁斯 1912 年为 TFA 发布的自制字体，根据 15 世纪威尼斯先例设计，直线与书法曲线优雅结合，被公认为经典荷兰字体，改变了印刷机依赖外国进口的情形。",
@@ -157,13 +157,13 @@ ITEMS = [
           ("year", "L178", "1912年，TFA公司发布了德·鲁斯自制的字体"),
           ("visual_features", "L178", "这种字体是根据15世纪威尼斯的先例而设计的"),
           ("what_it_encodes", "L178", "直线和书法曲线的优雅结合令中世纪荷兰体被公认为经典的荷兰字体")],
-         section=TYPE, sub="typeface"),
+         section=TYPE, sub=""),
 
     card("C4177", "nobel-typeface", "work", "诺贝尔体", "Nobel", "L180",
          "德·鲁斯 1929 年设计的无衬线字体，是 TFA 对富图拉字体（Futura）的回应。",
          "Nobel, de Roos's 1929 sans-serif, TFA's answer to Futura.",
          [("title_original", "L180", "诺贝尔体（Nobel），这种无衬线字体出产于 1929 年，是 TFA 对富图拉字体（Futura）的回应")],
-         section=TYPE, sub="typeface"),
+         section=TYPE, sub=""),
 
     card("C4178", "lutetia", "work", "卢泰西亚体", "Lutetia", "L219",
          "凡·科里本为恩斯赫德公司设计的第一款字体，1925 年巴黎装饰艺术展览会所有官方荷兰出版物均采用，巴黎人称之为罗马体；引起莫里森关注并被调整为机器印刷用。",
@@ -171,7 +171,7 @@ ITEMS = [
          [("title_original", "L219", "凡·科里本为恩斯赫德公司设计的第一款字体是卢泰西亚体（Lutetia）"),
           ("year", "L219", "1925年巴黎装饰艺术展览会的所有官方荷兰出版物都采用了这种字体"),
           ("context", "L219", "卢泰西亚体受到了英国蒙纳公司（Monotype Corporation）的斯坦利·莫里森（Stanley Morison）的关注")],
-         section=TYPE, sub="typeface"),
+         section=TYPE, sub=""),
 
     card("C4179", "romulus-typeface", "work", "罗穆卢斯体", "Romulus", "L221",
          "凡·科里本 1931 年推出的最成功字体，作为罗马体消除了卢泰西亚体的一些奇异元素，20 世纪 30 年代衍生出多种变体，成为第一种具有多种变体的图书印刷字体。",
@@ -179,7 +179,7 @@ ITEMS = [
          [("title_original", "L221", "他于1931年推出了自己最为成功的字体罗穆卢斯体（Romulus）"),
           ("visual_features", "L221", "作为一种罗马体，罗穆卢斯体消除了卢泰西亚体的一些奇异元素"),
           ("what_it_encodes", "L221", "使其成为第一种具有多种变体的图书印刷字体")],
-         section=TYPE, sub="typeface"),
+         section=TYPE, sub=""),
 
     card("C4180", "enschede", "institution", "恩斯赫德公司", "Joh. Enschedé en Zonen", "L217",
          "哈勒姆的荷兰铸字厂，创立于 18 世纪之初并一直由同一家族管理，拥有大量历史字体和造字设备；1931 年起凡·科里本与之合作并任第一任全职艺术总监。",
@@ -188,5 +188,5 @@ ITEMS = [
           ("active_period", "L217", "这家公司创立于18世纪之初，并且一直由同一家族的人员管理"),
           ("institution_type", "L217", "公司拥有大量的历史字体和造字设备，为之后的设计提供了大量的资源"),
           ("context", "L221", "恩斯赫德公司聘请凡·科里本担任第一任全职艺术总监")],
-         section=TYPE, sub="foundry"),
+         section=TYPE, sub=""),
 ]

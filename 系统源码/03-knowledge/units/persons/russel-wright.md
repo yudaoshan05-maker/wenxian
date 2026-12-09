@@ -1,8 +1,7 @@
 ---
-title: "出了由拉塞尔·赖特"
+title: "拉塞尔·赖特"
 name_en: "Russel Wright"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L200
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C4982）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8129）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-1934年，海伍德-韦克菲尔德家具公司推出了由拉塞尔·赖特（Russel Wright, 1904—1976）设计的一套包含60件家具的产品线，20世纪后期它的名字成为了现代家具和家居用品的同义词。
+美国设计师（1904—1976），1934 年为海伍德-韦克菲尔德设计 60 件家具系列而市场平平，次年推出「美国现代家具」系列大获成功；以「软边」圆角与「瑞典现代风格」定位，主张设计表达美国价值观。
 
-**English:** Russel Wright
+**English:** Russel Wright, whose American Modern made modern design democratic.
 
 ## 知识主体
 
-**description**: 1934年，海伍德-韦克菲尔德家具公司推出了由拉塞尔·赖特（Russel Wright, 1904—1976）设计的一套包含60件家具的产品线，20世纪后期它的名字成为了现代家具和家居用品的同义词。 [S1 L200]
+**birth_death**: 拉塞尔·赖特（Russel Wright, 1904—1976） [S1 L200]
+
+**representative_works**: 设计的一套包含60件家具的产品线 [S1 L200]
+
+**contribution_scope**: 这种风格不断强调他的设计表达美国的价值观 [S1 L202]
 
 ## 来源语境
 

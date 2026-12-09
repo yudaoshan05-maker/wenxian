@@ -2,7 +2,6 @@
 title: "西玛德·盖斯特纳"
 name_en: "Sigmund Gestetner"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 28 章〈美国〉.
   location: L294
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C5022）
+  note: 精读小节提取知识元（1.3.18 第 28 章；字段全用受控组）（台账 C8205）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,15 @@ confidence: low
 
 ## 描述
 
-西玛德·盖斯特纳（Sigmund Gestetner）在一次伦敦晚宴上遇到罗维，委托他5天内重新设计他的油印机。
+英国油印机制造商，在伦敦晚宴上结识罗维，委托其五天内重新设计机器。
 
-**English:** Sigmund Gestetner
+**English:** Sigmund Gestetner, who gave Loewy five days.
 
 ## 知识主体
 
-**description**: 西玛德·盖斯特纳（Sigmund Gestetner）在一次伦敦晚宴上遇到罗维，委托他5天内重新设计他的油印机。 [S1 L294]
+**occupation**: 西玛德·盖斯特纳（Sigmund Gestetner）在一次伦敦晚宴上遇到罗维 [S1 L294]
+
+**contribution_scope**: 委托他5天内重新设计他的油印机 [S1 L294]
 
 ## 来源语境
 

@@ -6,5 +6,6 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-bruno-paul-001 | units/persons/bruno-paul | contribution_scope | margolin-world-design-history | ch17 L135 | 在柏林，保罗建立了一个类似于沃尔特·格罗皮乌斯在包豪斯建立的工作室双系统的早期版本 | source_claim | book_margolin-world-design-history | — |
-| evd-bruno-paul-002 | units/persons/bruno-paul | representative_works | margolin-world-design-history | ch17 L151 | 保罗为北德轮船公司所做的设计算得上是制造联盟所倡导并鼓励德国工业去学习现代设计的极佳典范 | source_claim | book_margolin-world-design-history | — |
+| evd-bruno-paul-001 | units/persons/bruno-paul | occupation | margolin-world-design-history | ch28 L97 | 保罗是1907年德意志制造联盟成立时的创始成员中少数几位应用艺术家之一 | source_claim | book_margolin-world-design-history | — |
+| evd-bruno-paul-002 | units/persons/bruno-paul | contribution_scope | margolin-world-design-history | ch28 L97 | 后来1903年被任命为柏林应用艺术博物馆馆长 | source_claim | book_margolin-world-design-history | — |
+| evd-bruno-paul-003 | units/persons/bruno-paul | education | margolin-world-design-history | ch28 L97 | 他最初在慕尼黑的新艺术运动中非常活跃 | source_claim | book_margolin-world-design-history | — |

@@ -1,16 +1,15 @@
 ---
-title: "莱奥内托·卡皮耶罗"
+title: "雷奥纳多·卡皮耶罗"
 name_en: "Leonetto Cappiello"
 type: person
-sub_type: artist
 sources:
-- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 22 章〈法国〉.
-  location: L259
+- citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 27 章〈意大利、德国、苏联和葡萄牙〉.
+  location: L302
   doc_id: margolin-world-design-history
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 22 章；字段全用受控组）（台账 C3795）
+  note: 精读小节提取知识元（1.3.18 第 27 章；字段全用受控组）（台账 C7767）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,19 +17,23 @@ confidence: low
 
 ## 描述
 
-生动活泼的海报自 20 世纪初起点缀巴黎户外广告牌；他以单一人物动作表现产品或事件、省略背景细节的能力影响了后一代法国海报设计师。
+意大利海报艺术家（1875—1942），1897 年赴巴黎；脱离谢雷的叙事场景，偏爱实色背景上的单一形象，以奇思妙想的人物与产品直接关联。
 
-**English:** His lively posters decorated Paris hoardings from the early 1900s; his ability to express a product through a single figure's action influenced later French poster designers.
+**English:** Leonetto Cappiello, master of the single startling figure on a flat colour ground.
 
 ## 知识主体
 
-**contribution_scope**: 意义更深远的是莱奥内托·卡皮耶罗生动活泼的海报，自20世纪初开始，它们就点缀了巴黎的户外广告牌。 [S1 L259]
+**birth_death**: 雷奥纳多·卡皮耶罗（Leonetto Cappiello, 1875—1942） [S1 L302]
+
+**contribution_scope**: 卡皮耶罗是1897年搬到巴黎的意大利人 [S1 L304]
+
+**representative_works**: 卡皮耶罗脱离了谢雷那种更具叙事性的场景，偏好实体颜色背景下的单一形象 [S1 L304]
 
 ## 来源语境
 
-**已核范围**：L259 引文逐字比对 ch22/original.md，同一行内片段互不重叠。
+**已核范围**：L302 引文逐字比对 ch27/original.md，同一行内片段互不重叠。
 
-**范围限制**：L257／L259 跨页断行，L259 行首残片未拼入引文。
+**范围限制**：本章未给更多信息；不据此外推、不补缺字、不跨断行拼接。
 
 ## 关系
 

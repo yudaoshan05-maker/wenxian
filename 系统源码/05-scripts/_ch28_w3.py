@@ -1,0 +1,167 @@
+# -*- coding: utf-8 -*-
+"""第 28 章 · 第 3 批：百货商场展览、代表团报告与移民现代主义设计师（L63—L85）。"""
+import _chapter_util as U
+
+U.CHAPTER = "ch28"
+U.CHAPTER_ZH = "美国（1917—1941）"
+U.VERSION = "1.4.0"
+from _chapter_util import card
+
+US = "美国·百货商场与移民设计师"
+
+ITEMS = [
+    card("C8016", "department-store-exhibitions", "concept", "百货商场的现代设计展", "department-store design exhibitions", "L63",
+         "1920 年代后期兴起于纽约、继而遍布全国的商业展览机制。商场不展示过去的物品而提倡新的现代风格，最初靠展示欧洲商品，后来转向推介美国设计师的现代家具与装饰品。",
+         "Department stores as the more effective makers of public taste.",
+         [("thesis", "L63", "巴黎博览会是最重要的刺激来源，但后来这些百货商场开始推介美国设计师设计的现代家具和装饰品"),
+          ("context", "L63", "商场不致力于过去的物品，而是提倡新的现代风格"),
+          ("influence", "L65", "受到这些纽约展览的大量观众的带动，全国上下的其他百货公司都开始举办现代家具和装饰艺术展览")],
+         section=US, sub=""),
+
+    card("C8017", "macy", "institution", "梅西百货", "Macy's", "L65",
+         "纽约百货公司，1927 年办「贸易中的艺术展」、1928 年办规模更大的「工业中的艺术展」，以商业空间承担了博物馆未完成的现代设计普及。",
+         "Macy's, which staged the first department-store design exhibitions.",
+         [("official_name", "L65", "梅西百货"),
+          ("institution_type", "L65", "第一家百货商场的展览是1927年")],
+         section=US, sub=""),
+
+    card("C8018", "lord-and-taylor", "institution", "洛德 & 泰勒公司", "Lord & Taylor", "L65",
+         "梅西百货的竞争对手，同年举办现代法国装饰艺术展，吸引 20 多万名观众，观众数超过梅西的「工业中的艺术展」。",
+         "Lord & Taylor, whose French show drew over 200,000 visitors.",
+         [("official_name", "L65", "梅西百货的竞争对手洛德 & 泰勒公司"),
+          ("collections", "L65", "它同年举办的现代法国装饰艺术展吸引了 20 多万名观众")],
+         section=US, sub=""),
+
+    card("C8019", "art-in-trade-exhibition-1927", "event", "贸易中的艺术展", "Art in Trade exhibition", "L65",
+         "1927 年梅西百货举办的第一场百货商场设计展，由剧场道具设计师李·西蒙森设计，把舞台的魔幻视觉效果引入卖场。",
+         "Macy's 1927 Art in Trade exhibition.",
+         [("date", "L65", "1927年梅西百货的“贸易中的艺术展”"),
+          ("participants", "L65", "李·西蒙森（Lee Simonson, 1888—1967）设计了这次展览")],
+         section=US, sub=""),
+
+    card("C8020", "art-in-industry-exhibition-1928", "event", "工业中的艺术展", "Art in Industry exhibition", "L65",
+         "1928 年梅西百货规模更大的设计展，由画家奥斯汀·珀维斯组织、西蒙森设计，霍夫曼、杜佛尼、保罗与庞蒂等欧洲设计师参与，一周内吸引 10 万名观众。",
+         "Macy's 1928 Art in Industry exhibition.",
+         [("date", "L91", "1928年当梅西百货组织“工业中的艺术展”的时候"),
+          ("participants", "L65", "著名欧洲设计师约瑟夫·霍夫曼、莫里斯·杜佛尼、布鲁诺·保罗和吉奥·庞蒂参与了这次展览"),
+          ("result", "L65", "这场展览毫无疑问地在一周内吸引了10万名观众")],
+         section=US, sub=""),
+
+    card("C8021", "lee-simonson", "person", "李·西蒙森", "Lee Simonson", "L65",
+         "纽约著名剧场道具设计师（1888—1967），先后为梅西百货两场设计展担纲设计，把舞台的魔幻视觉效果移植到百货商场。",
+         "Lee Simonson, stage designer turned exhibition designer.",
+         [("birth_death", "L65", "李·西蒙森（Lee Simonson, 1888—1967）"),
+          ("occupation", "L65", "作为一名曾经的纽约著名剧场道具设计师"),
+          ("contribution_scope", "L65", "他试图将同样的魔幻视觉效果带到百货商场中")],
+         section=US, sub=""),
+
+    card("C8022", "austin-purvis", "person", "奥斯汀·珀维斯", "Austin Purvis", "L65",
+         "画家，梅西百货新设设计部的领导，组织 1928 年「工业中的艺术展」，由西蒙森担纲设计。",
+         "Austin Purvis, head of Macy's new design department.",
+         [("occupation", "L65", "这场展览由梅西百货的新的设计部的领导、画家奥斯汀·珀维斯（Austin Purvis, 生卒不详）组织")],
+         section=US, sub=""),
+
+    card("C8023", "paris-delegation-report", "publication", "美国代表团巴黎博览会报告", "report of the American delegation to Paris", "L69",
+         "胡佛委派的赴巴黎代表团所提交的报告，正面评价现代设计，认为现代主义运动将影响西方各主要制造领域，并主张把其原理与美学用于大批量生产以取得贸易优势。",
+         "The Hoover delegation's report, which endorsed modern design.",
+         [("bibliographic_boundary", "L69", "赫伯特·胡佛委派去参观巴黎“国际装饰艺术博览会”的代表团的报告非常正面地评价了现代设计"),
+          ("contents", "L69", "应用艺术的现代主义运动注定会在不远的未来，在整个西方的许多重要制造领域起到重要作用")],
+         section=US, sub=""),
+
+    card("C8024", "us-design-copying", "concept", "美国设计的抄袭倾向", "American design as copying", "L69",
+         "代表团报告对美国工业「抄袭、修改和采用旧样式而没有多少建设性的新想法」的批评，主张减少对国外与古董样式的依赖、创造现代的美国风格。",
+         "The report's charge that American industry merely copied old styles.",
+         [("thesis", "L69", "报告强烈批评美国“抄袭、修改和采用旧样式而没有多少建设性的新想法”的趋势"),
+          ("context", "L69", "美国最好将现代主义运动的原理和美学实践运用到大批量生产和消费的条件下，这样能获得明显的贸易优势"),
+          ("critique", "L69", "敦促美国产业领导们应该减少对国外和古董样式的依赖，创造一种现代的美国风格")],
+         section=US, sub=""),
+
+    card("C8025", "design-copyright-law-1930", "event", "1930 年设计版权立法", "design copyright legislation of 1930", "L69",
+         "代表团报告提议改进设计教育并扩展版权法规以保护设计，相关项目最终于 1930 年写入法律，是美国设计制度层面少见的实质推进。",
+         "The design copyright act that finally reached the statute book in 1930.",
+         [("date", "L69", "1930年写入法律"),
+          ("cause", "L69", "这些作者也提议改进美国设计教育，扩展现有的版权法规来保护设计")],
+         section=US, sub=""),
+
+    card("C8026", "state-neglect-of-design", "concept", "美国政府对设计的缺位", "state neglect of design", "L73",
+         "与德、法、英等国自 19 世纪中期起持续以博物馆、设计学院与政府委员会支持应用艺术相反，美国联邦政府始终不把设计理解为提升内销与外贸的战略行为；代表团新报告得到的回应并不比理查兹 1920 年报告更多。",
+         "Why the federal government never treated design as trade strategy.",
+         [("thesis", "L73", "政府缺乏设计作为一种提升国内销售和国外贸易的战略行为的理解"),
+          ("context", "L73", "与德国、法国和英国这些美国的主要竞争对手形成了鲜明对比"),
+          ("critique", "L71", "这份新文件中的建议从商务部获得的回应，比起理查兹完成其早期的文件后从政府获得的回应，也并没有多多少")],
+         section=US, sub=""),
+
+    card("C8027", "immigrant-designers", "concept", "移民现代主义设计师", "émigré modernists", "L75",
+         "以欧洲移民为主体、组织松散的美国现代设计运动，用手工艺传统为家具与家居用品赋予现代形式；其小批量作品成为大制造商常采用的先例，多数人定居纽约，1930 年代少数迁往芝加哥、匹兹堡。",
+         "The loosely organised movement of émigré modernists.",
+         [("thesis", "L75", "许多美国设计师，其中不少是来自欧洲的移民，已经开始培育一场组织松散的运动，以一种新的现代语言反对历史样式"),
+          ("context", "L75", "不同于那些一般被认为已经创造了一种独特的美国工业设计实践的顾问设计师"),
+          ("influence", "L75", "这些作品无疑成为了被家具、陶瓷和金属器皿的大型制造商常常采用的先例")],
+         section=US, sub=""),
+
+    card("C8028", "ilonka-karasz", "person", "伊隆卡·卡拉兹", "Ilonka Karasz", "L77",
+         "匈牙利裔美国设计师（1896—1981），1913 年自布达佩斯赴纽约，是现代主义装饰艺术的早期推广者；涉猎纺织、地毯、银器、陶瓷、家具与壁纸，并为《纽约人》创作封面。",
+         "Ilonka Karasz, early promoter of modernist decorative art in New York.",
+         [("birth_death", "L77", "伊隆卡·卡拉兹（Ilonka Karasz, 1896—1981）"),
+          ("birthplace", "L77", "1913年她从匈牙利的布达佩斯来到纽约"),
+          ("occupation", "L77", "她将自己定位为一名艺术家和教师，同时也是一名纺织品、地毯、银器、陶瓷、家具和壁纸设计师"),
+          ("contribution_scope", "L77", "她是现代主义装饰艺术的早期推广者"),
+          ("representative_works", "L77", "特别著名的是在两次世界大战之间创作的轻幽默的《纽约人》封面")],
+         section=US, sub=""),
+
+    card("C8029", "mariska-karasz", "person", "玛莉丝卡·卡拉兹", "Mariska Karasz", "L77",
+         "伊隆卡之妹（1898—1960），先为女装设计师、后为儿童制服设计师，二战后主要创作刺绣壁挂。",
+         "Mariska Karasz, fashion and textile designer turned embroiderer.",
+         [("birth_death", "L77", "玛莉丝卡·卡拉兹（Mariska Karasz, 1898—1960）"),
+          ("occupation", "L77", "最初成为了一名女装设计师，接着是儿童制服设计师"),
+          ("representative_works", "L77", "第二次世界大战后，她主要投身于刺绣壁挂的创作")],
+         section=US, sub=""),
+
+    card("C8030", "hr-mallinson", "institution", "H.R.马林森", "H.R. Mallinson", "L77",
+         "丝绸印花公司，卡拉兹以自由设计师身份为其工作，并在其中试验一次性蜡染。",
+         "H.R. Mallinson, the silk printer Karasz worked for.",
+         [("official_name", "L77", "H.R.马林森（H.R.Mallinson）"),
+          ("institution_type", "L77", "为丝绸-印刷公司")],
+         section=US, sub=""),
+
+    card("C8031", "paye-and-baker", "institution", "佩耶和贝克公司", "Paye and Baker", "L77",
+         "卡拉兹为之设计棱纹电镀镍银茶具与咖啡具的厂商，其作品朴实无华，令人想起包豪斯玛丽安·勃兰特的金属车间作品。",
+         "Paye and Baker, maker of Karasz's nickel-silver tea service.",
+         [("official_name", "L77", "佩耶和贝克（Paye and Baker）公司"),
+          ("collections", "L77", "设计的棱纹电镀镍银茶具和咖啡具朴实无华")],
+         section=US, sub=""),
+
+    card("C8032", "karasz-desk", "work", "卡拉兹书桌", "Karasz desk", "L77",
+         "卡拉兹 1928 年前后设计的书桌，完全由垂直与水平平面构成，与里特维尔德的「红蓝椅」及赖特更早的普雷里学校家具相似。",
+         "Karasz's c.1928 desk of pure vertical and horizontal planes.",
+         [("title_original", "L77", "她在1928年前后设计的书桌就有体现"),
+          ("visual_features", "L77", "它完全由垂直和水平的平面构成"),
+          ("what_it_encodes", "L77", "与格里特·里特维尔德的“红蓝椅”和更早的弗兰克·劳埃德·赖特的普雷里学校家具相似")],
+         section=US, sub="furniture"),
+
+    card("C8033", "paul-frankl", "person", "保罗·弗兰克尔", "Paul Frankl", "L79",
+         "维也纳出身的美国设计师（1886—1958），在德国学建筑后 1914 年赴美；批评德意志制造联盟未培育足够的大批量生产商品，自己在美国也主要为私人客户设计家具与室内，以「摩天大楼」系列成名。",
+         "Paul Frankl, Viennese-trained designer of the Skyscraper line.",
+         [("birth_death", "L79", "保罗·弗兰克尔（Paul Frankl, 1886—1958），他在德国学习建筑后1914年来到美国"),
+          ("contribution_scope", "L79", "他也主要为私人客户设计家具和室内"),
+          ("representative_works", "L79", "1925年创作了他第一款署名的“摩天大楼书架”"),
+          ("critique", "L79", "在欧洲时，弗兰克尔批评德意志制造联盟并没有培育出足够的大批量生产的商品")],
+         section=US, sub=""),
+
+    card("C8034", "skyscraper-bookcase", "work", "「摩天大楼」书架", "Skyscraper bookcase", "L85",
+         "弗兰克尔 1925 年起署名设计的家具系列，在小工场制作，含单件与组合式多功能家具；流行后被大量复制，约翰逊家具公司在其「活力创造」系列中推出适合大批量制造的升级版。",
+         "Frankl's Skyscraper furniture, copied and then mass-produced.",
+         [("title_original", "L85", "“摩天大楼”家具系列"),
+          ("year", "L79", "1925年"),
+          ("medium", "L79", "他不断在小工场制作各种家具"),
+          ("what_it_encodes", "L85", "这条产品线被他们标榜为“正宗的现代主义”设计")],
+         section=US, sub="furniture"),
+
+    card("C8035", "johnson-furniture-company", "institution", "约翰逊家具公司", "Johnson Furniture Company", "L85",
+         "大急流城的大型家具制造商，在「活力创造」产品系列中推出「摩天大楼」家具的批量制造升级版，标榜为「正宗的现代主义」设计。",
+         "Johnson Furniture Company, which mass-produced Frankl's design.",
+         [("official_name", "L85", "约翰逊家具公司（Johnson Furniture Company）"),
+          ("location", "L85", "来自大急流城的大型制造商"),
+          ("collections", "L85", "在他们的“活力创造”产品系列中推出了这款家具的适合大批量制造的升级版")],
+         section=US, sub=""),
+]

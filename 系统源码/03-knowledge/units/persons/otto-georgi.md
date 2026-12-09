@@ -2,7 +2,6 @@
 title: "奥托·乔治"
 name_en: "Otto Georgi"
 type: person
-sub_type:
 sources:
 - citation: 马格林（Victor Margolin）.《世界设计史》（中译本，第 II 卷）第 30 章〈拉丁美洲：智利、阿根廷〉.
   location: L148
@@ -10,7 +9,7 @@ sources:
 created: '2026-12-07'
 updated:
 - date: '2026-12-07'
-  note: 精读小节提取知识元（1.3.18 第 30 章；字段全用受控组）（台账 C5699）
+  note: 精读小节提取知识元（1.3.18 第 30 章；字段全用受控组）（台账 C8994）
 status: active
 evidence_status: unverified
 confidence: low
@@ -18,13 +17,17 @@ confidence: low
 
 ## 描述
 
-海报在智利发展的一个重要时间段是1916年，往届圣地亚哥美术学院的绘画学生，艺术家奥托·乔治（Otto Georgi, 1890—1969），在大学团体学生会赞助的海报比赛中赢得了一等奖。
+圣地亚哥美术学院绘画学生，1916 年在学生会赞助的海报比赛中获一等奖。
 
-**English:** Otto Georgi
+**English:** Otto Georgi won a 1916 student-sponsored poster competition in Santiago.
 
 ## 知识主体
 
-**description**: 海报在智利发展的一个重要时间段是1916年，往届圣地亚哥美术学院的绘画学生，艺术家奥托·乔治（Otto Georgi, 1890—1969），在大学团体学生会赞助的海报比赛中赢得了一等奖。 [S1 L148]
+**birth_death**: 奥托·乔治（Otto Georgi, 1890—1969） [S1 L148]
+
+**education**: 往届圣地亚哥美术学院的绘画学生 [S1 L148]
+
+**contribution_scope**: 在大学团体学生会赞助的海报比赛中赢得了一等奖 [S1 L148]
 
 ## 来源语境
 

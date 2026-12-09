@@ -3,7 +3,7 @@
 **仓库**：https://github.com/yudaoshan05-maker/world-design-history
 **在线站点**：https://yudaoshan05-maker.github.io/world-design-history/
 **交互知识图谱**：https://yudaoshan05-maker.github.io/world-design-history/knowledge-graph.html
-**数据快照 Commit**：`90d3375`　|　**数据日期**：2026-12-09　|　**课程**：研究生《设计史论》· 任务一（40 分）
+**数据快照 Commit**：`e6a6ec5`　|　**数据日期**：2026-12-09　|　**课程**：研究生《设计史论》· 任务一（40 分）
 
 > 范围：马格林《世界设计史》中译本 ch01—ch37 共 37 章的知识元化，全部以逐字证据行落盘。
 
@@ -117,4 +117,4 @@ grep -rh "^| evd-" 03-knowledge/evidence/ | grep "装饰艺术" | wc -l   # 87�
 - **原书正文未公开**：37 个 `chNN/original.md`（22506 行）依据 `registry.yml` 的 `rights_note`「仅作研究引用与内部知识组织，不重新发布原文」排除，公开仓库只保留目录占位、行数清单与全部逐字**短引**证据行。
 - **配套课程论文未公开**：任务二论文另册提交，为避免提交前被公开索引，未随本仓库发布（本机原件保留）。
 - **已知边界**：`registry.yml` 的 `chapters` 登记到 ch01—ch09；关系边覆盖 ch01—ch37；`validate.py` 的 3 个错误来自第 17 章 `beggarstaff-brothers` 历史撞名；主来源书目信息 `incomplete`。详见报告 4.4、4.6。
-- **数据口径**：报告第 4.1 节全部数字以数据快照 `90d3375` 为准；目录重组发生在后续提交，不改变任何数据内容。
+- **数据口径**：报告第 4.1 节全部数字以数据快照 `e6a6ec5` 为准；目录重组发生在后续提交，不改变任何数据内容。
